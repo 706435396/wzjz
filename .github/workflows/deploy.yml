@@ -25,14 +25,13 @@ jobs:
       - name: 检出
         uses: actions/checkout@v4
 
-      - name: 安装 Node（开启 npm 缓存，缩短依赖安装）
+      - name: 安装 Node
         uses: actions/setup-node@v4
         with:
           node-version: '20'
-          cache: 'npm'
 
       - name: 安装依赖（脚本零运行时依赖，仅 playwright 可选）
-        run: npm ci || npm install
+        run: npm install --no-audit --no-fund
 
       - name: 静态资源压缩（CSS/HTML/可选 WebP，降 CDN 流量）
         run: node scripts/compress-static.js
