@@ -198,6 +198,18 @@
       return html;
     })();
 
+    // 长尾落地页互链：按文章主题生成网盘搜索站深链，文章流量导回 pan.72tool.com
+    (function addPanResourceLink() {
+      var kw = (art.tags && art.tags[0]) || art.category || '';
+      if (!kw) return;
+      var href = 'https://pan.72tool.com/search?kw=' + encodeURIComponent(String(kw));
+      var box = document.createElement('div');
+      box.className = 'pan-resource-link';
+      box.innerHTML = 'Looking for downloadable resources about <b>' + esc(kw) + '</b>? '
+        + '<a href="' + esc(href) + '" target="_blank" rel="noopener">Search on PanSou ↗</a>';
+      document.getElementById('artBody').appendChild(box);
+    })();
+
     // CPS 分销数据（详情页推荐位要用，提前加载一次）
     if (window.AFF) { try { await window.AFF.load(); } catch (e) {} }
 

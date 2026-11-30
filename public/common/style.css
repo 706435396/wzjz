@@ -568,3 +568,9 @@ body.has-cookie-bar { padding-bottom: 60px; }
 [data-tpl="v3"] .card { border-radius: 12px; }
 [data-tpl="v3"] .article-body p { margin: 14px 0; }
 [data-tpl="v3"] .section-title { border-left-width: 3px; }
+
+/* 长尾文章 → 网盘搜索站互链区块 */
+.pan-resource-link { margin: 22px 0 6px; padding: 12px 15px; border-left: 3px solid var(--brand);
+  background: rgba(8,145,178,.06); border-radius: 6px; font-size: 14px; line-height: 1.7; }
+.pan-resource-link a { color: var(--brand); font-weight: 600; text-decoration: none; }
+.pan-resource-link a:hover { text-decoration: underline; }
