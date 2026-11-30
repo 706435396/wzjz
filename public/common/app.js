@@ -301,10 +301,15 @@
       var txt = dl.byLang && dl.byLang[lk];
       if (txt) disc = '<span class="footer-disclaimer">' + esc(txt) + '</span>';
     }
+    // 站群互链：按当前站点主题生成指向网盘搜索站的深链（改一次共用模板，全站群生效）
+    var panKw = String(cfg.category || '').split(/[,，]/)[0].trim()
+      || String(cfg.keywords || '').split(/[,，]/)[0].trim() || '';
+    var panHref = 'https://pan.72tool.com/search' + (panKw ? '?kw=' + encodeURIComponent(panKw) : '');
+    var panLink = '<a href="' + esc(panHref) + '" target="_blank" rel="noopener">网盘搜资源</a>';
     document.getElementById('footer').innerHTML =
       '<span>© ' + new Date().getFullYear() + ' ' + esc(cfg.domain || '72tool') + '</span>' +
       '<span>' + esc(uiText(cfg, 'footerToolsCount', { n: (data.tools || []).length })) + esc(data.updated || '-') + '</span>' +
-      '<span class="footer-links"><a href="/privacy" rel="nofollow noopener">' + esc(uiText(cfg, 'privacy')) + '</a></span>' + disc;
+      '<span class="footer-links"><a href="/privacy" rel="nofollow noopener">' + esc(uiText(cfg, 'privacy')) + '</a> ' + panLink + '</span>' + disc;
     // 私域导流统一入口（config.community 开关控制）
     var ce = document.getElementById('communityEntry');
     if (ce) {
