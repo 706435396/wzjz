@@ -36,10 +36,9 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: '20'
-          cache: 'npm'
 
       - name: 安装依赖
-        run: npm ci || npm install
+        run: npm install --no-audit --no-fund
 
       # —— 每日：广告收益日报 ——
       - name: ① 广告收益日报（每日）

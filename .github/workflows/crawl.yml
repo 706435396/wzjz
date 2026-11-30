@@ -30,14 +30,13 @@ jobs:
         with:
           fetch-depth: 0
 
-      - name: 安装 Node（npm 缓存）
+      - name: 安装 Node
         uses: actions/setup-node@v4
         with:
           node-version: '20'
-          cache: 'npm'
 
       - name: 安装依赖
-        run: npm ci || npm install
+        run: npm install --no-audit --no-fund
 
       # ① 抓取 + 分类 + 增量写入（分段日志已在脚本内输出）
       - name: ① 采集（智谱 AI 分类 + 增量写入）
