@@ -227,6 +227,79 @@
         "Step: Troubleshooting\nFailing the first local deploy is normal. Common issues:\n1. Dependency version mismatch → use the Python/Node version the repo recommends;\n2. Key not working → check your environment variables;\n3. Cannot reach the model API → switch mirror or provider.\nTip:\nSee more examples in \"Related tutorials\" below, or click \"Visit official site\"."
       ],
       "detail": "Docker Bench for Security is an automated security testing tool designed to help users secure their Docker containers. It scans for common security issues and provides recommendations for improving the security of Docker images and containers. Key features include vulnerability scanning, configuration auditing, and compliance checking. Docker Bench for Security is ideal for organizations that need to ensure the security of their containerized applications. Pros include its automated nature, comprehensive scanning capabilities, and ease of use. Limitations may include a potential false positive rate and the need for manual intervention to address some security issues."
+    },
+    {
+      "name": "Docker",
+      "originName": "Docker",
+      "url": "https://www.docker.com/",
+      "desc": "Platform for developing, shipping, and running applications.",
+      "category": "Dev",
+      "tags": [
+        "containerization",
+        "orchestration"
+      ],
+      "meta": {
+        "openSource": false,
+        "pricing": "freemium",
+        "platforms": [
+          "Docker"
+        ],
+        "license": null,
+        "updated": null
+      },
+      "pros": [
+        "Ready to use out of the box, no local install or maintenance",
+        "Supports local / Docker deployment, better data privacy",
+        "Free tier available, try before you upgrade"
+      ],
+      "cons": [
+        "Advanced features and higher limits usually require a paid plan"
+      ],
+      "usageMode": "saas",
+      "usage": [
+        "Step: Open the official site and sign up\nClick the red \"Visit official site\" button to open the Docker homepage. Find \"Sign Up\" and log in with email or Google/GitHub.\nTip:\nIf the site won’t load, check your connection or try another browser.",
+        "Step: Pick the plan that fits you\nNew users usually get a free trial or free quota. Start with the Free tier before upgrading.\nCheck:\nAfter sign-up you should see the Dashboard home.",
+        "Step: Create your first task / project\nClick \"New\" or \"Create New\" and follow the guide. Pick the first template to start.\nTip:\nDon’t start with a complex request. Test with one simple sentence, e.g. \"Summarize this page into 3 points\".",
+        "Step: Review and save the result\nWhen done, the tool shows the result. Export, copy the link, or save locally.\nCheck:\nIf unhappy, click \"Regenerate\" or tweak the prompt and try again.",
+        "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
+      ],
+      "detail": "Docker is a platform for developing, shipping, and running applications that allows for the creation of lightweight, portable, and consistent environments. It uses containerization to encapsulate applications and their dependencies, ensuring that they run consistently across different environments. Key features include image management, container orchestration, and a rich ecosystem of tools and services. Docker is suitable for developers, DevOps engineers, and system administrators who need to streamline the development and deployment process. Pros include its ability to create consistent environments, simplify deployment, and improve development efficiency. Limitations may include a learning curve for those unfamiliar with containerization and potential complexity in managing large numbers of containers."
+    },
+    {
+      "name": "Kubeflow",
+      "originName": "Kubeflow",
+      "url": "https://www.kubeflow.org",
+      "desc": "An open-source machine learning platform for Kubernetes",
+      "category": "AI Guide",
+      "tags": [
+        "mcp",
+        "ml platform"
+      ],
+      "meta": {
+        "openSource": false,
+        "pricing": "freemium",
+        "platforms": [
+          "macOS"
+        ],
+        "license": null,
+        "updated": null
+      },
+      "pros": [
+        "Ready to use out of the box, no local install or maintenance",
+        "Free tier available, try before you upgrade"
+      ],
+      "cons": [
+        "Advanced features and higher limits usually require a paid plan"
+      ],
+      "usageMode": "saas",
+      "usage": [
+        "Step: Open the official site and sign up\nClick the red \"Visit official site\" button to open the Kubeflow homepage. Find \"Sign Up\" and log in with email or Google/GitHub.\nTip:\nIf the site won’t load, check your connection or try another browser.",
+        "Step: Pick the plan that fits you\nNew users usually get a free trial or free quota. Start with the Free tier before upgrading.\nCheck:\nAfter sign-up you should see the Dashboard home.",
+        "Step: Create your first task / project\nClick \"New\" or \"Create New\" and follow the guide. Pick the first template to start.\nTip:\nDon’t start with a complex request. Test with one simple sentence, e.g. \"Summarize this page into 3 points\".",
+        "Step: Review and save the result\nWhen done, the tool shows the result. Export, copy the link, or save locally.\nCheck:\nIf unhappy, click \"Regenerate\" or tweak the prompt and try again.",
+        "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
+      ],
+      "detail": "Kubeflow is an open-source machine learning platform designed for Kubernetes. It simplifies the deployment and management of machine learning workloads on Kubernetes, making it easier for data scientists and engineers to build, train, and deploy machine learning models at scale. Key features of Kubeflow include a user-friendly web interface, integration with popular machine learning frameworks like TensorFlow and PyTorch, and seamless scaling of workloads. It is particularly well-suited for organizations that already use Kubernetes for their containerized applications. Kubeflow is ideal for data science teams looking to leverage the power of Kubernetes to manage their machine learning workflows. Pros of Kubeflow include its scalability and ease of integration with existing Kubernetes infrastructure. Limitations include the steep learning curve for those unfamiliar with Kubernetes and the complexity of setting up and configuring the platform."
     }
   ]
 }

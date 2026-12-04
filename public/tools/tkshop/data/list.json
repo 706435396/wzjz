@@ -222,6 +222,82 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "TikTok Shop Analytics by Socialinsider is a comprehensive analytics tool designed specifically for businesses using the TikTok Shop platform. It provides detailed insights into customer behavior, content performance, and sales data. Key features include audience insights, content analysis, and sales tracking. Socialinsider's analytics are powered by advanced algorithms that help businesses understand their customers better and optimize their TikTok Shop strategy. This tool is ideal for businesses looking to gain a deeper understanding of their TikTok Shop performance. Pros include detailed analytics, user-friendly interface, and integration with other social media platforms. Limitations may include a higher price point compared to other analytics tools and the need for a TikTok for Business account to access certain features."
+    },
+    {
+      "name": "TikTok 数据分析 (Exolyt)",
+      "url": "https://exolyt.com",
+      "desc": "TikTok 数据分析与爆款挖掘平台，追踪热门话题、音乐与创作者，辅助内容选题。",
+      "tags": [
+        "数据分析",
+        "选品",
+        "趋势"
+      ],
+      "category": "数据分析",
+      "updated": "2026-08-09",
+      "originName": "Exolyt",
+      "slug": "exolyt",
+      "meta": {
+        "openSource": false,
+        "pricing": "freemium",
+        "platforms": [
+          "Web 云端"
+        ],
+        "license": null,
+        "updated": null
+      },
+      "pros": [
+        "开箱即用，无需本地安装与运维",
+        "提供免费额度，可先试用再决定是否升级"
+      ],
+      "cons": [
+        "高级功能与更高额度通常需要付费订阅",
+        "依赖网络连接，离线环境无法使用"
+      ],
+      "usageMode": "saas",
+      "usage": [
+        "Step: 进入官网并注册账号\n点击下方红色「访问官网」按钮，进入 Exolyt 主页。找到「Sign Up / 注册」按钮，用邮箱或 Google/GitHub 账号登录。\nTip:\n如果官网打不开，检查网络或稍后再试；也可尝试切换浏览器。",
+        "Step: 选择适合你的套餐\n新用户通常有免费试用或免费额度。建议先选 Free 档，熟悉后再决定是否升级。\nCheck:\n注册成功后，你应该能看到控制台/仪表板（Dashboard）首页。",
+        "Step: 创建第一个任务 / 项目\n按界面引导点击「新建」或「Create New」，填入你的需求。大部分 SaaS 工具会给出模板，新手直接选第一个模板即可。\nTip:\n不要一上来就填复杂需求，先用一句简单的话测试，例如「帮我把这份网页内容总结成 3 点」。",
+        "Step: 查看结果并保存\n工具处理完成后会显示结果。确认符合预期后可以导出、复制链接或保存到本地。\nCheck:\n如果结果不满意，可点击「重新生成」或调整提示词再试一次。",
+        "Step: 进阶与省钱小技巧\n1. 先看官方 Quick Start / 文档，避免误用高消耗的模型；\n2. 关注免费额度用量，避免超额扣费；\n3. 本页「相关教程」里有国内访问与使用技巧，可继续参考。"
+      ]
+    },
+    {
+      "name": "Social Blade",
+      "originName": "Social Blade",
+      "url": "https://socialblade.com/",
+      "desc": "Track YouTube channel growth and analytics with Social Blade.",
+      "category": "Social",
+      "tags": [
+        "channel analytics",
+        "growth tracking"
+      ],
+      "meta": {
+        "openSource": false,
+        "pricing": "freemium",
+        "platforms": [
+          "Web Cloud"
+        ],
+        "license": null,
+        "updated": null
+      },
+      "pros": [
+        "Ready to use out of the box, no local install or maintenance",
+        "Free tier available, try before you upgrade"
+      ],
+      "cons": [
+        "Advanced features and higher limits usually require a paid plan",
+        "Requires internet connection, unusable offline"
+      ],
+      "usageMode": "saas",
+      "usage": [
+        "Step: Open the official site and sign up\nClick the red \"Visit official site\" button to open the Social Blade homepage. Find \"Sign Up\" and log in with email or Google/GitHub.\nTip:\nIf the site won’t load, check your connection or try another browser.",
+        "Step: Pick the plan that fits you\nNew users usually get a free trial or free quota. Start with the Free tier before upgrading.\nCheck:\nAfter sign-up you should see the Dashboard home.",
+        "Step: Create your first task / project\nClick \"New\" or \"Create New\" and follow the guide. Pick the first template to start.\nTip:\nDon’t start with a complex request. Test with one simple sentence, e.g. \"Summarize this page into 3 points\".",
+        "Step: Review and save the result\nWhen done, the tool shows the result. Export, copy the link, or save locally.\nCheck:\nIf unhappy, click \"Regenerate\" or tweak the prompt and try again.",
+        "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
+      ],
+      "detail": "Social Blade is a tool for tracking YouTube channel growth and analytics. It provides detailed statistics on subscriber growth, video performance, and engagement metrics. Key features include real-time tracking, historical data analysis, and customizable reports. Social Blade is ideal for content creators, influencers, and brands looking to monitor their channel's progress and understand their audience better. Its pros include its accuracy, ease of use, and the ability to gain insights into audience behavior. Limitations may include a lack of advanced analytics features and the need for a subscription to access all data."
     }
   ]
 }

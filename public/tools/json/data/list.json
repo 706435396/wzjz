@@ -186,6 +186,116 @@
         "Step: Troubleshooting\nFailing the first local deploy is normal. Common issues:\n1. Dependency version mismatch → use the Python/Node version the repo recommends;\n2. Key not working → check your environment variables;\n3. Cannot reach the model API → switch mirror or provider.\nTip:\nSee more examples in \"Related tutorials\" below, or click \"Visit official site\"."
       ],
       "detail": "JSONPath is a powerful tool for querying JSON documents using a path expression language. It allows developers to extract specific data from JSON objects and arrays, making it easier to manipulate and process JSON data. Key features include support for a wide range of JSON query operations, such as filtering, mapping, and transforming JSON data. JSONPath is particularly useful for developers who need to perform complex data extraction and manipulation tasks on JSON documents. It is widely used in various programming languages and frameworks, making it a versatile tool for JSON data processing. However, JSONPath may have a steep learning curve for beginners, and it may not be suitable for all types of JSON data due to its specific query capabilities."
+    },
+    {
+      "name": "JSON Encoder/Decoder",
+      "originName": "JSON Encoder/Decoder",
+      "url": "https://www.jsonencoder.org/",
+      "desc": "Converts JSON to string and back",
+      "category": "Dev",
+      "tags": [
+        "json encode"
+      ],
+      "meta": {
+        "openSource": false,
+        "pricing": "freemium",
+        "platforms": [
+          "Web Cloud"
+        ],
+        "license": null,
+        "updated": null
+      },
+      "pros": [
+        "Ready to use out of the box, no local install or maintenance",
+        "Free tier available, try before you upgrade"
+      ],
+      "cons": [
+        "Advanced features and higher limits usually require a paid plan",
+        "Requires internet connection, unusable offline"
+      ],
+      "usageMode": "saas",
+      "usage": [
+        "Step: Open the official site and sign up\nClick the red \"Visit official site\" button to open the JSON Encoder/Decoder homepage. Find \"Sign Up\" and log in with email or Google/GitHub.\nTip:\nIf the site won’t load, check your connection or try another browser.",
+        "Step: Pick the plan that fits you\nNew users usually get a free trial or free quota. Start with the Free tier before upgrading.\nCheck:\nAfter sign-up you should see the Dashboard home.",
+        "Step: Create your first task / project\nClick \"New\" or \"Create New\" and follow the guide. Pick the first template to start.\nTip:\nDon’t start with a complex request. Test with one simple sentence, e.g. \"Summarize this page into 3 points\".",
+        "Step: Review and save the result\nWhen done, the tool shows the result. Export, copy the link, or save locally.\nCheck:\nIf unhappy, click \"Regenerate\" or tweak the prompt and try again.",
+        "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
+      ],
+      "detail": "The JSON Encoder/Decoder tool is designed for developers who work with JSON data, a lightweight data interchange format widely used in web applications. This tool allows users to convert JSON data to string format and back, making it easier to manipulate and transmit JSON data. Key features include a user-friendly interface, support for both encoding and decoding, and the ability to handle large JSON files. It is ideal for web developers, data scientists, and anyone working with JSON data. The tool is suitable for users of all skill levels. While the tool is efficient and straightforward, it may not offer advanced features such as data validation or integration with other development tools, which could be limitations for some users."
+    },
+    {
+      "name": "JSON Viewer",
+      "originName": "JSON Viewer",
+      "url": "https://chrome.google.com/webstore/detail/json-viewer/gbmdgpbhnicpbhignbdhedgjhgdocnmn",
+      "desc": "Inspect and edit JSON data in the browser",
+      "category": "Dev",
+      "tags": [
+        "JSON",
+        "developer tools"
+      ],
+      "meta": {
+        "openSource": false,
+        "pricing": "freemium",
+        "platforms": [
+          "Web Cloud"
+        ],
+        "license": null,
+        "updated": null
+      },
+      "pros": [
+        "Ready to use out of the box, no local install or maintenance",
+        "Free tier available, try before you upgrade"
+      ],
+      "cons": [
+        "Advanced features and higher limits usually require a paid plan",
+        "Requires internet connection, unusable offline"
+      ],
+      "usageMode": "saas",
+      "usage": [
+        "Step: Open the official site and sign up\nClick the red \"Visit official site\" button to open the JSON Viewer homepage. Find \"Sign Up\" and log in with email or Google/GitHub.\nTip:\nIf the site won’t load, check your connection or try another browser.",
+        "Step: Pick the plan that fits you\nNew users usually get a free trial or free quota. Start with the Free tier before upgrading.\nCheck:\nAfter sign-up you should see the Dashboard home.",
+        "Step: Create your first task / project\nClick \"New\" or \"Create New\" and follow the guide. Pick the first template to start.\nTip:\nDon’t start with a complex request. Test with one simple sentence, e.g. \"Summarize this page into 3 points\".",
+        "Step: Review and save the result\nWhen done, the tool shows the result. Export, copy the link, or save locally.\nCheck:\nIf unhappy, click \"Regenerate\" or tweak the prompt and try again.",
+        "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
+      ],
+      "detail": "The JSON Viewer tool is a powerful browser extension designed to simplify the process of inspecting and editing JSON data directly within the browser. This tool is particularly useful for developers who frequently work with JSON files, as it allows for a more intuitive and efficient way to view and modify JSON data without the need to switch between different applications. Key features of the JSON Viewer include a user-friendly interface that provides a clear and structured view of JSON data, support for nested objects and arrays, and the ability to expand and collapse sections for easier navigation. The tool also offers syntax highlighting to enhance readability and a search function to quickly locate specific values or keys within the JSON structure. It is ideal for both beginners and experienced developers, as it caters to a wide range of JSON manipulation needs. While the JSON Viewer is highly effective for its intended purpose, it may lack advanced features that some developers might require for complex JSON data manipulation tasks."
+    },
+    {
+      "name": "WhoisXML API",
+      "originName": "WhoisXML API",
+      "url": "https://www.whoisxmlapi.com/",
+      "desc": "Whois lookup and domain research API",
+      "category": "Dev",
+      "tags": [
+        "whois",
+        "dns"
+      ],
+      "meta": {
+        "openSource": false,
+        "pricing": "freemium",
+        "platforms": [
+          "API"
+        ],
+        "license": null,
+        "updated": null
+      },
+      "pros": [
+        "Ready to use out of the box, no local install or maintenance",
+        "Free tier available, try before you upgrade",
+        "Provides API for automation workflows"
+      ],
+      "cons": [
+        "Advanced features and higher limits usually require a paid plan"
+      ],
+      "usageMode": "saas",
+      "usage": [
+        "Step: Open the official site and sign up\nClick the red \"Visit official site\" button to open the WhoisXML API homepage. Find \"Sign Up\" and log in with email or Google/GitHub.\nTip:\nIf the site won’t load, check your connection or try another browser.",
+        "Step: Pick the plan that fits you\nNew users usually get a free trial or free quota. Start with the Free tier before upgrading.\nCheck:\nAfter sign-up you should see the Dashboard home.",
+        "Step: Create your first task / project\nClick \"New\" or \"Create New\" and follow the guide. Pick the first template to start.\nTip:\nDon’t start with a complex request. Test with one simple sentence, e.g. \"Summarize this page into 3 points\".",
+        "Step: Review and save the result\nWhen done, the tool shows the result. Export, copy the link, or save locally.\nCheck:\nIf unhappy, click \"Regenerate\" or tweak the prompt and try again.",
+        "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
+      ],
+      "detail": "WhoisXML API is a robust whois lookup and domain research API designed for developers and businesses that require comprehensive domain information. The API provides real-time access to domain registration details, including domain ownership, registration history, and domain availability. Key features include support for multiple WHOIS servers, real-time domain search, and comprehensive domain reports. WhoisXML API is ideal for developers building domain-related applications, SEO specialists, and businesses conducting domain due diligence. Pros: Extensive domain information, real-time data access, customizable API. Limitations: The API can be complex to integrate and may require technical expertise, and the pricing can be prohibitive for small-scale users."
     }
   ]
 }

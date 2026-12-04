@@ -259,6 +259,43 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "ImageMagick is a versatile image processing tool designed for developers and graphic designers who require the ability to convert, edit, compose, or compose images. It supports a wide range of image formats, including popular ones like JPEG, PNG, GIF, and BMP. The tool offers a powerful command-line interface that allows users to manipulate images with precision. Key features include batch processing, image format conversion, and the ability to apply various effects and filters to images. ImageMagick is suitable for both simple tasks like resizing images and complex operations such as creating image montages. It is widely used in web development, graphic design, and scientific research. Pros include its flexibility, robustness, and extensive feature set. However, limitations include a steep learning curve and the need for technical expertise to fully utilize its capabilities."
+    },
+    {
+      "name": "AI Image Resizer",
+      "originName": "AI Image Resizer",
+      "url": "https://www.aiimageresizer.com/",
+      "desc": "AI-driven image resizing and enhancement tool",
+      "category": "AI Tools",
+      "tags": [
+        "resize",
+        "upscale"
+      ],
+      "meta": {
+        "openSource": false,
+        "pricing": "freemium",
+        "platforms": [
+          "Web Cloud"
+        ],
+        "license": null,
+        "updated": null
+      },
+      "pros": [
+        "Ready to use out of the box, no local install or maintenance",
+        "Free tier available, try before you upgrade"
+      ],
+      "cons": [
+        "Advanced features and higher limits usually require a paid plan",
+        "Requires internet connection, unusable offline"
+      ],
+      "usageMode": "saas",
+      "usage": [
+        "Step: Open the official site and sign up\nClick the red \"Visit official site\" button to open the AI Image Resizer homepage. Find \"Sign Up\" and log in with email or Google/GitHub.\nTip:\nIf the site won’t load, check your connection or try another browser.",
+        "Step: Pick the plan that fits you\nNew users usually get a free trial or free quota. Start with the Free tier before upgrading.\nCheck:\nAfter sign-up you should see the Dashboard home.",
+        "Step: Create your first task / project\nClick \"New\" or \"Create New\" and follow the guide. Pick the first template to start.\nTip:\nDon’t start with a complex request. Test with one simple sentence, e.g. \"Summarize this page into 3 points\".",
+        "Step: Review and save the result\nWhen done, the tool shows the result. Export, copy the link, or save locally.\nCheck:\nIf unhappy, click \"Regenerate\" or tweak the prompt and try again.",
+        "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
+      ],
+      "detail": "AI Image Resizer is a powerful tool that uses AI-driven algorithms to resize images while maintaining the highest quality possible. It is designed for users who need to adjust image dimensions for web, print, or other media without compromising on visual fidelity. The tool offers batch processing capabilities, allowing users to resize multiple images at once. Key features include AI-enhanced sharpening, noise reduction, and aspect ratio correction. AI Image Resizer is suitable for web designers, digital marketers, and anyone who frequently needs to resize images for various purposes. Pros include its efficiency, high-quality results, and ease of use. Limitations might include a slight learning curve for batch processing and potential limitations when dealing with extremely large image files."
     }
   ]
 }

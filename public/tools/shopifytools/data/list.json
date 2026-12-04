@@ -185,6 +185,117 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "The Shopify Printful Integration enables you to offer print-on-demand products through Printful, a leading on-demand printing service. This integration allows you to easily add print-on-demand products to your Shopify store without the need to handle inventory or fulfill orders manually. Key features include a simple product setup process, automated order fulfillment, and access to a wide range of custom print products. It's perfect for businesses looking to expand their product offerings without the hassle of inventory management. However, the integration may come with additional costs for printing and shipping, and it may limit your control over the production process and product quality compared to traditional manufacturing methods."
+    },
+    {
+      "name": "BigCommerce",
+      "originName": "BigCommerce",
+      "url": "https://www.bigcommerce.com/",
+      "desc": "E-commerce platform for online stores",
+      "category": "Ecommerce",
+      "tags": [
+        "cross border",
+        "shopify tools"
+      ],
+      "meta": {
+        "openSource": false,
+        "pricing": "freemium",
+        "platforms": [
+          "Web Cloud"
+        ],
+        "license": null,
+        "updated": null
+      },
+      "pros": [
+        "Ready to use out of the box, no local install or maintenance",
+        "Free tier available, try before you upgrade"
+      ],
+      "cons": [
+        "Advanced features and higher limits usually require a paid plan",
+        "Requires internet connection, unusable offline"
+      ],
+      "usageMode": "saas",
+      "usage": [
+        "Step: Open the official site and sign up\nClick the red \"Visit official site\" button to open the BigCommerce homepage. Find \"Sign Up\" and log in with email or Google/GitHub.\nTip:\nIf the site won’t load, check your connection or try another browser.",
+        "Step: Pick the plan that fits you\nNew users usually get a free trial or free quota. Start with the Free tier before upgrading.\nCheck:\nAfter sign-up you should see the Dashboard home.",
+        "Step: Create your first task / project\nClick \"New\" or \"Create New\" and follow the guide. Pick the first template to start.\nTip:\nDon’t start with a complex request. Test with one simple sentence, e.g. \"Summarize this page into 3 points\".",
+        "Step: Review and save the result\nWhen done, the tool shows the result. Export, copy the link, or save locally.\nCheck:\nIf unhappy, click \"Regenerate\" or tweak the prompt and try again.",
+        "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
+      ],
+      "detail": "BigCommerce is a cloud-based e-commerce platform designed for businesses of all sizes. It offers a range of features that cater to both beginners and experienced e-commerce professionals. Key features include a drag-and-drop website builder, a robust product catalog, and integrated marketing tools. BigCommerce is particularly well-suited for businesses looking for a balance between ease of use and advanced functionality. It also provides seamless integration with popular payment gateways and shipping carriers. However, the platform's pricing can be higher compared to other e-commerce solutions, and some users may find the customization options limited."
+    },
+    {
+      "name": "WooCommerce",
+      "originName": "WooCommerce",
+      "url": "https://woocommerce.com/",
+      "desc": "E-commerce platform for WordPress",
+      "category": "Ecommerce",
+      "tags": [
+        "cross border",
+        "exporting"
+      ],
+      "meta": {
+        "openSource": false,
+        "pricing": "freemium",
+        "platforms": [
+          "Web Cloud"
+        ],
+        "license": null,
+        "updated": null
+      },
+      "pros": [
+        "Ready to use out of the box, no local install or maintenance",
+        "Free tier available, try before you upgrade"
+      ],
+      "cons": [
+        "Advanced features and higher limits usually require a paid plan",
+        "Requires internet connection, unusable offline"
+      ],
+      "usageMode": "saas",
+      "usage": [
+        "Step: Open the official site and sign up\nClick the red \"Visit official site\" button to open the WooCommerce homepage. Find \"Sign Up\" and log in with email or Google/GitHub.\nTip:\nIf the site won’t load, check your connection or try another browser.",
+        "Step: Pick the plan that fits you\nNew users usually get a free trial or free quota. Start with the Free tier before upgrading.\nCheck:\nAfter sign-up you should see the Dashboard home.",
+        "Step: Create your first task / project\nClick \"New\" or \"Create New\" and follow the guide. Pick the first template to start.\nTip:\nDon’t start with a complex request. Test with one simple sentence, e.g. \"Summarize this page into 3 points\".",
+        "Step: Review and save the result\nWhen done, the tool shows the result. Export, copy the link, or save locally.\nCheck:\nIf unhappy, click \"Regenerate\" or tweak the prompt and try again.",
+        "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
+      ],
+      "detail": "WooCommerce is a free e-commerce plugin for WordPress, enabling users to turn their existing WordPress websites into fully functional online stores. It is highly customizable and integrates seamlessly with the WordPress ecosystem. Key features include a flexible product catalog, a variety of payment options, and powerful analytics tools. WooCommerce is perfect for businesses that already have a WordPress site or prefer to use WordPress for its content management capabilities. It also offers a wide range of extensions to enhance its functionality. However, the platform can be resource-intensive, and managing multiple plugins can sometimes lead to conflicts."
+    },
+    {
+      "name": "Magento",
+      "originName": "Magento",
+      "url": "https://magento.com/",
+      "desc": "Open-source e-commerce platform for online stores",
+      "category": "Ecommerce",
+      "tags": [
+        "cross border",
+        "exporting"
+      ],
+      "meta": {
+        "openSource": false,
+        "pricing": "freemium",
+        "platforms": [
+          "Web Cloud"
+        ],
+        "license": null,
+        "updated": null
+      },
+      "pros": [
+        "Ready to use out of the box, no local install or maintenance",
+        "Free tier available, try before you upgrade"
+      ],
+      "cons": [
+        "Advanced features and higher limits usually require a paid plan",
+        "Requires internet connection, unusable offline"
+      ],
+      "usageMode": "saas",
+      "usage": [
+        "Step: Open the official site and sign up\nClick the red \"Visit official site\" button to open the Magento homepage. Find \"Sign Up\" and log in with email or Google/GitHub.\nTip:\nIf the site won’t load, check your connection or try another browser.",
+        "Step: Pick the plan that fits you\nNew users usually get a free trial or free quota. Start with the Free tier before upgrading.\nCheck:\nAfter sign-up you should see the Dashboard home.",
+        "Step: Create your first task / project\nClick \"New\" or \"Create New\" and follow the guide. Pick the first template to start.\nTip:\nDon’t start with a complex request. Test with one simple sentence, e.g. \"Summarize this page into 3 points\".",
+        "Step: Review and save the result\nWhen done, the tool shows the result. Export, copy the link, or save locally.\nCheck:\nIf unhappy, click \"Regenerate\" or tweak the prompt and try again.",
+        "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
+      ],
+      "detail": "Magento is an open-source e-commerce platform known for its scalability and flexibility. It offers a wide array of features and functionalities that cater to both small and large businesses. Key features include a powerful catalog management system, multiple payment options, and extensive marketing tools. Magento is ideal for businesses that require a high degree of customization and control over their online store. It also boasts a strong community support network and a wealth of extensions available for additional functionality. However, the platform can be complex to set up and maintain, requiring technical expertise. Additionally, the cost of hosting and customization can be prohibitive for some businesses."
     }
   ]
 }

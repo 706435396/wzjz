@@ -258,6 +258,43 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "yEd Graph Editor is a powerful and versatile tool designed for creating flowcharts, diagrams, and various other graphical representations. It offers a user-friendly interface that allows users to easily design and manipulate complex graphs. Key features include a wide range of templates and shapes, automatic layout algorithms, and support for various file formats. The editor is suitable for both beginners and professionals, providing a comprehensive set of tools for creating high-quality visual content. It is ideal for use in project management, network design, and data visualization. yEd is known for its robust performance and extensive customization options. However, it may have a steep learning curve for new users, and some advanced features might require a subscription."
+    },
+    {
+      "name": "MindManager",
+      "originName": "MindManager",
+      "url": "https://www.mindmanager.com/",
+      "desc": "Professional mind mapping software for Windows and Mac",
+      "category": "Productivity",
+      "tags": [
+        "mind map",
+        "Windows"
+      ],
+      "meta": {
+        "openSource": false,
+        "pricing": "freemium",
+        "platforms": [
+          "Windows",
+          "macOS"
+        ],
+        "license": null,
+        "updated": null
+      },
+      "pros": [
+        "Ready to use out of the box, no local install or maintenance",
+        "Free tier available, try before you upgrade"
+      ],
+      "cons": [
+        "Advanced features and higher limits usually require a paid plan"
+      ],
+      "usageMode": "saas",
+      "usage": [
+        "Step: Open the official site and sign up\nClick the red \"Visit official site\" button to open the MindManager homepage. Find \"Sign Up\" and log in with email or Google/GitHub.\nTip:\nIf the site won’t load, check your connection or try another browser.",
+        "Step: Pick the plan that fits you\nNew users usually get a free trial or free quota. Start with the Free tier before upgrading.\nCheck:\nAfter sign-up you should see the Dashboard home.",
+        "Step: Create your first task / project\nClick \"New\" or \"Create New\" and follow the guide. Pick the first template to start.\nTip:\nDon’t start with a complex request. Test with one simple sentence, e.g. \"Summarize this page into 3 points\".",
+        "Step: Review and save the result\nWhen done, the tool shows the result. Export, copy the link, or save locally.\nCheck:\nIf unhappy, click \"Regenerate\" or tweak the prompt and try again.",
+        "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
+      ],
+      "detail": "MindManager is a professional mind mapping software that offers a wide range of features for brainstorming, project management, and strategic planning. It is designed for users who require a powerful and flexible tool to visualize complex information. Key features include a robust set of templates, advanced collaboration options, and integration with Microsoft Office. MindManager is suitable for businesses and professionals who need a comprehensive mind mapping solution. Pros include its extensive feature set, strong integration with other productivity tools, and a robust collaboration platform. Limitations may include a higher price point and a potentially steep learning curve for new users."
     }
   ]
 }

@@ -258,6 +258,43 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "The QR Code Generator by Visualead is a powerful tool designed for developers and businesses looking to create visually engaging QR codes. This tool allows users to generate QR codes that are not only functional but also aesthetically pleasing, making them stand out in a crowded digital space. Key features include a wide range of customization options, support for multiple QR code types, and the ability to integrate with various platforms. It is ideal for those who want to enhance their brand's visual identity and engage users with creative QR codes. The generator is user-friendly, offering an intuitive interface that simplifies the process of creating QR codes. However, some users may find the pricing structure to be a limitation, as it may not be as cost-effective for small-scale projects or individual users. Additionally, while the tool is highly versatile, it may lack some advanced features that are required for complex projects."
+    },
+    {
+      "name": "ABBYY FineReader",
+      "originName": "ABBYY FineReader",
+      "url": "https://www.abbyy.com/fine-reader/",
+      "desc": "Convert scanned documents to editable text with high accuracy",
+      "category": "Dev",
+      "tags": [
+        "ocr",
+        "text recognition"
+      ],
+      "meta": {
+        "openSource": false,
+        "pricing": "freemium",
+        "platforms": [
+          "Web Cloud"
+        ],
+        "license": null,
+        "updated": null
+      },
+      "pros": [
+        "Ready to use out of the box, no local install or maintenance",
+        "Free tier available, try before you upgrade"
+      ],
+      "cons": [
+        "Advanced features and higher limits usually require a paid plan",
+        "Requires internet connection, unusable offline"
+      ],
+      "usageMode": "saas",
+      "usage": [
+        "Step: Open the official site and sign up\nClick the red \"Visit official site\" button to open the ABBYY FineReader homepage. Find \"Sign Up\" and log in with email or Google/GitHub.\nTip:\nIf the site won’t load, check your connection or try another browser.",
+        "Step: Pick the plan that fits you\nNew users usually get a free trial or free quota. Start with the Free tier before upgrading.\nCheck:\nAfter sign-up you should see the Dashboard home.",
+        "Step: Create your first task / project\nClick \"New\" or \"Create New\" and follow the guide. Pick the first template to start.\nTip:\nDon’t start with a complex request. Test with one simple sentence, e.g. \"Summarize this page into 3 points\".",
+        "Step: Review and save the result\nWhen done, the tool shows the result. Export, copy the link, or save locally.\nCheck:\nIf unhappy, click \"Regenerate\" or tweak the prompt and try again.",
+        "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
+      ],
+      "detail": "ABBYY FineReader is a powerful document conversion tool designed for developers who need to convert scanned documents into editable text with high accuracy. It supports a wide range of file formats, including PDF, Word, Excel, and PowerPoint, ensuring seamless integration with various applications. Key features include advanced OCR technology that accurately recognizes text, even in complex layouts, and the ability to convert documents into searchable PDFs. FineReader is suitable for developers who require precise text recognition and document conversion capabilities. Pros include its high accuracy rate, support for multiple file formats, and robust batch processing capabilities. Limitations may include a steep learning curve and a higher price point compared to some alternatives."
     }
   ]
 }
