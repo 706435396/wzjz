@@ -2,43 +2,6 @@
   "updated": "2026-08-15",
   "tools": [
     {
-      "name": "DeepArt.io",
-      "originName": "DeepArt.io",
-      "url": "https://www.deepart.io/",
-      "desc": "Convert any photo into a painting in the style of a famous artist",
-      "category": "AI Guide",
-      "tags": [
-        "ai art",
-        "style transfer"
-      ],
-      "meta": {
-        "openSource": false,
-        "pricing": "freemium",
-        "platforms": [
-          "Web Cloud"
-        ],
-        "license": null,
-        "updated": null
-      },
-      "pros": [
-        "Ready to use out of the box, no local install or maintenance",
-        "Free tier available, try before you upgrade"
-      ],
-      "cons": [
-        "Advanced features and higher limits usually require a paid plan",
-        "Requires internet connection, unusable offline"
-      ],
-      "usageMode": "saas",
-      "usage": [
-        "Step: Open the official site and sign up\nClick the red \"Visit official site\" button to open the DeepArt.io homepage. Find \"Sign Up\" and log in with email or Google/GitHub.\nTip:\nIf the site won’t load, check your connection or try another browser.",
-        "Step: Pick the plan that fits you\nNew users usually get a free trial or free quota. Start with the Free tier before upgrading.\nCheck:\nAfter sign-up you should see the Dashboard home.",
-        "Step: Create your first task / project\nClick \"New\" or \"Create New\" and follow the guide. Pick the first template to start.\nTip:\nDon’t start with a complex request. Test with one simple sentence, e.g. \"Summarize this page into 3 points\".",
-        "Step: Review and save the result\nWhen done, the tool shows the result. Export, copy the link, or save locally.\nCheck:\nIf unhappy, click \"Regenerate\" or tweak the prompt and try again.",
-        "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
-      ],
-      "detail": "DeepArt.io is an AI-powered tool that transforms any photo into a painting in the style of a famous artist. The platform utilizes deep learning algorithms to analyze the style and content of the input image, and then applies that style to create a unique artwork. Key features include a wide range of artist styles to choose from, the ability to adjust the level of style transfer, and the option to create your own custom style. It is ideal for artists, designers, and anyone interested in exploring the intersection of technology and art. Pros include the ability to easily create unique and personalized artworks, as well as the potential for artistic inspiration and experimentation. Limitations include the potential for less control over the final artwork's composition and the need for a strong internet connection due to the computational intensity of the process."
-    },
-    {
       "name": "Artbreeder",
       "originName": "Artbreeder",
       "url": "https://www.artbreeder.com/",
@@ -222,6 +185,117 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "GANPaint is an AI tool that allows users to create art using Generative Adversarial Networks (GANs). GANs are a type of neural network that consists of two networks: a generator and a discriminator. The generator creates images, while the discriminator tries to distinguish between real images and those created by the generator. This creates a dynamic and iterative process that can lead to the creation of unique and complex artworks. Key features include the ability to train your own GANs, a range of pre-trained models, and the option to experiment with different parameters and settings. It is suitable for artists, researchers, and anyone interested in AI and machine learning. Pros include the potential for highly creative and unique artworks, the ability to experiment with various AI techniques, and the opportunity to contribute to the field of AI art. Limitations may include the complexity of understanding and using GANs, and the potential for less control over the final artwork's composition compared to traditional art creation methods."
+    },
+    {
+      "name": "AI Writer",
+      "originName": "AI Writer",
+      "url": "https://www.aiwriter.com",
+      "desc": "Automated writing assistant using AI",
+      "category": "AI Guide",
+      "tags": [
+        "AI writing",
+        "content generation"
+      ],
+      "meta": {
+        "openSource": false,
+        "pricing": "freemium",
+        "platforms": [
+          "Web Cloud"
+        ],
+        "license": null,
+        "updated": null
+      },
+      "pros": [
+        "Ready to use out of the box, no local install or maintenance",
+        "Free tier available, try before you upgrade"
+      ],
+      "cons": [
+        "Advanced features and higher limits usually require a paid plan",
+        "Requires internet connection, unusable offline"
+      ],
+      "usageMode": "saas",
+      "usage": [
+        "Step: Open the official site and sign up\nClick the red \"Visit official site\" button to open the AI Writer homepage. Find \"Sign Up\" and log in with email or Google/GitHub.\nTip:\nIf the site won’t load, check your connection or try another browser.",
+        "Step: Pick the plan that fits you\nNew users usually get a free trial or free quota. Start with the Free tier before upgrading.\nCheck:\nAfter sign-up you should see the Dashboard home.",
+        "Step: Create your first task / project\nClick \"New\" or \"Create New\" and follow the guide. Pick the first template to start.\nTip:\nDon’t start with a complex request. Test with one simple sentence, e.g. \"Summarize this page into 3 points\".",
+        "Step: Review and save the result\nWhen done, the tool shows the result. Export, copy the link, or save locally.\nCheck:\nIf unhappy, click \"Regenerate\" or tweak the prompt and try again.",
+        "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
+      ],
+      "detail": "AI Writer is an automated writing assistant that uses AI technology to help users create high-quality written content. It can assist with everything from generating ideas and outlines to writing full articles and reports. Key features of AI Writer include a user-friendly interface, a wide range of content types, and the ability to customize the tone and style of the writing. It is ideal for writers, bloggers, and professionals who need to produce content quickly and effectively. Pros of using AI Writer include its ability to save time and improve productivity, as well as its flexibility in generating content for various purposes. Limitations may include the potential for less nuanced or creative writing, as it relies on AI algorithms to generate content."
+    },
+    {
+      "name": "AI21 Labs",
+      "originName": "AI21 Labs",
+      "url": "https://www.ai21labs.com/",
+      "desc": "AI21 Labs provides AI21g, a general-purpose language model",
+      "category": "AI Guide",
+      "tags": [
+        "lora",
+        "fine tune"
+      ],
+      "meta": {
+        "openSource": false,
+        "pricing": "freemium",
+        "platforms": [
+          "Web Cloud"
+        ],
+        "license": null,
+        "updated": null
+      },
+      "pros": [
+        "Ready to use out of the box, no local install or maintenance",
+        "Free tier available, try before you upgrade"
+      ],
+      "cons": [
+        "Advanced features and higher limits usually require a paid plan",
+        "Requires internet connection, unusable offline"
+      ],
+      "usageMode": "saas",
+      "usage": [
+        "Step: Open the official site and sign up\nClick the red \"Visit official site\" button to open the AI21 Labs homepage. Find \"Sign Up\" and log in with email or Google/GitHub.\nTip:\nIf the site won’t load, check your connection or try another browser.",
+        "Step: Pick the plan that fits you\nNew users usually get a free trial or free quota. Start with the Free tier before upgrading.\nCheck:\nAfter sign-up you should see the Dashboard home.",
+        "Step: Create your first task / project\nClick \"New\" or \"Create New\" and follow the guide. Pick the first template to start.\nTip:\nDon’t start with a complex request. Test with one simple sentence, e.g. \"Summarize this page into 3 points\".",
+        "Step: Review and save the result\nWhen done, the tool shows the result. Export, copy the link, or save locally.\nCheck:\nIf unhappy, click \"Regenerate\" or tweak the prompt and try again.",
+        "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
+      ],
+      "detail": "AI21 Labs is a cutting-edge AI research and development company that specializes in creating advanced language models. Their flagship product, AI21g, is a general-purpose language model designed to understand and generate human-like text. AI21g is capable of a wide range of tasks, from language translation to creative writing and even code generation. Key features of AI21g include its ability to understand context, generate coherent narratives, and adapt to new information. It is particularly useful for businesses looking to automate content creation, improve customer service, or enhance their product descriptions. AI21g is suitable for a diverse range of users, from individual content creators to large-scale enterprises. While AI21g offers a high degree of flexibility and capability, it can be resource-intensive and requires a significant amount of computational power to run effectively. Additionally, the complexity of the model means that it may require specialized knowledge to utilize to its full potential."
+    },
+    {
+      "name": "AllenNLP",
+      "originName": "AllenNLP",
+      "url": "https://allennlp.org/",
+      "desc": "Open-source natural language processing library",
+      "category": "AI Guide",
+      "tags": [
+        "lora",
+        "fine tune"
+      ],
+      "meta": {
+        "openSource": false,
+        "pricing": "freemium",
+        "platforms": [
+          "Web Cloud"
+        ],
+        "license": null,
+        "updated": null
+      },
+      "pros": [
+        "Ready to use out of the box, no local install or maintenance",
+        "Free tier available, try before you upgrade"
+      ],
+      "cons": [
+        "Advanced features and higher limits usually require a paid plan",
+        "Requires internet connection, unusable offline"
+      ],
+      "usageMode": "saas",
+      "usage": [
+        "Step: Open the official site and sign up\nClick the red \"Visit official site\" button to open the AllenNLP homepage. Find \"Sign Up\" and log in with email or Google/GitHub.\nTip:\nIf the site won’t load, check your connection or try another browser.",
+        "Step: Pick the plan that fits you\nNew users usually get a free trial or free quota. Start with the Free tier before upgrading.\nCheck:\nAfter sign-up you should see the Dashboard home.",
+        "Step: Create your first task / project\nClick \"New\" or \"Create New\" and follow the guide. Pick the first template to start.\nTip:\nDon’t start with a complex request. Test with one simple sentence, e.g. \"Summarize this page into 3 points\".",
+        "Step: Review and save the result\nWhen done, the tool shows the result. Export, copy the link, or save locally.\nCheck:\nIf unhappy, click \"Regenerate\" or tweak the prompt and try again.",
+        "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
+      ],
+      "detail": "AllenNLP is an open-source natural language processing (NLP) library developed by the Allen Institute for Artificial Intelligence. It is designed to be easy to use while still providing access to state-of-the-art NLP techniques. AllenNLP includes pre-trained models and a wide range of tools for tasks such as text classification, named entity recognition, and sentiment analysis. Key features of AllenNLP include its modular design, which allows users to easily customize and extend their models, and its focus on ease of use. It is suitable for researchers, developers, and data scientists who need a robust NLP toolset. While AllenNLP is powerful and flexible, it can be complex to set up and requires a good understanding of NLP concepts. The library may not be as user-friendly for beginners compared to some other NLP tools."
     }
   ]
 }

@@ -39,43 +39,6 @@
       "detail": "Drift is a powerful live chat and AI-powered messaging tool designed to engage customers in real-time. It allows businesses to connect with potential leads and customers through personalized conversations, driving conversions and sales. Key features include automated chatbots that can handle initial inquiries, personalized messaging based on customer behavior, and seamless integration with CRM systems. Drift is ideal for sales and marketing teams looking to streamline their customer engagement process. Pros include its user-friendly interface, high level of customization, and strong integration capabilities. Limitations may include a steeper learning curve for some users and the need for a strong CRM integration to maximize its effectiveness."
     },
     {
-      "name": "Intercom",
-      "originName": "Intercom",
-      "url": "https://www.intercom.io/",
-      "desc": "Connect with customers through live chat, bots, and personalized messaging",
-      "category": "AI Tools",
-      "tags": [
-        "chatbot",
-        "customer support"
-      ],
-      "meta": {
-        "openSource": false,
-        "pricing": "freemium",
-        "platforms": [
-          "Web Cloud"
-        ],
-        "license": null,
-        "updated": null
-      },
-      "pros": [
-        "Ready to use out of the box, no local install or maintenance",
-        "Free tier available, try before you upgrade"
-      ],
-      "cons": [
-        "Advanced features and higher limits usually require a paid plan",
-        "Requires internet connection, unusable offline"
-      ],
-      "usageMode": "saas",
-      "usage": [
-        "Step: Open the official site and sign up\nClick the red \"Visit official site\" button to open the Intercom homepage. Find \"Sign Up\" and log in with email or Google/GitHub.\nTip:\nIf the site won’t load, check your connection or try another browser.",
-        "Step: Pick the plan that fits you\nNew users usually get a free trial or free quota. Start with the Free tier before upgrading.\nCheck:\nAfter sign-up you should see the Dashboard home.",
-        "Step: Create your first task / project\nClick \"New\" or \"Create New\" and follow the guide. Pick the first template to start.\nTip:\nDon’t start with a complex request. Test with one simple sentence, e.g. \"Summarize this page into 3 points\".",
-        "Step: Review and save the result\nWhen done, the tool shows the result. Export, copy the link, or save locally.\nCheck:\nIf unhappy, click \"Regenerate\" or tweak the prompt and try again.",
-        "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
-      ],
-      "detail": "Intercom is a versatile AI-powered tool that enables businesses to connect with customers through live chat, bots, and personalized messaging. It serves as a central hub for customer communication, providing a seamless experience across various channels. Key features include customizable chatbots, real-time messaging, and detailed analytics to help businesses understand customer interactions. Intercom is suitable for a wide range of industries and is particularly useful for customer support, sales, and marketing teams. Its pros include robust customization options, strong analytics capabilities, and a user-friendly interface. However, some users may find the pricing model to be complex, and the tool can be resource-intensive, requiring a significant amount of server power."
-    },
-    {
       "name": "Zendesk",
       "originName": "Zendesk",
       "url": "https://www.zendesk.com/",
@@ -224,43 +187,6 @@
       "detail": "Ada is an AI-powered chatbot platform designed to streamline customer support by deploying chatbots. It allows businesses to automate common customer inquiries, freeing up support teams to focus on more complex issues. Key features include natural language processing, multilingual support, and easy integration with existing customer support systems. Ada is suitable for businesses of all sizes and is particularly useful for e-commerce, SaaS, and other customer-centric industries. The pros of Ada include its ease of use, strong AI capabilities, and customizable chatbot experiences. However, some users may find the initial setup process to be time-consuming, and the tool may not be as effective for handling highly complex inquiries."
     },
     {
-      "name": "Botpress",
-      "originName": "Botpress",
-      "url": "https://botpress.com/",
-      "desc": "Build and deploy custom AI chatbots for customer support",
-      "category": "AI Tools",
-      "tags": [
-        "chatbot",
-        "customer support"
-      ],
-      "meta": {
-        "openSource": false,
-        "pricing": "freemium",
-        "platforms": [
-          "Web Cloud"
-        ],
-        "license": null,
-        "updated": null
-      },
-      "pros": [
-        "Ready to use out of the box, no local install or maintenance",
-        "Free tier available, try before you upgrade"
-      ],
-      "cons": [
-        "Advanced features and higher limits usually require a paid plan",
-        "Requires internet connection, unusable offline"
-      ],
-      "usageMode": "saas",
-      "usage": [
-        "Step: Open the official site and sign up\nClick the red \"Visit official site\" button to open the Botpress homepage. Find \"Sign Up\" and log in with email or Google/GitHub.\nTip:\nIf the site won’t load, check your connection or try another browser.",
-        "Step: Pick the plan that fits you\nNew users usually get a free trial or free quota. Start with the Free tier before upgrading.\nCheck:\nAfter sign-up you should see the Dashboard home.",
-        "Step: Create your first task / project\nClick \"New\" or \"Create New\" and follow the guide. Pick the first template to start.\nTip:\nDon’t start with a complex request. Test with one simple sentence, e.g. \"Summarize this page into 3 points\".",
-        "Step: Review and save the result\nWhen done, the tool shows the result. Export, copy the link, or save locally.\nCheck:\nIf unhappy, click \"Regenerate\" or tweak the prompt and try again.",
-        "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
-      ],
-      "detail": "Botpress is a powerful platform designed for building and deploying custom AI chatbots. It offers a wide range of features that allow users to create sophisticated chatbots with ease. Key features include a visual editor for designing chatbot flows, a drag-and-drop interface for adding actions and conditions, and a robust API for integrating with external systems. Botpress is suitable for businesses of all sizes, from small startups to large enterprises. It is particularly beneficial for companies looking to enhance their customer support capabilities with AI. Pros include its flexibility, scalability, and ease of use. However, some users may find the learning curve steep, and the platform may require technical expertise to fully leverage its advanced features."
-    },
-    {
       "name": "Mindsay",
       "originName": "Mindsay",
       "url": "https://www.mindsay.com/",
@@ -370,6 +296,80 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "IBM Watson Assistant is an AI-powered chatbot platform that enables businesses to create and manage intelligent virtual agents. It offers a range of features for building conversational experiences, including natural language understanding, sentiment analysis, and intent recognition. Key features of IBM Watson Assistant include a drag-and-drop interface for designing chatbot flows, pre-built templates for common scenarios, and integration with IBM Watson services. IBM Watson Assistant is suitable for businesses of all sizes, especially those with complex customer service needs. Its pros include its robust AI capabilities, strong integration with IBM Watson services, and scalability. However, limitations may include a higher cost for advanced features and a steeper learning curve for users unfamiliar with IBM's platform."
+    },
+    {
+      "name": "AI Code",
+      "originName": "AI Code",
+      "url": "https://www.aicode.io/",
+      "desc": "AI-powered code completion for various programming languages",
+      "category": "AI Tools",
+      "tags": [
+        "ai code",
+        "code completion"
+      ],
+      "meta": {
+        "openSource": false,
+        "pricing": "freemium",
+        "platforms": [
+          "Web Cloud"
+        ],
+        "license": null,
+        "updated": null
+      },
+      "pros": [
+        "Ready to use out of the box, no local install or maintenance",
+        "Free tier available, try before you upgrade"
+      ],
+      "cons": [
+        "Advanced features and higher limits usually require a paid plan",
+        "Requires internet connection, unusable offline"
+      ],
+      "usageMode": "saas",
+      "usage": [
+        "Step: Open the official site and sign up\nClick the red \"Visit official site\" button to open the AI Code homepage. Find \"Sign Up\" and log in with email or Google/GitHub.\nTip:\nIf the site won’t load, check your connection or try another browser.",
+        "Step: Pick the plan that fits you\nNew users usually get a free trial or free quota. Start with the Free tier before upgrading.\nCheck:\nAfter sign-up you should see the Dashboard home.",
+        "Step: Create your first task / project\nClick \"New\" or \"Create New\" and follow the guide. Pick the first template to start.\nTip:\nDon’t start with a complex request. Test with one simple sentence, e.g. \"Summarize this page into 3 points\".",
+        "Step: Review and save the result\nWhen done, the tool shows the result. Export, copy the link, or save locally.\nCheck:\nIf unhappy, click \"Regenerate\" or tweak the prompt and try again.",
+        "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
+      ],
+      "detail": "AI Code is an all-encompassing AI-powered code completion tool that supports a variety of programming languages, including but not limited to Python, Java, C++, and Ruby. This tool uses machine learning to analyze code patterns and provide intelligent suggestions that can help developers write code faster and with fewer errors. Key features include multi-language support, customizable code templates, and integration with popular IDEs and code editors. AI Code is suitable for developers working across different programming languages and environments. Its pros include a broad language support, ease of integration, and the ability to enhance code quality. However, some users may find the learning curve steep, and there could be limitations in handling very complex or niche programming languages."
+    },
+    {
+      "name": "AI Image Enhancer",
+      "originName": "AI Image Enhancer",
+      "url": "https://www.aiimageenhancer.com/",
+      "desc": "AI-driven image enhancement tool for clarity and detail",
+      "category": "AI Tools",
+      "tags": [
+        "enhancer",
+        "upscale"
+      ],
+      "meta": {
+        "openSource": false,
+        "pricing": "freemium",
+        "platforms": [
+          "Web Cloud"
+        ],
+        "license": null,
+        "updated": null
+      },
+      "pros": [
+        "Ready to use out of the box, no local install or maintenance",
+        "Free tier available, try before you upgrade"
+      ],
+      "cons": [
+        "Advanced features and higher limits usually require a paid plan",
+        "Requires internet connection, unusable offline"
+      ],
+      "usageMode": "saas",
+      "usage": [
+        "Step: Open the official site and sign up\nClick the red \"Visit official site\" button to open the AI Image Enhancer homepage. Find \"Sign Up\" and log in with email or Google/GitHub.\nTip:\nIf the site won’t load, check your connection or try another browser.",
+        "Step: Pick the plan that fits you\nNew users usually get a free trial or free quota. Start with the Free tier before upgrading.\nCheck:\nAfter sign-up you should see the Dashboard home.",
+        "Step: Create your first task / project\nClick \"New\" or \"Create New\" and follow the guide. Pick the first template to start.\nTip:\nDon’t start with a complex request. Test with one simple sentence, e.g. \"Summarize this page into 3 points\".",
+        "Step: Review and save the result\nWhen done, the tool shows the result. Export, copy the link, or save locally.\nCheck:\nIf unhappy, click \"Regenerate\" or tweak the prompt and try again.",
+        "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
+      ],
+      "detail": "AI Image Enhancer is an AI-driven tool designed to enhance the clarity and detail of images. It uses advanced neural networks to analyze and improve the quality of photos, making them appear sharper and more vibrant. The tool is suitable for a wide range of users, from amateur photographers to professionals, and it can be used to improve the quality of images taken in low light or with poor camera settings. Key features include noise reduction, contrast enhancement, and color correction. Pros include its ease of use, fast processing times, and the ability to significantly improve the quality of images. Limitations may include the potential for over-enhancement and the need for a high-quality source image to achieve the best results."
     }
   ]
 }

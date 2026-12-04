@@ -2,82 +2,6 @@
   "updated": "2026-08-15",
   "tools": [
     {
-      "name": "Shopify",
-      "originName": "Shopify",
-      "url": "https://www.shopify.com/",
-      "desc": "E-commerce platform for online stores",
-      "category": "Ecommerce",
-      "tags": [
-        "dtc",
-        "ecommerce",
-        "branding"
-      ],
-      "meta": {
-        "openSource": false,
-        "pricing": "freemium",
-        "platforms": [
-          "Web Cloud"
-        ],
-        "license": null,
-        "updated": null
-      },
-      "pros": [
-        "Ready to use out of the box, no local install or maintenance",
-        "Free tier available, try before you upgrade"
-      ],
-      "cons": [
-        "Advanced features and higher limits usually require a paid plan",
-        "Requires internet connection, unusable offline"
-      ],
-      "usageMode": "saas",
-      "usage": [
-        "Step: Open the official site and sign up\nClick the red \"Visit official site\" button to open the Shopify homepage. Find \"Sign Up\" and log in with email or Google/GitHub.\nTip:\nIf the site won’t load, check your connection or try another browser.",
-        "Step: Pick the plan that fits you\nNew users usually get a free trial or free quota. Start with the Free tier before upgrading.\nCheck:\nAfter sign-up you should see the Dashboard home.",
-        "Step: Create your first task / project\nClick \"New\" or \"Create New\" and follow the guide. Pick the first template to start.\nTip:\nDon’t start with a complex request. Test with one simple sentence, e.g. \"Summarize this page into 3 points\".",
-        "Step: Review and save the result\nWhen done, the tool shows the result. Export, copy the link, or save locally.\nCheck:\nIf unhappy, click \"Regenerate\" or tweak the prompt and try again.",
-        "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
-      ],
-      "detail": "Shopify is a comprehensive e-commerce platform designed for online stores. It offers a user-friendly interface that allows businesses to easily create, customize, and manage their online storefronts. Key features include a wide range of customizable themes, integrated payment solutions, and robust analytics tools. Shopify is suitable for small to large businesses looking to establish a strong online presence. It also offers advanced features like abandoned cart recovery, multi-channel selling, and a mobile app for on-the-go management. Pros include ease of use, scalability, and a strong support network. Limitations may include transaction fees for certain payment gateways and the need for additional apps for more complex functionalities."
-    },
-    {
-      "name": "BigCommerce",
-      "originName": "BigCommerce",
-      "url": "https://www.bigcommerce.com/",
-      "desc": "SaaS e-commerce platform for online stores",
-      "category": "Ecommerce",
-      "tags": [
-        "dtc",
-        "ecommerce",
-        "store-building"
-      ],
-      "meta": {
-        "openSource": false,
-        "pricing": "freemium",
-        "platforms": [
-          "Web Cloud"
-        ],
-        "license": null,
-        "updated": null
-      },
-      "pros": [
-        "Ready to use out of the box, no local install or maintenance",
-        "Free tier available, try before you upgrade"
-      ],
-      "cons": [
-        "Advanced features and higher limits usually require a paid plan",
-        "Requires internet connection, unusable offline"
-      ],
-      "usageMode": "saas",
-      "usage": [
-        "Step: Open the official site and sign up\nClick the red \"Visit official site\" button to open the BigCommerce homepage. Find \"Sign Up\" and log in with email or Google/GitHub.\nTip:\nIf the site won’t load, check your connection or try another browser.",
-        "Step: Pick the plan that fits you\nNew users usually get a free trial or free quota. Start with the Free tier before upgrading.\nCheck:\nAfter sign-up you should see the Dashboard home.",
-        "Step: Create your first task / project\nClick \"New\" or \"Create New\" and follow the guide. Pick the first template to start.\nTip:\nDon’t start with a complex request. Test with one simple sentence, e.g. \"Summarize this page into 3 points\".",
-        "Step: Review and save the result\nWhen done, the tool shows the result. Export, copy the link, or save locally.\nCheck:\nIf unhappy, click \"Regenerate\" or tweak the prompt and try again.",
-        "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
-      ],
-      "detail": "BigCommerce is a SaaS e-commerce platform that provides a robust set of tools for online store owners. It offers a variety of features such as a drag-and-drop website builder, integrated marketing tools, and advanced SEO capabilities. The platform is designed for businesses of all sizes, from small startups to large enterprises. Key features include a comprehensive product catalog, order management, and customer relationship management (CRM) functionalities. BigCommerce also provides a mobile app for managing the store on the go. Pros include scalability, a strong support network, and a wide range of integrations. Limitations may include a higher price point compared to some competitors and the need for technical knowledge to fully utilize all features."
-    },
-    {
       "name": "WooCommerce",
       "originName": "WooCommerce",
       "url": "https://woocommerce.com/",
@@ -342,6 +266,80 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "Zoho Commerce is an all-in-one e-commerce platform that combines the functionalities of a shopping cart, CRM, and ERP into a single solution. It is designed to help businesses manage their online stores, streamline operations, and enhance customer engagement. Key features include customizable themes, inventory management, order processing, and customer support. Zoho Commerce is ideal for small to medium-sized e-commerce businesses looking for a comprehensive solution to manage their online presence. Its pros include its ease of use, strong integration with other Zoho products, and affordable pricing. However, limitations may include a lack of advanced features compared to some competitors, and the platform may not be as scalable for very large businesses."
+    },
+    {
+      "name": "AMZ Tracker",
+      "originName": "AMZ Tracker",
+      "url": "https://www.amztracker.com/",
+      "desc": "Sales tracking and analytics for Amazon sellers",
+      "category": "Ecommerce",
+      "tags": [
+        "amazon seller",
+        "fba"
+      ],
+      "meta": {
+        "openSource": false,
+        "pricing": "freemium",
+        "platforms": [
+          "Web Cloud"
+        ],
+        "license": null,
+        "updated": null
+      },
+      "pros": [
+        "Ready to use out of the box, no local install or maintenance",
+        "Free tier available, try before you upgrade"
+      ],
+      "cons": [
+        "Advanced features and higher limits usually require a paid plan",
+        "Requires internet connection, unusable offline"
+      ],
+      "usageMode": "saas",
+      "usage": [
+        "Step: Open the official site and sign up\nClick the red \"Visit official site\" button to open the AMZ Tracker homepage. Find \"Sign Up\" and log in with email or Google/GitHub.\nTip:\nIf the site won’t load, check your connection or try another browser.",
+        "Step: Pick the plan that fits you\nNew users usually get a free trial or free quota. Start with the Free tier before upgrading.\nCheck:\nAfter sign-up you should see the Dashboard home.",
+        "Step: Create your first task / project\nClick \"New\" or \"Create New\" and follow the guide. Pick the first template to start.\nTip:\nDon’t start with a complex request. Test with one simple sentence, e.g. \"Summarize this page into 3 points\".",
+        "Step: Review and save the result\nWhen done, the tool shows the result. Export, copy the link, or save locally.\nCheck:\nIf unhappy, click \"Regenerate\" or tweak the prompt and try again.",
+        "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
+      ],
+      "detail": "AMZ Tracker is a sales tracking and analytics tool designed to help Amazon sellers monitor their sales performance and make data-driven decisions. The tool provides real-time sales data, inventory management, and performance analytics. It is suitable for all Amazon sellers, from beginners to experienced professionals, who want to track their sales and optimize their business. Key features include real-time sales tracking, inventory management, and performance analytics. Pros include its ability to provide actionable insights, improve sales performance, and streamline business operations. Limitations may include the need for a subscription to access all features and the potential for data overload for sellers with a large number of products."
+    },
+    {
+      "name": "AMZScout",
+      "originName": "AMZScout",
+      "url": "https://www.amzscout.com/",
+      "desc": "All-in-one Amazon research tool",
+      "category": "Ecommerce",
+      "tags": [
+        "amazon seller",
+        "fba"
+      ],
+      "meta": {
+        "openSource": false,
+        "pricing": "freemium",
+        "platforms": [
+          "Web Cloud"
+        ],
+        "license": null,
+        "updated": null
+      },
+      "pros": [
+        "Ready to use out of the box, no local install or maintenance",
+        "Free tier available, try before you upgrade"
+      ],
+      "cons": [
+        "Advanced features and higher limits usually require a paid plan",
+        "Requires internet connection, unusable offline"
+      ],
+      "usageMode": "saas",
+      "usage": [
+        "Step: Open the official site and sign up\nClick the red \"Visit official site\" button to open the AMZScout homepage. Find \"Sign Up\" and log in with email or Google/GitHub.\nTip:\nIf the site won’t load, check your connection or try another browser.",
+        "Step: Pick the plan that fits you\nNew users usually get a free trial or free quota. Start with the Free tier before upgrading.\nCheck:\nAfter sign-up you should see the Dashboard home.",
+        "Step: Create your first task / project\nClick \"New\" or \"Create New\" and follow the guide. Pick the first template to start.\nTip:\nDon’t start with a complex request. Test with one simple sentence, e.g. \"Summarize this page into 3 points\".",
+        "Step: Review and save the result\nWhen done, the tool shows the result. Export, copy the link, or save locally.\nCheck:\nIf unhappy, click \"Regenerate\" or tweak the prompt and try again.",
+        "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
+      ],
+      "detail": "AMZScout is an all-in-one Amazon research tool that offers a variety of features to assist sellers in finding profitable products and optimizing their listings. It includes keyword research, product research, sales data analysis, and a chrome extension for easy access. AMZScout is ideal for Amazon sellers who want a single platform to manage their research and listing optimization needs. Key features include a keyword database, product tracking, and a sales estimator. Its pros are its comprehensive suite of tools and affordability. However, some users may find the user interface less intuitive than other tools, and the lack of advanced analytics can be a limitation for more sophisticated sellers."
     }
   ]
 }

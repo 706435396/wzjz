@@ -148,6 +148,153 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "Affiliatly is an all-in-one affiliate marketing platform designed for online stores. It integrates seamlessly with e-commerce platforms, providing a comprehensive solution for managing affiliate campaigns, tracking sales, and analyzing performance. Key features include automated commission tracking, easy affiliate recruitment, and detailed reporting. Affiliatly is ideal for online store owners looking to expand their sales through an affiliate network. It offers a user-friendly interface and a range of tools to streamline the affiliate management process. Pros include its ease of use, strong integration capabilities, and cost-effective pricing. However, limitations may include a less extensive feature set compared to specialized affiliate marketing platforms and potential limitations in handling very large-scale affiliate networks."
+    },
+    {
+      "name": "Google Search Console",
+      "originName": "Google Search Console",
+      "url": "https://search.google.com/search-console",
+      "desc": "Free tool for monitoring, analyzing, and optimizing your website’s search performance",
+      "category": "Marketing Guide",
+      "tags": [
+        "SEO tutorial",
+        "Google search performance"
+      ],
+      "meta": {
+        "openSource": false,
+        "pricing": "free",
+        "platforms": [
+          "Web Cloud"
+        ],
+        "license": null,
+        "updated": null
+      },
+      "pros": [
+        "Ready to use out of the box, no local install or maintenance",
+        "Free version available, zero cost for personal use"
+      ],
+      "cons": [
+        "Requires internet connection, unusable offline"
+      ],
+      "usageMode": "saas",
+      "usage": [
+        "Step: Open the official site and sign up\nClick the red \"Visit official site\" button to open the Google Search Console homepage. Find \"Sign Up\" and log in with email or Google/GitHub.\nTip:\nIf the site won’t load, check your connection or try another browser.",
+        "Step: Pick the plan that fits you\nNew users usually get a free trial or free quota. Start with the Free tier before upgrading.\nCheck:\nAfter sign-up you should see the Dashboard home.",
+        "Step: Create your first task / project\nClick \"New\" or \"Create New\" and follow the guide. Pick the first template to start.\nTip:\nDon’t start with a complex request. Test with one simple sentence, e.g. \"Summarize this page into 3 points\".",
+        "Step: Review and save the result\nWhen done, the tool shows the result. Export, copy the link, or save locally.\nCheck:\nIf unhappy, click \"Regenerate\" or tweak the prompt and try again.",
+        "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
+      ],
+      "detail": "Google Search Console is a free tool provided by Google that allows website owners and SEO professionals to monitor, analyze, and optimize their website's search performance. It offers insights into how Google sees your site, including search queries, clicks, and impressions. Key features include error reporting, mobile usability testing, and performance tracking. This tool is particularly useful for understanding how your website is performing in search results and for identifying areas for improvement. It is suitable for all website owners, regardless of their technical expertise. Pros include its integration with Google's search ecosystem and the wealth of data it provides. Limitations may include a lack of detailed keyword data and the need for a Google account to access the tool."
+    },
+    {
+      "name": "Majestic SEO",
+      "originName": "Majestic SEO",
+      "url": "https://www.majestic.com/",
+      "desc": "Backlink checker and SEO tool for link intelligence and competitor analysis",
+      "category": "Marketing Guide",
+      "tags": [
+        "SEO guide",
+        "link intelligence"
+      ],
+      "meta": {
+        "openSource": false,
+        "pricing": "freemium",
+        "platforms": [
+          "Web Cloud"
+        ],
+        "license": null,
+        "updated": null
+      },
+      "pros": [
+        "Ready to use out of the box, no local install or maintenance",
+        "Free tier available, try before you upgrade"
+      ],
+      "cons": [
+        "Advanced features and higher limits usually require a paid plan",
+        "Requires internet connection, unusable offline"
+      ],
+      "usageMode": "saas",
+      "usage": [
+        "Step: Open the official site and sign up\nClick the red \"Visit official site\" button to open the Majestic SEO homepage. Find \"Sign Up\" and log in with email or Google/GitHub.\nTip:\nIf the site won’t load, check your connection or try another browser.",
+        "Step: Pick the plan that fits you\nNew users usually get a free trial or free quota. Start with the Free tier before upgrading.\nCheck:\nAfter sign-up you should see the Dashboard home.",
+        "Step: Create your first task / project\nClick \"New\" or \"Create New\" and follow the guide. Pick the first template to start.\nTip:\nDon’t start with a complex request. Test with one simple sentence, e.g. \"Summarize this page into 3 points\".",
+        "Step: Review and save the result\nWhen done, the tool shows the result. Export, copy the link, or save locally.\nCheck:\nIf unhappy, click \"Regenerate\" or tweak the prompt and try again.",
+        "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
+      ],
+      "detail": "Majestic SEO is a comprehensive backlink checker and SEO tool designed to provide in-depth link intelligence and competitor analysis. It offers a range of features including backlink profile analysis, keyword research, and link velocity tracking. Key features include the ability to identify the most authoritative backlinks, analyze competitors' link profiles, and gain insights into the overall link popularity of a website. Majestic SEO is ideal for SEO professionals, digital marketers, and website owners looking to improve their search engine rankings and understand the link-building strategies of their competitors. Pros include its robust data and user-friendly interface. Limitations may include a steeper learning curve for new users and the need for a subscription to access all features."
+    },
+    {
+      "name": "SEObuddy",
+      "originName": "SEObuddy",
+      "url": "https://seobuddy.com/",
+      "desc": "SEO tool for keyword research, competitor analysis, and content optimization",
+      "category": "Marketing Guide",
+      "tags": [
+        "SEO tutorial",
+        "content optimization"
+      ],
+      "meta": {
+        "openSource": false,
+        "pricing": "freemium",
+        "platforms": [
+          "Web Cloud"
+        ],
+        "license": null,
+        "updated": null
+      },
+      "pros": [
+        "Ready to use out of the box, no local install or maintenance",
+        "Free tier available, try before you upgrade"
+      ],
+      "cons": [
+        "Advanced features and higher limits usually require a paid plan",
+        "Requires internet connection, unusable offline"
+      ],
+      "usageMode": "saas",
+      "usage": [
+        "Step: Open the official site and sign up\nClick the red \"Visit official site\" button to open the SEObuddy homepage. Find \"Sign Up\" and log in with email or Google/GitHub.\nTip:\nIf the site won’t load, check your connection or try another browser.",
+        "Step: Pick the plan that fits you\nNew users usually get a free trial or free quota. Start with the Free tier before upgrading.\nCheck:\nAfter sign-up you should see the Dashboard home.",
+        "Step: Create your first task / project\nClick \"New\" or \"Create New\" and follow the guide. Pick the first template to start.\nTip:\nDon’t start with a complex request. Test with one simple sentence, e.g. \"Summarize this page into 3 points\".",
+        "Step: Review and save the result\nWhen done, the tool shows the result. Export, copy the link, or save locally.\nCheck:\nIf unhappy, click \"Regenerate\" or tweak the prompt and try again.",
+        "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
+      ],
+      "detail": "SEObuddy is an all-in-one SEO tool that offers keyword research, competitor analysis, and content optimization features. It is designed to help users identify the best keywords for their content, analyze their competitors' strategies, and optimize their content for search engines. Key features include keyword tracking, competitor backlink analysis, and content optimization suggestions. SEObuddy is suitable for SEO professionals, digital marketers, and content creators who want to streamline their SEO processes. Pros include its comprehensive suite of tools and the ability to save time on manual research. Limitations may include a higher price point compared to some competitors and the complexity of some features for beginners."
+    },
+    {
+      "name": "Yoast SEO",
+      "originName": "Yoast SEO",
+      "url": "https://yoast.com/seo/",
+      "desc": "SEO plugin for WordPress that helps you optimize your content for search engines",
+      "category": "Marketing Guide",
+      "tags": [
+        "SEO guide",
+        "WordPress SEO"
+      ],
+      "meta": {
+        "openSource": false,
+        "pricing": "freemium",
+        "platforms": [
+          "Web Cloud"
+        ],
+        "license": null,
+        "updated": null
+      },
+      "pros": [
+        "Ready to use out of the box, no local install or maintenance",
+        "Free tier available, try before you upgrade"
+      ],
+      "cons": [
+        "Advanced features and higher limits usually require a paid plan",
+        "Requires internet connection, unusable offline"
+      ],
+      "usageMode": "saas",
+      "usage": [
+        "Step: Open the official site and sign up\nClick the red \"Visit official site\" button to open the Yoast SEO homepage. Find \"Sign Up\" and log in with email or Google/GitHub.\nTip:\nIf the site won’t load, check your connection or try another browser.",
+        "Step: Pick the plan that fits you\nNew users usually get a free trial or free quota. Start with the Free tier before upgrading.\nCheck:\nAfter sign-up you should see the Dashboard home.",
+        "Step: Create your first task / project\nClick \"New\" or \"Create New\" and follow the guide. Pick the first template to start.\nTip:\nDon’t start with a complex request. Test with one simple sentence, e.g. \"Summarize this page into 3 points\".",
+        "Step: Review and save the result\nWhen done, the tool shows the result. Export, copy the link, or save locally.\nCheck:\nIf unhappy, click \"Regenerate\" or tweak the prompt and try again.",
+        "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
+      ],
+      "detail": "Yoast SEO is a popular SEO plugin for WordPress that helps users optimize their content for search engines. It provides real-time feedback on the SEO-friendliness of your posts and pages, guiding you through the optimization process. Key features include an SEO analysis tool, readability check, and XML sitemap functionality. Yoast SEO is designed for bloggers, content creators, and website owners who want to improve their website's visibility in search results. Pros include its ease of use and the comprehensive guidance it provides. Limitations may include the need for a WordPress website and the potential for over-optimization if not used correctly."
     }
   ]
 }
