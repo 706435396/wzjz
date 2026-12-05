@@ -12,11 +12,18 @@
         "Online Store"
       ],
       "category": "Guide",
-      "keywords": "Shopify SEO, SEO Manager, online store optimization",
+      "keywords": "Shopify SEO,SEO Manager,online store optimization,Shopify SEO Manager 提升店铺流量技巧,Shopify 店铺 SEO 优化策略 Shopify SEO Manager,Shopify 店铺关键词优化 Shopify SEO Manager 使用经验",
       "relatedTools": [
         "Shopify SEO Manager"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "longtail": [
+        "Shopify SEO Manager 提升店铺流量技巧",
+        "Shopify 店铺 SEO 优化策略 Shopify SEO Manager",
+        "Shopify 店铺关键词优化 Shopify SEO Manager 使用经验",
+        "Shopify 店铺搜索引擎排名提升 Shopify SEO Manager",
+        "Shopify SEO Manager 与插件配合使用"
+      ]
     },
     {
       "slug": "maximizing-your-sales-with-shopify-pos",
@@ -29,11 +36,18 @@
         "Sales"
       ],
       "category": "Guide",
-      "keywords": "Shopify POS, retail sales, point of sale",
+      "keywords": "Shopify POS,retail sales,point of sale,Shopify POS 提升销售额技巧,Shopify POS 收银操作流程,Shopify POS 设备故障排除",
       "relatedTools": [
         "Shopify POS"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "longtail": [
+        "Shopify POS 提升销售额技巧",
+        "Shopify POS 收银操作流程",
+        "Shopify POS 设备故障排除",
+        "Shopify POS 与收银软件对比选择",
+        "Shopify POS 集成第三方支付方式"
+      ]
     },
     {
       "slug": "streamlining-your-email-marketing-with-shopify-mailchimp-integration",
@@ -46,11 +60,18 @@
         "Mailchimp"
       ],
       "category": "Guide",
-      "keywords": "Shopify Mailchimp, email marketing, integration",
+      "keywords": "Shopify Mailchimp,email marketing,integration,Shopify 邮件营销 Mailchimp 集成教程,Shopify 邮件营销自动化设置 Mailchimp,Shopify 邮件营销效果分析 Mailchimp",
       "relatedTools": [
         "Shopify Mailchimp Integration"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "longtail": [
+        "Shopify 邮件营销 Mailchimp 集成教程",
+        "Shopify 邮件营销自动化设置 Mailchimp",
+        "Shopify 邮件营销效果分析 Mailchimp",
+        "Shopify 邮件营销模板设计 Mailchimp",
+        "Shopify 邮件营销用户行为分析 Mailchimp"
+      ]
     },
     {
       "slug": "expanding-your-product-offering-with-shopify-printful-integration",
@@ -63,11 +84,18 @@
         "Custom Products"
       ],
       "category": "Guide",
-      "keywords": "Shopify Printful, print-on-demand, custom products",
+      "keywords": "Shopify Printful,print-on-demand,custom products,Shopify 打印产品 Printful 集成教程,Shopify 打印需求 Printful 集成案例,Shopify 打印订单 Printful 集成操作指南",
       "relatedTools": [
         "Shopify Printful Integration"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "longtail": [
+        "Shopify 打印产品 Printful 集成教程",
+        "Shopify 打印需求 Printful 集成案例",
+        "Shopify 打印订单 Printful 集成操作指南",
+        "Shopify 打印产品 Printful 集成后效果分析",
+        "Shopify 打印产品 Printful 集成适用行业"
+      ]
     }
   ]
 }

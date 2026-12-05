@@ -12,11 +12,23 @@
         "AI art"
       ],
       "category": "Guide",
-      "keywords": "DeepArt.io, photo transformation, AI art, style transfer",
+      "keywords": "DeepArt.io,photo transformation,AI art,style transfer,DeepArt.io转换照片成艺术画教程,DeepArt.io在手机应用中的使用方法,DeepArt.io如何处理高清照片",
       "relatedTools": [
         "DeepArt.io"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "longtail": [
+        "DeepArt.io转换照片成艺术画教程",
+        "DeepArt.io在手机应用中的使用方法",
+        "DeepArt.io如何处理高清照片",
+        "DeepArt.io在艺术创作中的应用案例",
+        "DeepArt.io与其他照片转换工具对比",
+        "DeepArt.io在图像处理中的局限",
+        "DeepArt.io免费版功能介绍",
+        "DeepArt.io在Mac上的操作教程",
+        "DeepArt.io在视频制作中的应用",
+        "DeepArt.io如何处理复杂图片"
+      ]
     },
     {
       "slug": "comparing-artbreeder-vs-ganpaint-for-generative-art",
@@ -30,12 +42,24 @@
         "AI art"
       ],
       "category": "Comparison",
-      "keywords": "Artbreeder, GANPaint, generative art, AI art, creative tools",
+      "keywords": "Artbreeder,GANPaint,generative art,AI art,creative tools,Artbreeder与GANPaint在生成艺术上的差异分析,Artbreeder与GANPaint在创作风格上的对比,Artbreeder与GANPaint在操作难度上的比较",
       "relatedTools": [
         "Artbreeder",
         "GANPaint"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "longtail": [
+        "Artbreeder与GANPaint在生成艺术上的差异分析",
+        "Artbreeder与GANPaint在创作风格上的对比",
+        "Artbreeder与GANPaint在操作难度上的比较",
+        "Artbreeder与GANPaint在艺术教育中的应用对比",
+        "Artbreeder与GANPaint在商业设计中的应用对比",
+        "Artbreeder与GANPaint在手机应用中的使用对比",
+        "Artbreeder与GANPaint的进阶使用技巧对比",
+        "Artbreeder与GANPaint在艺术创作中的适用场景对比",
+        "Artbreeder与GANPaint在价格上的对比",
+        "Artbreeder与GANPaint在用户评价上的对比"
+      ]
     },
     {
       "slug": "mastering-the-deep-dream-generator-for-creative-exploration",
@@ -49,11 +73,23 @@
         "visual art"
       ],
       "category": "Guide",
-      "keywords": "Deep Dream Generator, AI art, neural networks, visual art creation",
+      "keywords": "Deep Dream Generator,AI art,neural networks,visual art creation,Deep Dream Generator在创意探索中的高级技巧,Deep Dream Generator在艺术创作中的应用案例分享,Deep Dream Generator在图像处理中的进阶使用方法",
       "relatedTools": [
         "Deep Dream Generator"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "longtail": [
+        "Deep Dream Generator在创意探索中的高级技巧",
+        "Deep Dream Generator在艺术创作中的应用案例分享",
+        "Deep Dream Generator在图像处理中的进阶使用方法",
+        "Deep Dream Generator在手机应用中的操作教程",
+        "Deep Dream Generator在视频制作中的应用",
+        "Deep Dream Generator如何处理复杂图像",
+        "Deep Dream Generator与其他图像处理软件的对比",
+        "Deep Dream Generator在艺术教育中的应用",
+        "Deep Dream Generator的进阶使用技巧",
+        "Deep Dream Generator在学术研究中的应用"
+      ]
     },
     {
       "slug": "unlocking-the-potential-of-artisto-ai-for-video-enhancement",
@@ -67,11 +103,23 @@
         "video transformation"
       ],
       "category": "Guide",
-      "keywords": "Artisto AI, video enhancement, AI art, video transformation",
+      "keywords": "Artisto AI,video enhancement,AI art,video transformation,Artisto AI在视频剪辑中的应用教程,Artisto AI如何提升视频画质,Artisto AI在电影制作中的应用案例",
       "relatedTools": [
         "Artisto AI"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "longtail": [
+        "Artisto AI在视频剪辑中的应用教程",
+        "Artisto AI如何提升视频画质",
+        "Artisto AI在电影制作中的应用案例",
+        "Artisto AI在直播中的应用",
+        "Artisto AI如何处理高清视频",
+        "Artisto AI与其他视频处理软件对比",
+        "Artisto AI的进阶使用技巧",
+        "Artisto AI在商业视频制作中的应用",
+        "Artisto AI在艺术教育中的应用",
+        "Artisto AI软件的价格分析"
+      ]
     }
   ]
 }

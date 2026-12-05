@@ -36,7 +36,15 @@
         "Step: Review and save the result\nWhen done, the tool shows the result. Export, copy the link, or save locally.\nCheck:\nIf unhappy, click \"Regenerate\" or tweak the prompt and try again.",
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
-      "detail": "Shopify POS is a powerful point-of-sale system designed to manage sales in-store seamlessly. It integrates directly with your Shopify store, allowing you to track inventory, process payments, and manage customer information all from one platform. Key features include a user-friendly interface, support for multiple payment methods, and the ability to process sales on various devices such as tablets, smartphones, and laptops. It's ideal for retailers looking to streamline their in-store operations and provide a consistent shopping experience across all channels. Shopify POS is also equipped with advanced reporting tools to help you analyze sales data and make informed business decisions. However, it may require a significant initial setup and training for staff, and it may not be suitable for businesses with complex inventory management needs."
+      "detail": "Shopify POS is a powerful point-of-sale system designed to manage sales in-store seamlessly. It integrates directly with your Shopify store, allowing you to track inventory, process payments, and manage customer information all from one platform. Key features include a user-friendly interface, support for multiple payment methods, and the ability to process sales on various devices such as tablets, smartphones, and laptops. It's ideal for retailers looking to streamline their in-store operations and provide a consistent shopping experience across all channels. Shopify POS is also equipped with advanced reporting tools to help you analyze sales data and make informed business decisions. However, it may require a significant initial setup and training for staff, and it may not be suitable for businesses with complex inventory management needs.",
+      "longtail": [
+        "线下销售管理 Shopify POS 经验分享",
+        "实体店收银 Shopify POS 教程",
+        "Shopify POS 设备连接问题排查",
+        "Shopify POS 与微信支付对接教程",
+        "Shopify POS 退货操作指南"
+      ],
+      "keywords": "线下销售管理 Shopify POS 经验分享,实体店收银 Shopify POS 教程,Shopify POS 设备连接问题排查"
     },
     {
       "name": "Shopify Mailchimp Integration",
@@ -73,7 +81,15 @@
         "Step: Review and save the result\nWhen done, the tool shows the result. Export, copy the link, or save locally.\nCheck:\nIf unhappy, click \"Regenerate\" or tweak the prompt and try again.",
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
-      "detail": "The Shopify Mailchimp Integration allows you to connect your Shopify store with Mailchimp, one of the leading email marketing platforms. This integration enables you to easily manage your email campaigns, segment your audience, and automate email workflows directly from your Shopify admin dashboard. Key features include automatic syncing of customer data, the ability to create targeted email lists, and access to Mailchimp's powerful email design and analytics tools. It's particularly beneficial for businesses looking to grow their customer base and engage with their audience through personalized email marketing. However, the integration may require some technical knowledge to set up and configure properly, and it might limit the customization options for email templates compared to using Mailchimp directly."
+      "detail": "The Shopify Mailchimp Integration allows you to connect your Shopify store with Mailchimp, one of the leading email marketing platforms. This integration enables you to easily manage your email campaigns, segment your audience, and automate email workflows directly from your Shopify admin dashboard. Key features include automatic syncing of customer data, the ability to create targeted email lists, and access to Mailchimp's powerful email design and analytics tools. It's particularly beneficial for businesses looking to grow their customer base and engage with their audience through personalized email marketing. However, the integration may require some technical knowledge to set up and configure properly, and it might limit the customization options for email templates compared to using Mailchimp directly.",
+      "longtail": [
+        "Shopify 与 Mailchimp 联动营销案例",
+        "Shopify 邮件营销 Shopify Mailchimp 设置",
+        "Shopify 邮件营销失败原因排查",
+        "Shopify 邮件营销效果优化技巧",
+        "Shopify Mailchimp 集成教程"
+      ],
+      "keywords": "Shopify 与 Mailchimp 联动营销案例,Shopify 邮件营销 Shopify Mailchimp 设置,Shopify 邮件营销失败原因排查"
     },
     {
       "name": "Shopify Apps",
@@ -110,7 +126,15 @@
         "Step: Review and save the result\nWhen done, the tool shows the result. Export, copy the link, or save locally.\nCheck:\nIf unhappy, click \"Regenerate\" or tweak the prompt and try again.",
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
-      "detail": "Shopify Apps are a vast collection of third-party applications that can be installed directly into your Shopify store to extend its functionality. These apps cover a wide range of needs, from inventory management and customer service to marketing and analytics. Key features include easy installation and configuration, integration with your existing Shopify store, and access to a wide array of features tailored to specific business needs. Whether you're looking to improve your customer experience, streamline your operations, or increase your sales, there's likely an app for that. However, with so many options, it can be challenging to find the right app for your business, and some apps may require a subscription fee or additional setup to work effectively."
+      "detail": "Shopify Apps are a vast collection of third-party applications that can be installed directly into your Shopify store to extend its functionality. These apps cover a wide range of needs, from inventory management and customer service to marketing and analytics. Key features include easy installation and configuration, integration with your existing Shopify store, and access to a wide array of features tailored to specific business needs. Whether you're looking to improve your customer experience, streamline your operations, or increase your sales, there's likely an app for that. However, with so many options, it can be challenging to find the right app for your business, and some apps may require a subscription fee or additional setup to work effectively.",
+      "longtail": [
+        "Shopify 店铺扩展功能 Shopify Apps 推荐",
+        "Shopify Apps 安装与卸载教程",
+        "Shopify Apps 兼容性测试",
+        "Shopify Apps 付费插件替代方案",
+        "Shopify Apps 优化店铺流量"
+      ],
+      "keywords": "Shopify 店铺扩展功能 Shopify Apps 推荐,Shopify Apps 安装与卸载教程,Shopify Apps 兼容性测试"
     },
     {
       "name": "Shopify SEO Manager",
@@ -147,7 +171,15 @@
         "Step: Review and save the result\nWhen done, the tool shows the result. Export, copy the link, or save locally.\nCheck:\nIf unhappy, click \"Regenerate\" or tweak the prompt and try again.",
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
-      "detail": "The Shopify SEO Manager is a tool designed to help you optimize your Shopify store for search engines, making it easier for potential customers to find your products online. It provides a suite of features to help you improve your website's search engine rankings, including keyword research tools, SEO audit reports, and built-in recommendations for optimizing your product pages, meta tags, and content. Key features include automated SEO suggestions, integration with Google Search Console, and the ability to track your store's SEO performance over time. It's ideal for online retailers looking to increase their online visibility and drive more organic traffic to their store. However, the effectiveness of the SEO Manager can vary depending on the competitiveness of your industry and the specific keywords you're targeting, and it may require ongoing optimization and monitoring to maintain high rankings."
+      "detail": "The Shopify SEO Manager is a tool designed to help you optimize your Shopify store for search engines, making it easier for potential customers to find your products online. It provides a suite of features to help you improve your website's search engine rankings, including keyword research tools, SEO audit reports, and built-in recommendations for optimizing your product pages, meta tags, and content. Key features include automated SEO suggestions, integration with Google Search Console, and the ability to track your store's SEO performance over time. It's ideal for online retailers looking to increase their online visibility and drive more organic traffic to their store. However, the effectiveness of the SEO Manager can vary depending on the competitiveness of your industry and the specific keywords you're targeting, and it may require ongoing optimization and monitoring to maintain high rankings.",
+      "longtail": [
+        "Shopify SEO Manager 优化效果评估",
+        "Shopify 店铺 SEO 提升技巧 Shopify SEO Manager",
+        "Shopify SEO Manager 使用技巧分享",
+        "Shopify 店铺关键词优化 Shopify SEO Manager",
+        "Shopify SEO Manager 与插件兼容性"
+      ],
+      "keywords": "Shopify SEO Manager 优化效果评估,Shopify 店铺 SEO 提升技巧 Shopify SEO Manager,Shopify SEO Manager 使用技巧分享"
     },
     {
       "name": "Shopify Printful Integration",
@@ -184,7 +216,15 @@
         "Step: Review and save the result\nWhen done, the tool shows the result. Export, copy the link, or save locally.\nCheck:\nIf unhappy, click \"Regenerate\" or tweak the prompt and try again.",
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
-      "detail": "The Shopify Printful Integration enables you to offer print-on-demand products through Printful, a leading on-demand printing service. This integration allows you to easily add print-on-demand products to your Shopify store without the need to handle inventory or fulfill orders manually. Key features include a simple product setup process, automated order fulfillment, and access to a wide range of custom print products. It's perfect for businesses looking to expand their product offerings without the hassle of inventory management. However, the integration may come with additional costs for printing and shipping, and it may limit your control over the production process and product quality compared to traditional manufacturing methods."
+      "detail": "The Shopify Printful Integration enables you to offer print-on-demand products through Printful, a leading on-demand printing service. This integration allows you to easily add print-on-demand products to your Shopify store without the need to handle inventory or fulfill orders manually. Key features include a simple product setup process, automated order fulfillment, and access to a wide range of custom print products. It's perfect for businesses looking to expand their product offerings without the hassle of inventory management. However, the integration may come with additional costs for printing and shipping, and it may limit your control over the production process and product quality compared to traditional manufacturing methods.",
+      "longtail": [
+        "Shopify 与 Printful 集成失败排查",
+        "Shopify 打印需求 Printful 集成教程",
+        "Shopify 打印产品 Printful 集成案例",
+        "Shopify 打印订单 Printful 集成操作指南",
+        "Shopify Printful 集成后效果分析"
+      ],
+      "keywords": "Shopify 与 Printful 集成失败排查,Shopify 打印需求 Printful 集成教程,Shopify 打印产品 Printful 集成案例"
     },
     {
       "name": "BigCommerce",
@@ -221,7 +261,15 @@
         "Step: Review and save the result\nWhen done, the tool shows the result. Export, copy the link, or save locally.\nCheck:\nIf unhappy, click \"Regenerate\" or tweak the prompt and try again.",
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
-      "detail": "BigCommerce is a cloud-based e-commerce platform designed for businesses of all sizes. It offers a range of features that cater to both beginners and experienced e-commerce professionals. Key features include a drag-and-drop website builder, a robust product catalog, and integrated marketing tools. BigCommerce is particularly well-suited for businesses looking for a balance between ease of use and advanced functionality. It also provides seamless integration with popular payment gateways and shipping carriers. However, the platform's pricing can be higher compared to other e-commerce solutions, and some users may find the customization options limited."
+      "detail": "BigCommerce is a cloud-based e-commerce platform designed for businesses of all sizes. It offers a range of features that cater to both beginners and experienced e-commerce professionals. Key features include a drag-and-drop website builder, a robust product catalog, and integrated marketing tools. BigCommerce is particularly well-suited for businesses looking for a balance between ease of use and advanced functionality. It also provides seamless integration with popular payment gateways and shipping carriers. However, the platform's pricing can be higher compared to other e-commerce solutions, and some users may find the customization options limited.",
+      "longtail": [
+        "BigCommerce 与 Shopify 对比分析",
+        "适合中小型电商平台的 BigCommerce 优势",
+        "BigCommerce 多语言支持设置",
+        "BigCommerce 店铺设计教程",
+        "BigCommerce 店铺运营策略"
+      ],
+      "keywords": "BigCommerce 与 Shopify 对比分析,适合中小型电商平台的 BigCommerce 优势,BigCommerce 多语言支持设置"
     },
     {
       "name": "WooCommerce",
@@ -258,13 +306,21 @@
         "Step: Review and save the result\nWhen done, the tool shows the result. Export, copy the link, or save locally.\nCheck:\nIf unhappy, click \"Regenerate\" or tweak the prompt and try again.",
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
-      "detail": "WooCommerce is a free e-commerce plugin for WordPress, enabling users to turn their existing WordPress websites into fully functional online stores. It is highly customizable and integrates seamlessly with the WordPress ecosystem. Key features include a flexible product catalog, a variety of payment options, and powerful analytics tools. WooCommerce is perfect for businesses that already have a WordPress site or prefer to use WordPress for its content management capabilities. It also offers a wide range of extensions to enhance its functionality. However, the platform can be resource-intensive, and managing multiple plugins can sometimes lead to conflicts."
+      "detail": "WooCommerce is a free e-commerce plugin for WordPress, enabling users to turn their existing WordPress websites into fully functional online stores. It is highly customizable and integrates seamlessly with the WordPress ecosystem. Key features include a flexible product catalog, a variety of payment options, and powerful analytics tools. WooCommerce is perfect for businesses that already have a WordPress site or prefer to use WordPress for its content management capabilities. It also offers a wide range of extensions to enhance its functionality. However, the platform can be resource-intensive, and managing multiple plugins can sometimes lead to conflicts.",
+      "longtail": [
+        "WordPress 电商插件 WooCommerce 优化技巧",
+        "WooCommerce 与 WordPress 主题兼容性测试",
+        "WooCommerce 店铺安全设置教程",
+        "WooCommerce 付费插件替代方案",
+        "WooCommerce 店铺流量提升策略"
+      ],
+      "keywords": "WordPress 电商插件 WooCommerce 优化技巧,WooCommerce 与 WordPress 主题兼容性测试,WooCommerce 店铺安全设置教程"
     },
     {
       "name": "Magento",
       "originName": "Magento",
       "url": "https://magento.com/",
-      "desc": "Open-source e-commerce platform for online stores",
+      "desc": "开源在线商店电子商务平台",
       "category": "Ecommerce",
       "tags": [
         "cross border",
@@ -295,7 +351,15 @@
         "Step: Review and save the result\nWhen done, the tool shows the result. Export, copy the link, or save locally.\nCheck:\nIf unhappy, click \"Regenerate\" or tweak the prompt and try again.",
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
-      "detail": "Magento is an open-source e-commerce platform known for its scalability and flexibility. It offers a wide array of features and functionalities that cater to both small and large businesses. Key features include a powerful catalog management system, multiple payment options, and extensive marketing tools. Magento is ideal for businesses that require a high degree of customization and control over their online store. It also boasts a strong community support network and a wealth of extensions available for additional functionality. However, the platform can be complex to set up and maintain, requiring technical expertise. Additionally, the cost of hosting and customization can be prohibitive for some businesses."
+      "detail": "Magento is an open-source e-commerce platform known for its scalability and flexibility. It offers a wide array of features and functionalities that cater to both small and large businesses. Key features include a powerful catalog management system, multiple payment options, and extensive marketing tools. Magento is ideal for businesses that require a high degree of customization and control over their online store. It also boasts a strong community support network and a wealth of extensions available for additional functionality. However, the platform can be complex to set up and maintain, requiring technical expertise. Additionally, the cost of hosting and customization can be prohibitive for some businesses.",
+      "longtail": [
+        "开源电商 Magento 适合哪些商家",
+        "Magento 店铺搭建教程",
+        "Magento 店铺优化技巧",
+        "Magento 店铺SEO优化方法",
+        "Magento 店铺支付模块设置"
+      ],
+      "keywords": "开源电商 Magento 适合哪些商家,Magento 店铺搭建教程,Magento 店铺优化技巧"
     }
   ]
 }

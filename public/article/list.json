@@ -12,11 +12,23 @@
         "新手教程"
       ],
       "category": "部署教程",
-      "keywords": "Browser Use 部署教程, 浏览器自动化Agent本地搭建, 自然语言网页操作入门",
+      "keywords": "Browser Use 部署教程,浏览器自动化Agent本地搭建,自然语言网页操作入门,Browser Use 本地部署教程：5 分钟跑通浏览器自动化 AI 智能体 批量处理怎么弄,Browser Use 本地部署教程：5 分钟跑通浏览器自动化 AI 智能体 中文乱码解决,Browser Use 本地部署教程：5 分钟跑通浏览器自动化 AI 智能体 免费版限制有哪些",
       "relatedTools": [
         "Browser Use"
       ],
-      "updated": "2026-08-14"
+      "updated": "2026-08-14",
+      "longtail": [
+        "Browser Use 本地部署教程：5 分钟跑通浏览器自动化 AI 智能体 批量处理怎么弄",
+        "Browser Use 本地部署教程：5 分钟跑通浏览器自动化 AI 智能体 中文乱码解决",
+        "Browser Use 本地部署教程：5 分钟跑通浏览器自动化 AI 智能体 免费版限制有哪些",
+        "Browser Use 本地部署教程：5 分钟跑通浏览器自动化 AI 智能体 替代工具推荐",
+        "Browser Use 本地部署教程：5 分钟跑通浏览器自动化 AI 智能体 新手上手要多久",
+        "Browser Use 本地部署教程：5 分钟跑通浏览器自动化 AI 智能体 Mac 上能用吗",
+        "Browser Use 本地部署教程：5 分钟跑通浏览器自动化 AI 智能体 导出格式不支持怎么办",
+        "Browser Use 本地部署教程：5 分钟跑通浏览器自动化 AI 智能体 和同类工具怎么选",
+        "Browser Use 本地部署教程：5 分钟跑通浏览器自动化 AI 智能体 团队协作怎么用",
+        "Browser Use 本地部署教程：5 分钟跑通浏览器自动化 AI 智能体 大型企业适用吗"
+      ]
     },
     {
       "slug": "playwright-vs-puppeteer-2026",
@@ -29,12 +41,24 @@
         "选型对比"
       ],
       "category": "选型对比",
-      "keywords": "Playwright 和 Puppeteer 哪个好, 浏览器自动化框架对比, 2026 爬虫框架选型",
+      "keywords": "Playwright 和 Puppeteer 哪个好,浏览器自动化框架对比,2026 爬虫框架选型,Playwright 还是 Puppeteer？2026 浏览器自动化框架选型对比 批量处理怎么弄,Playwright 还是 Puppeteer？2026 浏览器自动化框架选型对比 中文乱码解决,Playwright 还是 Puppeteer？2026 浏览器自动化框架选型对比 免费版限制有哪些",
       "relatedTools": [
         "Playwright",
         "Puppeteer"
       ],
-      "updated": "2026-08-13"
+      "updated": "2026-08-13",
+      "longtail": [
+        "Playwright 还是 Puppeteer？2026 浏览器自动化框架选型对比 批量处理怎么弄",
+        "Playwright 还是 Puppeteer？2026 浏览器自动化框架选型对比 中文乱码解决",
+        "Playwright 还是 Puppeteer？2026 浏览器自动化框架选型对比 免费版限制有哪些",
+        "Playwright 还是 Puppeteer？2026 浏览器自动化框架选型对比 替代工具推荐",
+        "Playwright 还是 Puppeteer？2026 浏览器自动化框架选型对比 新手上手要多久",
+        "Playwright 还是 Puppeteer？2026 浏览器自动化框架选型对比 Mac 上能用吗",
+        "Playwright 还是 Puppeteer？2026 浏览器自动化框架选型对比 导出格式不支持怎么办",
+        "Playwright 还是 Puppeteer？2026 浏览器自动化框架选型对比 和同类工具怎么选",
+        "Playwright 还是 Puppeteer？2026 浏览器自动化框架选型对比 团队协作怎么用",
+        "Playwright 还是 Puppeteer？2026 浏览器自动化框架选型对比 大型企业适用吗"
+      ]
     },
     {
       "slug": "browser-agent-captcha-avoid",
@@ -47,12 +71,24 @@
         "避坑"
       ],
       "category": "避坑指南",
-      "keywords": "浏览器自动化 验证码 解决方案, 自动化Agent被封怎么办, 合规爬虫技巧",
+      "keywords": "浏览器自动化 验证码 解决方案,自动化Agent被封怎么办,合规爬虫技巧,浏览器 Agent 遇到验证码怎么办？5 个合规避坑技巧 批量处理怎么弄,浏览器 Agent 遇到验证码怎么办？5 个合规避坑技巧 中文乱码解决,浏览器 Agent 遇到验证码怎么办？5 个合规避坑技巧 免费版限制有哪些",
       "relatedTools": [
         "Browser Use",
         "AgentQL"
       ],
-      "updated": "2026-08-12"
+      "updated": "2026-08-12",
+      "longtail": [
+        "浏览器 Agent 遇到验证码怎么办？5 个合规避坑技巧 批量处理怎么弄",
+        "浏览器 Agent 遇到验证码怎么办？5 个合规避坑技巧 中文乱码解决",
+        "浏览器 Agent 遇到验证码怎么办？5 个合规避坑技巧 免费版限制有哪些",
+        "浏览器 Agent 遇到验证码怎么办？5 个合规避坑技巧 替代工具推荐",
+        "浏览器 Agent 遇到验证码怎么办？5 个合规避坑技巧 新手上手要多久",
+        "浏览器 Agent 遇到验证码怎么办？5 个合规避坑技巧 Mac 上能用吗",
+        "浏览器 Agent 遇到验证码怎么办？5 个合规避坑技巧 导出格式不支持怎么办",
+        "浏览器 Agent 遇到验证码怎么办？5 个合规避坑技巧 和同类工具怎么选",
+        "浏览器 Agent 遇到验证码怎么办？5 个合规避坑技巧 团队协作怎么用",
+        "浏览器 Agent 遇到验证码怎么办？5 个合规避坑技巧 大型企业适用吗"
+      ]
     },
     {
       "slug": "如何使用-browser-use-进行批量处理",
@@ -65,11 +101,23 @@
         "问答"
       ],
       "category": "浏览器自动化",
-      "keywords": "Browser Use,教程,问答",
+      "keywords": "Browser Use,教程,问答,如何使用 Browser Use 进行批量处理？ 批量处理怎么弄,如何使用 Browser Use 进行批量处理？ 中文乱码解决,如何使用 Browser Use 进行批量处理？ 免费版限制有哪些",
       "relatedTools": [
         "Browser Use"
       ],
-      "updated": "2026-08-14"
+      "updated": "2026-08-14",
+      "longtail": [
+        "如何使用 Browser Use 进行批量处理？ 批量处理怎么弄",
+        "如何使用 Browser Use 进行批量处理？ 中文乱码解决",
+        "如何使用 Browser Use 进行批量处理？ 免费版限制有哪些",
+        "如何使用 Browser Use 进行批量处理？ 替代工具推荐",
+        "如何使用 Browser Use 进行批量处理？ 新手上手要多久",
+        "如何使用 Browser Use 进行批量处理？ Mac 上能用吗",
+        "如何使用 Browser Use 进行批量处理？ 导出格式不支持怎么办",
+        "如何使用 Browser Use 进行批量处理？ 和同类工具怎么选",
+        "如何使用 Browser Use 进行批量处理？ 团队协作怎么用",
+        "如何使用 Browser Use 进行批量处理？ 大型企业适用吗"
+      ]
     },
     {
       "slug": "playwright-支持哪些文件格式",
@@ -82,11 +130,23 @@
         "问答"
       ],
       "category": "浏览器自动化",
-      "keywords": "Playwright,教程,问答",
+      "keywords": "Playwright,教程,问答,Playwright 支持哪些文件格式？ 批量处理怎么弄,Playwright 支持哪些文件格式？ 中文乱码解决,Playwright 支持哪些文件格式？ 免费版限制有哪些",
       "relatedTools": [
         "Playwright"
       ],
-      "updated": "2026-08-14"
+      "updated": "2026-08-14",
+      "longtail": [
+        "Playwright 支持哪些文件格式？ 批量处理怎么弄",
+        "Playwright 支持哪些文件格式？ 中文乱码解决",
+        "Playwright 支持哪些文件格式？ 免费版限制有哪些",
+        "Playwright 支持哪些文件格式？ 替代工具推荐",
+        "Playwright 支持哪些文件格式？ 新手上手要多久",
+        "Playwright 支持哪些文件格式？ Mac 上能用吗",
+        "Playwright 支持哪些文件格式？ 导出格式不支持怎么办",
+        "Playwright 支持哪些文件格式？ 和同类工具怎么选",
+        "Playwright 支持哪些文件格式？ 团队协作怎么用",
+        "Playwright 支持哪些文件格式？ 大型企业适用吗"
+      ]
     },
     {
       "slug": "puppeteer-免费版有哪些限制",
@@ -99,11 +159,23 @@
         "问答"
       ],
       "category": "浏览器自动化",
-      "keywords": "Puppeteer,教程,问答",
+      "keywords": "Puppeteer,教程,问答,Puppeteer 免费版有哪些限制？ 批量处理怎么弄,Puppeteer 免费版有哪些限制？ 中文乱码解决,Puppeteer 免费版有哪些限制？ 免费版限制有哪些",
       "relatedTools": [
         "Puppeteer"
       ],
-      "updated": "2026-08-14"
+      "updated": "2026-08-14",
+      "longtail": [
+        "Puppeteer 免费版有哪些限制？ 批量处理怎么弄",
+        "Puppeteer 免费版有哪些限制？ 中文乱码解决",
+        "Puppeteer 免费版有哪些限制？ 免费版限制有哪些",
+        "Puppeteer 免费版有哪些限制？ 替代工具推荐",
+        "Puppeteer 免费版有哪些限制？ 新手上手要多久",
+        "Puppeteer 免费版有哪些限制？ Mac 上能用吗",
+        "Puppeteer 免费版有哪些限制？ 导出格式不支持怎么办",
+        "Puppeteer 免费版有哪些限制？ 和同类工具怎么选",
+        "Puppeteer 免费版有哪些限制？ 团队协作怎么用",
+        "Puppeteer 免费版有哪些限制？ 大型企业适用吗"
+      ]
     },
     {
       "slug": "如何在-agentql-中导出结果",
@@ -116,11 +188,23 @@
         "问答"
       ],
       "category": "浏览器自动化",
-      "keywords": "AgentQL,教程,问答",
+      "keywords": "AgentQL,教程,问答,如何在 AgentQL 中导出结果？ 批量处理怎么弄,如何在 AgentQL 中导出结果？ 中文乱码解决,如何在 AgentQL 中导出结果？ 免费版限制有哪些",
       "relatedTools": [
         "AgentQL"
       ],
-      "updated": "2026-08-14"
+      "updated": "2026-08-14",
+      "longtail": [
+        "如何在 AgentQL 中导出结果？ 批量处理怎么弄",
+        "如何在 AgentQL 中导出结果？ 中文乱码解决",
+        "如何在 AgentQL 中导出结果？ 免费版限制有哪些",
+        "如何在 AgentQL 中导出结果？ 替代工具推荐",
+        "如何在 AgentQL 中导出结果？ 新手上手要多久",
+        "如何在 AgentQL 中导出结果？ Mac 上能用吗",
+        "如何在 AgentQL 中导出结果？ 导出格式不支持怎么办",
+        "如何在 AgentQL 中导出结果？ 和同类工具怎么选",
+        "如何在 AgentQL 中导出结果？ 团队协作怎么用",
+        "如何在 AgentQL 中导出结果？ 大型企业适用吗"
+      ]
     },
     {
       "slug": "如何使用-skyvern-进行批量处理",
@@ -133,11 +217,23 @@
         "问答"
       ],
       "category": "浏览器自动化",
-      "keywords": "Skyvern,教程,问答",
+      "keywords": "Skyvern,教程,问答,如何使用 Skyvern 进行批量处理？ 批量处理怎么弄,如何使用 Skyvern 进行批量处理？ 中文乱码解决,如何使用 Skyvern 进行批量处理？ 免费版限制有哪些",
       "relatedTools": [
         "Skyvern"
       ],
-      "updated": "2026-08-14"
+      "updated": "2026-08-14",
+      "longtail": [
+        "如何使用 Skyvern 进行批量处理？ 批量处理怎么弄",
+        "如何使用 Skyvern 进行批量处理？ 中文乱码解决",
+        "如何使用 Skyvern 进行批量处理？ 免费版限制有哪些",
+        "如何使用 Skyvern 进行批量处理？ 替代工具推荐",
+        "如何使用 Skyvern 进行批量处理？ 新手上手要多久",
+        "如何使用 Skyvern 进行批量处理？ Mac 上能用吗",
+        "如何使用 Skyvern 进行批量处理？ 导出格式不支持怎么办",
+        "如何使用 Skyvern 进行批量处理？ 和同类工具怎么选",
+        "如何使用 Skyvern 进行批量处理？ 团队协作怎么用",
+        "如何使用 Skyvern 进行批量处理？ 大型企业适用吗"
+      ]
     },
     {
       "slug": "smicallef-spiderfoot-支持哪些文件格式",
@@ -150,11 +246,23 @@
         "问答"
       ],
       "category": "浏览器自动化",
-      "keywords": "Spiderfoot,教程,问答",
+      "keywords": "Spiderfoot,教程,问答,Spiderfoot 支持哪些文件格式？ 批量处理怎么弄,Spiderfoot 支持哪些文件格式？ 中文乱码解决,Spiderfoot 支持哪些文件格式？ 免费版限制有哪些",
       "relatedTools": [
         "smicallef/spiderfoot"
       ],
-      "updated": "2026-08-14"
+      "updated": "2026-08-14",
+      "longtail": [
+        "Spiderfoot 支持哪些文件格式？ 批量处理怎么弄",
+        "Spiderfoot 支持哪些文件格式？ 中文乱码解决",
+        "Spiderfoot 支持哪些文件格式？ 免费版限制有哪些",
+        "Spiderfoot 支持哪些文件格式？ 替代工具推荐",
+        "Spiderfoot 支持哪些文件格式？ 新手上手要多久",
+        "Spiderfoot 支持哪些文件格式？ Mac 上能用吗",
+        "Spiderfoot 支持哪些文件格式？ 导出格式不支持怎么办",
+        "Spiderfoot 支持哪些文件格式？ 和同类工具怎么选",
+        "Spiderfoot 支持哪些文件格式？ 团队协作怎么用",
+        "Spiderfoot 支持哪些文件格式？ 大型企业适用吗"
+      ]
     },
     {
       "slug": "lightricks-ltx-2-免费版有哪些限制",
@@ -167,11 +275,23 @@
         "问答"
       ],
       "category": "浏览器自动化",
-      "keywords": "LTX 2,教程,问答",
+      "keywords": "LTX 2,教程,问答,LTX 2 免费版有哪些限制？ 批量处理怎么弄,LTX 2 免费版有哪些限制？ 中文乱码解决,LTX 2 免费版有哪些限制？ 免费版限制有哪些",
       "relatedTools": [
         "Lightricks/LTX-2"
       ],
-      "updated": "2026-08-14"
+      "updated": "2026-08-14",
+      "longtail": [
+        "LTX 2 免费版有哪些限制？ 批量处理怎么弄",
+        "LTX 2 免费版有哪些限制？ 中文乱码解决",
+        "LTX 2 免费版有哪些限制？ 免费版限制有哪些",
+        "LTX 2 免费版有哪些限制？ 替代工具推荐",
+        "LTX 2 免费版有哪些限制？ 新手上手要多久",
+        "LTX 2 免费版有哪些限制？ Mac 上能用吗",
+        "LTX 2 免费版有哪些限制？ 导出格式不支持怎么办",
+        "LTX 2 免费版有哪些限制？ 和同类工具怎么选",
+        "LTX 2 免费版有哪些限制？ 团队协作怎么用",
+        "LTX 2 免费版有哪些限制？ 大型企业适用吗"
+      ]
     },
     {
       "slug": "如何在-megadose-holehe-中导出结果",
@@ -184,11 +304,23 @@
         "问答"
       ],
       "category": "浏览器自动化",
-      "keywords": "Holehe,教程,问答",
+      "keywords": "Holehe,教程,问答,如何在 Holehe 中导出结果？ 批量处理怎么弄,如何在 Holehe 中导出结果？ 中文乱码解决,如何在 Holehe 中导出结果？ 免费版限制有哪些",
       "relatedTools": [
         "megadose/holehe"
       ],
-      "updated": "2026-08-14"
+      "updated": "2026-08-14",
+      "longtail": [
+        "如何在 Holehe 中导出结果？ 批量处理怎么弄",
+        "如何在 Holehe 中导出结果？ 中文乱码解决",
+        "如何在 Holehe 中导出结果？ 免费版限制有哪些",
+        "如何在 Holehe 中导出结果？ 替代工具推荐",
+        "如何在 Holehe 中导出结果？ 新手上手要多久",
+        "如何在 Holehe 中导出结果？ Mac 上能用吗",
+        "如何在 Holehe 中导出结果？ 导出格式不支持怎么办",
+        "如何在 Holehe 中导出结果？ 和同类工具怎么选",
+        "如何在 Holehe 中导出结果？ 团队协作怎么用",
+        "如何在 Holehe 中导出结果？ 大型企业适用吗"
+      ]
     },
     {
       "slug": "如何使用-浏览器使用-browser-use-进行批量处理",
@@ -201,11 +333,23 @@
         "问答"
       ],
       "category": "浏览器自动化",
-      "keywords": "浏览器使用 (Browser Use),教程,问答",
+      "keywords": "浏览器使用 (Browser Use),教程,问答,如何使用 浏览器使用 (Browser Use) 进行批量处理？ 批量处理怎么弄,如何使用 浏览器使用 (Browser Use) 进行批量处理？ 中文乱码解决,如何使用 浏览器使用 (Browser Use) 进行批量处理？ 免费版限制有哪些",
       "relatedTools": [
         "浏览器使用 (Browser Use)"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "longtail": [
+        "如何使用 浏览器使用 (Browser Use) 进行批量处理？ 批量处理怎么弄",
+        "如何使用 浏览器使用 (Browser Use) 进行批量处理？ 中文乱码解决",
+        "如何使用 浏览器使用 (Browser Use) 进行批量处理？ 免费版限制有哪些",
+        "如何使用 浏览器使用 (Browser Use) 进行批量处理？ 替代工具推荐",
+        "如何使用 浏览器使用 (Browser Use) 进行批量处理？ 新手上手要多久",
+        "如何使用 浏览器使用 (Browser Use) 进行批量处理？ Mac 上能用吗",
+        "如何使用 浏览器使用 (Browser Use) 进行批量处理？ 导出格式不支持怎么办",
+        "如何使用 浏览器使用 (Browser Use) 进行批量处理？ 和同类工具怎么选",
+        "如何使用 浏览器使用 (Browser Use) 进行批量处理？ 团队协作怎么用",
+        "如何使用 浏览器使用 (Browser Use) 进行批量处理？ 大型企业适用吗"
+      ]
     },
     {
       "slug": "跨浏览器自动化框架-playwright-支持哪些文件格式",
@@ -218,11 +362,23 @@
         "问答"
       ],
       "category": "浏览器自动化",
-      "keywords": "跨浏览器自动化框架 (Playwright),教程,问答",
+      "keywords": "跨浏览器自动化框架 (Playwright),教程,问答,跨浏览器自动化框架 (Playwright) 支持哪些文件格式？ 批量处理怎么弄,跨浏览器自动化框架 (Playwright) 支持哪些文件格式？ 中文乱码解决,跨浏览器自动化框架 (Playwright) 支持哪些文件格式？ 免费版限制有哪些",
       "relatedTools": [
         "跨浏览器自动化框架 (Playwright)"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "longtail": [
+        "跨浏览器自动化框架 (Playwright) 支持哪些文件格式？ 批量处理怎么弄",
+        "跨浏览器自动化框架 (Playwright) 支持哪些文件格式？ 中文乱码解决",
+        "跨浏览器自动化框架 (Playwright) 支持哪些文件格式？ 免费版限制有哪些",
+        "跨浏览器自动化框架 (Playwright) 支持哪些文件格式？ 替代工具推荐",
+        "跨浏览器自动化框架 (Playwright) 支持哪些文件格式？ 新手上手要多久",
+        "跨浏览器自动化框架 (Playwright) 支持哪些文件格式？ Mac 上能用吗",
+        "跨浏览器自动化框架 (Playwright) 支持哪些文件格式？ 导出格式不支持怎么办",
+        "跨浏览器自动化框架 (Playwright) 支持哪些文件格式？ 和同类工具怎么选",
+        "跨浏览器自动化框架 (Playwright) 支持哪些文件格式？ 团队协作怎么用",
+        "跨浏览器自动化框架 (Playwright) 支持哪些文件格式？ 大型企业适用吗"
+      ]
     },
     {
       "slug": "浏览器控制库-puppeteer-免费版有哪些限制",
@@ -235,11 +391,23 @@
         "问答"
       ],
       "category": "浏览器自动化",
-      "keywords": "浏览器控制库 (Puppeteer),教程,问答",
+      "keywords": "浏览器控制库 (Puppeteer),教程,问答,浏览器控制库 (Puppeteer) 免费版有哪些限制？ 批量处理怎么弄,浏览器控制库 (Puppeteer) 免费版有哪些限制？ 中文乱码解决,浏览器控制库 (Puppeteer) 免费版有哪些限制？ 免费版限制有哪些",
       "relatedTools": [
         "浏览器控制库 (Puppeteer)"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "longtail": [
+        "浏览器控制库 (Puppeteer) 免费版有哪些限制？ 批量处理怎么弄",
+        "浏览器控制库 (Puppeteer) 免费版有哪些限制？ 中文乱码解决",
+        "浏览器控制库 (Puppeteer) 免费版有哪些限制？ 免费版限制有哪些",
+        "浏览器控制库 (Puppeteer) 免费版有哪些限制？ 替代工具推荐",
+        "浏览器控制库 (Puppeteer) 免费版有哪些限制？ 新手上手要多久",
+        "浏览器控制库 (Puppeteer) 免费版有哪些限制？ Mac 上能用吗",
+        "浏览器控制库 (Puppeteer) 免费版有哪些限制？ 导出格式不支持怎么办",
+        "浏览器控制库 (Puppeteer) 免费版有哪些限制？ 和同类工具怎么选",
+        "浏览器控制库 (Puppeteer) 免费版有哪些限制？ 团队协作怎么用",
+        "浏览器控制库 (Puppeteer) 免费版有哪些限制？ 大型企业适用吗"
+      ]
     },
     {
       "slug": "如何在-语义化数据提取-agentql-中导出结果",
@@ -252,11 +420,23 @@
         "问答"
       ],
       "category": "浏览器自动化",
-      "keywords": "语义化数据提取 (AgentQL),教程,问答",
+      "keywords": "语义化数据提取 (AgentQL),教程,问答,如何在 语义化数据提取 (AgentQL) 中导出结果？ 批量处理怎么弄,如何在 语义化数据提取 (AgentQL) 中导出结果？ 中文乱码解决,如何在 语义化数据提取 (AgentQL) 中导出结果？ 免费版限制有哪些",
       "relatedTools": [
         "语义化数据提取 (AgentQL)"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "longtail": [
+        "如何在 语义化数据提取 (AgentQL) 中导出结果？ 批量处理怎么弄",
+        "如何在 语义化数据提取 (AgentQL) 中导出结果？ 中文乱码解决",
+        "如何在 语义化数据提取 (AgentQL) 中导出结果？ 免费版限制有哪些",
+        "如何在 语义化数据提取 (AgentQL) 中导出结果？ 替代工具推荐",
+        "如何在 语义化数据提取 (AgentQL) 中导出结果？ 新手上手要多久",
+        "如何在 语义化数据提取 (AgentQL) 中导出结果？ Mac 上能用吗",
+        "如何在 语义化数据提取 (AgentQL) 中导出结果？ 导出格式不支持怎么办",
+        "如何在 语义化数据提取 (AgentQL) 中导出结果？ 和同类工具怎么选",
+        "如何在 语义化数据提取 (AgentQL) 中导出结果？ 团队协作怎么用",
+        "如何在 语义化数据提取 (AgentQL) 中导出结果？ 大型企业适用吗"
+      ]
     },
     {
       "slug": "如何使用-视觉网页智能体-skyvern-进行批量处理",
@@ -269,11 +449,23 @@
         "问答"
       ],
       "category": "浏览器自动化",
-      "keywords": "视觉网页智能体 (Skyvern),教程,问答",
+      "keywords": "视觉网页智能体 (Skyvern),教程,问答,如何使用 视觉网页智能体 (Skyvern) 进行批量处理？ 批量处理怎么弄,如何使用 视觉网页智能体 (Skyvern) 进行批量处理？ 中文乱码解决,如何使用 视觉网页智能体 (Skyvern) 进行批量处理？ 免费版限制有哪些",
       "relatedTools": [
         "视觉网页智能体 (Skyvern)"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "longtail": [
+        "如何使用 视觉网页智能体 (Skyvern) 进行批量处理？ 批量处理怎么弄",
+        "如何使用 视觉网页智能体 (Skyvern) 进行批量处理？ 中文乱码解决",
+        "如何使用 视觉网页智能体 (Skyvern) 进行批量处理？ 免费版限制有哪些",
+        "如何使用 视觉网页智能体 (Skyvern) 进行批量处理？ 替代工具推荐",
+        "如何使用 视觉网页智能体 (Skyvern) 进行批量处理？ 新手上手要多久",
+        "如何使用 视觉网页智能体 (Skyvern) 进行批量处理？ Mac 上能用吗",
+        "如何使用 视觉网页智能体 (Skyvern) 进行批量处理？ 导出格式不支持怎么办",
+        "如何使用 视觉网页智能体 (Skyvern) 进行批量处理？ 和同类工具怎么选",
+        "如何使用 视觉网页智能体 (Skyvern) 进行批量处理？ 团队协作怎么用",
+        "如何使用 视觉网页智能体 (Skyvern) 进行批量处理？ 大型企业适用吗"
+      ]
     },
     {
       "slug": "开源情报收集-spiderfoot-支持哪些文件格式",
@@ -286,11 +478,23 @@
         "问答"
       ],
       "category": "浏览器自动化",
-      "keywords": "开源情报收集 (Spiderfoot),教程,问答",
+      "keywords": "开源情报收集 (Spiderfoot),教程,问答,开源情报收集 (Spiderfoot) 支持哪些文件格式？ 批量处理怎么弄,开源情报收集 (Spiderfoot) 支持哪些文件格式？ 中文乱码解决,开源情报收集 (Spiderfoot) 支持哪些文件格式？ 免费版限制有哪些",
       "relatedTools": [
         "开源情报收集 (Spiderfoot)"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "longtail": [
+        "开源情报收集 (Spiderfoot) 支持哪些文件格式？ 批量处理怎么弄",
+        "开源情报收集 (Spiderfoot) 支持哪些文件格式？ 中文乱码解决",
+        "开源情报收集 (Spiderfoot) 支持哪些文件格式？ 免费版限制有哪些",
+        "开源情报收集 (Spiderfoot) 支持哪些文件格式？ 替代工具推荐",
+        "开源情报收集 (Spiderfoot) 支持哪些文件格式？ 新手上手要多久",
+        "开源情报收集 (Spiderfoot) 支持哪些文件格式？ Mac 上能用吗",
+        "开源情报收集 (Spiderfoot) 支持哪些文件格式？ 导出格式不支持怎么办",
+        "开源情报收集 (Spiderfoot) 支持哪些文件格式？ 和同类工具怎么选",
+        "开源情报收集 (Spiderfoot) 支持哪些文件格式？ 团队协作怎么用",
+        "开源情报收集 (Spiderfoot) 支持哪些文件格式？ 大型企业适用吗"
+      ]
     },
     {
       "slug": "ai-视频生成模型-ltx-2-免费版有哪些限制",
@@ -303,11 +507,23 @@
         "问答"
       ],
       "category": "浏览器自动化",
-      "keywords": "AI 视频生成模型 (LTX 2),教程,问答",
+      "keywords": "AI 视频生成模型 (LTX 2),教程,问答,AI 视频生成模型 (LTX 2) 免费版有哪些限制？ 批量处理怎么弄,AI 视频生成模型 (LTX 2) 免费版有哪些限制？ 中文乱码解决,AI 视频生成模型 (LTX 2) 免费版有哪些限制？ 免费版限制有哪些",
       "relatedTools": [
         "AI 视频生成模型 (LTX 2)"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "longtail": [
+        "AI 视频生成模型 (LTX 2) 免费版有哪些限制？ 批量处理怎么弄",
+        "AI 视频生成模型 (LTX 2) 免费版有哪些限制？ 中文乱码解决",
+        "AI 视频生成模型 (LTX 2) 免费版有哪些限制？ 免费版限制有哪些",
+        "AI 视频生成模型 (LTX 2) 免费版有哪些限制？ 替代工具推荐",
+        "AI 视频生成模型 (LTX 2) 免费版有哪些限制？ 新手上手要多久",
+        "AI 视频生成模型 (LTX 2) 免费版有哪些限制？ Mac 上能用吗",
+        "AI 视频生成模型 (LTX 2) 免费版有哪些限制？ 导出格式不支持怎么办",
+        "AI 视频生成模型 (LTX 2) 免费版有哪些限制？ 和同类工具怎么选",
+        "AI 视频生成模型 (LTX 2) 免费版有哪些限制？ 团队协作怎么用",
+        "AI 视频生成模型 (LTX 2) 免费版有哪些限制？ 大型企业适用吗"
+      ]
     },
     {
       "slug": "如何在-邮箱账号探测-holehe-中导出结果",
@@ -320,11 +536,23 @@
         "问答"
       ],
       "category": "浏览器自动化",
-      "keywords": "邮箱账号探测 (Holehe),教程,问答",
+      "keywords": "邮箱账号探测 (Holehe),教程,问答,如何在 邮箱账号探测 (Holehe) 中导出结果？ 批量处理怎么弄,如何在 邮箱账号探测 (Holehe) 中导出结果？ 中文乱码解决,如何在 邮箱账号探测 (Holehe) 中导出结果？ 免费版限制有哪些",
       "relatedTools": [
         "邮箱账号探测 (Holehe)"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "longtail": [
+        "如何在 邮箱账号探测 (Holehe) 中导出结果？ 批量处理怎么弄",
+        "如何在 邮箱账号探测 (Holehe) 中导出结果？ 中文乱码解决",
+        "如何在 邮箱账号探测 (Holehe) 中导出结果？ 免费版限制有哪些",
+        "如何在 邮箱账号探测 (Holehe) 中导出结果？ 替代工具推荐",
+        "如何在 邮箱账号探测 (Holehe) 中导出结果？ 新手上手要多久",
+        "如何在 邮箱账号探测 (Holehe) 中导出结果？ Mac 上能用吗",
+        "如何在 邮箱账号探测 (Holehe) 中导出结果？ 导出格式不支持怎么办",
+        "如何在 邮箱账号探测 (Holehe) 中导出结果？ 和同类工具怎么选",
+        "如何在 邮箱账号探测 (Holehe) 中导出结果？ 团队协作怎么用",
+        "如何在 邮箱账号探测 (Holehe) 中导出结果？ 大型企业适用吗"
+      ]
     },
     {
       "slug": "如何使用-代理智能体框架-agency-agents-进行批量处理",
@@ -337,11 +565,23 @@
         "问答"
       ],
       "category": "浏览器自动化",
-      "keywords": "代理智能体框架 (Agency Agents),教程,问答",
+      "keywords": "代理智能体框架 (Agency Agents),教程,问答,如何使用 代理智能体框架 (Agency Agents) 进行批量处理？ 批量处理怎么弄,如何使用 代理智能体框架 (Agency Agents) 进行批量处理？ 中文乱码解决,如何使用 代理智能体框架 (Agency Agents) 进行批量处理？ 免费版限制有哪些",
       "relatedTools": [
         "代理智能体框架 (Agency Agents)"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "longtail": [
+        "如何使用 代理智能体框架 (Agency Agents) 进行批量处理？ 批量处理怎么弄",
+        "如何使用 代理智能体框架 (Agency Agents) 进行批量处理？ 中文乱码解决",
+        "如何使用 代理智能体框架 (Agency Agents) 进行批量处理？ 免费版限制有哪些",
+        "如何使用 代理智能体框架 (Agency Agents) 进行批量处理？ 替代工具推荐",
+        "如何使用 代理智能体框架 (Agency Agents) 进行批量处理？ 新手上手要多久",
+        "如何使用 代理智能体框架 (Agency Agents) 进行批量处理？ Mac 上能用吗",
+        "如何使用 代理智能体框架 (Agency Agents) 进行批量处理？ 导出格式不支持怎么办",
+        "如何使用 代理智能体框架 (Agency Agents) 进行批量处理？ 和同类工具怎么选",
+        "如何使用 代理智能体框架 (Agency Agents) 进行批量处理？ 团队协作怎么用",
+        "如何使用 代理智能体框架 (Agency Agents) 进行批量处理？ 大型企业适用吗"
+      ]
     },
     {
       "slug": "浏览器自动化-loopx-支持哪些文件格式",
@@ -354,11 +594,23 @@
         "问答"
       ],
       "category": "浏览器自动化",
-      "keywords": "浏览器自动化 (Loopx),教程,问答",
+      "keywords": "浏览器自动化 (Loopx),教程,问答,浏览器自动化 (Loopx) 支持哪些文件格式？ 批量处理怎么弄,浏览器自动化 (Loopx) 支持哪些文件格式？ 中文乱码解决,浏览器自动化 (Loopx) 支持哪些文件格式？ 免费版限制有哪些",
       "relatedTools": [
         "浏览器自动化 (Loopx)"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "longtail": [
+        "浏览器自动化 (Loopx) 支持哪些文件格式？ 批量处理怎么弄",
+        "浏览器自动化 (Loopx) 支持哪些文件格式？ 中文乱码解决",
+        "浏览器自动化 (Loopx) 支持哪些文件格式？ 免费版限制有哪些",
+        "浏览器自动化 (Loopx) 支持哪些文件格式？ 替代工具推荐",
+        "浏览器自动化 (Loopx) 支持哪些文件格式？ 新手上手要多久",
+        "浏览器自动化 (Loopx) 支持哪些文件格式？ Mac 上能用吗",
+        "浏览器自动化 (Loopx) 支持哪些文件格式？ 导出格式不支持怎么办",
+        "浏览器自动化 (Loopx) 支持哪些文件格式？ 和同类工具怎么选",
+        "浏览器自动化 (Loopx) 支持哪些文件格式？ 团队协作怎么用",
+        "浏览器自动化 (Loopx) 支持哪些文件格式？ 大型企业适用吗"
+      ]
     },
     {
       "slug": "技能学习转换器-book-to-skill-免费版有哪些限制",
@@ -371,11 +623,23 @@
         "问答"
       ],
       "category": "浏览器自动化",
-      "keywords": "技能学习转换器 (Book To Skill),教程,问答",
+      "keywords": "技能学习转换器 (Book To Skill),教程,问答,技能学习转换器 (Book To Skill) 免费版有哪些限制？ 批量处理怎么弄,技能学习转换器 (Book To Skill) 免费版有哪些限制？ 中文乱码解决,技能学习转换器 (Book To Skill) 免费版有哪些限制？ 免费版限制有哪些",
       "relatedTools": [
         "技能学习转换器 (Book To Skill)"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "longtail": [
+        "技能学习转换器 (Book To Skill) 免费版有哪些限制？ 批量处理怎么弄",
+        "技能学习转换器 (Book To Skill) 免费版有哪些限制？ 中文乱码解决",
+        "技能学习转换器 (Book To Skill) 免费版有哪些限制？ 免费版限制有哪些",
+        "技能学习转换器 (Book To Skill) 免费版有哪些限制？ 替代工具推荐",
+        "技能学习转换器 (Book To Skill) 免费版有哪些限制？ 新手上手要多久",
+        "技能学习转换器 (Book To Skill) 免费版有哪些限制？ Mac 上能用吗",
+        "技能学习转换器 (Book To Skill) 免费版有哪些限制？ 导出格式不支持怎么办",
+        "技能学习转换器 (Book To Skill) 免费版有哪些限制？ 和同类工具怎么选",
+        "技能学习转换器 (Book To Skill) 免费版有哪些限制？ 团队协作怎么用",
+        "技能学习转换器 (Book To Skill) 免费版有哪些限制？ 大型企业适用吗"
+      ]
     },
     {
       "slug": "如何在-obsidian-技能插件-obsidian-skills-中导出结果",
@@ -388,11 +652,23 @@
         "问答"
       ],
       "category": "浏览器自动化",
-      "keywords": "Obsidian 技能插件 (Obsidian Skills),教程,问答",
+      "keywords": "Obsidian 技能插件 (Obsidian Skills),教程,问答,如何在 Obsidian 技能插件 (Obsidian Skills) 中导出结果？ 批量处理怎么弄,如何在 Obsidian 技能插件 (Obsidian Skills) 中导出结果？ 中文乱码解决,如何在 Obsidian 技能插件 (Obsidian Skills) 中导出结果？ 免费版限制有哪些",
       "relatedTools": [
         "Obsidian 技能插件 (Obsidian Skills)"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "longtail": [
+        "如何在 Obsidian 技能插件 (Obsidian Skills) 中导出结果？ 批量处理怎么弄",
+        "如何在 Obsidian 技能插件 (Obsidian Skills) 中导出结果？ 中文乱码解决",
+        "如何在 Obsidian 技能插件 (Obsidian Skills) 中导出结果？ 免费版限制有哪些",
+        "如何在 Obsidian 技能插件 (Obsidian Skills) 中导出结果？ 替代工具推荐",
+        "如何在 Obsidian 技能插件 (Obsidian Skills) 中导出结果？ 新手上手要多久",
+        "如何在 Obsidian 技能插件 (Obsidian Skills) 中导出结果？ Mac 上能用吗",
+        "如何在 Obsidian 技能插件 (Obsidian Skills) 中导出结果？ 导出格式不支持怎么办",
+        "如何在 Obsidian 技能插件 (Obsidian Skills) 中导出结果？ 和同类工具怎么选",
+        "如何在 Obsidian 技能插件 (Obsidian Skills) 中导出结果？ 团队协作怎么用",
+        "如何在 Obsidian 技能插件 (Obsidian Skills) 中导出结果？ 大型企业适用吗"
+      ]
     },
     {
       "slug": "如何使用-代码图谱-rag-code-graph-rag-进行批量处理",
@@ -405,11 +681,23 @@
         "问答"
       ],
       "category": "浏览器自动化",
-      "keywords": "代码图谱 RAG (Code Graph Rag),教程,问答",
+      "keywords": "代码图谱 RAG (Code Graph Rag),教程,问答,如何使用 代码图谱 RAG (Code Graph Rag) 进行批量处理？ 批量处理怎么弄,如何使用 代码图谱 RAG (Code Graph Rag) 进行批量处理？ 中文乱码解决,如何使用 代码图谱 RAG (Code Graph Rag) 进行批量处理？ 免费版限制有哪些",
       "relatedTools": [
         "代码图谱 RAG (Code Graph Rag)"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "longtail": [
+        "如何使用 代码图谱 RAG (Code Graph Rag) 进行批量处理？ 批量处理怎么弄",
+        "如何使用 代码图谱 RAG (Code Graph Rag) 进行批量处理？ 中文乱码解决",
+        "如何使用 代码图谱 RAG (Code Graph Rag) 进行批量处理？ 免费版限制有哪些",
+        "如何使用 代码图谱 RAG (Code Graph Rag) 进行批量处理？ 替代工具推荐",
+        "如何使用 代码图谱 RAG (Code Graph Rag) 进行批量处理？ 新手上手要多久",
+        "如何使用 代码图谱 RAG (Code Graph Rag) 进行批量处理？ Mac 上能用吗",
+        "如何使用 代码图谱 RAG (Code Graph Rag) 进行批量处理？ 导出格式不支持怎么办",
+        "如何使用 代码图谱 RAG (Code Graph Rag) 进行批量处理？ 和同类工具怎么选",
+        "如何使用 代码图谱 RAG (Code Graph Rag) 进行批量处理？ 团队协作怎么用",
+        "如何使用 代码图谱 RAG (Code Graph Rag) 进行批量处理？ 大型企业适用吗"
+      ]
     },
     {
       "slug": "mattpocock-skills-支持哪些文件格式",
@@ -422,11 +710,23 @@
         "问答"
       ],
       "category": "浏览器自动化",
-      "keywords": "mattpocock/skills,教程,问答",
+      "keywords": "mattpocock/skills,教程,问答,mattpocock/skills 支持哪些文件格式？ 批量处理怎么弄,mattpocock/skills 支持哪些文件格式？ 中文乱码解决,mattpocock/skills 支持哪些文件格式？ 免费版限制有哪些",
       "relatedTools": [
         "mattpocock/skills"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "longtail": [
+        "mattpocock/skills 支持哪些文件格式？ 批量处理怎么弄",
+        "mattpocock/skills 支持哪些文件格式？ 中文乱码解决",
+        "mattpocock/skills 支持哪些文件格式？ 免费版限制有哪些",
+        "mattpocock/skills 支持哪些文件格式？ 替代工具推荐",
+        "mattpocock/skills 支持哪些文件格式？ 新手上手要多久",
+        "mattpocock/skills 支持哪些文件格式？ Mac 上能用吗",
+        "mattpocock/skills 支持哪些文件格式？ 导出格式不支持怎么办",
+        "mattpocock/skills 支持哪些文件格式？ 和同类工具怎么选",
+        "mattpocock/skills 支持哪些文件格式？ 团队协作怎么用",
+        "mattpocock/skills 支持哪些文件格式？ 大型企业适用吗"
+      ]
     },
     {
       "slug": "infisical-infisical-免费版有哪些限制",
@@ -439,11 +739,23 @@
         "问答"
       ],
       "category": "浏览器自动化",
-      "keywords": "Infisical/infisical,教程,问答",
+      "keywords": "Infisical/infisical,教程,问答,Infisical/infisical 免费版有哪些限制？ 批量处理怎么弄,Infisical/infisical 免费版有哪些限制？ 中文乱码解决,Infisical/infisical 免费版有哪些限制？ 免费版限制有哪些",
       "relatedTools": [
         "Infisical/infisical"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "longtail": [
+        "Infisical/infisical 免费版有哪些限制？ 批量处理怎么弄",
+        "Infisical/infisical 免费版有哪些限制？ 中文乱码解决",
+        "Infisical/infisical 免费版有哪些限制？ 免费版限制有哪些",
+        "Infisical/infisical 免费版有哪些限制？ 替代工具推荐",
+        "Infisical/infisical 免费版有哪些限制？ 新手上手要多久",
+        "Infisical/infisical 免费版有哪些限制？ Mac 上能用吗",
+        "Infisical/infisical 免费版有哪些限制？ 导出格式不支持怎么办",
+        "Infisical/infisical 免费版有哪些限制？ 和同类工具怎么选",
+        "Infisical/infisical 免费版有哪些限制？ 团队协作怎么用",
+        "Infisical/infisical 免费版有哪些限制？ 大型企业适用吗"
+      ]
     },
     {
       "slug": "如何在-elementalsouls-claude-bughunter-中导出结果",
@@ -456,11 +768,23 @@
         "问答"
       ],
       "category": "浏览器自动化",
-      "keywords": "elementalsouls/Claude-BugHunter,教程,问答",
+      "keywords": "elementalsouls/Claude-BugHunter,教程,问答,如何在 elementalsouls/Claude-BugHunter 中导出结果？ 批量处理怎么弄,如何在 elementalsouls/Claude-BugHunter 中导出结果？ 中文乱码解决,如何在 elementalsouls/Claude-BugHunter 中导出结果？ 免费版限制有哪些",
       "relatedTools": [
         "elementalsouls/Claude-BugHunter"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "longtail": [
+        "如何在 elementalsouls/Claude-BugHunter 中导出结果？ 批量处理怎么弄",
+        "如何在 elementalsouls/Claude-BugHunter 中导出结果？ 中文乱码解决",
+        "如何在 elementalsouls/Claude-BugHunter 中导出结果？ 免费版限制有哪些",
+        "如何在 elementalsouls/Claude-BugHunter 中导出结果？ 替代工具推荐",
+        "如何在 elementalsouls/Claude-BugHunter 中导出结果？ 新手上手要多久",
+        "如何在 elementalsouls/Claude-BugHunter 中导出结果？ Mac 上能用吗",
+        "如何在 elementalsouls/Claude-BugHunter 中导出结果？ 导出格式不支持怎么办",
+        "如何在 elementalsouls/Claude-BugHunter 中导出结果？ 和同类工具怎么选",
+        "如何在 elementalsouls/Claude-BugHunter 中导出结果？ 团队协作怎么用",
+        "如何在 elementalsouls/Claude-BugHunter 中导出结果？ 大型企业适用吗"
+      ]
     },
     {
       "slug": "如何使用-toeverything-affine-进行批量处理",
@@ -473,11 +797,23 @@
         "问答"
       ],
       "category": "浏览器自动化",
-      "keywords": "toeverything/AFFiNE,教程,问答",
+      "keywords": "toeverything/AFFiNE,教程,问答,如何使用 toeverything/AFFiNE 进行批量处理？ 批量处理怎么弄,如何使用 toeverything/AFFiNE 进行批量处理？ 中文乱码解决,如何使用 toeverything/AFFiNE 进行批量处理？ 免费版限制有哪些",
       "relatedTools": [
         "toeverything/AFFiNE"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "longtail": [
+        "如何使用 toeverything/AFFiNE 进行批量处理？ 批量处理怎么弄",
+        "如何使用 toeverything/AFFiNE 进行批量处理？ 中文乱码解决",
+        "如何使用 toeverything/AFFiNE 进行批量处理？ 免费版限制有哪些",
+        "如何使用 toeverything/AFFiNE 进行批量处理？ 替代工具推荐",
+        "如何使用 toeverything/AFFiNE 进行批量处理？ 新手上手要多久",
+        "如何使用 toeverything/AFFiNE 进行批量处理？ Mac 上能用吗",
+        "如何使用 toeverything/AFFiNE 进行批量处理？ 导出格式不支持怎么办",
+        "如何使用 toeverything/AFFiNE 进行批量处理？ 和同类工具怎么选",
+        "如何使用 toeverything/AFFiNE 进行批量处理？ 团队协作怎么用",
+        "如何使用 toeverything/AFFiNE 进行批量处理？ 大型企业适用吗"
+      ]
     },
     {
       "slug": "bitcoin-bitcoin-支持哪些文件格式",
@@ -490,11 +826,23 @@
         "问答"
       ],
       "category": "浏览器自动化",
-      "keywords": "bitcoin/bitcoin,教程,问答",
+      "keywords": "bitcoin/bitcoin,教程,问答,bitcoin/bitcoin 支持哪些文件格式？ 批量处理怎么弄,bitcoin/bitcoin 支持哪些文件格式？ 中文乱码解决,bitcoin/bitcoin 支持哪些文件格式？ 免费版限制有哪些",
       "relatedTools": [
         "bitcoin/bitcoin"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "longtail": [
+        "bitcoin/bitcoin 支持哪些文件格式？ 批量处理怎么弄",
+        "bitcoin/bitcoin 支持哪些文件格式？ 中文乱码解决",
+        "bitcoin/bitcoin 支持哪些文件格式？ 免费版限制有哪些",
+        "bitcoin/bitcoin 支持哪些文件格式？ 替代工具推荐",
+        "bitcoin/bitcoin 支持哪些文件格式？ 新手上手要多久",
+        "bitcoin/bitcoin 支持哪些文件格式？ Mac 上能用吗",
+        "bitcoin/bitcoin 支持哪些文件格式？ 导出格式不支持怎么办",
+        "bitcoin/bitcoin 支持哪些文件格式？ 和同类工具怎么选",
+        "bitcoin/bitcoin 支持哪些文件格式？ 团队协作怎么用",
+        "bitcoin/bitcoin 支持哪些文件格式？ 大型企业适用吗"
+      ]
     },
     {
       "slug": "thesysdev-openui-免费版有哪些限制",
@@ -507,11 +855,23 @@
         "问答"
       ],
       "category": "浏览器自动化",
-      "keywords": "thesysdev/openui,教程,问答",
+      "keywords": "thesysdev/openui,教程,问答,thesysdev/openui 免费版功能限制,免费版 thesysdev/openui 限制说明,thesysdev/openui 免费版使用限制条件",
       "relatedTools": [
         "thesysdev/openui"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "longtail": [
+        "thesysdev/openui 免费版功能限制",
+        "免费版 thesysdev/openui 限制说明",
+        "thesysdev/openui 免费版使用限制条件",
+        "thesysdev/openui 免费版功能不足之处",
+        "免费 thesysdev/openui 版本限制详细",
+        "thesysdev/openui 免费版升级后限制分析",
+        "thesysdev/openui 免费版与付费版功能对比",
+        "使用 thesysdev/openui 免费版要注意哪些限制",
+        "thesysdev/openui 免费版限制如何解决",
+        "thesysdev/openui 免费版使用限制对开发的影响"
+      ]
     },
     {
       "slug": "tiktok-batch-clip-workflow",
@@ -524,12 +884,24 @@
         "批量剪辑"
       ],
       "category": "部署教程",
-      "keywords": "TikTok 批量剪辑工作流, 跨境短视频矩阵运营, CapCut 跨境版教程",
+      "keywords": "TikTok 批量剪辑工作流,跨境短视频矩阵运营,CapCut 跨境版教程,跨境短视频批量剪辑工作流：CapCut + Opus Clip 一天产出 50 条 批量处理怎么弄,跨境短视频批量剪辑工作流：CapCut + Opus Clip 一天产出 50 条 中文乱码解决,跨境短视频批量剪辑工作流：CapCut + Opus Clip 一天产出 50 条 免费版限制有哪些",
       "relatedTools": [
         "CapCut 跨境版",
         "Opus Clip"
       ],
-      "updated": "2026-08-14"
+      "updated": "2026-08-14",
+      "longtail": [
+        "跨境短视频批量剪辑工作流：CapCut + Opus Clip 一天产出 50 条 批量处理怎么弄",
+        "跨境短视频批量剪辑工作流：CapCut + Opus Clip 一天产出 50 条 中文乱码解决",
+        "跨境短视频批量剪辑工作流：CapCut + Opus Clip 一天产出 50 条 免费版限制有哪些",
+        "跨境短视频批量剪辑工作流：CapCut + Opus Clip 一天产出 50 条 替代工具推荐",
+        "跨境短视频批量剪辑工作流：CapCut + Opus Clip 一天产出 50 条 新手上手要多久",
+        "跨境短视频批量剪辑工作流：CapCut + Opus Clip 一天产出 50 条 Mac 上能用吗",
+        "跨境短视频批量剪辑工作流：CapCut + Opus Clip 一天产出 50 条 导出格式不支持怎么办",
+        "跨境短视频批量剪辑工作流：CapCut + Opus Clip 一天产出 50 条 和同类工具怎么选",
+        "跨境短视频批量剪辑工作流：CapCut + Opus Clip 一天产出 50 条 团队协作怎么用",
+        "跨境短视频批量剪辑工作流：CapCut + Opus Clip 一天产出 50 条 大型企业适用吗"
+      ]
     },
     {
       "slug": "tiktok-cross-border-compliance",
@@ -542,12 +914,24 @@
         "避坑"
       ],
       "category": "避坑指南",
-      "keywords": "TikTok 跨境合规 避坑, 短视频带货资质, 跨境内容版权红线",
+      "keywords": "TikTok 跨境合规 避坑,短视频带货资质,跨境内容版权红线,TikTok 跨境内容合规避坑：音乐、带货与文案红线 批量处理怎么弄,TikTok 跨境内容合规避坑：音乐、带货与文案红线 中文乱码解决,TikTok 跨境内容合规避坑：音乐、带货与文案红线 免费版限制有哪些",
       "relatedTools": [
         "Predis.ai",
         "Combo Creator"
       ],
-      "updated": "2026-08-13"
+      "updated": "2026-08-13",
+      "longtail": [
+        "TikTok 跨境内容合规避坑：音乐、带货与文案红线 批量处理怎么弄",
+        "TikTok 跨境内容合规避坑：音乐、带货与文案红线 中文乱码解决",
+        "TikTok 跨境内容合规避坑：音乐、带货与文案红线 免费版限制有哪些",
+        "TikTok 跨境内容合规避坑：音乐、带货与文案红线 替代工具推荐",
+        "TikTok 跨境内容合规避坑：音乐、带货与文案红线 新手上手要多久",
+        "TikTok 跨境内容合规避坑：音乐、带货与文案红线 Mac 上能用吗",
+        "TikTok 跨境内容合规避坑：音乐、带货与文案红线 导出格式不支持怎么办",
+        "TikTok 跨境内容合规避坑：音乐、带货与文案红线 和同类工具怎么选",
+        "TikTok 跨境内容合规避坑：音乐、带货与文案红线 团队协作怎么用",
+        "TikTok 跨境内容合规避坑：音乐、带货与文案红线 大型企业适用吗"
+      ]
     },
     {
       "slug": "如何使用-capcut-跨境版-进行批量处理",
@@ -560,11 +944,23 @@
         "问答"
       ],
       "category": "跨境短视频",
-      "keywords": "CapCut 跨境版,教程,问答",
+      "keywords": "CapCut 跨境版,教程,问答,如何使用 CapCut 跨境版 进行批量处理？ 批量处理怎么弄,如何使用 CapCut 跨境版 进行批量处理？ 中文乱码解决,如何使用 CapCut 跨境版 进行批量处理？ 免费版限制有哪些",
       "relatedTools": [
         "CapCut 跨境版"
       ],
-      "updated": "2026-08-14"
+      "updated": "2026-08-14",
+      "longtail": [
+        "如何使用 CapCut 跨境版 进行批量处理？ 批量处理怎么弄",
+        "如何使用 CapCut 跨境版 进行批量处理？ 中文乱码解决",
+        "如何使用 CapCut 跨境版 进行批量处理？ 免费版限制有哪些",
+        "如何使用 CapCut 跨境版 进行批量处理？ 替代工具推荐",
+        "如何使用 CapCut 跨境版 进行批量处理？ 新手上手要多久",
+        "如何使用 CapCut 跨境版 进行批量处理？ Mac 上能用吗",
+        "如何使用 CapCut 跨境版 进行批量处理？ 导出格式不支持怎么办",
+        "如何使用 CapCut 跨境版 进行批量处理？ 和同类工具怎么选",
+        "如何使用 CapCut 跨境版 进行批量处理？ 团队协作怎么用",
+        "如何使用 CapCut 跨境版 进行批量处理？ 大型企业适用吗"
+      ]
     },
     {
       "slug": "opus-clip-支持哪些文件格式",
@@ -577,11 +973,23 @@
         "问答"
       ],
       "category": "跨境短视频",
-      "keywords": "Opus Clip,教程,问答",
+      "keywords": "Opus Clip,教程,问答,Opus Clip 支持哪些文件格式？ 批量处理怎么弄,Opus Clip 支持哪些文件格式？ 中文乱码解决,Opus Clip 支持哪些文件格式？ 免费版限制有哪些",
       "relatedTools": [
         "Opus Clip"
       ],
-      "updated": "2026-08-14"
+      "updated": "2026-08-14",
+      "longtail": [
+        "Opus Clip 支持哪些文件格式？ 批量处理怎么弄",
+        "Opus Clip 支持哪些文件格式？ 中文乱码解决",
+        "Opus Clip 支持哪些文件格式？ 免费版限制有哪些",
+        "Opus Clip 支持哪些文件格式？ 替代工具推荐",
+        "Opus Clip 支持哪些文件格式？ 新手上手要多久",
+        "Opus Clip 支持哪些文件格式？ Mac 上能用吗",
+        "Opus Clip 支持哪些文件格式？ 导出格式不支持怎么办",
+        "Opus Clip 支持哪些文件格式？ 和同类工具怎么选",
+        "Opus Clip 支持哪些文件格式？ 团队协作怎么用",
+        "Opus Clip 支持哪些文件格式？ 大型企业适用吗"
+      ]
     },
     {
       "slug": "exolyt-免费版有哪些限制",
@@ -594,11 +1002,23 @@
         "问答"
       ],
       "category": "跨境短视频",
-      "keywords": "Exolyt,教程,问答",
+      "keywords": "Exolyt,教程,问答,Exolyt 免费版有哪些限制？ 批量处理怎么弄,Exolyt 免费版有哪些限制？ 中文乱码解决,Exolyt 免费版有哪些限制？ 免费版限制有哪些",
       "relatedTools": [
         "Exolyt"
       ],
-      "updated": "2026-08-14"
+      "updated": "2026-08-14",
+      "longtail": [
+        "Exolyt 免费版有哪些限制？ 批量处理怎么弄",
+        "Exolyt 免费版有哪些限制？ 中文乱码解决",
+        "Exolyt 免费版有哪些限制？ 免费版限制有哪些",
+        "Exolyt 免费版有哪些限制？ 替代工具推荐",
+        "Exolyt 免费版有哪些限制？ 新手上手要多久",
+        "Exolyt 免费版有哪些限制？ Mac 上能用吗",
+        "Exolyt 免费版有哪些限制？ 导出格式不支持怎么办",
+        "Exolyt 免费版有哪些限制？ 和同类工具怎么选",
+        "Exolyt 免费版有哪些限制？ 团队协作怎么用",
+        "Exolyt 免费版有哪些限制？ 大型企业适用吗"
+      ]
     },
     {
       "slug": "如何在-predis-ai-中导出结果",
@@ -611,11 +1031,23 @@
         "问答"
       ],
       "category": "跨境短视频",
-      "keywords": "Predis.ai,教程,问答",
+      "keywords": "Predis.ai,教程,问答,如何在 Predis.ai 中导出结果？ 批量处理怎么弄,如何在 Predis.ai 中导出结果？ 中文乱码解决,如何在 Predis.ai 中导出结果？ 免费版限制有哪些",
       "relatedTools": [
         "Predis.ai"
       ],
-      "updated": "2026-08-14"
+      "updated": "2026-08-14",
+      "longtail": [
+        "如何在 Predis.ai 中导出结果？ 批量处理怎么弄",
+        "如何在 Predis.ai 中导出结果？ 中文乱码解决",
+        "如何在 Predis.ai 中导出结果？ 免费版限制有哪些",
+        "如何在 Predis.ai 中导出结果？ 替代工具推荐",
+        "如何在 Predis.ai 中导出结果？ 新手上手要多久",
+        "如何在 Predis.ai 中导出结果？ Mac 上能用吗",
+        "如何在 Predis.ai 中导出结果？ 导出格式不支持怎么办",
+        "如何在 Predis.ai 中导出结果？ 和同类工具怎么选",
+        "如何在 Predis.ai 中导出结果？ 团队协作怎么用",
+        "如何在 Predis.ai 中导出结果？ 大型企业适用吗"
+      ]
     },
     {
       "slug": "如何使用-combo-creator-进行批量处理",
@@ -628,11 +1060,23 @@
         "问答"
       ],
       "category": "跨境短视频",
-      "keywords": "Combo Creator,教程,问答",
+      "keywords": "Combo Creator,教程,问答,如何使用 Combo Creator 进行批量处理？ 批量处理怎么弄,如何使用 Combo Creator 进行批量处理？ 中文乱码解决,如何使用 Combo Creator 进行批量处理？ 免费版限制有哪些",
       "relatedTools": [
         "Combo Creator"
       ],
-      "updated": "2026-08-14"
+      "updated": "2026-08-14",
+      "longtail": [
+        "如何使用 Combo Creator 进行批量处理？ 批量处理怎么弄",
+        "如何使用 Combo Creator 进行批量处理？ 中文乱码解决",
+        "如何使用 Combo Creator 进行批量处理？ 免费版限制有哪些",
+        "如何使用 Combo Creator 进行批量处理？ 替代工具推荐",
+        "如何使用 Combo Creator 进行批量处理？ 新手上手要多久",
+        "如何使用 Combo Creator 进行批量处理？ Mac 上能用吗",
+        "如何使用 Combo Creator 进行批量处理？ 导出格式不支持怎么办",
+        "如何使用 Combo Creator 进行批量处理？ 和同类工具怎么选",
+        "如何使用 Combo Creator 进行批量处理？ 团队协作怎么用",
+        "如何使用 Combo Creator 进行批量处理？ 大型企业适用吗"
+      ]
     },
     {
       "slug": "holaboss-ai-holaos-支持哪些文件格式",
@@ -645,11 +1089,23 @@
         "问答"
       ],
       "category": "跨境短视频",
-      "keywords": "Holaos,教程,问答",
+      "keywords": "Holaos,教程,问答,Holaos 支持哪些文件格式？ 批量处理怎么弄,Holaos 支持哪些文件格式？ 中文乱码解决,Holaos 支持哪些文件格式？ 免费版限制有哪些",
       "relatedTools": [
         "holaboss-ai/holaOS"
       ],
-      "updated": "2026-08-14"
+      "updated": "2026-08-14",
+      "longtail": [
+        "Holaos 支持哪些文件格式？ 批量处理怎么弄",
+        "Holaos 支持哪些文件格式？ 中文乱码解决",
+        "Holaos 支持哪些文件格式？ 免费版限制有哪些",
+        "Holaos 支持哪些文件格式？ 替代工具推荐",
+        "Holaos 支持哪些文件格式？ 新手上手要多久",
+        "Holaos 支持哪些文件格式？ Mac 上能用吗",
+        "Holaos 支持哪些文件格式？ 导出格式不支持怎么办",
+        "Holaos 支持哪些文件格式？ 和同类工具怎么选",
+        "Holaos 支持哪些文件格式？ 团队协作怎么用",
+        "Holaos 支持哪些文件格式？ 大型企业适用吗"
+      ]
     },
     {
       "slug": "cathrynlavery-diagram-design-免费版有哪些限制",
@@ -662,11 +1118,23 @@
         "问答"
       ],
       "category": "跨境短视频",
-      "keywords": "Diagram Design,教程,问答",
+      "keywords": "Diagram Design,教程,问答,Diagram Design 免费版有哪些限制？ 批量处理怎么弄,Diagram Design 免费版有哪些限制？ 中文乱码解决,Diagram Design 免费版有哪些限制？ 免费版限制有哪些",
       "relatedTools": [
         "cathrynlavery/diagram-design"
       ],
-      "updated": "2026-08-14"
+      "updated": "2026-08-14",
+      "longtail": [
+        "Diagram Design 免费版有哪些限制？ 批量处理怎么弄",
+        "Diagram Design 免费版有哪些限制？ 中文乱码解决",
+        "Diagram Design 免费版有哪些限制？ 免费版限制有哪些",
+        "Diagram Design 免费版有哪些限制？ 替代工具推荐",
+        "Diagram Design 免费版有哪些限制？ 新手上手要多久",
+        "Diagram Design 免费版有哪些限制？ Mac 上能用吗",
+        "Diagram Design 免费版有哪些限制？ 导出格式不支持怎么办",
+        "Diagram Design 免费版有哪些限制？ 和同类工具怎么选",
+        "Diagram Design 免费版有哪些限制？ 团队协作怎么用",
+        "Diagram Design 免费版有哪些限制？ 大型企业适用吗"
+      ]
     },
     {
       "slug": "如何在-smicallef-spiderfoot-中导出结果",
@@ -679,11 +1147,23 @@
         "问答"
       ],
       "category": "跨境短视频",
-      "keywords": "Spiderfoot,教程,问答",
+      "keywords": "Spiderfoot,教程,问答,如何在 Spiderfoot 中导出结果？ 批量处理怎么弄,如何在 Spiderfoot 中导出结果？ 中文乱码解决,如何在 Spiderfoot 中导出结果？ 免费版限制有哪些",
       "relatedTools": [
         "smicallef/spiderfoot"
       ],
-      "updated": "2026-08-14"
+      "updated": "2026-08-14",
+      "longtail": [
+        "如何在 Spiderfoot 中导出结果？ 批量处理怎么弄",
+        "如何在 Spiderfoot 中导出结果？ 中文乱码解决",
+        "如何在 Spiderfoot 中导出结果？ 免费版限制有哪些",
+        "如何在 Spiderfoot 中导出结果？ 替代工具推荐",
+        "如何在 Spiderfoot 中导出结果？ 新手上手要多久",
+        "如何在 Spiderfoot 中导出结果？ Mac 上能用吗",
+        "如何在 Spiderfoot 中导出结果？ 导出格式不支持怎么办",
+        "如何在 Spiderfoot 中导出结果？ 和同类工具怎么选",
+        "如何在 Spiderfoot 中导出结果？ 团队协作怎么用",
+        "如何在 Spiderfoot 中导出结果？ 大型企业适用吗"
+      ]
     },
     {
       "slug": "autoclip",
@@ -692,9 +1172,21 @@
       "body": "<p>AutoClip｜The open-source OpusClip alternative — local-first AI clipping &amp; MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube</p>",
       "tags": [],
       "category": "跨境短视频",
-      "keywords": "",
+      "keywords": "autoclip 批量处理怎么弄,autoclip 中文乱码解决,autoclip 免费版限制有哪些",
       "relatedTools": [],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "longtail": [
+        "autoclip 批量处理怎么弄",
+        "autoclip 中文乱码解决",
+        "autoclip 免费版限制有哪些",
+        "autoclip 替代工具推荐",
+        "autoclip 新手上手要多久",
+        "autoclip Mac 上能用吗",
+        "autoclip 导出格式不支持怎么办",
+        "autoclip 和同类工具怎么选",
+        "autoclip 团队协作怎么用",
+        "autoclip 大型企业适用吗"
+      ]
     },
     {
       "slug": "last30days-skill",
@@ -703,9 +1195,21 @@
       "body": "<p>The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket &amp; 15+ sources.</p>",
       "tags": [],
       "category": "跨境短视频",
-      "keywords": "",
+      "keywords": "last30days-skill 批量处理怎么弄,last30days-skill 中文乱码解决,last30days-skill 免费版限制有哪些",
       "relatedTools": [],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "longtail": [
+        "last30days-skill 批量处理怎么弄",
+        "last30days-skill 中文乱码解决",
+        "last30days-skill 免费版限制有哪些",
+        "last30days-skill 替代工具推荐",
+        "last30days-skill 新手上手要多久",
+        "last30days-skill Mac 上能用吗",
+        "last30days-skill 导出格式不支持怎么办",
+        "last30days-skill 和同类工具怎么选",
+        "last30days-skill 团队协作怎么用",
+        "last30days-skill 大型企业适用吗"
+      ]
     },
     {
       "slug": "如何使用-剪映国际版-capcut-进行批量处理",
@@ -718,11 +1222,23 @@
         "问答"
       ],
       "category": "跨境短视频",
-      "keywords": "剪映国际版 (CapCut),教程,问答",
+      "keywords": "剪映国际版 (CapCut),教程,问答,如何使用 剪映国际版 (CapCut) 进行批量处理？ 批量处理怎么弄,如何使用 剪映国际版 (CapCut) 进行批量处理？ 中文乱码解决,如何使用 剪映国际版 (CapCut) 进行批量处理？ 免费版限制有哪些",
       "relatedTools": [
         "剪映国际版 (CapCut)"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "longtail": [
+        "如何使用 剪映国际版 (CapCut) 进行批量处理？ 批量处理怎么弄",
+        "如何使用 剪映国际版 (CapCut) 进行批量处理？ 中文乱码解决",
+        "如何使用 剪映国际版 (CapCut) 进行批量处理？ 免费版限制有哪些",
+        "如何使用 剪映国际版 (CapCut) 进行批量处理？ 替代工具推荐",
+        "如何使用 剪映国际版 (CapCut) 进行批量处理？ 新手上手要多久",
+        "如何使用 剪映国际版 (CapCut) 进行批量处理？ Mac 上能用吗",
+        "如何使用 剪映国际版 (CapCut) 进行批量处理？ 导出格式不支持怎么办",
+        "如何使用 剪映国际版 (CapCut) 进行批量处理？ 和同类工具怎么选",
+        "如何使用 剪映国际版 (CapCut) 进行批量处理？ 团队协作怎么用",
+        "如何使用 剪映国际版 (CapCut) 进行批量处理？ 大型企业适用吗"
+      ]
     },
     {
       "slug": "ai-短视频切片-opus-clip-支持哪些文件格式",
@@ -735,11 +1251,23 @@
         "问答"
       ],
       "category": "跨境短视频",
-      "keywords": "AI 短视频切片 (Opus Clip),教程,问答",
+      "keywords": "AI 短视频切片 (Opus Clip),教程,问答,AI短视频切片支持哪种视频格式,Opus Clip文件格式转换教程,视频剪辑软件Opus Clip格式兼容问题",
       "relatedTools": [
         "AI 短视频切片 (Opus Clip)"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "longtail": [
+        "AI短视频切片支持哪种视频格式",
+        "Opus Clip文件格式转换教程",
+        "视频剪辑软件Opus Clip格式兼容问题",
+        "如何用Opus Clip处理不同视频格式",
+        "Opus Clip适合哪些视频格式编辑",
+        "Opus Clip文件格式转换技巧",
+        "Opus Clip视频格式转换器推荐",
+        "使用Opus Clip处理视频格式常见问题",
+        "Opus Clip支持哪些常见视频格式",
+        "Opus Clip视频格式转换方法"
+      ]
     },
     {
       "slug": "tiktok-数据分析-exolyt-免费版有哪些限制",
@@ -752,11 +1280,23 @@
         "问答"
       ],
       "category": "跨境短视频",
-      "keywords": "TikTok 数据分析 (Exolyt),教程,问答",
+      "keywords": "TikTok 数据分析 (Exolyt),教程,问答,TikTok数据分析免费版功能限制,Exolyt免费版数据分析功能有哪些,TikTok数据分析免费版使用限制",
       "relatedTools": [
         "TikTok 数据分析 (Exolyt)"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "longtail": [
+        "TikTok数据分析免费版功能限制",
+        "Exolyt免费版数据分析功能有哪些",
+        "TikTok数据分析免费版使用限制",
+        "免费版TikTok数据分析工具限制",
+        "Exolyt免费版数据分析功能对比",
+        "TikTok数据分析免费版适用范围",
+        "免费版TikTok数据分析限制详解",
+        "免费版TikTok数据分析工具限制分析",
+        "TikTok数据分析免费版功能介绍",
+        "免费版TikTok数据分析工具使用限制"
+      ]
     },
     {
       "slug": "如何在-ai-内容生成-predis-ai-中导出结果",
@@ -769,11 +1309,23 @@
         "问答"
       ],
       "category": "跨境短视频",
-      "keywords": "AI 内容生成 (Predis.ai),教程,问答",
+      "keywords": "AI 内容生成 (Predis.ai),教程,问答,AI内容生成导出结果方法,Predis.ai导出结果操作步骤,如何从Predis.ai导出AI生成内容",
       "relatedTools": [
         "AI 内容生成 (Predis.ai)"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "longtail": [
+        "AI内容生成导出结果方法",
+        "Predis.ai导出结果操作步骤",
+        "如何从Predis.ai导出AI生成内容",
+        "AI内容生成导出结果教程",
+        "Predis.ai导出AI生成内容技巧",
+        "Predis.ai导出结果常见问题解答",
+        "从Predis.ai导出内容步骤详解",
+        "AI内容生成导出结果操作指南",
+        "Predis.ai导出结果功能介绍",
+        "如何高效导出Predis.ai生成内容"
+      ]
     },
     {
       "slug": "如何使用-矩阵发布脚本-combo-creator-进行批量处理",
@@ -786,11 +1338,23 @@
         "问答"
       ],
       "category": "跨境短视频",
-      "keywords": "矩阵发布脚本 (Combo Creator),教程,问答",
+      "keywords": "矩阵发布脚本 (Combo Creator),教程,问答,矩阵发布脚本批量处理操作,如何使用Combo Creator批量发布,矩阵发布脚本批量处理教程",
       "relatedTools": [
         "矩阵发布脚本 (Combo Creator)"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "longtail": [
+        "矩阵发布脚本批量处理操作",
+        "如何使用Combo Creator批量发布",
+        "矩阵发布脚本批量处理教程",
+        "批量处理任务用矩阵发布脚本",
+        "如何通过Combo Creator批量发布内容",
+        "矩阵发布脚本批量发布步骤详解",
+        "批量发布工具Combo Creator使用技巧",
+        "使用矩阵发布脚本批量发布内容注意事项",
+        "批量发布任务用Combo Creator效果如何",
+        "如何优化矩阵发布脚本批量处理"
+      ]
     },
     {
       "slug": "短视频自动化-holaos-支持哪些文件格式",
@@ -803,11 +1367,23 @@
         "问答"
       ],
       "category": "跨境短视频",
-      "keywords": "短视频自动化 (Holaos),教程,问答",
+      "keywords": "短视频自动化 (Holaos),教程,问答,短视频自动化支持哪些格式,Holaos短视频格式转换方法,使用Holaos处理不同视频格式技巧",
       "relatedTools": [
         "短视频自动化 (Holaos)"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "longtail": [
+        "短视频自动化支持哪些格式",
+        "Holaos短视频格式转换方法",
+        "使用Holaos处理不同视频格式技巧",
+        "Holaos支持的视频格式类型",
+        "如何用Holaos转换视频格式",
+        "Holaos视频格式转换教程",
+        "Holaos适合哪些视频格式处理",
+        "Holaos视频格式转换器推荐",
+        "Holaos视频格式转换常见问题解答",
+        "Holaos支持的视频格式有哪些"
+      ]
     },
     {
       "slug": "图表设计-diagram-design-免费版有哪些限制",
@@ -820,11 +1396,23 @@
         "问答"
       ],
       "category": "跨境短视频",
-      "keywords": "图表设计 (Diagram Design),教程,问答",
+      "keywords": "图表设计 (Diagram Design),教程,问答,图表设计免费版功能限制,Diagram Design免费版功能有哪些,图表设计免费版使用限制分析",
       "relatedTools": [
         "图表设计 (Diagram Design)"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "longtail": [
+        "图表设计免费版功能限制",
+        "Diagram Design免费版功能有哪些",
+        "图表设计免费版使用限制分析",
+        "免费版Diagram Design功能介绍",
+        "免费版图表设计工具限制",
+        "Diagram Design免费版适用范围",
+        "免费版图表设计工具限制详解",
+        "免费版Diagram Design功能对比",
+        "免费版图表设计工具使用限制",
+        "免费版Diagram Design功能限制分析"
+      ]
     },
     {
       "slug": "如何在-开源情报收集-spiderfoot-中导出结果",
@@ -837,11 +1425,23 @@
         "问答"
       ],
       "category": "跨境短视频",
-      "keywords": "开源情报收集 (Spiderfoot),教程,问答",
+      "keywords": "开源情报收集 (Spiderfoot),教程,问答,开源情报收集导出结果方法,Spiderfoot导出结果步骤详解,如何从Spiderfoot导出情报",
       "relatedTools": [
         "开源情报收集 (Spiderfoot)"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "longtail": [
+        "开源情报收集导出结果方法",
+        "Spiderfoot导出结果步骤详解",
+        "如何从Spiderfoot导出情报",
+        "开源情报收集导出结果教程",
+        "Spiderfoot导出结果技巧",
+        "Spiderfoot导出情报常见问题解答",
+        "从Spiderfoot导出结果步骤详解",
+        "开源情报收集导出结果操作指南",
+        "Spiderfoot导出结果功能介绍",
+        "如何高效导出Spiderfoot收集情报"
+      ]
     },
     {
       "slug": "如何使用-ai-视频生成模型-ltx-2-进行批量处理",
@@ -854,11 +1454,23 @@
         "问答"
       ],
       "category": "跨境短视频",
-      "keywords": "AI 视频生成模型 (LTX 2),教程,问答",
+      "keywords": "AI 视频生成模型 (LTX 2),教程,问答,AI视频生成模型批量处理操作,LTX 2批量处理视频教程,如何用LTX 2进行批量视频生成",
       "relatedTools": [
         "AI 视频生成模型 (LTX 2)"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "longtail": [
+        "AI视频生成模型批量处理操作",
+        "LTX 2批量处理视频教程",
+        "如何用LTX 2进行批量视频生成",
+        "AI视频生成模型批量处理技巧",
+        "LTX 2批量处理视频步骤详解",
+        "批量视频生成用LTX 2效果如何",
+        "如何优化LTX 2的批量处理功能",
+        "AI视频生成模型批量处理常见问题解答",
+        "LTX 2批量处理视频操作指南",
+        "批量处理视频用LTX 2的优势"
+      ]
     },
     {
       "slug": "智能体技能库-agent-skills-支持哪些文件格式",
@@ -871,11 +1483,22 @@
         "问答"
       ],
       "category": "跨境短视频",
-      "keywords": "智能体技能库 (Agent Skills),教程,问答",
+      "keywords": "智能体技能库 (Agent Skills),教程,问答,智能体技能库支持哪些文件格式,Agent Skills文件格式兼容性分析,如何用Agent Skills处理不同文件格式",
       "relatedTools": [
         "智能体技能库 (Agent Skills)"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "longtail": [
+        "智能体技能库支持哪些文件格式",
+        "Agent Skills文件格式兼容性分析",
+        "如何用Agent Skills处理不同文件格式",
+        "智能体技能库支持的文件格式类型",
+        "Agent Skills文件格式转换教程",
+        "Agent Skills适合哪些文件格式处理",
+        "智能体技能库文件格式转换器推荐",
+        "Agent Skills文件格式转换常见问题解答",
+        "智能体技能库支持的视频格式有哪些"
+      ]
     },
     {
       "slug": "8g-vram-local-ai-agent-deploy",
@@ -888,12 +1511,24 @@
         "显存优化"
       ],
       "category": "部署教程",
-      "keywords": "8G显存本地AI Agent部署, 低显存跑大模型教程, 本地Agent显存占用优化",
+      "keywords": "8G显存本地AI Agent部署,低显存跑大模型教程,本地Agent显存占用优化,8G 显存本地 AI Agent 怎么部署？Ollama + 工具链实操 批量处理怎么弄,8G 显存本地 AI Agent 怎么部署？Ollama + 工具链实操 中文乱码解决,8G 显存本地 AI Agent 怎么部署？Ollama + 工具链实操 免费版限制有哪些",
       "relatedTools": [
         "Ollama",
         "LM Studio"
       ],
-      "updated": "2026-08-14"
+      "updated": "2026-08-14",
+      "longtail": [
+        "8G 显存本地 AI Agent 怎么部署？Ollama + 工具链实操 批量处理怎么弄",
+        "8G 显存本地 AI Agent 怎么部署？Ollama + 工具链实操 中文乱码解决",
+        "8G 显存本地 AI Agent 怎么部署？Ollama + 工具链实操 免费版限制有哪些",
+        "8G 显存本地 AI Agent 怎么部署？Ollama + 工具链实操 替代工具推荐",
+        "8G 显存本地 AI Agent 怎么部署？Ollama + 工具链实操 新手上手要多久",
+        "8G 显存本地 AI Agent 怎么部署？Ollama + 工具链实操 Mac 上能用吗",
+        "8G 显存本地 AI Agent 怎么部署？Ollama + 工具链实操 导出格式不支持怎么办",
+        "8G 显存本地 AI Agent 怎么部署？Ollama + 工具链实操 和同类工具怎么选",
+        "8G 显存本地 AI Agent 怎么部署？Ollama + 工具链实操 团队协作怎么用",
+        "8G 显存本地 AI Agent 怎么部署？Ollama + 工具链实操 大型企业适用吗"
+      ]
     },
     {
       "slug": "comfyui-vs-webui-choose",
@@ -906,11 +1541,23 @@
         "选型对比"
       ],
       "category": "选型对比",
-      "keywords": "ComfyUI 和 SD WebUI 对比, 本地出图界面选型, 显卡AI绘画方案",
+      "keywords": "ComfyUI 和 SD WebUI 对比,本地出图界面选型,显卡AI绘画方案,ComfyUI 还是 SD WebUI？本地出图界面选型对比 批量处理怎么弄,ComfyUI 还是 SD WebUI？本地出图界面选型对比 中文乱码解决,ComfyUI 还是 SD WebUI？本地出图界面选型对比 免费版限制有哪些",
       "relatedTools": [
         "Stable Diffusion WebUI"
       ],
-      "updated": "2026-08-12"
+      "updated": "2026-08-12",
+      "longtail": [
+        "ComfyUI 还是 SD WebUI？本地出图界面选型对比 批量处理怎么弄",
+        "ComfyUI 还是 SD WebUI？本地出图界面选型对比 中文乱码解决",
+        "ComfyUI 还是 SD WebUI？本地出图界面选型对比 免费版限制有哪些",
+        "ComfyUI 还是 SD WebUI？本地出图界面选型对比 替代工具推荐",
+        "ComfyUI 还是 SD WebUI？本地出图界面选型对比 新手上手要多久",
+        "ComfyUI 还是 SD WebUI？本地出图界面选型对比 Mac 上能用吗",
+        "ComfyUI 还是 SD WebUI？本地出图界面选型对比 导出格式不支持怎么办",
+        "ComfyUI 还是 SD WebUI？本地出图界面选型对比 和同类工具怎么选",
+        "ComfyUI 还是 SD WebUI？本地出图界面选型对比 团队协作怎么用",
+        "ComfyUI 还是 SD WebUI？本地出图界面选型对比 大型企业适用吗"
+      ]
     },
     {
       "slug": "如何使用-ollama-进行批量处理",
@@ -923,11 +1570,23 @@
         "问答"
       ],
       "category": "本地显卡",
-      "keywords": "Ollama,教程,问答",
+      "keywords": "Ollama,教程,问答,如何使用 Ollama 进行批量处理？ 批量处理怎么弄,如何使用 Ollama 进行批量处理？ 中文乱码解决,如何使用 Ollama 进行批量处理？ 免费版限制有哪些",
       "relatedTools": [
         "Ollama"
       ],
-      "updated": "2026-08-14"
+      "updated": "2026-08-14",
+      "longtail": [
+        "如何使用 Ollama 进行批量处理？ 批量处理怎么弄",
+        "如何使用 Ollama 进行批量处理？ 中文乱码解决",
+        "如何使用 Ollama 进行批量处理？ 免费版限制有哪些",
+        "如何使用 Ollama 进行批量处理？ 替代工具推荐",
+        "如何使用 Ollama 进行批量处理？ 新手上手要多久",
+        "如何使用 Ollama 进行批量处理？ Mac 上能用吗",
+        "如何使用 Ollama 进行批量处理？ 导出格式不支持怎么办",
+        "如何使用 Ollama 进行批量处理？ 和同类工具怎么选",
+        "如何使用 Ollama 进行批量处理？ 团队协作怎么用",
+        "如何使用 Ollama 进行批量处理？ 大型企业适用吗"
+      ]
     },
     {
       "slug": "tencentdb-agent-memory",
@@ -936,9 +1595,21 @@
       "body": "<h2>GPU Agent 本地离线显卡智能体导航教程</h2>\n    <p>GPU Agent 是一款基于 GPU 的本地离线显卡智能体导航工具，它能够帮助用户在无需连接互联网的情况下，实现对显卡性能的实时监控和智能管理。本教程将详细介绍 GPU Agent 的功能、操作步骤、适用场景以及注意事项。</p>\n\n    <h2>一、背景说明</h2>\n    <p>随着深度学习、人工智能等领域的快速发展，GPU 作为重要的计算资源，在科研、工业和日常应用中扮演着越来越重要的角色。然而，在许多场景下，网络连接不稳定或受限，导致无法使用云端服务进行 GPU 性能监控和管理。GPU Agent 正是为了解决这一问题而设计的本地离线显卡智能体导航工具。</p>\n    <p>GPU Agent 通过与本地 GPU 驱动程序进行交互，实现对显卡性能的实时监控，并提供智能化的管理功能，如显卡负载均衡、温度监控、功耗控制等。这使得用户即使在离线状态下，也能有效地利用 GPU 资源，提高工作效率。</p>\n\n    <h2>二、操作步骤</h2>\n    <ul>\n        <li>\n            <h3>1. 安装 GPU Agent</h3>\n            <p>首先，您需要从官方网站下载 GPU Agent 安装包，并按照提示完成安装。</p>\n        </li>\n        <li>\n            <h3>2. 配置 GPU Agent</h3>\n            <p>安装完成后，打开 GPU Agent，根据实际需求进行配置。包括设置监控项、报警阈值、负载均衡策略等。</p>\n        </li>\n        <li>\n            <h3>3. 启动 GPU Agent</h3>\n            <p>完成配置后，点击“启动”按钮，GPU Agent 将开始运行，并对本地 GPU 进行监控和管理。</p>\n        </li>\n        <li>\n            <h3>4. 查看监控数据</h3>\n            <p>在 GPU Agent 的界面中，您可以实时查看显卡的性能数据，包括温度、功耗、负载等。此外，GPU Agent 还支持历史数据查询，方便用户进行性能分析。</p>\n        </li>\n        <li>\n            <h3>5. 调整管理策略</h3>\n            <p>根据监控数据，您可以调整显卡的管理策略，如负载均衡、温度控制等，以优化 GPU 性能。</p>\n        </li>\n    </ul>\n\n    <h2>三、适用场景</h2>\n    <p>GPU Agent 适用于以下场景：</p>\n    <ul>\n        <li>科研机构：用于深度学习、图像处理等高性能计算任务。</li>\n        <li>企业数据中心：用于大数据分析、云计算等场景。</li>\n        <li>个人用户：用于游戏、视频编辑等需要高性能显卡的应用。</li>\n    </ul>\n\n    <h2>四、注意事项</h2>\n    <ul>\n        <li>\n            <h3>1. 确保系统兼容性</h3>\n            <p>在安装 GPU Agent 之前，请确保您的操作系统和 GPU 驱动程序与 GPU Agent 兼容。</p>\n        </li>\n        <li>\n            <h3>2. 注意资源消耗</h3>\n            <p>GPU Agent 在运行过程中会占用一定的系统资源，请确保您的系统资源充足。</p>\n        </li>\n        <li>\n            <h3>3. 定期更新</h3>\n            <p>请定期检查 GPU Agent 的更新，以确保您使用的是最新版本。</p>\n        </li>\n    </ul>\n\n    <h2>五、常见问题</h2>\n    <ul>\n        <li>\n            <h3>1. GPU Agent 是否支持多种 GPU 型号？</h3>\n            <p>是的，GPU Agent 支持多种 GPU 型号，包括 NVIDIA、AMD 等。</p>\n        </li>\n        <li>\n            <h3>2. GPU Agent 是否支持离线使用？</h3>\n            <p>是的，GPU Agent 是一款本地离线显卡智能体导航工具，无需连接互联网即可使用。</p>\n        </li>\n        <li>\n            <h3>3. GPU Agent 的价格是多少？</h3>\n            <p>GPU Agent 的价格因版本和购买渠道而异，具体价格请咨询官方客服。</p>\n        </li>\n    </ul>",
       "tags": [],
       "category": "本地显卡",
-      "keywords": "",
+      "keywords": "TencentDB-Agent-Memory 批量处理怎么弄,TencentDB-Agent-Memory 中文乱码解决,TencentDB-Agent-Memory 免费版限制有哪些",
       "relatedTools": [],
-      "updated": "2026-08-14"
+      "updated": "2026-08-14",
+      "longtail": [
+        "TencentDB-Agent-Memory 批量处理怎么弄",
+        "TencentDB-Agent-Memory 中文乱码解决",
+        "TencentDB-Agent-Memory 免费版限制有哪些",
+        "TencentDB-Agent-Memory 替代工具推荐",
+        "TencentDB-Agent-Memory 新手上手要多久",
+        "TencentDB-Agent-Memory Mac 上能用吗",
+        "TencentDB-Agent-Memory 导出格式不支持怎么办",
+        "TencentDB-Agent-Memory 和同类工具怎么选",
+        "TencentDB-Agent-Memory 团队协作怎么用",
+        "TencentDB-Agent-Memory 大型企业适用吗"
+      ]
     },
     {
       "slug": "comfyui",
@@ -947,9 +1618,21 @@
       "body": "<h2>一、背景说明</h2>\n    <p>随着计算机图形处理技术的发展，GPU（图形处理器）在处理大量数据时展现出强大的性能。然而，在离线环境中，如何高效地利用GPU资源，实现智能导航，成为了一个值得探讨的问题。GPU Agent 本地离线显卡智能体导航应运而生，它是一款集成了图形界面、API和后端服务的软件，旨在为用户提供一个高效、便捷的GPU资源管理解决方案。</p>\n\n    <h2>二、操作步骤</h2>\n    <ul>\n        <li><p>1. 安装GPU Agent软件</p></li>\n        <li><p>2. 打开软件，选择“本地离线显卡智能体导航”模块</p></li>\n        <li><p>3. 输入离线环境中的GPU信息，包括型号、驱动版本等</p></li>\n        <li><p>4. 设置导航参数，如目标点、路径规划算法等</p></li>\n        <li><p>5. 点击“开始导航”按钮，GPU Agent将自动进行离线导航计算</p></li>\n        <li><p>6. 导航完成后，查看导航结果，包括路径、耗时等信息</p></li>\n    </ul>\n\n    <h2>三、适用场景</h2>\n    <ul>\n        <li><p>1. 离线地图导航：在无网络环境下，为用户提供地图导航服务</p></li>\n        <li><p>2. 自动驾驶：在自动驾驶系统中，实现车辆在复杂环境下的导航</p></li>\n        <li><p>3. 工业机器人：为工业机器人提供路径规划与导航功能</p></li>\n        <li><p>4. 游戏开发：为游戏中的NPC（非玩家角色）提供智能导航功能</p></li>\n    </ul>\n\n    <h2>四、注意事项</h2>\n    <ul>\n        <li><p>1. 确保离线环境中的GPU支持GPU Agent软件</p></li>\n        <li><p>2. 导航参数设置合理，避免出现路径错误或耗时过长的情况</p></li>\n        <li><p>3. 定期更新GPU Agent软件，以获取最新功能与性能优化</p></li>\n        <li><p>4. 注意保护个人隐私，避免泄露敏感信息</p></li>\n    </ul>\n\n    <h2>五、常见问题</h2>\n    <ul>\n        <li><p>1. 问题：为什么我的导航结果不准确？</p>\n            <p>解答：请检查输入的GPU信息是否正确，以及导航参数是否设置合理。如果问题依旧，请联系技术支持。</p></li>\n        <li><p>2. 问题：如何提高导航速度？</p>\n            <p>解答：可以通过优化导航算法、提高GPU性能等方式来提高导航速度。</p></li>\n        <li><p>3. 问题：GPU Agent软件是否支持多语言？</p>\n            <p>解答：目前GPU Agent软件支持中文、英文等多种语言。</p></li>\n    </ul>",
       "tags": [],
       "category": "本地显卡",
-      "keywords": "",
+      "keywords": "ComfyUI 批量处理怎么弄,ComfyUI 中文乱码解决,ComfyUI 免费版限制有哪些",
       "relatedTools": [],
-      "updated": "2026-08-14"
+      "updated": "2026-08-14",
+      "longtail": [
+        "ComfyUI 批量处理怎么弄",
+        "ComfyUI 中文乱码解决",
+        "ComfyUI 免费版限制有哪些",
+        "ComfyUI 替代工具推荐",
+        "ComfyUI 新手上手要多久",
+        "ComfyUI Mac 上能用吗",
+        "ComfyUI 导出格式不支持怎么办",
+        "ComfyUI 和同类工具怎么选",
+        "ComfyUI 团队协作怎么用",
+        "ComfyUI 大型企业适用吗"
+      ]
     },
     {
       "slug": "stable-diffusion-webui-支持哪些文件格式",
@@ -962,11 +1645,23 @@
         "问答"
       ],
       "category": "本地显卡",
-      "keywords": "Stable Diffusion WebUI,教程,问答",
+      "keywords": "Stable Diffusion WebUI,教程,问答,Stable Diffusion WebUI 支持哪些文件格式？ 批量处理怎么弄,Stable Diffusion WebUI 支持哪些文件格式？ 中文乱码解决,Stable Diffusion WebUI 支持哪些文件格式？ 免费版限制有哪些",
       "relatedTools": [
         "Stable Diffusion WebUI"
       ],
-      "updated": "2026-08-14"
+      "updated": "2026-08-14",
+      "longtail": [
+        "Stable Diffusion WebUI 支持哪些文件格式？ 批量处理怎么弄",
+        "Stable Diffusion WebUI 支持哪些文件格式？ 中文乱码解决",
+        "Stable Diffusion WebUI 支持哪些文件格式？ 免费版限制有哪些",
+        "Stable Diffusion WebUI 支持哪些文件格式？ 替代工具推荐",
+        "Stable Diffusion WebUI 支持哪些文件格式？ 新手上手要多久",
+        "Stable Diffusion WebUI 支持哪些文件格式？ Mac 上能用吗",
+        "Stable Diffusion WebUI 支持哪些文件格式？ 导出格式不支持怎么办",
+        "Stable Diffusion WebUI 支持哪些文件格式？ 和同类工具怎么选",
+        "Stable Diffusion WebUI 支持哪些文件格式？ 团队协作怎么用",
+        "Stable Diffusion WebUI 支持哪些文件格式？ 大型企业适用吗"
+      ]
     },
     {
       "slug": "lm-studio-免费版有哪些限制",
@@ -979,11 +1674,23 @@
         "问答"
       ],
       "category": "本地显卡",
-      "keywords": "LM Studio,教程,问答",
+      "keywords": "LM Studio,教程,问答,LM Studio 免费版有哪些限制？ 批量处理怎么弄,LM Studio 免费版有哪些限制？ 中文乱码解决,LM Studio 免费版有哪些限制？ 免费版限制有哪些",
       "relatedTools": [
         "LM Studio"
       ],
-      "updated": "2026-08-14"
+      "updated": "2026-08-14",
+      "longtail": [
+        "LM Studio 免费版有哪些限制？ 批量处理怎么弄",
+        "LM Studio 免费版有哪些限制？ 中文乱码解决",
+        "LM Studio 免费版有哪些限制？ 免费版限制有哪些",
+        "LM Studio 免费版有哪些限制？ 替代工具推荐",
+        "LM Studio 免费版有哪些限制？ 新手上手要多久",
+        "LM Studio 免费版有哪些限制？ Mac 上能用吗",
+        "LM Studio 免费版有哪些限制？ 导出格式不支持怎么办",
+        "LM Studio 免费版有哪些限制？ 和同类工具怎么选",
+        "LM Studio 免费版有哪些限制？ 团队协作怎么用",
+        "LM Studio 免费版有哪些限制？ 大型企业适用吗"
+      ]
     },
     {
       "slug": "如何在-privategpt-中导出结果",
@@ -996,11 +1703,23 @@
         "问答"
       ],
       "category": "本地显卡",
-      "keywords": "PrivateGPT,教程,问答",
+      "keywords": "PrivateGPT,教程,问答,如何在 PrivateGPT 中导出结果？ 批量处理怎么弄,如何在 PrivateGPT 中导出结果？ 中文乱码解决,如何在 PrivateGPT 中导出结果？ 免费版限制有哪些",
       "relatedTools": [
         "PrivateGPT"
       ],
-      "updated": "2026-08-14"
+      "updated": "2026-08-14",
+      "longtail": [
+        "如何在 PrivateGPT 中导出结果？ 批量处理怎么弄",
+        "如何在 PrivateGPT 中导出结果？ 中文乱码解决",
+        "如何在 PrivateGPT 中导出结果？ 免费版限制有哪些",
+        "如何在 PrivateGPT 中导出结果？ 替代工具推荐",
+        "如何在 PrivateGPT 中导出结果？ 新手上手要多久",
+        "如何在 PrivateGPT 中导出结果？ Mac 上能用吗",
+        "如何在 PrivateGPT 中导出结果？ 导出格式不支持怎么办",
+        "如何在 PrivateGPT 中导出结果？ 和同类工具怎么选",
+        "如何在 PrivateGPT 中导出结果？ 团队协作怎么用",
+        "如何在 PrivateGPT 中导出结果？ 大型企业适用吗"
+      ]
     },
     {
       "slug": "如何使用-unslothai-unsloth-进行批量处理",
@@ -1013,11 +1732,23 @@
         "问答"
       ],
       "category": "本地显卡",
-      "keywords": "Unsloth,教程,问答",
+      "keywords": "Unsloth,教程,问答,如何使用 Unsloth 进行批量处理？ 批量处理怎么弄,如何使用 Unsloth 进行批量处理？ 中文乱码解决,如何使用 Unsloth 进行批量处理？ 免费版限制有哪些",
       "relatedTools": [
         "unslothai/unsloth"
       ],
-      "updated": "2026-08-14"
+      "updated": "2026-08-14",
+      "longtail": [
+        "如何使用 Unsloth 进行批量处理？ 批量处理怎么弄",
+        "如何使用 Unsloth 进行批量处理？ 中文乱码解决",
+        "如何使用 Unsloth 进行批量处理？ 免费版限制有哪些",
+        "如何使用 Unsloth 进行批量处理？ 替代工具推荐",
+        "如何使用 Unsloth 进行批量处理？ 新手上手要多久",
+        "如何使用 Unsloth 进行批量处理？ Mac 上能用吗",
+        "如何使用 Unsloth 进行批量处理？ 导出格式不支持怎么办",
+        "如何使用 Unsloth 进行批量处理？ 和同类工具怎么选",
+        "如何使用 Unsloth 进行批量处理？ 团队协作怎么用",
+        "如何使用 Unsloth 进行批量处理？ 大型企业适用吗"
+      ]
     },
     {
       "slug": "nvidia-nemo-switchyard-支持哪些文件格式",
@@ -1030,11 +1761,23 @@
         "问答"
       ],
       "category": "本地显卡",
-      "keywords": "Switchyard,教程,问答",
+      "keywords": "Switchyard,教程,问答,Switchyard 支持哪些文件格式？ 批量处理怎么弄,Switchyard 支持哪些文件格式？ 中文乱码解决,Switchyard 支持哪些文件格式？ 免费版限制有哪些",
       "relatedTools": [
         "NVIDIA-NeMo/Switchyard"
       ],
-      "updated": "2026-08-14"
+      "updated": "2026-08-14",
+      "longtail": [
+        "Switchyard 支持哪些文件格式？ 批量处理怎么弄",
+        "Switchyard 支持哪些文件格式？ 中文乱码解决",
+        "Switchyard 支持哪些文件格式？ 免费版限制有哪些",
+        "Switchyard 支持哪些文件格式？ 替代工具推荐",
+        "Switchyard 支持哪些文件格式？ 新手上手要多久",
+        "Switchyard 支持哪些文件格式？ Mac 上能用吗",
+        "Switchyard 支持哪些文件格式？ 导出格式不支持怎么办",
+        "Switchyard 支持哪些文件格式？ 和同类工具怎么选",
+        "Switchyard 支持哪些文件格式？ 团队协作怎么用",
+        "Switchyard 支持哪些文件格式？ 大型企业适用吗"
+      ]
     },
     {
       "slug": "lightningpixel-modly-免费版有哪些限制",
@@ -1047,11 +1790,23 @@
         "问答"
       ],
       "category": "本地显卡",
-      "keywords": "Modly,教程,问答",
+      "keywords": "Modly,教程,问答,Modly 免费版有哪些限制？ 批量处理怎么弄,Modly 免费版有哪些限制？ 中文乱码解决,Modly 免费版有哪些限制？ 免费版限制有哪些",
       "relatedTools": [
         "lightningpixel/modly"
       ],
-      "updated": "2026-08-14"
+      "updated": "2026-08-14",
+      "longtail": [
+        "Modly 免费版有哪些限制？ 批量处理怎么弄",
+        "Modly 免费版有哪些限制？ 中文乱码解决",
+        "Modly 免费版有哪些限制？ 免费版限制有哪些",
+        "Modly 免费版有哪些限制？ 替代工具推荐",
+        "Modly 免费版有哪些限制？ 新手上手要多久",
+        "Modly 免费版有哪些限制？ Mac 上能用吗",
+        "Modly 免费版有哪些限制？ 导出格式不支持怎么办",
+        "Modly 免费版有哪些限制？ 和同类工具怎么选",
+        "Modly 免费版有哪些限制？ 团队协作怎么用",
+        "Modly 免费版有哪些限制？ 大型企业适用吗"
+      ]
     },
     {
       "slug": "如何在-altic-dev-fluidvoice-中导出结果",
@@ -1064,11 +1819,23 @@
         "问答"
       ],
       "category": "本地显卡",
-      "keywords": "Fluidvoice,教程,问答",
+      "keywords": "Fluidvoice,教程,问答,如何在 Fluidvoice 中导出结果？ 批量处理怎么弄,如何在 Fluidvoice 中导出结果？ 中文乱码解决,如何在 Fluidvoice 中导出结果？ 免费版限制有哪些",
       "relatedTools": [
         "altic-dev/FluidVoice"
       ],
-      "updated": "2026-08-14"
+      "updated": "2026-08-14",
+      "longtail": [
+        "如何在 Fluidvoice 中导出结果？ 批量处理怎么弄",
+        "如何在 Fluidvoice 中导出结果？ 中文乱码解决",
+        "如何在 Fluidvoice 中导出结果？ 免费版限制有哪些",
+        "如何在 Fluidvoice 中导出结果？ 替代工具推荐",
+        "如何在 Fluidvoice 中导出结果？ 新手上手要多久",
+        "如何在 Fluidvoice 中导出结果？ Mac 上能用吗",
+        "如何在 Fluidvoice 中导出结果？ 导出格式不支持怎么办",
+        "如何在 Fluidvoice 中导出结果？ 和同类工具怎么选",
+        "如何在 Fluidvoice 中导出结果？ 团队协作怎么用",
+        "如何在 Fluidvoice 中导出结果？ 大型企业适用吗"
+      ]
     },
     {
       "slug": "如何使用-本地大模型运行-ollama-进行批量处理",
@@ -1081,11 +1848,23 @@
         "问答"
       ],
       "category": "本地显卡",
-      "keywords": "本地大模型运行 (Ollama),教程,问答",
+      "keywords": "本地大模型运行 (Ollama),教程,问答,如何使用 本地大模型运行 (Ollama) 进行批量处理？ 批量处理怎么弄,如何使用 本地大模型运行 (Ollama) 进行批量处理？ 中文乱码解决,如何使用 本地大模型运行 (Ollama) 进行批量处理？ 免费版限制有哪些",
       "relatedTools": [
         "本地大模型运行 (Ollama)"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "longtail": [
+        "如何使用 本地大模型运行 (Ollama) 进行批量处理？ 批量处理怎么弄",
+        "如何使用 本地大模型运行 (Ollama) 进行批量处理？ 中文乱码解决",
+        "如何使用 本地大模型运行 (Ollama) 进行批量处理？ 免费版限制有哪些",
+        "如何使用 本地大模型运行 (Ollama) 进行批量处理？ 替代工具推荐",
+        "如何使用 本地大模型运行 (Ollama) 进行批量处理？ 新手上手要多久",
+        "如何使用 本地大模型运行 (Ollama) 进行批量处理？ Mac 上能用吗",
+        "如何使用 本地大模型运行 (Ollama) 进行批量处理？ 导出格式不支持怎么办",
+        "如何使用 本地大模型运行 (Ollama) 进行批量处理？ 和同类工具怎么选",
+        "如何使用 本地大模型运行 (Ollama) 进行批量处理？ 团队协作怎么用",
+        "如何使用 本地大模型运行 (Ollama) 进行批量处理？ 大型企业适用吗"
+      ]
     },
     {
       "slug": "stable-diffusion-出图界面-stable-diffusion-webui-支持哪些文件格式",
@@ -1098,11 +1877,23 @@
         "问答"
       ],
       "category": "本地显卡",
-      "keywords": "Stable Diffusion 出图界面 (Stable Diffusion WebUI),教程,问答",
+      "keywords": "Stable Diffusion 出图界面 (Stable Diffusion WebUI),教程,问答,Stable Diffusion 出图界面支持哪些图片格式导入,Stable Diffusion WebUI 导入视频格式限制,Stable Diffusion 出图界面处理矢量文件技巧",
       "relatedTools": [
         "Stable Diffusion 出图界面 (Stable Diffusion WebUI)"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "longtail": [
+        "Stable Diffusion 出图界面支持哪些图片格式导入",
+        "Stable Diffusion WebUI 导入视频格式限制",
+        "Stable Diffusion 出图界面处理矢量文件技巧",
+        "Stable Diffusion WebUI 对文件大小有啥限制吗",
+        "Stable Diffusion 出图界面如何处理特殊格式文件",
+        "大模型桌面客户端 LM Studio 免费版功能限制说明",
+        "LM Studio 免费版对模型数量有限制吗",
+        "LM Studio 免费版能否处理多种语言数据",
+        "LM Studio 免费版适合哪些用户使用",
+        "LM Studio 免费版使用时需要注意哪些问题"
+      ]
     },
     {
       "slug": "大模型桌面客户端-lm-studio-免费版有哪些限制",
@@ -1115,11 +1906,23 @@
         "问答"
       ],
       "category": "本地显卡",
-      "keywords": "大模型桌面客户端 (LM Studio),教程,问答",
+      "keywords": "大模型桌面客户端 (LM Studio),教程,问答,大模型桌面客户端 (LM Studio) 免费版有哪些限制？ 批量处理怎么弄,大模型桌面客户端 (LM Studio) 免费版有哪些限制？ 中文乱码解决,大模型桌面客户端 (LM Studio) 免费版有哪些限制？ 免费版限制有哪些",
       "relatedTools": [
         "大模型桌面客户端 (LM Studio)"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "longtail": [
+        "大模型桌面客户端 (LM Studio) 免费版有哪些限制？ 批量处理怎么弄",
+        "大模型桌面客户端 (LM Studio) 免费版有哪些限制？ 中文乱码解决",
+        "大模型桌面客户端 (LM Studio) 免费版有哪些限制？ 免费版限制有哪些",
+        "大模型桌面客户端 (LM Studio) 免费版有哪些限制？ 替代工具推荐",
+        "大模型桌面客户端 (LM Studio) 免费版有哪些限制？ 新手上手要多久",
+        "大模型桌面客户端 (LM Studio) 免费版有哪些限制？ Mac 上能用吗",
+        "大模型桌面客户端 (LM Studio) 免费版有哪些限制？ 导出格式不支持怎么办",
+        "大模型桌面客户端 (LM Studio) 免费版有哪些限制？ 和同类工具怎么选",
+        "大模型桌面客户端 (LM Studio) 免费版有哪些限制？ 团队协作怎么用",
+        "大模型桌面客户端 (LM Studio) 免费版有哪些限制？ 大型企业适用吗"
+      ]
     },
     {
       "slug": "如何在-私有知识库问答-privategpt-中导出结果",
@@ -1132,11 +1935,23 @@
         "问答"
       ],
       "category": "本地显卡",
-      "keywords": "私有知识库问答 (PrivateGPT),教程,问答",
+      "keywords": "私有知识库问答 (PrivateGPT),教程,问答,如何在 私有知识库问答 (PrivateGPT) 中导出结果？ 批量处理怎么弄,如何在 私有知识库问答 (PrivateGPT) 中导出结果？ 中文乱码解决,如何在 私有知识库问答 (PrivateGPT) 中导出结果？ 免费版限制有哪些",
       "relatedTools": [
         "私有知识库问答 (PrivateGPT)"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "longtail": [
+        "如何在 私有知识库问答 (PrivateGPT) 中导出结果？ 批量处理怎么弄",
+        "如何在 私有知识库问答 (PrivateGPT) 中导出结果？ 中文乱码解决",
+        "如何在 私有知识库问答 (PrivateGPT) 中导出结果？ 免费版限制有哪些",
+        "如何在 私有知识库问答 (PrivateGPT) 中导出结果？ 替代工具推荐",
+        "如何在 私有知识库问答 (PrivateGPT) 中导出结果？ 新手上手要多久",
+        "如何在 私有知识库问答 (PrivateGPT) 中导出结果？ Mac 上能用吗",
+        "如何在 私有知识库问答 (PrivateGPT) 中导出结果？ 导出格式不支持怎么办",
+        "如何在 私有知识库问答 (PrivateGPT) 中导出结果？ 和同类工具怎么选",
+        "如何在 私有知识库问答 (PrivateGPT) 中导出结果？ 团队协作怎么用",
+        "如何在 私有知识库问答 (PrivateGPT) 中导出结果？ 大型企业适用吗"
+      ]
     },
     {
       "slug": "如何使用-大模型高效微调-unsloth-进行批量处理",
@@ -1149,11 +1964,23 @@
         "问答"
       ],
       "category": "本地显卡",
-      "keywords": "大模型高效微调 (Unsloth),教程,问答",
+      "keywords": "大模型高效微调 (Unsloth),教程,问答,如何使用 大模型高效微调 (Unsloth) 进行批量处理？ 批量处理怎么弄,如何使用 大模型高效微调 (Unsloth) 进行批量处理？ 中文乱码解决,如何使用 大模型高效微调 (Unsloth) 进行批量处理？ 免费版限制有哪些",
       "relatedTools": [
         "大模型高效微调 (Unsloth)"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "longtail": [
+        "如何使用 大模型高效微调 (Unsloth) 进行批量处理？ 批量处理怎么弄",
+        "如何使用 大模型高效微调 (Unsloth) 进行批量处理？ 中文乱码解决",
+        "如何使用 大模型高效微调 (Unsloth) 进行批量处理？ 免费版限制有哪些",
+        "如何使用 大模型高效微调 (Unsloth) 进行批量处理？ 替代工具推荐",
+        "如何使用 大模型高效微调 (Unsloth) 进行批量处理？ 新手上手要多久",
+        "如何使用 大模型高效微调 (Unsloth) 进行批量处理？ Mac 上能用吗",
+        "如何使用 大模型高效微调 (Unsloth) 进行批量处理？ 导出格式不支持怎么办",
+        "如何使用 大模型高效微调 (Unsloth) 进行批量处理？ 和同类工具怎么选",
+        "如何使用 大模型高效微调 (Unsloth) 进行批量处理？ 团队协作怎么用",
+        "如何使用 大模型高效微调 (Unsloth) 进行批量处理？ 大型企业适用吗"
+      ]
     },
     {
       "slug": "模型路由编排-switchyard-支持哪些文件格式",
@@ -1166,11 +1993,23 @@
         "问答"
       ],
       "category": "本地显卡",
-      "keywords": "模型路由编排 (Switchyard),教程,问答",
+      "keywords": "模型路由编排 (Switchyard),教程,问答,模型路由编排 (Switchyard) 支持哪些文件格式？ 批量处理怎么弄,模型路由编排 (Switchyard) 支持哪些文件格式？ 中文乱码解决,模型路由编排 (Switchyard) 支持哪些文件格式？ 免费版限制有哪些",
       "relatedTools": [
         "模型路由编排 (Switchyard)"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "longtail": [
+        "模型路由编排 (Switchyard) 支持哪些文件格式？ 批量处理怎么弄",
+        "模型路由编排 (Switchyard) 支持哪些文件格式？ 中文乱码解决",
+        "模型路由编排 (Switchyard) 支持哪些文件格式？ 免费版限制有哪些",
+        "模型路由编排 (Switchyard) 支持哪些文件格式？ 替代工具推荐",
+        "模型路由编排 (Switchyard) 支持哪些文件格式？ 新手上手要多久",
+        "模型路由编排 (Switchyard) 支持哪些文件格式？ Mac 上能用吗",
+        "模型路由编排 (Switchyard) 支持哪些文件格式？ 导出格式不支持怎么办",
+        "模型路由编排 (Switchyard) 支持哪些文件格式？ 和同类工具怎么选",
+        "模型路由编排 (Switchyard) 支持哪些文件格式？ 团队协作怎么用",
+        "模型路由编排 (Switchyard) 支持哪些文件格式？ 大型企业适用吗"
+      ]
     },
     {
       "slug": "模块化-ai-工具-modly-免费版有哪些限制",
@@ -1183,11 +2022,23 @@
         "问答"
       ],
       "category": "本地显卡",
-      "keywords": "模块化 AI 工具 (Modly),教程,问答",
+      "keywords": "模块化 AI 工具 (Modly),教程,问答,模块化 AI 工具 (Modly) 免费版有哪些限制？ 批量处理怎么弄,模块化 AI 工具 (Modly) 免费版有哪些限制？ 中文乱码解决,模块化 AI 工具 (Modly) 免费版有哪些限制？ 免费版限制有哪些",
       "relatedTools": [
         "模块化 AI 工具 (Modly)"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "longtail": [
+        "模块化 AI 工具 (Modly) 免费版有哪些限制？ 批量处理怎么弄",
+        "模块化 AI 工具 (Modly) 免费版有哪些限制？ 中文乱码解决",
+        "模块化 AI 工具 (Modly) 免费版有哪些限制？ 免费版限制有哪些",
+        "模块化 AI 工具 (Modly) 免费版有哪些限制？ 替代工具推荐",
+        "模块化 AI 工具 (Modly) 免费版有哪些限制？ 新手上手要多久",
+        "模块化 AI 工具 (Modly) 免费版有哪些限制？ Mac 上能用吗",
+        "模块化 AI 工具 (Modly) 免费版有哪些限制？ 导出格式不支持怎么办",
+        "模块化 AI 工具 (Modly) 免费版有哪些限制？ 和同类工具怎么选",
+        "模块化 AI 工具 (Modly) 免费版有哪些限制？ 团队协作怎么用",
+        "模块化 AI 工具 (Modly) 免费版有哪些限制？ 大型企业适用吗"
+      ]
     },
     {
       "slug": "如何在-语音交互框架-fluidvoice-中导出结果",
@@ -1200,11 +2051,23 @@
         "问答"
       ],
       "category": "本地显卡",
-      "keywords": "语音交互框架 (Fluidvoice),教程,问答",
+      "keywords": "语音交互框架 (Fluidvoice),教程,问答,如何在 语音交互框架 (Fluidvoice) 中导出结果？ 批量处理怎么弄,如何在 语音交互框架 (Fluidvoice) 中导出结果？ 中文乱码解决,如何在 语音交互框架 (Fluidvoice) 中导出结果？ 免费版限制有哪些",
       "relatedTools": [
         "语音交互框架 (Fluidvoice)"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "longtail": [
+        "如何在 语音交互框架 (Fluidvoice) 中导出结果？ 批量处理怎么弄",
+        "如何在 语音交互框架 (Fluidvoice) 中导出结果？ 中文乱码解决",
+        "如何在 语音交互框架 (Fluidvoice) 中导出结果？ 免费版限制有哪些",
+        "如何在 语音交互框架 (Fluidvoice) 中导出结果？ 替代工具推荐",
+        "如何在 语音交互框架 (Fluidvoice) 中导出结果？ 新手上手要多久",
+        "如何在 语音交互框架 (Fluidvoice) 中导出结果？ Mac 上能用吗",
+        "如何在 语音交互框架 (Fluidvoice) 中导出结果？ 导出格式不支持怎么办",
+        "如何在 语音交互框架 (Fluidvoice) 中导出结果？ 和同类工具怎么选",
+        "如何在 语音交互框架 (Fluidvoice) 中导出结果？ 团队协作怎么用",
+        "如何在 语音交互框架 (Fluidvoice) 中导出结果？ 大型企业适用吗"
+      ]
     },
     {
       "slug": "如何使用-腾讯数据库智能体-tencentdb-agent-memory-进行批量处理",
@@ -1217,11 +2080,23 @@
         "问答"
       ],
       "category": "本地显卡",
-      "keywords": "腾讯数据库智能体 (TencentDB Agent Memory),教程,问答",
+      "keywords": "腾讯数据库智能体 (TencentDB Agent Memory),教程,问答,如何使用 腾讯数据库智能体 (TencentDB Agent Memory) 进行批量处理？ 批量处理怎么弄,如何使用 腾讯数据库智能体 (TencentDB Agent Memory) 进行批量处理？ 中文乱码解决,如何使用 腾讯数据库智能体 (TencentDB Agent Memory) 进行批量处理？ 免费版限制有哪些",
       "relatedTools": [
         "腾讯数据库智能体 (TencentDB Agent Memory)"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "longtail": [
+        "如何使用 腾讯数据库智能体 (TencentDB Agent Memory) 进行批量处理？ 批量处理怎么弄",
+        "如何使用 腾讯数据库智能体 (TencentDB Agent Memory) 进行批量处理？ 中文乱码解决",
+        "如何使用 腾讯数据库智能体 (TencentDB Agent Memory) 进行批量处理？ 免费版限制有哪些",
+        "如何使用 腾讯数据库智能体 (TencentDB Agent Memory) 进行批量处理？ 替代工具推荐",
+        "如何使用 腾讯数据库智能体 (TencentDB Agent Memory) 进行批量处理？ 新手上手要多久",
+        "如何使用 腾讯数据库智能体 (TencentDB Agent Memory) 进行批量处理？ Mac 上能用吗",
+        "如何使用 腾讯数据库智能体 (TencentDB Agent Memory) 进行批量处理？ 导出格式不支持怎么办",
+        "如何使用 腾讯数据库智能体 (TencentDB Agent Memory) 进行批量处理？ 和同类工具怎么选",
+        "如何使用 腾讯数据库智能体 (TencentDB Agent Memory) 进行批量处理？ 团队协作怎么用",
+        "如何使用 腾讯数据库智能体 (TencentDB Agent Memory) 进行批量处理？ 大型企业适用吗"
+      ]
     },
     {
       "slug": "comfyui-工作流出图-comfyui-支持哪些文件格式",
@@ -1234,11 +2109,23 @@
         "问答"
       ],
       "category": "本地显卡",
-      "keywords": "ComfyUI 工作流出图 (ComfyUI),教程,问答",
+      "keywords": "ComfyUI 工作流出图 (ComfyUI),教程,问答,ComfyUI 工作流出图 (ComfyUI) 支持哪些文件格式？ 批量处理怎么弄,ComfyUI 工作流出图 (ComfyUI) 支持哪些文件格式？ 中文乱码解决,ComfyUI 工作流出图 (ComfyUI) 支持哪些文件格式？ 免费版限制有哪些",
       "relatedTools": [
         "ComfyUI 工作流出图 (ComfyUI)"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "longtail": [
+        "ComfyUI 工作流出图 (ComfyUI) 支持哪些文件格式？ 批量处理怎么弄",
+        "ComfyUI 工作流出图 (ComfyUI) 支持哪些文件格式？ 中文乱码解决",
+        "ComfyUI 工作流出图 (ComfyUI) 支持哪些文件格式？ 免费版限制有哪些",
+        "ComfyUI 工作流出图 (ComfyUI) 支持哪些文件格式？ 替代工具推荐",
+        "ComfyUI 工作流出图 (ComfyUI) 支持哪些文件格式？ 新手上手要多久",
+        "ComfyUI 工作流出图 (ComfyUI) 支持哪些文件格式？ Mac 上能用吗",
+        "ComfyUI 工作流出图 (ComfyUI) 支持哪些文件格式？ 导出格式不支持怎么办",
+        "ComfyUI 工作流出图 (ComfyUI) 支持哪些文件格式？ 和同类工具怎么选",
+        "ComfyUI 工作流出图 (ComfyUI) 支持哪些文件格式？ 团队协作怎么用",
+        "ComfyUI 工作流出图 (ComfyUI) 支持哪些文件格式？ 大型企业适用吗"
+      ]
     },
     {
       "slug": "ocr-ancient-text-clean-pipeline",
@@ -1251,12 +2138,24 @@
         "清洗"
       ],
       "category": "部署教程",
-      "keywords": "OCR 古籍文本清洗教程, 古籍断句标点工具, 繁简转换文献整理",
+      "keywords": "OCR 古籍文本清洗教程,古籍断句标点工具,繁简转换文献整理,OCR 古籍文本清洗全流程：从乱码到规范标点 批量处理怎么弄,OCR 古籍文本清洗全流程：从乱码到规范标点 中文乱码解决,OCR 古籍文本清洗全流程：从乱码到规范标点 免费版限制有哪些",
       "relatedTools": [
         "TxtClean 古籍清洗",
         "OpenCC 开源繁简转换"
       ],
-      "updated": "2026-08-14"
+      "updated": "2026-08-14",
+      "longtail": [
+        "OCR 古籍文本清洗全流程：从乱码到规范标点 批量处理怎么弄",
+        "OCR 古籍文本清洗全流程：从乱码到规范标点 中文乱码解决",
+        "OCR 古籍文本清洗全流程：从乱码到规范标点 免费版限制有哪些",
+        "OCR 古籍文本清洗全流程：从乱码到规范标点 替代工具推荐",
+        "OCR 古籍文本清洗全流程：从乱码到规范标点 新手上手要多久",
+        "OCR 古籍文本清洗全流程：从乱码到规范标点 Mac 上能用吗",
+        "OCR 古籍文本清洗全流程：从乱码到规范标点 导出格式不支持怎么办",
+        "OCR 古籍文本清洗全流程：从乱码到规范标点 和同类工具怎么选",
+        "OCR 古籍文本清洗全流程：从乱码到规范标点 团队协作怎么用",
+        "OCR 古籍文本清洗全流程：从乱码到规范标点 大型企业适用吗"
+      ]
     },
     {
       "slug": "auto-punctuation-compare",
@@ -1269,11 +2168,23 @@
         "选型对比"
       ],
       "category": "选型对比",
-      "keywords": "自动标点工具对比, 转录文本补标点, 古籍整理NLP方案",
+      "keywords": "自动标点工具对比,转录文本补标点,古籍整理NLP方案,自动标点工具怎么选？Punctuator 与规则方案对比 批量处理怎么弄,自动标点工具怎么选？Punctuator 与规则方案对比 中文乱码解决,自动标点工具怎么选？Punctuator 与规则方案对比 免费版限制有哪些",
       "relatedTools": [
         "Punctuator 自动标点"
       ],
-      "updated": "2026-08-11"
+      "updated": "2026-08-11",
+      "longtail": [
+        "自动标点工具怎么选？Punctuator 与规则方案对比 批量处理怎么弄",
+        "自动标点工具怎么选？Punctuator 与规则方案对比 中文乱码解决",
+        "自动标点工具怎么选？Punctuator 与规则方案对比 免费版限制有哪些",
+        "自动标点工具怎么选？Punctuator 与规则方案对比 替代工具推荐",
+        "自动标点工具怎么选？Punctuator 与规则方案对比 新手上手要多久",
+        "自动标点工具怎么选？Punctuator 与规则方案对比 Mac 上能用吗",
+        "自动标点工具怎么选？Punctuator 与规则方案对比 导出格式不支持怎么办",
+        "自动标点工具怎么选？Punctuator 与规则方案对比 和同类工具怎么选",
+        "自动标点工具怎么选？Punctuator 与规则方案对比 团队协作怎么用",
+        "自动标点工具怎么选？Punctuator 与规则方案对比 大型企业适用吗"
+      ]
     },
     {
       "slug": "如何使用-txtclean-古籍清洗-进行批量处理",
@@ -1286,11 +2197,23 @@
         "问答"
       ],
       "category": "文本清洗",
-      "keywords": "TxtClean 古籍清洗,教程,问答",
+      "keywords": "TxtClean 古籍清洗,教程,问答,如何使用 TxtClean 古籍清洗 进行批量处理？ 批量处理怎么弄,如何使用 TxtClean 古籍清洗 进行批量处理？ 中文乱码解决,如何使用 TxtClean 古籍清洗 进行批量处理？ 免费版限制有哪些",
       "relatedTools": [
         "TxtClean 古籍清洗"
       ],
-      "updated": "2026-08-14"
+      "updated": "2026-08-14",
+      "longtail": [
+        "如何使用 TxtClean 古籍清洗 进行批量处理？ 批量处理怎么弄",
+        "如何使用 TxtClean 古籍清洗 进行批量处理？ 中文乱码解决",
+        "如何使用 TxtClean 古籍清洗 进行批量处理？ 免费版限制有哪些",
+        "如何使用 TxtClean 古籍清洗 进行批量处理？ 替代工具推荐",
+        "如何使用 TxtClean 古籍清洗 进行批量处理？ 新手上手要多久",
+        "如何使用 TxtClean 古籍清洗 进行批量处理？ Mac 上能用吗",
+        "如何使用 TxtClean 古籍清洗 进行批量处理？ 导出格式不支持怎么办",
+        "如何使用 TxtClean 古籍清洗 进行批量处理？ 和同类工具怎么选",
+        "如何使用 TxtClean 古籍清洗 进行批量处理？ 团队协作怎么用",
+        "如何使用 TxtClean 古籍清洗 进行批量处理？ 大型企业适用吗"
+      ]
     },
     {
       "slug": "semantica",
@@ -1299,9 +2222,21 @@
       "body": "<h2>一、背景说明</h2>\n    <p>\n        在古籍数字化过程中，文本清洗是一个至关重要的步骤。古籍文本往往包含大量的错别字、异体字、繁体字、标点符号不规范等问题，这些问题不仅影响了文本的可读性，也给后续的文本处理和分析带来了极大的困难。TxtClean 古籍文本清洗工具应运而生，旨在帮助用户高效、准确地清洗古籍文本，提高古籍数字化工作的效率和质量。\n    </p>\n\n    <h2>二、操作步骤</h2>\n    <p>\n        1. 下载并安装TxtClean软件：首先，您需要从官方网站下载并安装TxtClean软件。安装过程中，请按照提示完成安装。\n    </p>\n    <ul>\n        <li>访问官方网站：http://www.txtclean.com/</li>\n        <li>下载软件：选择适合您操作系统的版本进行下载。</li>\n        <li>安装软件：双击下载的安装包，按照提示完成安装。</li>\n    </ul>\n    <p>\n        2. 打开软件并导入文本：安装完成后，双击桌面上的TxtClean图标，打开软件。在软件界面中，点击“导入”按钮，选择您需要清洗的古籍文本文件。\n    </p>\n    <p>\n        3. 设置清洗参数：导入文本后，您可以根据需要设置清洗参数。例如，您可以设置是否去除标点符号、是否替换异体字等。\n    </p>\n    <p>\n        4. 开始清洗：设置好参数后，点击“清洗”按钮，软件将自动对文本进行清洗。清洗过程中，您可以通过进度条查看清洗进度。\n    </p>\n    <p>\n        5. 保存清洗后的文本：清洗完成后，点击“保存”按钮，将清洗后的文本保存到指定位置。\n    </p>\n\n    <h2>三、适用场景</h2>\n    <p>\n        TxtClean 古籍文本清洗工具适用于以下场景：\n    </p>\n    <ul>\n        <li>古籍数字化项目：在古籍数字化过程中，用于清洗和规范古籍文本，提高数字化质量。</li>\n        <li>古籍研究：用于清洗古籍文本，方便研究人员进行文本分析、语义挖掘等工作。</li>\n        <li>古籍出版：在古籍出版过程中，用于清洗和规范文本，提高出版质量。</li>\n    </ul>\n\n    <h2>四、注意事项</h2>\n    <p>\n        1. 在设置清洗参数时，请根据实际情况进行调整，以免影响清洗效果。\n    </p>\n    <p>\n        2. 在导入文本时，请确保文本文件格式正确，以免出现错误。\n    </p>\n    <p>\n        3. 在清洗过程中，请耐心等待，以免操作失误导致清洗失败。\n    </p>\n\n    <h2>五、常见问题</h2>\n    <p>\n        1. 问：TxtClean是否支持多种文本格式？\n        <br>答：是的，TxtClean支持多种文本格式，包括TXT、PDF、Word等。\n    </p>\n    <p>\n        2. 问：清洗后的文本是否可以进行进一步处理？\n        <br>答：是的，清洗后的文本可以用于进一步处理，如文本分析、语义挖掘等。\n    </p>\n    <p>\n        3. 问：TxtClean是否需要付费？\n        <br>答：TxtClean是一款免费软件，您可以在官方网站下载并使用。\n    </p>",
       "tags": [],
       "category": "文本清洗",
-      "keywords": "",
+      "keywords": "semantica 批量处理怎么弄,semantica 中文乱码解决,semantica 免费版限制有哪些",
       "relatedTools": [],
-      "updated": "2026-08-14"
+      "updated": "2026-08-14",
+      "longtail": [
+        "semantica 批量处理怎么弄",
+        "semantica 中文乱码解决",
+        "semantica 免费版限制有哪些",
+        "semantica 替代工具推荐",
+        "semantica 新手上手要多久",
+        "semantica Mac 上能用吗",
+        "semantica 导出格式不支持怎么办",
+        "semantica 和同类工具怎么选",
+        "semantica 团队协作怎么用",
+        "semantica 大型企业适用吗"
+      ]
     },
     {
       "slug": "pdf-inspector",
@@ -1310,9 +2245,21 @@
       "body": "<h2>标题：TxtClean 古籍文本清洗工具教程</h2>\n    <h2>一、背景说明</h2>\n    <p>TxtClean 是一款针对古籍文本的清洗工具，它旨在帮助用户从古籍扫描图像中提取和清洗文本内容。随着数字化时代的到来，古籍数字化工作日益增多，然而，古籍文本往往存在格式混乱、字迹模糊、排版复杂等问题，这使得文本提取和清洗成为一项具有挑战性的任务。TxtClean 应运而生，它通过先进的图像识别和文本清洗技术，为古籍数字化工作提供了强大的支持。</p>\n    <h2>二、操作步骤</h2>\n    <ul>\n        <li>步骤一：安装TxtClean\n            <p>首先，您需要从官方网站下载并安装TxtClean。安装过程中，请按照提示完成安装。</p>\n        </li>\n        <li>步骤二：打开TxtClean\n            <p>安装完成后，双击桌面上的TxtClean图标，启动程序。</p>\n        </li>\n        <li>步骤三：导入古籍图像\n            <p>在TxtClean主界面，点击“导入图像”按钮，选择您需要清洗的古籍扫描图像。支持多种图像格式，如JPG、PNG、TIFF等。</p>\n        </li>\n        <li>步骤四：选择文本清洗模式\n            <p>根据您的需求，选择合适的文本清洗模式。TxtClean提供多种模式，如自动模式、手动模式等。</p>\n        </li>\n        <li>步骤五：开始清洗\n            <p>选择好清洗模式后，点击“开始清洗”按钮，TxtClean将自动对图像进行文本提取和清洗。</p>\n        </li>\n        <li>步骤六：导出清洗后的文本\n            <p>清洗完成后，您可以点击“导出”按钮，将清洗后的文本保存为TXT、PDF等格式。</p>\n    </ul>\n    <h2>三、适用场景</h2>\n    <p>TxtClean适用于以下场景：</p>\n    <ul>\n        <li>古籍数字化工作：帮助用户从古籍扫描图像中提取和清洗文本内容，提高古籍数字化效率。</li>\n        <li>文本识别与清洗：适用于各类文档的文本识别和清洗，如手写文档、印刷文档等。</li>\n        <li>图像处理：支持图像的预处理、去噪、二值化等操作，提高图像质量。</li>\n    </ul>\n    <h2>四、注意事项</h2>\n    <ul>\n        <li>确保您的古籍图像质量较高，以便获得更好的清洗效果。</li>\n        <li>根据实际情况选择合适的清洗模式，以获得最佳效果。</li>\n        <li>在清洗过程中，请注意观察清洗效果，如有需要，可进行手动调整。</li>\n    </ul>\n    <h2>五、常见问题</h2>\n    <ul>\n        <li>问题一：为什么我的图像清洗效果不好？\n            <p>原因可能包括图像质量较差、选择不合适的清洗模式等。请尝试调整参数或选择其他模式。</p>\n        </li>\n        <li>问题二：如何提高清洗效果？\n            <p>提高图像质量、选择合适的清洗模式、手动调整参数等都有助于提高清洗效果。</p>\n        </li>\n        <li>问题三：TxtClean支持哪些操作系统？\n            <p>TxtClean支持Windows、Mac OS和Linux操作系统。</p>\n        </li>\n    </ul>",
       "tags": [],
       "category": "文本清洗",
-      "keywords": "",
+      "keywords": "pdf-inspector 批量处理怎么弄,pdf-inspector 中文乱码解决,pdf-inspector 免费版限制有哪些",
       "relatedTools": [],
-      "updated": "2026-08-14"
+      "updated": "2026-08-14",
+      "longtail": [
+        "pdf-inspector 批量处理怎么弄",
+        "pdf-inspector 中文乱码解决",
+        "pdf-inspector 免费版限制有哪些",
+        "pdf-inspector 替代工具推荐",
+        "pdf-inspector 新手上手要多久",
+        "pdf-inspector Mac 上能用吗",
+        "pdf-inspector 导出格式不支持怎么办",
+        "pdf-inspector 和同类工具怎么选",
+        "pdf-inspector 团队协作怎么用",
+        "pdf-inspector 大型企业适用吗"
+      ]
     },
     {
       "slug": "chinatextbook",
@@ -1321,9 +2268,21 @@
       "body": "<h2>一、背景说明</h2>\n    <p>随着数字化时代的到来，古籍文献的数字化工作日益重要。然而，古籍文本往往存在大量的错别字、乱码、标点符号不规范等问题，这给古籍的数字化处理带来了极大的困难。为了解决这一问题，我们推出了TxtClean古籍文本清洗工具，旨在帮助用户高效、准确地清洗古籍文本，为古籍的数字化工作提供有力支持。</p>\n    <h2>二、操作步骤</h2>\n    <h3>1. 下载与安装</h3>\n    <p>首先，您需要从官方网站下载TxtClean软件。下载完成后，双击安装程序，按照提示完成安装。</p>\n    <h3>2. 打开软件</h3>\n    <p>安装完成后，双击桌面上的TxtClean图标，打开软件。</p>\n    <h3>3. 导入文本</h3>\n    <p>在软件界面中，点击“导入”按钮，选择您需要清洗的古籍文本文件。支持多种文本格式，如TXT、PDF等。</p>\n    <h3>4. 选择清洗规则</h3>\n    <p>导入文本后，系统会自动识别文本中的错误和不规范之处。您可以根据需要选择相应的清洗规则，如去除错别字、修正标点符号等。</p>\n    <h3>5. 开始清洗</h3>\n    <p>选择好清洗规则后，点击“开始清洗”按钮，软件将自动对文本进行清洗。清洗过程中，您可以实时查看清洗进度。</p>\n    <h3>6. 保存清洗结果</h3>\n    <p>清洗完成后，点击“保存”按钮，将清洗后的文本保存到指定位置。</p>\n    <h2>三、适用场景</h2>\n    <ul>\n        <li>古籍数字化项目：用于清洗古籍文本，提高数字化质量。</li>\n        <li>学术研究：帮助学者清洗古籍文本，便于深入研究。</li>\n        <li>教育领域：辅助教师整理教材，提高教学质量。</li>\n        <li>出版行业：用于清洗古籍排版文本，确保出版质量。</li>\n    </ul>\n    <h2>四、注意事项</h2>\n    <ul>\n        <li>请确保导入的文本格式正确，以免影响清洗效果。</li>\n        <li>在选择清洗规则时，请根据实际情况进行调整，以免误删重要信息。</li>\n        <li>清洗过程中，请勿关闭软件，以免造成数据丢失。</li>\n    </h2>\n    <h2>五、常见问题</h2>\n    <h3>1. 软件是否支持批量清洗？</h3>\n    <p>是的，TxtClean支持批量清洗功能，您可以将多个文本文件导入软件，一次性进行清洗。</p>\n    <h3>2. 软件是否需要付费使用？</h3>\n    <p>目前，TxtClean提供免费版和付费版。免费版功能齐全，可以满足大部分用户的需求。付费版则提供更多高级功能，如自定义清洗规则等。</p>\n    <h3>3. 软件是否支持跨平台使用？</h3>\n    <p>是的，TxtClean支持Windows和Mac操作系统，您可以根据自己的需求选择合适的版本。</p>",
       "tags": [],
       "category": "文本清洗",
-      "keywords": "",
+      "keywords": "ChinaTextbook 批量处理怎么弄,ChinaTextbook 中文乱码解决,ChinaTextbook 免费版限制有哪些",
       "relatedTools": [],
-      "updated": "2026-08-14"
+      "updated": "2026-08-14",
+      "longtail": [
+        "ChinaTextbook 批量处理怎么弄",
+        "ChinaTextbook 中文乱码解决",
+        "ChinaTextbook 免费版限制有哪些",
+        "ChinaTextbook 替代工具推荐",
+        "ChinaTextbook 新手上手要多久",
+        "ChinaTextbook Mac 上能用吗",
+        "ChinaTextbook 导出格式不支持怎么办",
+        "ChinaTextbook 和同类工具怎么选",
+        "ChinaTextbook 团队协作怎么用",
+        "ChinaTextbook 大型企业适用吗"
+      ]
     },
     {
       "slug": "opencc-开源繁简转换-支持哪些文件格式",
@@ -1336,11 +2295,23 @@
         "问答"
       ],
       "category": "文本清洗",
-      "keywords": "OpenCC 开源繁简转换,教程,问答",
+      "keywords": "OpenCC 开源繁简转换,教程,问答,OpenCC 开源繁简转换 支持哪些文件格式？ 批量处理怎么弄,OpenCC 开源繁简转换 支持哪些文件格式？ 中文乱码解决,OpenCC 开源繁简转换 支持哪些文件格式？ 免费版限制有哪些",
       "relatedTools": [
         "OpenCC 开源繁简转换"
       ],
-      "updated": "2026-08-14"
+      "updated": "2026-08-14",
+      "longtail": [
+        "OpenCC 开源繁简转换 支持哪些文件格式？ 批量处理怎么弄",
+        "OpenCC 开源繁简转换 支持哪些文件格式？ 中文乱码解决",
+        "OpenCC 开源繁简转换 支持哪些文件格式？ 免费版限制有哪些",
+        "OpenCC 开源繁简转换 支持哪些文件格式？ 替代工具推荐",
+        "OpenCC 开源繁简转换 支持哪些文件格式？ 新手上手要多久",
+        "OpenCC 开源繁简转换 支持哪些文件格式？ Mac 上能用吗",
+        "OpenCC 开源繁简转换 支持哪些文件格式？ 导出格式不支持怎么办",
+        "OpenCC 开源繁简转换 支持哪些文件格式？ 和同类工具怎么选",
+        "OpenCC 开源繁简转换 支持哪些文件格式？ 团队协作怎么用",
+        "OpenCC 开源繁简转换 支持哪些文件格式？ 大型企业适用吗"
+      ]
     },
     {
       "slug": "punctuator-自动标点-免费版有哪些限制",
@@ -1353,11 +2324,23 @@
         "问答"
       ],
       "category": "文本清洗",
-      "keywords": "Punctuator 自动标点,教程,问答",
+      "keywords": "Punctuator 自动标点,教程,问答,Punctuator 自动标点 免费版有哪些限制？ 批量处理怎么弄,Punctuator 自动标点 免费版有哪些限制？ 中文乱码解决,Punctuator 自动标点 免费版有哪些限制？ 免费版限制有哪些",
       "relatedTools": [
         "Punctuator 自动标点"
       ],
-      "updated": "2026-08-14"
+      "updated": "2026-08-14",
+      "longtail": [
+        "Punctuator 自动标点 免费版有哪些限制？ 批量处理怎么弄",
+        "Punctuator 自动标点 免费版有哪些限制？ 中文乱码解决",
+        "Punctuator 自动标点 免费版有哪些限制？ 免费版限制有哪些",
+        "Punctuator 自动标点 免费版有哪些限制？ 替代工具推荐",
+        "Punctuator 自动标点 免费版有哪些限制？ 新手上手要多久",
+        "Punctuator 自动标点 免费版有哪些限制？ Mac 上能用吗",
+        "Punctuator 自动标点 免费版有哪些限制？ 导出格式不支持怎么办",
+        "Punctuator 自动标点 免费版有哪些限制？ 和同类工具怎么选",
+        "Punctuator 自动标点 免费版有哪些限制？ 团队协作怎么用",
+        "Punctuator 自动标点 免费版有哪些限制？ 大型企业适用吗"
+      ]
     },
     {
       "slug": "如何在-在线去重空行工具-中导出结果",
@@ -1370,11 +2353,23 @@
         "问答"
       ],
       "category": "文本清洗",
-      "keywords": "在线去重空行工具,教程,问答",
+      "keywords": "在线去重空行工具,教程,问答,如何在 在线去重空行工具 中导出结果？ 批量处理怎么弄,如何在 在线去重空行工具 中导出结果？ 中文乱码解决,如何在 在线去重空行工具 中导出结果？ 免费版限制有哪些",
       "relatedTools": [
         "在线去重空行工具"
       ],
-      "updated": "2026-08-14"
+      "updated": "2026-08-14",
+      "longtail": [
+        "如何在 在线去重空行工具 中导出结果？ 批量处理怎么弄",
+        "如何在 在线去重空行工具 中导出结果？ 中文乱码解决",
+        "如何在 在线去重空行工具 中导出结果？ 免费版限制有哪些",
+        "如何在 在线去重空行工具 中导出结果？ 替代工具推荐",
+        "如何在 在线去重空行工具 中导出结果？ 新手上手要多久",
+        "如何在 在线去重空行工具 中导出结果？ Mac 上能用吗",
+        "如何在 在线去重空行工具 中导出结果？ 导出格式不支持怎么办",
+        "如何在 在线去重空行工具 中导出结果？ 和同类工具怎么选",
+        "如何在 在线去重空行工具 中导出结果？ 团队协作怎么用",
+        "如何在 在线去重空行工具 中导出结果？ 大型企业适用吗"
+      ]
     },
     {
       "slug": "如何使用-semantica-agi-semantica-进行批量处理",
@@ -1387,11 +2382,23 @@
         "问答"
       ],
       "category": "文本清洗",
-      "keywords": "Semantica,教程,问答",
+      "keywords": "Semantica,教程,问答,如何使用 Semantica 进行批量处理？ 批量处理怎么弄,如何使用 Semantica 进行批量处理？ 中文乱码解决,如何使用 Semantica 进行批量处理？ 免费版限制有哪些",
       "relatedTools": [
         "semantica-agi/semantica"
       ],
-      "updated": "2026-08-14"
+      "updated": "2026-08-14",
+      "longtail": [
+        "如何使用 Semantica 进行批量处理？ 批量处理怎么弄",
+        "如何使用 Semantica 进行批量处理？ 中文乱码解决",
+        "如何使用 Semantica 进行批量处理？ 免费版限制有哪些",
+        "如何使用 Semantica 进行批量处理？ 替代工具推荐",
+        "如何使用 Semantica 进行批量处理？ 新手上手要多久",
+        "如何使用 Semantica 进行批量处理？ Mac 上能用吗",
+        "如何使用 Semantica 进行批量处理？ 导出格式不支持怎么办",
+        "如何使用 Semantica 进行批量处理？ 和同类工具怎么选",
+        "如何使用 Semantica 进行批量处理？ 团队协作怎么用",
+        "如何使用 Semantica 进行批量处理？ 大型企业适用吗"
+      ]
     },
     {
       "slug": "infiniflow-ragflow-支持哪些文件格式",
@@ -1404,11 +2411,23 @@
         "问答"
       ],
       "category": "文本清洗",
-      "keywords": "Ragflow,教程,问答",
+      "keywords": "Ragflow,教程,问答,Ragflow 支持哪些文件格式？ 批量处理怎么弄,Ragflow 支持哪些文件格式？ 中文乱码解决,Ragflow 支持哪些文件格式？ 免费版限制有哪些",
       "relatedTools": [
         "infiniflow/ragflow"
       ],
-      "updated": "2026-08-14"
+      "updated": "2026-08-14",
+      "longtail": [
+        "Ragflow 支持哪些文件格式？ 批量处理怎么弄",
+        "Ragflow 支持哪些文件格式？ 中文乱码解决",
+        "Ragflow 支持哪些文件格式？ 免费版限制有哪些",
+        "Ragflow 支持哪些文件格式？ 替代工具推荐",
+        "Ragflow 支持哪些文件格式？ 新手上手要多久",
+        "Ragflow 支持哪些文件格式？ Mac 上能用吗",
+        "Ragflow 支持哪些文件格式？ 导出格式不支持怎么办",
+        "Ragflow 支持哪些文件格式？ 和同类工具怎么选",
+        "Ragflow 支持哪些文件格式？ 团队协作怎么用",
+        "Ragflow 支持哪些文件格式？ 大型企业适用吗"
+      ]
     },
     {
       "slug": "firecrawl-pdf-inspector-免费版有哪些限制",
@@ -1421,11 +2440,23 @@
         "问答"
       ],
       "category": "文本清洗",
-      "keywords": "Pdf Inspector,教程,问答",
+      "keywords": "Pdf Inspector,教程,问答,Pdf Inspector 免费版有哪些限制？ 批量处理怎么弄,Pdf Inspector 免费版有哪些限制？ 中文乱码解决,Pdf Inspector 免费版有哪些限制？ 免费版限制有哪些",
       "relatedTools": [
         "firecrawl/pdf-inspector"
       ],
-      "updated": "2026-08-14"
+      "updated": "2026-08-14",
+      "longtail": [
+        "Pdf Inspector 免费版有哪些限制？ 批量处理怎么弄",
+        "Pdf Inspector 免费版有哪些限制？ 中文乱码解决",
+        "Pdf Inspector 免费版有哪些限制？ 免费版限制有哪些",
+        "Pdf Inspector 免费版有哪些限制？ 替代工具推荐",
+        "Pdf Inspector 免费版有哪些限制？ 新手上手要多久",
+        "Pdf Inspector 免费版有哪些限制？ Mac 上能用吗",
+        "Pdf Inspector 免费版有哪些限制？ 导出格式不支持怎么办",
+        "Pdf Inspector 免费版有哪些限制？ 和同类工具怎么选",
+        "Pdf Inspector 免费版有哪些限制？ 团队协作怎么用",
+        "Pdf Inspector 免费版有哪些限制？ 大型企业适用吗"
+      ]
     },
     {
       "slug": "如何在-tapxworld-chinatextbook-中导出结果",
@@ -1438,11 +2469,23 @@
         "问答"
       ],
       "category": "文本清洗",
-      "keywords": "Chinatextbook,教程,问答",
+      "keywords": "Chinatextbook,教程,问答,如何在 Chinatextbook 中导出结果？ 批量处理怎么弄,如何在 Chinatextbook 中导出结果？ 中文乱码解决,如何在 Chinatextbook 中导出结果？ 免费版限制有哪些",
       "relatedTools": [
         "TapXWorld/ChinaTextbook"
       ],
-      "updated": "2026-08-14"
+      "updated": "2026-08-14",
+      "longtail": [
+        "如何在 Chinatextbook 中导出结果？ 批量处理怎么弄",
+        "如何在 Chinatextbook 中导出结果？ 中文乱码解决",
+        "如何在 Chinatextbook 中导出结果？ 免费版限制有哪些",
+        "如何在 Chinatextbook 中导出结果？ 替代工具推荐",
+        "如何在 Chinatextbook 中导出结果？ 新手上手要多久",
+        "如何在 Chinatextbook 中导出结果？ Mac 上能用吗",
+        "如何在 Chinatextbook 中导出结果？ 导出格式不支持怎么办",
+        "如何在 Chinatextbook 中导出结果？ 和同类工具怎么选",
+        "如何在 Chinatextbook 中导出结果？ 团队协作怎么用",
+        "如何在 Chinatextbook 中导出结果？ 大型企业适用吗"
+      ]
     },
     {
       "slug": "如何使用-古籍文本清洗-txtclean-进行批量处理",
@@ -1455,11 +2498,23 @@
         "问答"
       ],
       "category": "文本清洗",
-      "keywords": "古籍文本清洗 (TxtClean),教程,问答",
+      "keywords": "古籍文本清洗 (TxtClean),教程,问答,古籍文本清洗批量处理乱码处理方法,TxtClean结构化任务清单制作技巧,OpenCC支持哪些格式转换PDF",
       "relatedTools": [
         "古籍文本清洗 (TxtClean)"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "longtail": [
+        "古籍文本清洗批量处理乱码处理方法",
+        "TxtClean结构化任务清单制作技巧",
+        "OpenCC支持哪些格式转换PDF",
+        "自动标点模型免费版限制使用经验",
+        "在线去重空行工具导出格式选择",
+        "语义化知识管理批量处理任务清单整理",
+        "RAGFlow知识库支持的文件格式类型",
+        "PDF结构检查免费版功能限制",
+        "中文教材资源库导出结果格式选择",
+        "自主AI智能体批量处理任务清单优化"
+      ]
     },
     {
       "slug": "开源繁简转换-opencc-支持哪些文件格式",
@@ -1472,11 +2527,23 @@
         "问答"
       ],
       "category": "文本清洗",
-      "keywords": "开源繁简转换 (OpenCC),教程,问答",
+      "keywords": "开源繁简转换 (OpenCC),教程,问答,开源繁简转换 (OpenCC) 支持哪些文件格式？ 批量处理怎么弄,开源繁简转换 (OpenCC) 支持哪些文件格式？ 中文乱码解决,开源繁简转换 (OpenCC) 支持哪些文件格式？ 免费版限制有哪些",
       "relatedTools": [
         "开源繁简转换 (OpenCC)"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "longtail": [
+        "开源繁简转换 (OpenCC) 支持哪些文件格式？ 批量处理怎么弄",
+        "开源繁简转换 (OpenCC) 支持哪些文件格式？ 中文乱码解决",
+        "开源繁简转换 (OpenCC) 支持哪些文件格式？ 免费版限制有哪些",
+        "开源繁简转换 (OpenCC) 支持哪些文件格式？ 替代工具推荐",
+        "开源繁简转换 (OpenCC) 支持哪些文件格式？ 新手上手要多久",
+        "开源繁简转换 (OpenCC) 支持哪些文件格式？ Mac 上能用吗",
+        "开源繁简转换 (OpenCC) 支持哪些文件格式？ 导出格式不支持怎么办",
+        "开源繁简转换 (OpenCC) 支持哪些文件格式？ 和同类工具怎么选",
+        "开源繁简转换 (OpenCC) 支持哪些文件格式？ 团队协作怎么用",
+        "开源繁简转换 (OpenCC) 支持哪些文件格式？ 大型企业适用吗"
+      ]
     },
     {
       "slug": "自动标点模型-punctuator-免费版有哪些限制",
@@ -1489,11 +2556,23 @@
         "问答"
       ],
       "category": "文本清洗",
-      "keywords": "自动标点模型 (Punctuator),教程,问答",
+      "keywords": "自动标点模型 (Punctuator),教程,问答,自动标点模型 (Punctuator) 免费版有哪些限制？ 批量处理怎么弄,自动标点模型 (Punctuator) 免费版有哪些限制？ 中文乱码解决,自动标点模型 (Punctuator) 免费版有哪些限制？ 免费版限制有哪些",
       "relatedTools": [
         "自动标点模型 (Punctuator)"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "longtail": [
+        "自动标点模型 (Punctuator) 免费版有哪些限制？ 批量处理怎么弄",
+        "自动标点模型 (Punctuator) 免费版有哪些限制？ 中文乱码解决",
+        "自动标点模型 (Punctuator) 免费版有哪些限制？ 免费版限制有哪些",
+        "自动标点模型 (Punctuator) 免费版有哪些限制？ 替代工具推荐",
+        "自动标点模型 (Punctuator) 免费版有哪些限制？ 新手上手要多久",
+        "自动标点模型 (Punctuator) 免费版有哪些限制？ Mac 上能用吗",
+        "自动标点模型 (Punctuator) 免费版有哪些限制？ 导出格式不支持怎么办",
+        "自动标点模型 (Punctuator) 免费版有哪些限制？ 和同类工具怎么选",
+        "自动标点模型 (Punctuator) 免费版有哪些限制？ 团队协作怎么用",
+        "自动标点模型 (Punctuator) 免费版有哪些限制？ 大型企业适用吗"
+      ]
     },
     {
       "slug": "如何在-在线去重空行工具-textclean-中导出结果",
@@ -1506,11 +2585,23 @@
         "问答"
       ],
       "category": "文本清洗",
-      "keywords": "在线去重空行工具 (TextClean),教程,问答",
+      "keywords": "在线去重空行工具 (TextClean),教程,问答,如何在 在线去重空行工具 (TextClean) 中导出结果？ 批量处理怎么弄,如何在 在线去重空行工具 (TextClean) 中导出结果？ 中文乱码解决,如何在 在线去重空行工具 (TextClean) 中导出结果？ 免费版限制有哪些",
       "relatedTools": [
         "在线去重空行工具 (TextClean)"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "longtail": [
+        "如何在 在线去重空行工具 (TextClean) 中导出结果？ 批量处理怎么弄",
+        "如何在 在线去重空行工具 (TextClean) 中导出结果？ 中文乱码解决",
+        "如何在 在线去重空行工具 (TextClean) 中导出结果？ 免费版限制有哪些",
+        "如何在 在线去重空行工具 (TextClean) 中导出结果？ 替代工具推荐",
+        "如何在 在线去重空行工具 (TextClean) 中导出结果？ 新手上手要多久",
+        "如何在 在线去重空行工具 (TextClean) 中导出结果？ Mac 上能用吗",
+        "如何在 在线去重空行工具 (TextClean) 中导出结果？ 导出格式不支持怎么办",
+        "如何在 在线去重空行工具 (TextClean) 中导出结果？ 和同类工具怎么选",
+        "如何在 在线去重空行工具 (TextClean) 中导出结果？ 团队协作怎么用",
+        "如何在 在线去重空行工具 (TextClean) 中导出结果？ 大型企业适用吗"
+      ]
     },
     {
       "slug": "如何使用-语义化知识管理-semantica-进行批量处理",
@@ -1523,11 +2614,23 @@
         "问答"
       ],
       "category": "文本清洗",
-      "keywords": "语义化知识管理 (Semantica),教程,问答",
+      "keywords": "语义化知识管理 (Semantica),教程,问答,如何使用 语义化知识管理 (Semantica) 进行批量处理？ 批量处理怎么弄,如何使用 语义化知识管理 (Semantica) 进行批量处理？ 中文乱码解决,如何使用 语义化知识管理 (Semantica) 进行批量处理？ 免费版限制有哪些",
       "relatedTools": [
         "语义化知识管理 (Semantica)"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "longtail": [
+        "如何使用 语义化知识管理 (Semantica) 进行批量处理？ 批量处理怎么弄",
+        "如何使用 语义化知识管理 (Semantica) 进行批量处理？ 中文乱码解决",
+        "如何使用 语义化知识管理 (Semantica) 进行批量处理？ 免费版限制有哪些",
+        "如何使用 语义化知识管理 (Semantica) 进行批量处理？ 替代工具推荐",
+        "如何使用 语义化知识管理 (Semantica) 进行批量处理？ 新手上手要多久",
+        "如何使用 语义化知识管理 (Semantica) 进行批量处理？ Mac 上能用吗",
+        "如何使用 语义化知识管理 (Semantica) 进行批量处理？ 导出格式不支持怎么办",
+        "如何使用 语义化知识管理 (Semantica) 进行批量处理？ 和同类工具怎么选",
+        "如何使用 语义化知识管理 (Semantica) 进行批量处理？ 团队协作怎么用",
+        "如何使用 语义化知识管理 (Semantica) 进行批量处理？ 大型企业适用吗"
+      ]
     },
     {
       "slug": "ragflow-知识库-ragflow-支持哪些文件格式",
@@ -1540,11 +2643,23 @@
         "问答"
       ],
       "category": "文本清洗",
-      "keywords": "RAGFlow 知识库 (Ragflow),教程,问答",
+      "keywords": "RAGFlow 知识库 (Ragflow),教程,问答,RAGFlow 知识库 (Ragflow) 支持哪些文件格式？ 批量处理怎么弄,RAGFlow 知识库 (Ragflow) 支持哪些文件格式？ 中文乱码解决,RAGFlow 知识库 (Ragflow) 支持哪些文件格式？ 免费版限制有哪些",
       "relatedTools": [
         "RAGFlow 知识库 (Ragflow)"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "longtail": [
+        "RAGFlow 知识库 (Ragflow) 支持哪些文件格式？ 批量处理怎么弄",
+        "RAGFlow 知识库 (Ragflow) 支持哪些文件格式？ 中文乱码解决",
+        "RAGFlow 知识库 (Ragflow) 支持哪些文件格式？ 免费版限制有哪些",
+        "RAGFlow 知识库 (Ragflow) 支持哪些文件格式？ 替代工具推荐",
+        "RAGFlow 知识库 (Ragflow) 支持哪些文件格式？ 新手上手要多久",
+        "RAGFlow 知识库 (Ragflow) 支持哪些文件格式？ Mac 上能用吗",
+        "RAGFlow 知识库 (Ragflow) 支持哪些文件格式？ 导出格式不支持怎么办",
+        "RAGFlow 知识库 (Ragflow) 支持哪些文件格式？ 和同类工具怎么选",
+        "RAGFlow 知识库 (Ragflow) 支持哪些文件格式？ 团队协作怎么用",
+        "RAGFlow 知识库 (Ragflow) 支持哪些文件格式？ 大型企业适用吗"
+      ]
     },
     {
       "slug": "pdf-结构检查-pdf-inspector-免费版有哪些限制",
@@ -1557,11 +2672,23 @@
         "问答"
       ],
       "category": "文本清洗",
-      "keywords": "PDF 结构检查 (PDF Inspector),教程,问答",
+      "keywords": "PDF 结构检查 (PDF Inspector),教程,问答,PDF 结构检查 (PDF Inspector) 免费版有哪些限制？ 批量处理怎么弄,PDF 结构检查 (PDF Inspector) 免费版有哪些限制？ 中文乱码解决,PDF 结构检查 (PDF Inspector) 免费版有哪些限制？ 免费版限制有哪些",
       "relatedTools": [
         "PDF 结构检查 (PDF Inspector)"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "longtail": [
+        "PDF 结构检查 (PDF Inspector) 免费版有哪些限制？ 批量处理怎么弄",
+        "PDF 结构检查 (PDF Inspector) 免费版有哪些限制？ 中文乱码解决",
+        "PDF 结构检查 (PDF Inspector) 免费版有哪些限制？ 免费版限制有哪些",
+        "PDF 结构检查 (PDF Inspector) 免费版有哪些限制？ 替代工具推荐",
+        "PDF 结构检查 (PDF Inspector) 免费版有哪些限制？ 新手上手要多久",
+        "PDF 结构检查 (PDF Inspector) 免费版有哪些限制？ Mac 上能用吗",
+        "PDF 结构检查 (PDF Inspector) 免费版有哪些限制？ 导出格式不支持怎么办",
+        "PDF 结构检查 (PDF Inspector) 免费版有哪些限制？ 和同类工具怎么选",
+        "PDF 结构检查 (PDF Inspector) 免费版有哪些限制？ 团队协作怎么用",
+        "PDF 结构检查 (PDF Inspector) 免费版有哪些限制？ 大型企业适用吗"
+      ]
     },
     {
       "slug": "如何在-中文教材资源库-chinatextbook-中导出结果",
@@ -1574,11 +2701,23 @@
         "问答"
       ],
       "category": "文本清洗",
-      "keywords": "中文教材资源库 (ChinaTextbook),教程,问答",
+      "keywords": "中文教材资源库 (ChinaTextbook),教程,问答,如何在 中文教材资源库 (ChinaTextbook) 中导出结果？ 批量处理怎么弄,如何在 中文教材资源库 (ChinaTextbook) 中导出结果？ 中文乱码解决,如何在 中文教材资源库 (ChinaTextbook) 中导出结果？ 免费版限制有哪些",
       "relatedTools": [
         "中文教材资源库 (ChinaTextbook)"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "longtail": [
+        "如何在 中文教材资源库 (ChinaTextbook) 中导出结果？ 批量处理怎么弄",
+        "如何在 中文教材资源库 (ChinaTextbook) 中导出结果？ 中文乱码解决",
+        "如何在 中文教材资源库 (ChinaTextbook) 中导出结果？ 免费版限制有哪些",
+        "如何在 中文教材资源库 (ChinaTextbook) 中导出结果？ 替代工具推荐",
+        "如何在 中文教材资源库 (ChinaTextbook) 中导出结果？ 新手上手要多久",
+        "如何在 中文教材资源库 (ChinaTextbook) 中导出结果？ Mac 上能用吗",
+        "如何在 中文教材资源库 (ChinaTextbook) 中导出结果？ 导出格式不支持怎么办",
+        "如何在 中文教材资源库 (ChinaTextbook) 中导出结果？ 和同类工具怎么选",
+        "如何在 中文教材资源库 (ChinaTextbook) 中导出结果？ 团队协作怎么用",
+        "如何在 中文教材资源库 (ChinaTextbook) 中导出结果？ 大型企业适用吗"
+      ]
     },
     {
       "slug": "如何使用-自主-ai-智能体-prime-agent-进行批量处理",
@@ -1591,11 +2730,23 @@
         "问答"
       ],
       "category": "文本清洗",
-      "keywords": "自主 AI 智能体 (Prime Agent),教程,问答",
+      "keywords": "自主 AI 智能体 (Prime Agent),教程,问答,如何使用 自主 AI 智能体 (Prime Agent) 进行批量处理？ 批量处理怎么弄,如何使用 自主 AI 智能体 (Prime Agent) 进行批量处理？ 中文乱码解决,如何使用 自主 AI 智能体 (Prime Agent) 进行批量处理？ 免费版限制有哪些",
       "relatedTools": [
         "自主 AI 智能体 (Prime Agent)"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "longtail": [
+        "如何使用 自主 AI 智能体 (Prime Agent) 进行批量处理？ 批量处理怎么弄",
+        "如何使用 自主 AI 智能体 (Prime Agent) 进行批量处理？ 中文乱码解决",
+        "如何使用 自主 AI 智能体 (Prime Agent) 进行批量处理？ 免费版限制有哪些",
+        "如何使用 自主 AI 智能体 (Prime Agent) 进行批量处理？ 替代工具推荐",
+        "如何使用 自主 AI 智能体 (Prime Agent) 进行批量处理？ 新手上手要多久",
+        "如何使用 自主 AI 智能体 (Prime Agent) 进行批量处理？ Mac 上能用吗",
+        "如何使用 自主 AI 智能体 (Prime Agent) 进行批量处理？ 导出格式不支持怎么办",
+        "如何使用 自主 AI 智能体 (Prime Agent) 进行批量处理？ 和同类工具怎么选",
+        "如何使用 自主 AI 智能体 (Prime Agent) 进行批量处理？ 团队协作怎么用",
+        "如何使用 自主 AI 智能体 (Prime Agent) 进行批量处理？ 大型企业适用吗"
+      ]
     },
     {
       "slug": "数据库关系图-drawdb-支持哪些文件格式",
@@ -1608,11 +2759,23 @@
         "问答"
       ],
       "category": "文本清洗",
-      "keywords": "数据库关系图 (DrawDB),教程,问答",
+      "keywords": "数据库关系图 (DrawDB),教程,问答,数据库关系图 (DrawDB) 支持哪些文件格式？ 批量处理怎么弄,数据库关系图 (DrawDB) 支持哪些文件格式？ 中文乱码解决,数据库关系图 (DrawDB) 支持哪些文件格式？ 免费版限制有哪些",
       "relatedTools": [
         "数据库关系图 (DrawDB)"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "longtail": [
+        "数据库关系图 (DrawDB) 支持哪些文件格式？ 批量处理怎么弄",
+        "数据库关系图 (DrawDB) 支持哪些文件格式？ 中文乱码解决",
+        "数据库关系图 (DrawDB) 支持哪些文件格式？ 免费版限制有哪些",
+        "数据库关系图 (DrawDB) 支持哪些文件格式？ 替代工具推荐",
+        "数据库关系图 (DrawDB) 支持哪些文件格式？ 新手上手要多久",
+        "数据库关系图 (DrawDB) 支持哪些文件格式？ Mac 上能用吗",
+        "数据库关系图 (DrawDB) 支持哪些文件格式？ 导出格式不支持怎么办",
+        "数据库关系图 (DrawDB) 支持哪些文件格式？ 和同类工具怎么选",
+        "数据库关系图 (DrawDB) 支持哪些文件格式？ 团队协作怎么用",
+        "数据库关系图 (DrawDB) 支持哪些文件格式？ 大型企业适用吗"
+      ]
     },
     {
       "slug": "submit-sitemap-google-baidu",
@@ -1625,12 +2788,24 @@
         "收录"
       ],
       "category": "使用技巧",
-      "keywords": "sitemap 提交教程, 百度站长平台 sitemap, Google Search Console 收录",
+      "keywords": "sitemap 提交教程,百度站长平台 sitemap,Google Search Console 收录,网站地图提交全攻略：Google Search Console 与百度站长平台 批量处理怎么弄,网站地图提交全攻略：Google Search Console 与百度站长平台 中文乱码解决,网站地图提交全攻略：Google Search Console 与百度站长平台 免费版限制有哪些",
       "relatedTools": [
         "SitemapGen 在线生成",
         "Google Search Console"
       ],
-      "updated": "2026-08-14"
+      "updated": "2026-08-14",
+      "longtail": [
+        "网站地图提交全攻略：Google Search Console 与百度站长平台 批量处理怎么弄",
+        "网站地图提交全攻略：Google Search Console 与百度站长平台 中文乱码解决",
+        "网站地图提交全攻略：Google Search Console 与百度站长平台 免费版限制有哪些",
+        "网站地图提交全攻略：Google Search Console 与百度站长平台 替代工具推荐",
+        "网站地图提交全攻略：Google Search Console 与百度站长平台 新手上手要多久",
+        "网站地图提交全攻略：Google Search Console 与百度站长平台 Mac 上能用吗",
+        "网站地图提交全攻略：Google Search Console 与百度站长平台 导出格式不支持怎么办",
+        "网站地图提交全攻略：Google Search Console 与百度站长平台 和同类工具怎么选",
+        "网站地图提交全攻略：Google Search Console 与百度站长平台 团队协作怎么用",
+        "网站地图提交全攻略：Google Search Console 与百度站长平台 大型企业适用吗"
+      ]
     },
     {
       "slug": "如何使用-sitemapgen-在线生成-进行批量处理",
@@ -1643,11 +2818,23 @@
         "问答"
       ],
       "category": "SEO工具",
-      "keywords": "SitemapGen 在线生成,教程,问答",
+      "keywords": "SitemapGen 在线生成,教程,问答,如何使用 SitemapGen 在线生成 进行批量处理？ 批量处理怎么弄,如何使用 SitemapGen 在线生成 进行批量处理？ 中文乱码解决,如何使用 SitemapGen 在线生成 进行批量处理？ 免费版限制有哪些",
       "relatedTools": [
         "SitemapGen 在线生成"
       ],
-      "updated": "2026-08-14"
+      "updated": "2026-08-14",
+      "longtail": [
+        "如何使用 SitemapGen 在线生成 进行批量处理？ 批量处理怎么弄",
+        "如何使用 SitemapGen 在线生成 进行批量处理？ 中文乱码解决",
+        "如何使用 SitemapGen 在线生成 进行批量处理？ 免费版限制有哪些",
+        "如何使用 SitemapGen 在线生成 进行批量处理？ 替代工具推荐",
+        "如何使用 SitemapGen 在线生成 进行批量处理？ 新手上手要多久",
+        "如何使用 SitemapGen 在线生成 进行批量处理？ Mac 上能用吗",
+        "如何使用 SitemapGen 在线生成 进行批量处理？ 导出格式不支持怎么办",
+        "如何使用 SitemapGen 在线生成 进行批量处理？ 和同类工具怎么选",
+        "如何使用 SitemapGen 在线生成 进行批量处理？ 团队协作怎么用",
+        "如何使用 SitemapGen 在线生成 进行批量处理？ 大型企业适用吗"
+      ]
     },
     {
       "slug": "screaming-frog-seo-spider-支持哪些文件格式",
@@ -1660,11 +2847,23 @@
         "问答"
       ],
       "category": "SEO工具",
-      "keywords": "Screaming Frog SEO Spider,教程,问答",
+      "keywords": "Screaming Frog SEO Spider,教程,问答,Screaming Frog SEO Spider 支持哪些文件格式？ 批量处理怎么弄,Screaming Frog SEO Spider 支持哪些文件格式？ 中文乱码解决,Screaming Frog SEO Spider 支持哪些文件格式？ 免费版限制有哪些",
       "relatedTools": [
         "Screaming Frog SEO Spider"
       ],
-      "updated": "2026-08-14"
+      "updated": "2026-08-14",
+      "longtail": [
+        "Screaming Frog SEO Spider 支持哪些文件格式？ 批量处理怎么弄",
+        "Screaming Frog SEO Spider 支持哪些文件格式？ 中文乱码解决",
+        "Screaming Frog SEO Spider 支持哪些文件格式？ 免费版限制有哪些",
+        "Screaming Frog SEO Spider 支持哪些文件格式？ 替代工具推荐",
+        "Screaming Frog SEO Spider 支持哪些文件格式？ 新手上手要多久",
+        "Screaming Frog SEO Spider 支持哪些文件格式？ Mac 上能用吗",
+        "Screaming Frog SEO Spider 支持哪些文件格式？ 导出格式不支持怎么办",
+        "Screaming Frog SEO Spider 支持哪些文件格式？ 和同类工具怎么选",
+        "Screaming Frog SEO Spider 支持哪些文件格式？ 团队协作怎么用",
+        "Screaming Frog SEO Spider 支持哪些文件格式？ 大型企业适用吗"
+      ]
     },
     {
       "slug": "xml-sitemap-生成库-免费版有哪些限制",
@@ -1677,11 +2876,23 @@
         "问答"
       ],
       "category": "SEO工具",
-      "keywords": "xml-sitemap 生成库,教程,问答",
+      "keywords": "xml-sitemap 生成库,教程,问答,xml-sitemap 生成库 免费版有哪些限制？ 批量处理怎么弄,xml-sitemap 生成库 免费版有哪些限制？ 中文乱码解决,xml-sitemap 生成库 免费版有哪些限制？ 免费版限制有哪些",
       "relatedTools": [
         "xml-sitemap 生成库"
       ],
-      "updated": "2026-08-14"
+      "updated": "2026-08-14",
+      "longtail": [
+        "xml-sitemap 生成库 免费版有哪些限制？ 批量处理怎么弄",
+        "xml-sitemap 生成库 免费版有哪些限制？ 中文乱码解决",
+        "xml-sitemap 生成库 免费版有哪些限制？ 免费版限制有哪些",
+        "xml-sitemap 生成库 免费版有哪些限制？ 替代工具推荐",
+        "xml-sitemap 生成库 免费版有哪些限制？ 新手上手要多久",
+        "xml-sitemap 生成库 免费版有哪些限制？ Mac 上能用吗",
+        "xml-sitemap 生成库 免费版有哪些限制？ 导出格式不支持怎么办",
+        "xml-sitemap 生成库 免费版有哪些限制？ 和同类工具怎么选",
+        "xml-sitemap 生成库 免费版有哪些限制？ 团队协作怎么用",
+        "xml-sitemap 生成库 免费版有哪些限制？ 大型企业适用吗"
+      ]
     },
     {
       "slug": "如何在-google-search-console-中导出结果",
@@ -1694,11 +2905,23 @@
         "问答"
       ],
       "category": "SEO工具",
-      "keywords": "Google Search Console,教程,问答",
+      "keywords": "Google Search Console,教程,问答,如何在 Google Search Console 中导出结果？ 批量处理怎么弄,如何在 Google Search Console 中导出结果？ 中文乱码解决,如何在 Google Search Console 中导出结果？ 免费版限制有哪些",
       "relatedTools": [
         "Google Search Console"
       ],
-      "updated": "2026-08-14"
+      "updated": "2026-08-14",
+      "longtail": [
+        "如何在 Google Search Console 中导出结果？ 批量处理怎么弄",
+        "如何在 Google Search Console 中导出结果？ 中文乱码解决",
+        "如何在 Google Search Console 中导出结果？ 免费版限制有哪些",
+        "如何在 Google Search Console 中导出结果？ 替代工具推荐",
+        "如何在 Google Search Console 中导出结果？ 新手上手要多久",
+        "如何在 Google Search Console 中导出结果？ Mac 上能用吗",
+        "如何在 Google Search Console 中导出结果？ 导出格式不支持怎么办",
+        "如何在 Google Search Console 中导出结果？ 和同类工具怎么选",
+        "如何在 Google Search Console 中导出结果？ 团队协作怎么用",
+        "如何在 Google Search Console 中导出结果？ 大型企业适用吗"
+      ]
     },
     {
       "slug": "如何使用-cactus-compute-needle-进行批量处理",
@@ -1711,11 +2934,23 @@
         "问答"
       ],
       "category": "SEO工具",
-      "keywords": "Needle,教程,问答",
+      "keywords": "Needle,教程,问答,如何使用 Needle 进行批量处理？ 批量处理怎么弄,如何使用 Needle 进行批量处理？ 中文乱码解决,如何使用 Needle 进行批量处理？ 免费版限制有哪些",
       "relatedTools": [
         "cactus-compute/needle"
       ],
-      "updated": "2026-08-14"
+      "updated": "2026-08-14",
+      "longtail": [
+        "如何使用 Needle 进行批量处理？ 批量处理怎么弄",
+        "如何使用 Needle 进行批量处理？ 中文乱码解决",
+        "如何使用 Needle 进行批量处理？ 免费版限制有哪些",
+        "如何使用 Needle 进行批量处理？ 替代工具推荐",
+        "如何使用 Needle 进行批量处理？ 新手上手要多久",
+        "如何使用 Needle 进行批量处理？ Mac 上能用吗",
+        "如何使用 Needle 进行批量处理？ 导出格式不支持怎么办",
+        "如何使用 Needle 进行批量处理？ 和同类工具怎么选",
+        "如何使用 Needle 进行批量处理？ 团队协作怎么用",
+        "如何使用 Needle 进行批量处理？ 大型企业适用吗"
+      ]
     },
     {
       "slug": "kepano-obsidian-skills-支持哪些文件格式",
@@ -1728,11 +2963,23 @@
         "问答"
       ],
       "category": "SEO工具",
-      "keywords": "Obsidian Skills,教程,问答",
+      "keywords": "Obsidian Skills,教程,问答,Obsidian Skills 支持哪些文件格式？ 批量处理怎么弄,Obsidian Skills 支持哪些文件格式？ 中文乱码解决,Obsidian Skills 支持哪些文件格式？ 免费版限制有哪些",
       "relatedTools": [
         "kepano/obsidian-skills"
       ],
-      "updated": "2026-08-14"
+      "updated": "2026-08-14",
+      "longtail": [
+        "Obsidian Skills 支持哪些文件格式？ 批量处理怎么弄",
+        "Obsidian Skills 支持哪些文件格式？ 中文乱码解决",
+        "Obsidian Skills 支持哪些文件格式？ 免费版限制有哪些",
+        "Obsidian Skills 支持哪些文件格式？ 替代工具推荐",
+        "Obsidian Skills 支持哪些文件格式？ 新手上手要多久",
+        "Obsidian Skills 支持哪些文件格式？ Mac 上能用吗",
+        "Obsidian Skills 支持哪些文件格式？ 导出格式不支持怎么办",
+        "Obsidian Skills 支持哪些文件格式？ 和同类工具怎么选",
+        "Obsidian Skills 支持哪些文件格式？ 团队协作怎么用",
+        "Obsidian Skills 支持哪些文件格式？ 大型企业适用吗"
+      ]
     },
     {
       "slug": "anthropics-skills-免费版有哪些限制",
@@ -1745,11 +2992,23 @@
         "问答"
       ],
       "category": "SEO工具",
-      "keywords": "Skills,教程,问答",
+      "keywords": "Skills,教程,问答,Skills 免费版有哪些限制？ 批量处理怎么弄,Skills 免费版有哪些限制？ 中文乱码解决,Skills 免费版有哪些限制？ 免费版限制有哪些",
       "relatedTools": [
         "anthropics/skills"
       ],
-      "updated": "2026-08-14"
+      "updated": "2026-08-14",
+      "longtail": [
+        "Skills 免费版有哪些限制？ 批量处理怎么弄",
+        "Skills 免费版有哪些限制？ 中文乱码解决",
+        "Skills 免费版有哪些限制？ 免费版限制有哪些",
+        "Skills 免费版有哪些限制？ 替代工具推荐",
+        "Skills 免费版有哪些限制？ 新手上手要多久",
+        "Skills 免费版有哪些限制？ Mac 上能用吗",
+        "Skills 免费版有哪些限制？ 导出格式不支持怎么办",
+        "Skills 免费版有哪些限制？ 和同类工具怎么选",
+        "Skills 免费版有哪些限制？ 团队协作怎么用",
+        "Skills 免费版有哪些限制？ 大型企业适用吗"
+      ]
     },
     {
       "slug": "如何在-holaboss-ai-holaos-中导出结果",
@@ -1762,11 +3021,23 @@
         "问答"
       ],
       "category": "SEO工具",
-      "keywords": "Holaos,教程,问答",
+      "keywords": "Holaos,教程,问答,如何在 Holaos 中导出结果？ 批量处理怎么弄,如何在 Holaos 中导出结果？ 中文乱码解决,如何在 Holaos 中导出结果？ 免费版限制有哪些",
       "relatedTools": [
         "holaboss-ai/holaOS"
       ],
-      "updated": "2026-08-14"
+      "updated": "2026-08-14",
+      "longtail": [
+        "如何在 Holaos 中导出结果？ 批量处理怎么弄",
+        "如何在 Holaos 中导出结果？ 中文乱码解决",
+        "如何在 Holaos 中导出结果？ 免费版限制有哪些",
+        "如何在 Holaos 中导出结果？ 替代工具推荐",
+        "如何在 Holaos 中导出结果？ 新手上手要多久",
+        "如何在 Holaos 中导出结果？ Mac 上能用吗",
+        "如何在 Holaos 中导出结果？ 导出格式不支持怎么办",
+        "如何在 Holaos 中导出结果？ 和同类工具怎么选",
+        "如何在 Holaos 中导出结果？ 团队协作怎么用",
+        "如何在 Holaos 中导出结果？ 大型企业适用吗"
+      ]
     },
     {
       "slug": "如何使用-站点地图生成器-sitemapgen-进行批量处理",
@@ -1779,11 +3050,23 @@
         "问答"
       ],
       "category": "SEO工具",
-      "keywords": "站点地图生成器 (SitemapGen),教程,问答",
+      "keywords": "站点地图生成器 (SitemapGen),教程,问答,如何使用 站点地图生成器 (SitemapGen) 进行批量处理？ 批量处理怎么弄,如何使用 站点地图生成器 (SitemapGen) 进行批量处理？ 中文乱码解决,如何使用 站点地图生成器 (SitemapGen) 进行批量处理？ 免费版限制有哪些",
       "relatedTools": [
         "站点地图生成器 (SitemapGen)"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "longtail": [
+        "如何使用 站点地图生成器 (SitemapGen) 进行批量处理？ 批量处理怎么弄",
+        "如何使用 站点地图生成器 (SitemapGen) 进行批量处理？ 中文乱码解决",
+        "如何使用 站点地图生成器 (SitemapGen) 进行批量处理？ 免费版限制有哪些",
+        "如何使用 站点地图生成器 (SitemapGen) 进行批量处理？ 替代工具推荐",
+        "如何使用 站点地图生成器 (SitemapGen) 进行批量处理？ 新手上手要多久",
+        "如何使用 站点地图生成器 (SitemapGen) 进行批量处理？ Mac 上能用吗",
+        "如何使用 站点地图生成器 (SitemapGen) 进行批量处理？ 导出格式不支持怎么办",
+        "如何使用 站点地图生成器 (SitemapGen) 进行批量处理？ 和同类工具怎么选",
+        "如何使用 站点地图生成器 (SitemapGen) 进行批量处理？ 团队协作怎么用",
+        "如何使用 站点地图生成器 (SitemapGen) 进行批量处理？ 大型企业适用吗"
+      ]
     },
     {
       "slug": "尖叫青蛙-seo-爬虫-screaming-frog-支持哪些文件格式",
@@ -1796,11 +3079,23 @@
         "问答"
       ],
       "category": "SEO工具",
-      "keywords": "尖叫青蛙 SEO 爬虫 (Screaming Frog),教程,问答",
+      "keywords": "尖叫青蛙 SEO 爬虫 (Screaming Frog),教程,问答,尖叫青蛙 SEO 爬虫 (Screaming Frog) 支持哪些文件格式？ 批量处理怎么弄,尖叫青蛙 SEO 爬虫 (Screaming Frog) 支持哪些文件格式？ 中文乱码解决,尖叫青蛙 SEO 爬虫 (Screaming Frog) 支持哪些文件格式？ 免费版限制有哪些",
       "relatedTools": [
         "尖叫青蛙 SEO 爬虫 (Screaming Frog)"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "longtail": [
+        "尖叫青蛙 SEO 爬虫 (Screaming Frog) 支持哪些文件格式？ 批量处理怎么弄",
+        "尖叫青蛙 SEO 爬虫 (Screaming Frog) 支持哪些文件格式？ 中文乱码解决",
+        "尖叫青蛙 SEO 爬虫 (Screaming Frog) 支持哪些文件格式？ 免费版限制有哪些",
+        "尖叫青蛙 SEO 爬虫 (Screaming Frog) 支持哪些文件格式？ 替代工具推荐",
+        "尖叫青蛙 SEO 爬虫 (Screaming Frog) 支持哪些文件格式？ 新手上手要多久",
+        "尖叫青蛙 SEO 爬虫 (Screaming Frog) 支持哪些文件格式？ Mac 上能用吗",
+        "尖叫青蛙 SEO 爬虫 (Screaming Frog) 支持哪些文件格式？ 导出格式不支持怎么办",
+        "尖叫青蛙 SEO 爬虫 (Screaming Frog) 支持哪些文件格式？ 和同类工具怎么选",
+        "尖叫青蛙 SEO 爬虫 (Screaming Frog) 支持哪些文件格式？ 团队协作怎么用",
+        "尖叫青蛙 SEO 爬虫 (Screaming Frog) 支持哪些文件格式？ 大型企业适用吗"
+      ]
     },
     {
       "slug": "sitemap-生成库-xml-sitemap-免费版有哪些限制",
@@ -1813,11 +3108,23 @@
         "问答"
       ],
       "category": "SEO工具",
-      "keywords": "Sitemap 生成库 (xml-sitemap),教程,问答",
+      "keywords": "Sitemap 生成库 (xml-sitemap),教程,问答,Sitemap 生成库 (xml-sitemap) 免费版有哪些限制？ 批量处理怎么弄,Sitemap 生成库 (xml-sitemap) 免费版有哪些限制？ 中文乱码解决,Sitemap 生成库 (xml-sitemap) 免费版有哪些限制？ 免费版限制有哪些",
       "relatedTools": [
         "Sitemap 生成库 (xml-sitemap)"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "longtail": [
+        "Sitemap 生成库 (xml-sitemap) 免费版有哪些限制？ 批量处理怎么弄",
+        "Sitemap 生成库 (xml-sitemap) 免费版有哪些限制？ 中文乱码解决",
+        "Sitemap 生成库 (xml-sitemap) 免费版有哪些限制？ 免费版限制有哪些",
+        "Sitemap 生成库 (xml-sitemap) 免费版有哪些限制？ 替代工具推荐",
+        "Sitemap 生成库 (xml-sitemap) 免费版有哪些限制？ 新手上手要多久",
+        "Sitemap 生成库 (xml-sitemap) 免费版有哪些限制？ Mac 上能用吗",
+        "Sitemap 生成库 (xml-sitemap) 免费版有哪些限制？ 导出格式不支持怎么办",
+        "Sitemap 生成库 (xml-sitemap) 免费版有哪些限制？ 和同类工具怎么选",
+        "Sitemap 生成库 (xml-sitemap) 免费版有哪些限制？ 团队协作怎么用",
+        "Sitemap 生成库 (xml-sitemap) 免费版有哪些限制？ 大型企业适用吗"
+      ]
     },
     {
       "slug": "如何在-谷歌搜索控制台-google-search-console-中导出结果",
@@ -1830,11 +3137,23 @@
         "问答"
       ],
       "category": "SEO工具",
-      "keywords": "谷歌搜索控制台 (Google Search Console),教程,问答",
+      "keywords": "谷歌搜索控制台 (Google Search Console),教程,问答,如何在 谷歌搜索控制台 (Google Search Console) 中导出结果？ 批量处理怎么弄,如何在 谷歌搜索控制台 (Google Search Console) 中导出结果？ 中文乱码解决,如何在 谷歌搜索控制台 (Google Search Console) 中导出结果？ 免费版限制有哪些",
       "relatedTools": [
         "谷歌搜索控制台 (Google Search Console)"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "longtail": [
+        "如何在 谷歌搜索控制台 (Google Search Console) 中导出结果？ 批量处理怎么弄",
+        "如何在 谷歌搜索控制台 (Google Search Console) 中导出结果？ 中文乱码解决",
+        "如何在 谷歌搜索控制台 (Google Search Console) 中导出结果？ 免费版限制有哪些",
+        "如何在 谷歌搜索控制台 (Google Search Console) 中导出结果？ 替代工具推荐",
+        "如何在 谷歌搜索控制台 (Google Search Console) 中导出结果？ 新手上手要多久",
+        "如何在 谷歌搜索控制台 (Google Search Console) 中导出结果？ Mac 上能用吗",
+        "如何在 谷歌搜索控制台 (Google Search Console) 中导出结果？ 导出格式不支持怎么办",
+        "如何在 谷歌搜索控制台 (Google Search Console) 中导出结果？ 和同类工具怎么选",
+        "如何在 谷歌搜索控制台 (Google Search Console) 中导出结果？ 团队协作怎么用",
+        "如何在 谷歌搜索控制台 (Google Search Console) 中导出结果？ 大型企业适用吗"
+      ]
     },
     {
       "slug": "如何使用-数据索引框架-needle-进行批量处理",
@@ -1847,11 +3166,16 @@
         "问答"
       ],
       "category": "SEO工具",
-      "keywords": "数据索引框架 (Needle),教程,问答",
+      "keywords": "数据索引框架 (Needle),教程,问答,数据索引框架 Needle 批量处理 Excel 错误处理,Needle 数据索引框架 批量导入 CSV 文件技巧,批量处理 PDF 文件时 Needle 数据索引框架 出错怎么办",
       "relatedTools": [
         "数据索引框架 (Needle)"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "longtail": [
+        "数据索引框架 Needle 批量处理 Excel 错误处理",
+        "Needle 数据索引框架 批量导入 CSV 文件技巧",
+        "批量处理 PDF 文件时 Needle 数据索引框架 出错怎么办"
+      ]
     },
     {
       "slug": "obsidian-技能插件-obsidian-skills-支持哪些文件格式",
@@ -1864,11 +3188,16 @@
         "问答"
       ],
       "category": "SEO工具",
-      "keywords": "Obsidian 技能插件 (Obsidian Skills),教程,问答",
+      "keywords": "Obsidian 技能插件 (Obsidian Skills),教程,问答,Obsidian 技能插件 Skills 支持的文件格式对比 Markdown,Obsidian Skills 插件 支持的图片格式有哪些,Obsidian 技能插件导入 Word 文档失败怎么办",
       "relatedTools": [
         "Obsidian 技能插件 (Obsidian Skills)"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "longtail": [
+        "Obsidian 技能插件 Skills 支持的文件格式对比 Markdown",
+        "Obsidian Skills 插件 支持的图片格式有哪些",
+        "Obsidian 技能插件导入 Word 文档失败怎么办"
+      ]
     },
     {
       "slug": "智能体技能库-skills-免费版有哪些限制",
@@ -1881,11 +3210,16 @@
         "问答"
       ],
       "category": "SEO工具",
-      "keywords": "智能体技能库 (Skills),教程,问答",
+      "keywords": "智能体技能库 (Skills),教程,问答,智能体技能库 Skills 免费版功能限制说明,Skills 免费版和付费版功能对比分析,智能体技能库免费版试用期间如何无限制使用",
       "relatedTools": [
         "智能体技能库 (Skills)"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "longtail": [
+        "智能体技能库 Skills 免费版功能限制说明",
+        "Skills 免费版和付费版功能对比分析",
+        "智能体技能库免费版试用期间如何无限制使用"
+      ]
     },
     {
       "slug": "如何在-短视频自动化-holaos-中导出结果",
@@ -1898,11 +3232,16 @@
         "问答"
       ],
       "category": "SEO工具",
-      "keywords": "短视频自动化 (Holaos),教程,问答",
+      "keywords": "短视频自动化 (Holaos),教程,问答,短视频自动化 Holaos 导出视频格式选择,Holaos 导出视频时分辨率设置技巧,Holaos 导出结果如何批量下载",
       "relatedTools": [
         "短视频自动化 (Holaos)"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "longtail": [
+        "短视频自动化 Holaos 导出视频格式选择",
+        "Holaos 导出视频时分辨率设置技巧",
+        "Holaos 导出结果如何批量下载"
+      ]
     },
     {
       "slug": "如何使用-智能体技能库-skills-进行批量处理",
@@ -1915,11 +3254,16 @@
         "问答"
       ],
       "category": "SEO工具",
-      "keywords": "智能体技能库 (Skills),教程,问答",
+      "keywords": "智能体技能库 (Skills),教程,问答,智能体技能库 Skills 批量处理 Excel 文件技巧,Skills 批量处理 PDF 文件时遇到乱码如何解决,Skills 批量处理数据时遇到错误如何排查",
       "relatedTools": [
         "智能体技能库 (Skills)"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "longtail": [
+        "智能体技能库 Skills 批量处理 Excel 文件技巧",
+        "Skills 批量处理 PDF 文件时遇到乱码如何解决",
+        "Skills 批量处理数据时遇到错误如何排查"
+      ]
     },
     {
       "slug": "ladybird-浏览器-ladybird-支持哪些文件格式",
@@ -1932,11 +3276,16 @@
         "问答"
       ],
       "category": "SEO工具",
-      "keywords": "Ladybird 浏览器 (Ladybird),教程,问答",
+      "keywords": "Ladybird 浏览器 (Ladybird),教程,问答,Ladybird 浏览器支持的文件格式兼容性测试,Ladybird 浏览器如何打开特殊格式文件,Ladybird 浏览器支持哪些格式的文档预览",
       "relatedTools": [
         "Ladybird 浏览器 (Ladybird)"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "longtail": [
+        "Ladybird 浏览器支持的文件格式兼容性测试",
+        "Ladybird 浏览器如何打开特殊格式文件",
+        "Ladybird 浏览器支持哪些格式的文档预览"
+      ]
     }
   ]
 }

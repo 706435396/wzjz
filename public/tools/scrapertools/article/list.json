@@ -12,11 +12,23 @@
         "Beautiful Soup"
       ],
       "category": "Guide",
-      "keywords": "Beautiful Soup, web scraping, data extraction, HTML parsing",
+      "keywords": "Beautiful Soup,web scraping,data extraction,HTML parsing,Beautiful Soup Web Scraping Tutorial 批量处理怎么弄,Beautiful Soup Web Scraping Tutorial 中文乱码解决,Beautiful Soup Web Scraping Tutorial 免费版限制有哪些",
       "relatedTools": [
         "Beautiful Soup"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "longtail": [
+        "Beautiful Soup Web Scraping Tutorial 批量处理怎么弄",
+        "Beautiful Soup Web Scraping Tutorial 中文乱码解决",
+        "Beautiful Soup Web Scraping Tutorial 免费版限制有哪些",
+        "Beautiful Soup Web Scraping Tutorial 替代工具推荐",
+        "Beautiful Soup Web Scraping Tutorial 新手上手要多久",
+        "Beautiful Soup Web Scraping Tutorial Mac 上能用吗",
+        "Beautiful Soup Web Scraping Tutorial 导出格式不支持怎么办",
+        "Beautiful Soup Web Scraping Tutorial 和同类工具怎么选",
+        "Beautiful Soup Web Scraping Tutorial 团队协作怎么用",
+        "Beautiful Soup Web Scraping Tutorial 大型企业适用吗"
+      ]
     },
     {
       "slug": "scrapy-vs-scrapy-nyi-web-scraping-tools",
@@ -30,11 +42,23 @@
         "comparison"
       ],
       "category": "Comparison",
-      "keywords": "Scrapy, Scrapy-nyi, web scraping, comparison, data extraction",
+      "keywords": "Scrapy,Scrapy-nyi,web scraping,comparison,data extraction,Scrapy vs Scrapy-nyi: A Comparison of Web Scraping Tools 批量处理怎么弄,Scrapy vs Scrapy-nyi: A Comparison of Web Scraping Tools 中文乱码解决,Scrapy vs Scrapy-nyi: A Comparison of Web Scraping Tools 免费版限制有哪些",
       "relatedTools": [
         "Scrapy"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "longtail": [
+        "Scrapy vs Scrapy-nyi: A Comparison of Web Scraping Tools 批量处理怎么弄",
+        "Scrapy vs Scrapy-nyi: A Comparison of Web Scraping Tools 中文乱码解决",
+        "Scrapy vs Scrapy-nyi: A Comparison of Web Scraping Tools 免费版限制有哪些",
+        "Scrapy vs Scrapy-nyi: A Comparison of Web Scraping Tools 替代工具推荐",
+        "Scrapy vs Scrapy-nyi: A Comparison of Web Scraping Tools 新手上手要多久",
+        "Scrapy vs Scrapy-nyi: A Comparison of Web Scraping Tools Mac 上能用吗",
+        "Scrapy vs Scrapy-nyi: A Comparison of Web Scraping Tools 导出格式不支持怎么办",
+        "Scrapy vs Scrapy-nyi: A Comparison of Web Scraping Tools 和同类工具怎么选",
+        "Scrapy vs Scrapy-nyi: A Comparison of Web Scraping Tools 团队协作怎么用",
+        "Scrapy vs Scrapy-nyi: A Comparison of Web Scraping Tools 大型企业适用吗"
+      ]
     },
     {
       "slug": "using-selenium-for-web-scraping",
@@ -48,11 +72,23 @@
         "data extraction"
       ],
       "category": "Guide",
-      "keywords": "Selenium, web scraping, JavaScript, data extraction, Python",
+      "keywords": "Selenium,web scraping,JavaScript,data extraction,Python,Using Selenium for Web Scraping 批量处理怎么弄,Using Selenium for Web Scraping 中文乱码解决,Using Selenium for Web Scraping 免费版限制有哪些",
       "relatedTools": [
         "Selenium"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "longtail": [
+        "Using Selenium for Web Scraping 批量处理怎么弄",
+        "Using Selenium for Web Scraping 中文乱码解决",
+        "Using Selenium for Web Scraping 免费版限制有哪些",
+        "Using Selenium for Web Scraping 替代工具推荐",
+        "Using Selenium for Web Scraping 新手上手要多久",
+        "Using Selenium for Web Scraping Mac 上能用吗",
+        "Using Selenium for Web Scraping 导出格式不支持怎么办",
+        "Using Selenium for Web Scraping 和同类工具怎么选",
+        "Using Selenium for Web Scraping 团队协作怎么用",
+        "Using Selenium for Web Scraping 大型企业适用吗"
+      ]
     },
     {
       "slug": "puppeteer-vs-parsehub-web-scraping-battle",
@@ -66,12 +102,24 @@
         "comparison"
       ],
       "category": "Comparison",
-      "keywords": "Puppeteer, ParseHub, web scraping, comparison, data extraction",
+      "keywords": "Puppeteer,ParseHub,web scraping,comparison,data extraction,Puppeteer vs ParseHub: A Web Scraping Battle 批量处理怎么弄,Puppeteer vs ParseHub: A Web Scraping Battle 中文乱码解决,Puppeteer vs ParseHub: A Web Scraping Battle 免费版限制有哪些",
       "relatedTools": [
         "Puppeteer",
         "ParseHub"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "longtail": [
+        "Puppeteer vs ParseHub: A Web Scraping Battle 批量处理怎么弄",
+        "Puppeteer vs ParseHub: A Web Scraping Battle 中文乱码解决",
+        "Puppeteer vs ParseHub: A Web Scraping Battle 免费版限制有哪些",
+        "Puppeteer vs ParseHub: A Web Scraping Battle 替代工具推荐",
+        "Puppeteer vs ParseHub: A Web Scraping Battle 新手上手要多久",
+        "Puppeteer vs ParseHub: A Web Scraping Battle Mac 上能用吗",
+        "Puppeteer vs ParseHub: A Web Scraping Battle 导出格式不支持怎么办",
+        "Puppeteer vs ParseHub: A Web Scraping Battle 和同类工具怎么选",
+        "Puppeteer vs ParseHub: A Web Scraping Battle 团队协作怎么用",
+        "Puppeteer vs ParseHub: A Web Scraping Battle 大型企业适用吗"
+      ]
     }
   ]
 }

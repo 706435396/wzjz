@@ -14,11 +14,16 @@
         "Kibana"
       ],
       "category": "Guide",
-      "keywords": "ELK Stack, log analysis, Elasticsearch, Logstash, Kibana, log management",
+      "keywords": "ELK Stack,log analysis,Elasticsearch,Logstash,Kibana,log management,如何配置 ELK Stack 进行日志分析 - 实用教程,ELK Stack 在大数据分析中的应用案例,ELK Stack 集成 Kibana 的最佳实践",
       "relatedTools": [
         "ELK Stack"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "longtail": [
+        "如何配置 ELK Stack 进行日志分析 - 实用教程",
+        "ELK Stack 在大数据分析中的应用案例",
+        "ELK Stack 集成 Kibana 的最佳实践"
+      ]
     },
     {
       "slug": "compare-splunk-vs-graylog-log-analysis-tools",
@@ -33,12 +38,17 @@
         "log management"
       ],
       "category": "Comparison",
-      "keywords": "Splunk, Graylog, log analysis, comparison, log management",
+      "keywords": "Splunk,Graylog,log analysis,comparison,log management,Splunk 与 Graylog 对比分析 - 优势对比,Splunk 和 Graylog 在日志聚合能力上的差异,Splunk 和 Graylog 适用场景分析",
       "relatedTools": [
         "Splunk",
         "Graylog"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "longtail": [
+        "Splunk 与 Graylog 对比分析 - 优势对比",
+        "Splunk 和 Graylog 在日志聚合能力上的差异",
+        "Splunk 和 Graylog 适用场景分析"
+      ]
     },
     {
       "slug": "best-practices-for-log-gathering-with-wazuh",
@@ -53,11 +63,16 @@
         "best practices"
       ],
       "category": "Guide",
-      "keywords": "Wazuh, log gathering, SIEM, security, best practices",
+      "keywords": "Wazuh,log gathering,SIEM,security,best practices,Wazuh 日志收集最佳实践 - 安全监控指南,Wazuh 与其他日志管理工具的对比,Wazuh 在网络安全中的应用",
       "relatedTools": [
         "Wazuh"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "longtail": [
+        "Wazuh 日志收集最佳实践 - 安全监控指南",
+        "Wazuh 与其他日志管理工具的对比",
+        "Wazuh 在网络安全中的应用"
+      ]
     },
     {
       "slug": "datadog-vs-sumo-logic-log-analysis-comparison",
@@ -72,12 +87,17 @@
         "monitoring"
       ],
       "category": "Comparison",
-      "keywords": "Datadog, Sumo Logic, log analysis, comparison, monitoring",
+      "keywords": "Datadog,Sumo Logic,log analysis,comparison,monitoring,Datadog 与 Sumo Logic 对比评测 - 功能比较,Datadog 和 Sumo Logic 在日志分析上的差异,Datadog 和 Sumo Logic 适用企业规模",
       "relatedTools": [
         "Datadog",
         "Sumo Logic"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "longtail": [
+        "Datadog 与 Sumo Logic 对比评测 - 功能比较",
+        "Datadog 和 Sumo Logic 在日志分析上的差异",
+        "Datadog 和 Sumo Logic 适用企业规模"
+      ]
     },
     {
       "slug": "implementing-loggly-for-effective-log-management",
@@ -92,11 +112,16 @@
         "monitoring"
       ],
       "category": "Guide",
-      "keywords": "Loggly, log management, log analysis, cloud-based, monitoring",
+      "keywords": "Loggly,log management,log analysis,cloud-based,monitoring,如何实施 Loggly 进行高效日志管理 - 实施指南,Loggly 在中小企业日志管理中的应用案例,Loggly 与日志存储解决方案对比",
       "relatedTools": [
         "Loggly"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "longtail": [
+        "如何实施 Loggly 进行高效日志管理 - 实施指南",
+        "Loggly 在中小企业日志管理中的应用案例",
+        "Loggly 与日志存储解决方案对比"
+      ]
     },
     {
       "slug": "using-apache-flume-for-log-transport",
@@ -111,11 +136,16 @@
         "data storage"
       ],
       "category": "Guide",
-      "keywords": "Apache Flume, log transport, log aggregation, data collection, data storage",
+      "keywords": "Apache Flume,log transport,log aggregation,data collection,data storage,Apache Flume 在日志传输中的应用场景,Apache Flume 与 Kafka 集成教程,Apache Flume 在大数据日志处理中的应用",
       "relatedTools": [
         "Apache Flume"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "longtail": [
+        "Apache Flume 在日志传输中的应用场景",
+        "Apache Flume 与 Kafka 集成教程",
+        "Apache Flume 在大数据日志处理中的应用"
+      ]
     }
   ]
 }

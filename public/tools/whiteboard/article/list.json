@@ -12,12 +12,17 @@
         "online whiteboard"
       ],
       "category": "Guide",
-      "keywords": "Miro, remote team, collaboration, online whiteboard",
+      "keywords": "Miro,remote team,collaboration,online whiteboard,如何利用 Miro 提升远程团队协作效率,Miro 在远程会议中的实际应用案例,Miro 在项目管理中的应用技巧",
       "relatedTools": [
         "Microsoft Whiteboard",
         "Lucidchart"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "longtail": [
+        "如何利用 Miro 提升远程团队协作效率",
+        "Miro 在远程会议中的实际应用案例",
+        "Miro 在项目管理中的应用技巧"
+      ]
     },
     {
       "slug": "comparing-google-jamboard-vs-slido",
@@ -31,12 +36,17 @@
         "interactive presentations"
       ],
       "category": "Comparison",
-      "keywords": "Google Jamboard, Slido, collaboration, interactive presentations",
+      "keywords": "Google Jamboard,Slido,collaboration,interactive presentations,Google Jamboard 与 Slido 在线上会议中的功能对比,Google Jamboard 在教育场景下的优势,Slido 在企业培训中的应用",
       "relatedTools": [
         "Miro",
         "Lucidchart"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "longtail": [
+        "Google Jamboard 与 Slido 在线上会议中的功能对比",
+        "Google Jamboard 在教育场景下的优势",
+        "Slido 在企业培训中的应用"
+      ]
     },
     {
       "slug": "maximizing-productivity-with-realtimeboard",
@@ -49,12 +59,17 @@
         "project management"
       ],
       "category": "Guide",
-      "keywords": "RealtimeBoard, productivity, team collaboration, project management",
+      "keywords": "RealtimeBoard,productivity,team collaboration,project management,RealtimeBoard 如何提升团队工作效率,RealtimeBoard 在创意设计团队中的应用案例,RealtimeBoard 与其他在线白板工具的对比",
       "relatedTools": [
         "Miro",
         "Trello"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "longtail": [
+        "RealtimeBoard 如何提升团队工作效率",
+        "RealtimeBoard 在创意设计团队中的应用案例",
+        "RealtimeBoard 与其他在线白板工具的对比"
+      ]
     },
     {
       "slug": "using-canvas-for-creative-whiteboarding",
@@ -68,12 +83,17 @@
         "collaboration"
       ],
       "category": "Guide",
-      "keywords": "Canva, whiteboarding, creative presentations, collaboration",
+      "keywords": "Canva,whiteboarding,creative presentations,collaboration,Canva 白板如何应用于创意会议,Canva 白板在教育领域的使用方法,Canva 白板与其他设计工具的对比",
       "relatedTools": [
         "Miro",
         "Google Jamboard"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "longtail": [
+        "Canva 白板如何应用于创意会议",
+        "Canva 白板在教育领域的使用方法",
+        "Canva 白板与其他设计工具的对比"
+      ]
     }
   ]
 }

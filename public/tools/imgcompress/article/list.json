@@ -12,12 +12,19 @@
         "image quality"
       ],
       "category": "Guide",
-      "keywords": "image compress, optimize, web performance, image quality",
+      "keywords": "image compress,optimize,web performance,image quality,网页图片压缩最佳实践,图片压缩技巧分享,图片压缩软件使用心得",
       "relatedTools": [
         "TinyPNG",
         "ImageOptim"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "longtail": [
+        "网页图片压缩最佳实践",
+        "图片压缩技巧分享",
+        "图片压缩软件使用心得",
+        "图片压缩软件选择指南",
+        "图片压缩软件行业应用案例"
+      ]
     },
     {
       "slug": "best-webp-image-compression-tools",
@@ -30,13 +37,20 @@
         "web performance"
       ],
       "category": "Comparison",
-      "keywords": "WebP, image compression, web performance, image optimization",
+      "keywords": "WebP,image compression,web performance,image optimization,WebP 图片压缩工具对比选择,WebP 图片压缩软件操作步骤详解,WebP 图片压缩软件在网页设计中的应用",
       "relatedTools": [
         "TinyPNG",
         "ImageOptim",
         "Compressor.io"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "longtail": [
+        "WebP 图片压缩工具对比选择",
+        "WebP 图片压缩软件操作步骤详解",
+        "WebP 图片压缩软件在网页设计中的应用",
+        "WebP 图片压缩软件对图片质量的影响",
+        "WebP 图片压缩软件在移动端的应用"
+      ]
     },
     {
       "slug": "comparing-image-compression-tools-tinypng-vs-imageoptim",
@@ -50,12 +64,19 @@
         "comparison"
       ],
       "category": "Comparison",
-      "keywords": "TinyPNG, ImageOptim, image compression, comparison",
+      "keywords": "TinyPNG,ImageOptim,image compression,comparison,TinyPNG 和 ImageOptim 功能对比,图片压缩工具性能对比,图片压缩工具使用体验对比",
       "relatedTools": [
         "TinyPNG",
         "ImageOptim"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "longtail": [
+        "TinyPNG 和 ImageOptim 功能对比",
+        "图片压缩工具性能对比",
+        "图片压缩工具使用体验对比",
+        "图片压缩工具行业应用对比",
+        "图片压缩工具性价比对比"
+      ]
     },
     {
       "slug": "using-optimizilla-for-image-compression",
@@ -68,13 +89,20 @@
         "batch processing"
       ],
       "category": "Guide",
-      "keywords": "Optimizilla, image compression, batch processing, guide",
+      "keywords": "Optimizilla,image compression,batch processing,guide,Optimizilla 图片压缩软件使用教程,Optimizilla 图片压缩软件操作步骤详解,Optimizilla 图片压缩软件在网页设计中的应用",
       "relatedTools": [
         "Optimizilla",
         "TinyPNG",
         "ImageOptim"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "longtail": [
+        "Optimizilla 图片压缩软件使用教程",
+        "Optimizilla 图片压缩软件操作步骤详解",
+        "Optimizilla 图片压缩软件在网页设计中的应用",
+        "Optimizilla 图片压缩软件对图片质量的影响",
+        "Optimizilla 图片压缩软件在图片处理中的应用"
+      ]
     }
   ]
 }

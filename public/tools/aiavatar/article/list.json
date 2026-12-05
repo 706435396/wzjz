@@ -12,12 +12,24 @@
         "pfp maker"
       ],
       "category": "Guide",
-      "keywords": "ai avatar generator, personalized profile picture, social media avatar, AI avatar tools",
+      "keywords": "ai avatar generator,personalized profile picture,social media avatar,AI avatar tools,AI头像生成器使用教程,个性化头像制作方法,AI头像生成软件对比",
       "relatedTools": [
         "DeepArt.io",
         "ThisPersonDoesNotExist.com"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "longtail": [
+        "AI头像生成器使用教程",
+        "个性化头像制作方法",
+        "AI头像生成软件对比",
+        "头像生成器免费使用",
+        "头像生成设计灵感",
+        "头像生成软件下载",
+        "头像生成软件评测",
+        "头像生成软件使用心得",
+        "头像生成软件教程分享",
+        "头像生成软件案例"
+      ]
     },
     {
       "slug": "comparing-the-best-ai-avatar-generators-for-unique-creations",
@@ -31,13 +43,25 @@
         "AI tools"
       ],
       "category": "Comparison",
-      "keywords": "best AI avatar generators, unique avatar creation, AI tools comparison, personalized avatars",
+      "keywords": "best AI avatar generators,unique avatar creation,AI tools comparison,personalized avatars,AI头像生成器对比评测,最佳AI头像生成器推荐,头像生成器功能对比",
       "relatedTools": [
         "DeepArt.io",
         "ThisPersonDoesNotExist.com",
         "MyMiniFace"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "longtail": [
+        "AI头像生成器对比评测",
+        "最佳AI头像生成器推荐",
+        "头像生成器功能对比",
+        "头像生成器适用场景分析",
+        "头像生成器免费版推荐",
+        "头像生成器下载",
+        "头像生成器使用教程分享",
+        "头像生成器评测",
+        "头像生成器案例分享",
+        "头像生成器使用心得"
+      ]
     },
     {
       "slug": "step-by-step-guide-to-creating-an-anime-style-avatar-with-faceyourmanga",
@@ -51,11 +75,23 @@
         "anime style"
       ],
       "category": "Guide",
-      "keywords": "FaceYourManga guide, anime avatar creation, AI avatar generator, anime style avatar",
+      "keywords": "FaceYourManga guide,anime avatar creation,AI avatar generator,anime style avatar,FaceYourManga动漫头像制作教程,动漫头像生成步骤,动漫头像设计技巧",
       "relatedTools": [
         "FaceYourManga"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "longtail": [
+        "FaceYourManga动漫头像制作教程",
+        "动漫头像生成步骤",
+        "动漫头像设计技巧",
+        "动漫头像生成软件推荐",
+        "动漫头像设计灵感",
+        "动漫头像定制教程",
+        "动漫头像生成软件使用",
+        "动漫头像生成器体验",
+        "动漫头像设计教程分享",
+        "动漫头像生成软件评测"
+      ]
     },
     {
       "slug": "the-top-features-to-look-for-in-an-ai-avatar-generator",
@@ -69,13 +105,25 @@
         "AI tools"
       ],
       "category": "Guide",
-      "keywords": "AI avatar generator features, customization options, AI tools, avatar creation",
+      "keywords": "AI avatar generator features,customization options,AI tools,avatar creation,AI头像生成器功能对比,AI头像生成器使用技巧,AI头像生成器适用场景分析",
       "relatedTools": [
         "DeepArt.io",
         "ThisPersonDoesNotExist.com",
         "Avatars.com"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "longtail": [
+        "AI头像生成器功能对比",
+        "AI头像生成器使用技巧",
+        "AI头像生成器适用场景分析",
+        "AI头像生成器免费版推荐",
+        "AI头像生成器下载",
+        "AI头像生成器使用教程分享",
+        "AI头像生成器评测",
+        "AI头像生成器案例分享",
+        "AI头像生成器使用心得",
+        "AI头像生成器推荐"
+      ]
     }
   ]
 }

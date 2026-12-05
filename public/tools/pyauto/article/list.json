@@ -12,11 +12,23 @@
         "selenium"
       ],
       "category": "Guide",
-      "keywords": "selenium, python automation, web automation",
+      "keywords": "selenium,python automation,web automation,Get Started with Selenium for Web Automation 批量处理怎么弄,Get Started with Selenium for Web Automation 中文乱码解决,Get Started with Selenium for Web Automation 免费版限制有哪些",
       "relatedTools": [
         "Selenium"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "longtail": [
+        "Get Started with Selenium for Web Automation 批量处理怎么弄",
+        "Get Started with Selenium for Web Automation 中文乱码解决",
+        "Get Started with Selenium for Web Automation 免费版限制有哪些",
+        "Get Started with Selenium for Web Automation 替代工具推荐",
+        "Get Started with Selenium for Web Automation 新手上手要多久",
+        "Get Started with Selenium for Web Automation Mac 上能用吗",
+        "Get Started with Selenium for Web Automation 导出格式不支持怎么办",
+        "Get Started with Selenium for Web Automation 和同类工具怎么选",
+        "Get Started with Selenium for Web Automation 团队协作怎么用",
+        "Get Started with Selenium for Web Automation 大型企业适用吗"
+      ]
     },
     {
       "slug": "using-pyautogui-for-screen-automation",
@@ -29,11 +41,23 @@
         "PyAutoGUI"
       ],
       "category": "Guide",
-      "keywords": "pyautogui, python automation, screen automation",
+      "keywords": "pyautogui,python automation,screen automation,Using PyAutoGUI for Screen Automation 批量处理怎么弄,Using PyAutoGUI for Screen Automation 中文乱码解决,Using PyAutoGUI for Screen Automation 免费版限制有哪些",
       "relatedTools": [
         "PyAutoGUI"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "longtail": [
+        "Using PyAutoGUI for Screen Automation 批量处理怎么弄",
+        "Using PyAutoGUI for Screen Automation 中文乱码解决",
+        "Using PyAutoGUI for Screen Automation 免费版限制有哪些",
+        "Using PyAutoGUI for Screen Automation 替代工具推荐",
+        "Using PyAutoGUI for Screen Automation 新手上手要多久",
+        "Using PyAutoGUI for Screen Automation Mac 上能用吗",
+        "Using PyAutoGUI for Screen Automation 导出格式不支持怎么办",
+        "Using PyAutoGUI for Screen Automation 和同类工具怎么选",
+        "Using PyAutoGUI for Screen Automation 团队协作怎么用",
+        "Using PyAutoGUI for Screen Automation 大型企业适用吗"
+      ]
     },
     {
       "slug": "data-analysis-with-pandas-in-python",
@@ -46,11 +70,23 @@
         "Pandas"
       ],
       "category": "Guide",
-      "keywords": "pandas, python automation, data analysis",
+      "keywords": "pandas,python automation,data analysis,Data Analysis with Pandas in Python 批量处理怎么弄,Data Analysis with Pandas in Python 中文乱码解决,Data Analysis with Pandas in Python 免费版限制有哪些",
       "relatedTools": [
         "Pandas"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "longtail": [
+        "Data Analysis with Pandas in Python 批量处理怎么弄",
+        "Data Analysis with Pandas in Python 中文乱码解决",
+        "Data Analysis with Pandas in Python 免费版限制有哪些",
+        "Data Analysis with Pandas in Python 替代工具推荐",
+        "Data Analysis with Pandas in Python 新手上手要多久",
+        "Data Analysis with Pandas in Python Mac 上能用吗",
+        "Data Analysis with Pandas in Python 导出格式不支持怎么办",
+        "Data Analysis with Pandas in Python 和同类工具怎么选",
+        "Data Analysis with Pandas in Python 团队协作怎么用",
+        "Data Analysis with Pandas in Python 大型企业适用吗"
+      ]
     },
     {
       "slug": "scrapy-tutorial-for-web-scraping",
@@ -63,11 +99,23 @@
         "Scrapy"
       ],
       "category": "Guide",
-      "keywords": "scrapy, python automation, web scraping",
+      "keywords": "scrapy,python automation,web scraping,Scrapy Tutorial for Web Scraping 批量处理怎么弄,Scrapy Tutorial for Web Scraping 中文乱码解决,Scrapy Tutorial for Web Scraping 免费版限制有哪些",
       "relatedTools": [
         "Scrapy"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "longtail": [
+        "Scrapy Tutorial for Web Scraping 批量处理怎么弄",
+        "Scrapy Tutorial for Web Scraping 中文乱码解决",
+        "Scrapy Tutorial for Web Scraping 免费版限制有哪些",
+        "Scrapy Tutorial for Web Scraping 替代工具推荐",
+        "Scrapy Tutorial for Web Scraping 新手上手要多久",
+        "Scrapy Tutorial for Web Scraping Mac 上能用吗",
+        "Scrapy Tutorial for Web Scraping 导出格式不支持怎么办",
+        "Scrapy Tutorial for Web Scraping 和同类工具怎么选",
+        "Scrapy Tutorial for Web Scraping 团队协作怎么用",
+        "Scrapy Tutorial for Web Scraping 大型企业适用吗"
+      ]
     }
   ]
 }

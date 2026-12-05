@@ -14,12 +14,19 @@
         "certbot"
       ],
       "category": "Guide",
-      "keywords": "install, letsencrypt, certbot, ssl certificate, tls encryption",
+      "keywords": "install,letsencrypt,certbot,ssl certificate,tls encryption,Let's Encrypt Certbot 安装配置教程,使用Certbot安装Let's Encrypt证书步骤,Certbot与Let's Encrypt结合使用技巧",
       "relatedTools": [
         "Let's Encrypt",
         "Certbot"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "longtail": [
+        "Let's Encrypt Certbot 安装配置教程",
+        "使用Certbot安装Let's Encrypt证书步骤",
+        "Certbot与Let's Encrypt结合使用技巧",
+        "Let's Encrypt Certbot 在WordPress中的应用",
+        "Let's Encrypt Certbot 高级配置"
+      ]
     },
     {
       "slug": "comparing-ssl-tools-lets-encrypt-vs-comodo-ca",
@@ -34,12 +41,19 @@
         "comodo ca"
       ],
       "category": "Comparison",
-      "keywords": "letsencrypt, comodo ca, ssl certificate comparison, certificate authority",
+      "keywords": "letsencrypt,comodo ca,ssl certificate comparison,certificate authority,Let's Encrypt 与 Comodo CA 对比分析,不同CA证书的优缺点对比,Let's Encrypt 在企业级应用中的局限性",
       "relatedTools": [
         "Let's Encrypt",
         "Comodo CA"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "longtail": [
+        "Let's Encrypt 与 Comodo CA 对比分析",
+        "不同CA证书的优缺点对比",
+        "Let's Encrypt 在企业级应用中的局限性",
+        "Comodo CA 与其他CA对比分析",
+        "Let's Encrypt 与其他证书颁发机构对比"
+      ]
     },
     {
       "slug": "configuring-openssl-for-ssl-tls-encryption",
@@ -54,11 +68,18 @@
         "encryption"
       ],
       "category": "Guide",
-      "keywords": "configure, openssl, ssl tls encryption, server security",
+      "keywords": "configure,openssl,ssl tls encryption,server security,OpenSSL SSL/TLS加密配置教程,SSL/TLS加密配置优化方法,OpenSSL SSL/TLS加密配置常见问题解答",
       "relatedTools": [
         "OpenSSL"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "longtail": [
+        "OpenSSL SSL/TLS加密配置教程",
+        "SSL/TLS加密配置优化方法",
+        "OpenSSL SSL/TLS加密配置常见问题解答",
+        "OpenSSL SSL/TLS加密配置在Web服务器中的应用",
+        "OpenSSL SSL/TLS加密配置进阶技巧"
+      ]
     },
     {
       "slug": "acme-server-configuration-for-ssl-certificates",
@@ -73,12 +94,19 @@
         "letsencrypt"
       ],
       "category": "Guide",
-      "keywords": "acme server, ssl certificate, letsencrypt, certificate automation",
+      "keywords": "acme server,ssl certificate,letsencrypt,certificate automation,ACME Server SSL证书配置教程,ACME Server SSL证书申请流程,ACME Server SSL证书配置优化方法",
       "relatedTools": [
         "ACME Server",
         "Let's Encrypt"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "longtail": [
+        "ACME Server SSL证书配置教程",
+        "ACME Server SSL证书申请流程",
+        "ACME Server SSL证书配置优化方法",
+        "ACME Server SSL证书配置常见问题解答",
+        "ACME Server SSL证书配置进阶技巧"
+      ]
     }
   ]
 }

@@ -12,11 +12,23 @@
         "web server"
       ],
       "category": "Guide",
-      "keywords": "Apache, Ubuntu, web server, installation, configuration",
+      "keywords": "Apache,Ubuntu,web server,installation,configuration,Setting Up Apache Web Server on Ubuntu 批量处理怎么弄,Setting Up Apache Web Server on Ubuntu 中文乱码解决,Setting Up Apache Web Server on Ubuntu 免费版限制有哪些",
       "relatedTools": [
         "Apache"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "longtail": [
+        "Setting Up Apache Web Server on Ubuntu 批量处理怎么弄",
+        "Setting Up Apache Web Server on Ubuntu 中文乱码解决",
+        "Setting Up Apache Web Server on Ubuntu 免费版限制有哪些",
+        "Setting Up Apache Web Server on Ubuntu 替代工具推荐",
+        "Setting Up Apache Web Server on Ubuntu 新手上手要多久",
+        "Setting Up Apache Web Server on Ubuntu Mac 上能用吗",
+        "Setting Up Apache Web Server on Ubuntu 导出格式不支持怎么办",
+        "Setting Up Apache Web Server on Ubuntu 和同类工具怎么选",
+        "Setting Up Apache Web Server on Ubuntu 团队协作怎么用",
+        "Setting Up Apache Web Server on Ubuntu 大型企业适用吗"
+      ]
     },
     {
       "slug": "comparing-nginx-and-apache-for-web-servers",
@@ -30,12 +42,24 @@
         "comparison"
       ],
       "category": "Comparison",
-      "keywords": "Nginx, Apache, web server, performance, configuration",
+      "keywords": "Nginx,Apache,web server,performance,configuration,Comparing Nginx and Apache for Web Servers 批量处理怎么弄,Comparing Nginx and Apache for Web Servers 中文乱码解决,Comparing Nginx and Apache for Web Servers 免费版限制有哪些",
       "relatedTools": [
         "Apache",
         "Nginx"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "longtail": [
+        "Comparing Nginx and Apache for Web Servers 批量处理怎么弄",
+        "Comparing Nginx and Apache for Web Servers 中文乱码解决",
+        "Comparing Nginx and Apache for Web Servers 免费版限制有哪些",
+        "Comparing Nginx and Apache for Web Servers 替代工具推荐",
+        "Comparing Nginx and Apache for Web Servers 新手上手要多久",
+        "Comparing Nginx and Apache for Web Servers Mac 上能用吗",
+        "Comparing Nginx and Apache for Web Servers 导出格式不支持怎么办",
+        "Comparing Nginx and Apache for Web Servers 和同类工具怎么选",
+        "Comparing Nginx and Apache for Web Servers 团队协作怎么用",
+        "Comparing Nginx and Apache for Web Servers 大型企业适用吗"
+      ]
     },
     {
       "slug": "configuring-docker-for-postgresql-database",
@@ -49,12 +73,24 @@
         "configuration"
       ],
       "category": "Guide",
-      "keywords": "Docker, PostgreSQL, database, configuration, deployment",
+      "keywords": "Docker,PostgreSQL,database,configuration,deployment,Configuring Docker for PostgreSQL Database 批量处理怎么弄,Configuring Docker for PostgreSQL Database 中文乱码解决,Configuring Docker for PostgreSQL Database 免费版限制有哪些",
       "relatedTools": [
         "Docker",
         "PostgreSQL"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "longtail": [
+        "Configuring Docker for PostgreSQL Database 批量处理怎么弄",
+        "Configuring Docker for PostgreSQL Database 中文乱码解决",
+        "Configuring Docker for PostgreSQL Database 免费版限制有哪些",
+        "Configuring Docker for PostgreSQL Database 替代工具推荐",
+        "Configuring Docker for PostgreSQL Database 新手上手要多久",
+        "Configuring Docker for PostgreSQL Database Mac 上能用吗",
+        "Configuring Docker for PostgreSQL Database 导出格式不支持怎么办",
+        "Configuring Docker for PostgreSQL Database 和同类工具怎么选",
+        "Configuring Docker for PostgreSQL Database 团队协作怎么用",
+        "Configuring Docker for PostgreSQL Database 大型企业适用吗"
+      ]
     },
     {
       "slug": "using-ansible-for-automated-server-deployment",
@@ -68,11 +104,23 @@
         "configuration"
       ],
       "category": "Guide",
-      "keywords": "Ansible, server deployment, automation, configuration, playbook",
+      "keywords": "Ansible,server deployment,automation,configuration,playbook,Using Ansible for Automated Server Deployment 批量处理怎么弄,Using Ansible for Automated Server Deployment 中文乱码解决,Using Ansible for Automated Server Deployment 免费版限制有哪些",
       "relatedTools": [
         "Ansible"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "longtail": [
+        "Using Ansible for Automated Server Deployment 批量处理怎么弄",
+        "Using Ansible for Automated Server Deployment 中文乱码解决",
+        "Using Ansible for Automated Server Deployment 免费版限制有哪些",
+        "Using Ansible for Automated Server Deployment 替代工具推荐",
+        "Using Ansible for Automated Server Deployment 新手上手要多久",
+        "Using Ansible for Automated Server Deployment Mac 上能用吗",
+        "Using Ansible for Automated Server Deployment 导出格式不支持怎么办",
+        "Using Ansible for Automated Server Deployment 和同类工具怎么选",
+        "Using Ansible for Automated Server Deployment 团队协作怎么用",
+        "Using Ansible for Automated Server Deployment 大型企业适用吗"
+      ]
     }
   ]
 }

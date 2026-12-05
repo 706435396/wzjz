@@ -13,12 +13,15 @@
         "comparison"
       ],
       "category": "Comparison",
-      "keywords": "database comparison, sql client comparison, db gui comparison",
+      "keywords": "database comparison,sql client comparison,db gui comparison,MySQL Workbench 与 SQL Server Management Studio 功能对比",
       "relatedTools": [
         "MySQL Workbench",
         "Microsoft SQL Server Management Studio"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "longtail": [
+        "MySQL Workbench 与 SQL Server Management Studio 功能对比"
+      ]
     },
     {
       "slug": "using-postgresql-with-phpmyadmin-for-effective-database-management",
@@ -33,12 +36,15 @@
         "PostgreSQL"
       ],
       "category": "Guide",
-      "keywords": "phpMyAdmin, PostgreSQL, database management, SQL client, db gui",
+      "keywords": "phpMyAdmin,PostgreSQL,database management,SQL client,db gui,phpMyAdmin 与 PostgreSQL 整合管理最佳实践",
       "relatedTools": [
         "phpMyAdmin",
         "PostgreSQL"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "longtail": [
+        "phpMyAdmin 与 PostgreSQL 整合管理最佳实践"
+      ]
     },
     {
       "slug": "optimizing-your-database-with-sqlyog-for-mysql",
@@ -53,12 +59,15 @@
         "SQLyog"
       ],
       "category": "Guide",
-      "keywords": "MySQL optimization, SQL client, db gui, SQLyog, database performance",
+      "keywords": "MySQL optimization,SQL client,db gui,SQLyog,database performance,SQLyog MySQL数据库优化技巧分享",
       "relatedTools": [
         "MySQL Workbench",
         "SQLyog"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "longtail": [
+        "SQLyog MySQL数据库优化技巧分享"
+      ]
     },
     {
       "slug": "mastering-the-postgresql-administration-with-pgadmin",
@@ -73,12 +82,15 @@
         "pgAdmin"
       ],
       "category": "Guide",
-      "keywords": "PostgreSQL administration, SQL client, db gui, pgAdmin, database management",
+      "keywords": "PostgreSQL administration,SQL client,db gui,pgAdmin,database management,pgAdmin PostgreSQL数据库管理进阶技巧",
       "relatedTools": [
         "PostgreSQL",
         "pgAdmin"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "longtail": [
+        "pgAdmin PostgreSQL数据库管理进阶技巧"
+      ]
     }
   ]
 }

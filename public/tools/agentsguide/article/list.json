@@ -12,11 +12,23 @@
         "Google Cloud"
       ],
       "category": "Guide",
-      "keywords": "Dialogflow, conversational AI, Google Cloud, AI agent, autonomous agent, agent framework",
+      "keywords": "Dialogflow,conversational AI,Google Cloud,AI agent,autonomous agent,agent framework,Building a Conversational AI Agent with Dialogflow 批量处理怎么弄,Building a Conversational AI Agent with Dialogflow 中文乱码解决,Building a Conversational AI Agent with Dialogflow 免费版限制有哪些",
       "relatedTools": [
         "Dialogflow"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "longtail": [
+        "Building a Conversational AI Agent with Dialogflow 批量处理怎么弄",
+        "Building a Conversational AI Agent with Dialogflow 中文乱码解决",
+        "Building a Conversational AI Agent with Dialogflow 免费版限制有哪些",
+        "Building a Conversational AI Agent with Dialogflow 替代工具推荐",
+        "Building a Conversational AI Agent with Dialogflow 新手上手要多久",
+        "Building a Conversational AI Agent with Dialogflow Mac 上能用吗",
+        "Building a Conversational AI Agent with Dialogflow 导出格式不支持怎么办",
+        "Building a Conversational AI Agent with Dialogflow 和同类工具怎么选",
+        "Building a Conversational AI Agent with Dialogflow 团队协作怎么用",
+        "Building a Conversational AI Agent with Dialogflow 大型企业适用吗"
+      ]
     },
     {
       "slug": "comparing-ai-agents-rasa-vs-dialogflow",
@@ -30,12 +42,24 @@
         "comparison"
       ],
       "category": "Comparison",
-      "keywords": "Rasa, Dialogflow, AI agent, autonomous agent, agent framework, comparison",
+      "keywords": "Rasa,Dialogflow,AI agent,autonomous agent,agent framework,comparison,Comparing AI Agents: Rasa vs Dialogflow 批量处理怎么弄,Comparing AI Agents: Rasa vs Dialogflow 中文乱码解决,Comparing AI Agents: Rasa vs Dialogflow 免费版限制有哪些",
       "relatedTools": [
         "Rasa",
         "Dialogflow"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "longtail": [
+        "Comparing AI Agents: Rasa vs Dialogflow 批量处理怎么弄",
+        "Comparing AI Agents: Rasa vs Dialogflow 中文乱码解决",
+        "Comparing AI Agents: Rasa vs Dialogflow 免费版限制有哪些",
+        "Comparing AI Agents: Rasa vs Dialogflow 替代工具推荐",
+        "Comparing AI Agents: Rasa vs Dialogflow 新手上手要多久",
+        "Comparing AI Agents: Rasa vs Dialogflow Mac 上能用吗",
+        "Comparing AI Agents: Rasa vs Dialogflow 导出格式不支持怎么办",
+        "Comparing AI Agents: Rasa vs Dialogflow 和同类工具怎么选",
+        "Comparing AI Agents: Rasa vs Dialogflow 团队协作怎么用",
+        "Comparing AI Agents: Rasa vs Dialogflow 大型企业适用吗"
+      ]
     },
     {
       "slug": "how-to-integrate-your-ai-agent-with-microsoft-bot-framework",
@@ -49,11 +73,23 @@
         "Azure"
       ],
       "category": "Guide",
-      "keywords": "Microsoft Bot Framework, AI agent, bot integration, Azure, AI agent, autonomous agent, agent framework",
+      "keywords": "Microsoft Bot Framework,AI agent,bot integration,Azure,autonomous agent,agent framework,How to Integrate Your AI Agent with Microsoft Bot Framework 批量处理怎么弄,How to Integrate Your AI Agent with Microsoft Bot Framework 中文乱码解决,How to Integrate Your AI Agent with Microsoft Bot Framework 免费版限制有哪些",
       "relatedTools": [
         "Microsoft Bot Framework"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "longtail": [
+        "How to Integrate Your AI Agent with Microsoft Bot Framework 批量处理怎么弄",
+        "How to Integrate Your AI Agent with Microsoft Bot Framework 中文乱码解决",
+        "How to Integrate Your AI Agent with Microsoft Bot Framework 免费版限制有哪些",
+        "How to Integrate Your AI Agent with Microsoft Bot Framework 替代工具推荐",
+        "How to Integrate Your AI Agent with Microsoft Bot Framework 新手上手要多久",
+        "How to Integrate Your AI Agent with Microsoft Bot Framework Mac 上能用吗",
+        "How to Integrate Your AI Agent with Microsoft Bot Framework 导出格式不支持怎么办",
+        "How to Integrate Your AI Agent with Microsoft Bot Framework 和同类工具怎么选",
+        "How to Integrate Your AI Agent with Microsoft Bot Framework 团队协作怎么用",
+        "How to Integrate Your AI Agent with Microsoft Bot Framework 大型企业适用吗"
+      ]
     },
     {
       "slug": "maximizing-conversational-experience-with-ada",
@@ -67,11 +103,23 @@
         "personalization"
       ],
       "category": "Guide",
-      "keywords": "Ada, conversational AI, customer experience, personalization, AI agent, autonomous agent, agent framework",
+      "keywords": "Ada,conversational AI,customer experience,personalization,AI agent,autonomous agent,agent framework,Maximizing the Conversational Experience with Ada 批量处理怎么弄,Maximizing the Conversational Experience with Ada 中文乱码解决,Maximizing the Conversational Experience with Ada 免费版限制有哪些",
       "relatedTools": [
         "Ada"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "longtail": [
+        "Maximizing the Conversational Experience with Ada 批量处理怎么弄",
+        "Maximizing the Conversational Experience with Ada 中文乱码解决",
+        "Maximizing the Conversational Experience with Ada 免费版限制有哪些",
+        "Maximizing the Conversational Experience with Ada 替代工具推荐",
+        "Maximizing the Conversational Experience with Ada 新手上手要多久",
+        "Maximizing the Conversational Experience with Ada Mac 上能用吗",
+        "Maximizing the Conversational Experience with Ada 导出格式不支持怎么办",
+        "Maximizing the Conversational Experience with Ada 和同类工具怎么选",
+        "Maximizing the Conversational Experience with Ada 团队协作怎么用",
+        "Maximizing the Conversational Experience with Ada 大型企业适用吗"
+      ]
     }
   ]
 }

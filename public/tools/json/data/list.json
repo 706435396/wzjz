@@ -36,7 +36,20 @@
         "Step: Review and save the result\nWhen done, the tool shows the result. Export, copy the link, or save locally.\nCheck:\nIf unhappy, click \"Regenerate\" or tweak the prompt and try again.",
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
-      "detail": "JSONLint is an essential tool for developers working with JSON data. It serves as an online JSON validator and formatter, ensuring that your JSON code is syntactically correct and well-formatted. The tool provides syntax highlighting, making it easier to identify and correct errors in your JSON code. Key features include real-time validation, automatic formatting, and support for both standard and non-standard JSON formats. JSONLint is ideal for developers who need to quickly check the validity of their JSON data, debug JSON-related issues, and ensure compliance with JSON standards. While it is a powerful tool for JSON validation, it lacks advanced features like JSON schema validation and may not handle complex JSON structures with nested objects and arrays efficiently."
+      "detail": "JSONLint is an essential tool for developers working with JSON data. It serves as an online JSON validator and formatter, ensuring that your JSON code is syntactically correct and well-formatted. The tool provides syntax highlighting, making it easier to identify and correct errors in your JSON code. Key features include real-time validation, automatic formatting, and support for both standard and non-standard JSON formats. JSONLint is ideal for developers who need to quickly check the validity of their JSON data, debug JSON-related issues, and ensure compliance with JSON standards. While it is a powerful tool for JSON validation, it lacks advanced features like JSON schema validation and may not handle complex JSON structures with nested objects and arrays efficiently.",
+      "longtail": [
+        "JSONLint 批量处理怎么弄",
+        "JSONLint 中文乱码解决",
+        "JSONLint 免费版限制有哪些",
+        "JSONLint 替代工具推荐",
+        "JSONLint 新手上手要多久",
+        "JSONLint Mac 上能用吗",
+        "JSONLint 导出格式不支持怎么办",
+        "JSONLint 和同类工具怎么选",
+        "JSONLint 团队协作怎么用",
+        "JSONLint 大型企业适用吗"
+      ],
+      "keywords": "JSONLint 批量处理怎么弄,JSONLint 中文乱码解决,JSONLint 免费版限制有哪些"
     },
     {
       "name": "JSONEditor Online",
@@ -73,7 +86,20 @@
         "Step: Review and save the result\nWhen done, the tool shows the result. Export, copy the link, or save locally.\nCheck:\nIf unhappy, click \"Regenerate\" or tweak the prompt and try again.",
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
-      "detail": "JSONEditor Online is a versatile and interactive JSON editor designed for developers who need to work with JSON data. It offers syntax highlighting, real-time validation, and formatting, making it easier to manage and manipulate JSON objects and arrays. The editor supports a wide range of JSON features, including nested objects, arrays, and custom data types. Key features include a user-friendly interface, support for large JSON files, and the ability to export and import JSON data. JSONEditor Online is particularly useful for developers who need to collaborate on JSON projects, as it allows multiple users to work on the same JSON document simultaneously. However, it may not be the best choice for complex JSON transformations or when working with extremely large JSON files due to performance limitations."
+      "detail": "JSONEditor Online is a versatile and interactive JSON editor designed for developers who need to work with JSON data. It offers syntax highlighting, real-time validation, and formatting, making it easier to manage and manipulate JSON objects and arrays. The editor supports a wide range of JSON features, including nested objects, arrays, and custom data types. Key features include a user-friendly interface, support for large JSON files, and the ability to export and import JSON data. JSONEditor Online is particularly useful for developers who need to collaborate on JSON projects, as it allows multiple users to work on the same JSON document simultaneously. However, it may not be the best choice for complex JSON transformations or when working with extremely large JSON files due to performance limitations.",
+      "longtail": [
+        "JSONEditor Online 批量处理怎么弄",
+        "JSONEditor Online 中文乱码解决",
+        "JSONEditor Online 免费版限制有哪些",
+        "JSONEditor Online 替代工具推荐",
+        "JSONEditor Online 新手上手要多久",
+        "JSONEditor Online Mac 上能用吗",
+        "JSONEditor Online 导出格式不支持怎么办",
+        "JSONEditor Online 和同类工具怎么选",
+        "JSONEditor Online 团队协作怎么用",
+        "JSONEditor Online 大型企业适用吗"
+      ],
+      "keywords": "JSONEditor Online 批量处理怎么弄,JSONEditor Online 中文乱码解决,JSONEditor Online 免费版限制有哪些"
     },
     {
       "name": "JSON Formatter",
@@ -110,13 +136,26 @@
         "Step: Review and save the result\nWhen done, the tool shows the result. Export, copy the link, or save locally.\nCheck:\nIf unhappy, click \"Regenerate\" or tweak the prompt and try again.",
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
-      "detail": "JSON Formatter is a simple yet efficient tool for formatting and validating JSON data. It provides a straightforward interface that allows users to paste their JSON code and receive a well-formatted version in return. The tool automatically indents and organizes the JSON data, making it easier to read and understand. Key features include real-time validation, support for both standard and non-standard JSON formats, and the ability to customize the formatting options. JSON Formatter is ideal for developers who need to quickly format their JSON data for readability or for debugging purposes. However, it lacks advanced features like JSON schema validation and may not be suitable for complex JSON structures with nested objects and arrays."
+      "detail": "JSON Formatter is a simple yet efficient tool for formatting and validating JSON data. It provides a straightforward interface that allows users to paste their JSON code and receive a well-formatted version in return. The tool automatically indents and organizes the JSON data, making it easier to read and understand. Key features include real-time validation, support for both standard and non-standard JSON formats, and the ability to customize the formatting options. JSON Formatter is ideal for developers who need to quickly format their JSON data for readability or for debugging purposes. However, it lacks advanced features like JSON schema validation and may not be suitable for complex JSON structures with nested objects and arrays.",
+      "longtail": [
+        "JSON Formatter 批量处理怎么弄",
+        "JSON Formatter 中文乱码解决",
+        "JSON Formatter 免费版限制有哪些",
+        "JSON Formatter 替代工具推荐",
+        "JSON Formatter 新手上手要多久",
+        "JSON Formatter Mac 上能用吗",
+        "JSON Formatter 导出格式不支持怎么办",
+        "JSON Formatter 和同类工具怎么选",
+        "JSON Formatter 团队协作怎么用",
+        "JSON Formatter 大型企业适用吗"
+      ],
+      "keywords": "JSON Formatter 批量处理怎么弄,JSON Formatter 中文乱码解决,JSON Formatter 免费版限制有哪些"
     },
     {
       "name": "Online JSON Editor",
       "originName": "Online JSON Editor",
       "url": "https://www.jsoneditor.io/",
-      "desc": "Online JSON editor with syntax highlighting, validation, and formatting",
+      "desc": "JSON在线编辑器，具备语法高亮、验证与格式化功能",
       "category": "Dev",
       "tags": [
         "json editor",
@@ -147,7 +186,20 @@
         "Step: Review and save the result\nWhen done, the tool shows the result. Export, copy the link, or save locally.\nCheck:\nIf unhappy, click \"Regenerate\" or tweak the prompt and try again.",
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
-      "detail": "Online JSON Editor is a comprehensive tool designed for developers who require a robust JSON editing experience. It offers syntax highlighting, real-time validation, and formatting, making it easier to create, modify, and validate JSON data. The editor supports a wide range of JSON features, including nested objects, arrays, and custom data types. Key features include a user-friendly interface, support for large JSON files, and the ability to export and import JSON data. Online JSON Editor is particularly useful for developers who need to collaborate on JSON projects, as it allows multiple users to work on the same JSON document simultaneously. However, it may not be the best choice for complex JSON transformations or when working with extremely large JSON files due to performance limitations."
+      "detail": "Online JSON Editor is a comprehensive tool designed for developers who require a robust JSON editing experience. It offers syntax highlighting, real-time validation, and formatting, making it easier to create, modify, and validate JSON data. The editor supports a wide range of JSON features, including nested objects, arrays, and custom data types. Key features include a user-friendly interface, support for large JSON files, and the ability to export and import JSON data. Online JSON Editor is particularly useful for developers who need to collaborate on JSON projects, as it allows multiple users to work on the same JSON document simultaneously. However, it may not be the best choice for complex JSON transformations or when working with extremely large JSON files due to performance limitations.",
+      "longtail": [
+        "Online JSON Editor 批量处理怎么弄",
+        "Online JSON Editor 中文乱码解决",
+        "Online JSON Editor 免费版限制有哪些",
+        "Online JSON Editor 替代工具推荐",
+        "Online JSON Editor 新手上手要多久",
+        "Online JSON Editor Mac 上能用吗",
+        "Online JSON Editor 导出格式不支持怎么办",
+        "Online JSON Editor 和同类工具怎么选",
+        "Online JSON Editor 团队协作怎么用",
+        "Online JSON Editor 大型企业适用吗"
+      ],
+      "keywords": "Online JSON Editor 批量处理怎么弄,Online JSON Editor 中文乱码解决,Online JSON Editor 免费版限制有哪些"
     },
     {
       "name": "JSONPath",
@@ -185,7 +237,20 @@
         "Step: Start and run your first task\nRun the example command from the project and watch the terminal output.\nCode:\nnpm run example\nCheck:\nIf the program prints results (no red Error text), you have it working.",
         "Step: Troubleshooting\nFailing the first local deploy is normal. Common issues:\n1. Dependency version mismatch → use the Python/Node version the repo recommends;\n2. Key not working → check your environment variables;\n3. Cannot reach the model API → switch mirror or provider.\nTip:\nSee more examples in \"Related tutorials\" below, or click \"Visit official site\"."
       ],
-      "detail": "JSONPath is a powerful tool for querying JSON documents using a path expression language. It allows developers to extract specific data from JSON objects and arrays, making it easier to manipulate and process JSON data. Key features include support for a wide range of JSON query operations, such as filtering, mapping, and transforming JSON data. JSONPath is particularly useful for developers who need to perform complex data extraction and manipulation tasks on JSON documents. It is widely used in various programming languages and frameworks, making it a versatile tool for JSON data processing. However, JSONPath may have a steep learning curve for beginners, and it may not be suitable for all types of JSON data due to its specific query capabilities."
+      "detail": "JSONPath is a powerful tool for querying JSON documents using a path expression language. It allows developers to extract specific data from JSON objects and arrays, making it easier to manipulate and process JSON data. Key features include support for a wide range of JSON query operations, such as filtering, mapping, and transforming JSON data. JSONPath is particularly useful for developers who need to perform complex data extraction and manipulation tasks on JSON documents. It is widely used in various programming languages and frameworks, making it a versatile tool for JSON data processing. However, JSONPath may have a steep learning curve for beginners, and it may not be suitable for all types of JSON data due to its specific query capabilities.",
+      "longtail": [
+        "JSONPath 批量处理怎么弄",
+        "JSONPath 中文乱码解决",
+        "JSONPath 免费版限制有哪些",
+        "JSONPath 替代工具推荐",
+        "JSONPath 新手上手要多久",
+        "JSONPath Mac 上能用吗",
+        "JSONPath 导出格式不支持怎么办",
+        "JSONPath 和同类工具怎么选",
+        "JSONPath 团队协作怎么用",
+        "JSONPath 大型企业适用吗"
+      ],
+      "keywords": "JSONPath 批量处理怎么弄,JSONPath 中文乱码解决,JSONPath 免费版限制有哪些"
     },
     {
       "name": "JSON Encoder/Decoder",
@@ -221,7 +286,20 @@
         "Step: Review and save the result\nWhen done, the tool shows the result. Export, copy the link, or save locally.\nCheck:\nIf unhappy, click \"Regenerate\" or tweak the prompt and try again.",
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
-      "detail": "The JSON Encoder/Decoder tool is designed for developers who work with JSON data, a lightweight data interchange format widely used in web applications. This tool allows users to convert JSON data to string format and back, making it easier to manipulate and transmit JSON data. Key features include a user-friendly interface, support for both encoding and decoding, and the ability to handle large JSON files. It is ideal for web developers, data scientists, and anyone working with JSON data. The tool is suitable for users of all skill levels. While the tool is efficient and straightforward, it may not offer advanced features such as data validation or integration with other development tools, which could be limitations for some users."
+      "detail": "The JSON Encoder/Decoder tool is designed for developers who work with JSON data, a lightweight data interchange format widely used in web applications. This tool allows users to convert JSON data to string format and back, making it easier to manipulate and transmit JSON data. Key features include a user-friendly interface, support for both encoding and decoding, and the ability to handle large JSON files. It is ideal for web developers, data scientists, and anyone working with JSON data. The tool is suitable for users of all skill levels. While the tool is efficient and straightforward, it may not offer advanced features such as data validation or integration with other development tools, which could be limitations for some users.",
+      "longtail": [
+        "JSON Encoder/Decoder 批量处理怎么弄",
+        "JSON Encoder/Decoder 中文乱码解决",
+        "JSON Encoder/Decoder 免费版限制有哪些",
+        "JSON Encoder/Decoder 替代工具推荐",
+        "JSON Encoder/Decoder 新手上手要多久",
+        "JSON Encoder/Decoder Mac 上能用吗",
+        "JSON Encoder/Decoder 导出格式不支持怎么办",
+        "JSON Encoder/Decoder 和同类工具怎么选",
+        "JSON Encoder/Decoder 团队协作怎么用",
+        "JSON Encoder/Decoder 大型企业适用吗"
+      ],
+      "keywords": "JSON Encoder/Decoder 批量处理怎么弄,JSON Encoder/Decoder 中文乱码解决,JSON Encoder/Decoder 免费版限制有哪些"
     },
     {
       "name": "JSON Viewer",
@@ -258,7 +336,20 @@
         "Step: Review and save the result\nWhen done, the tool shows the result. Export, copy the link, or save locally.\nCheck:\nIf unhappy, click \"Regenerate\" or tweak the prompt and try again.",
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
-      "detail": "The JSON Viewer tool is a powerful browser extension designed to simplify the process of inspecting and editing JSON data directly within the browser. This tool is particularly useful for developers who frequently work with JSON files, as it allows for a more intuitive and efficient way to view and modify JSON data without the need to switch between different applications. Key features of the JSON Viewer include a user-friendly interface that provides a clear and structured view of JSON data, support for nested objects and arrays, and the ability to expand and collapse sections for easier navigation. The tool also offers syntax highlighting to enhance readability and a search function to quickly locate specific values or keys within the JSON structure. It is ideal for both beginners and experienced developers, as it caters to a wide range of JSON manipulation needs. While the JSON Viewer is highly effective for its intended purpose, it may lack advanced features that some developers might require for complex JSON data manipulation tasks."
+      "detail": "The JSON Viewer tool is a powerful browser extension designed to simplify the process of inspecting and editing JSON data directly within the browser. This tool is particularly useful for developers who frequently work with JSON files, as it allows for a more intuitive and efficient way to view and modify JSON data without the need to switch between different applications. Key features of the JSON Viewer include a user-friendly interface that provides a clear and structured view of JSON data, support for nested objects and arrays, and the ability to expand and collapse sections for easier navigation. The tool also offers syntax highlighting to enhance readability and a search function to quickly locate specific values or keys within the JSON structure. It is ideal for both beginners and experienced developers, as it caters to a wide range of JSON manipulation needs. While the JSON Viewer is highly effective for its intended purpose, it may lack advanced features that some developers might require for complex JSON data manipulation tasks.",
+      "longtail": [
+        "JSON Viewer 批量处理怎么弄",
+        "JSON Viewer 中文乱码解决",
+        "JSON Viewer 免费版限制有哪些",
+        "JSON Viewer 替代工具推荐",
+        "JSON Viewer 新手上手要多久",
+        "JSON Viewer Mac 上能用吗",
+        "JSON Viewer 导出格式不支持怎么办",
+        "JSON Viewer 和同类工具怎么选",
+        "JSON Viewer 团队协作怎么用",
+        "JSON Viewer 大型企业适用吗"
+      ],
+      "keywords": "JSON Viewer 批量处理怎么弄,JSON Viewer 中文乱码解决,JSON Viewer 免费版限制有哪些"
     },
     {
       "name": "WhoisXML API",
@@ -295,7 +386,20 @@
         "Step: Review and save the result\nWhen done, the tool shows the result. Export, copy the link, or save locally.\nCheck:\nIf unhappy, click \"Regenerate\" or tweak the prompt and try again.",
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
-      "detail": "WhoisXML API is a robust whois lookup and domain research API designed for developers and businesses that require comprehensive domain information. The API provides real-time access to domain registration details, including domain ownership, registration history, and domain availability. Key features include support for multiple WHOIS servers, real-time domain search, and comprehensive domain reports. WhoisXML API is ideal for developers building domain-related applications, SEO specialists, and businesses conducting domain due diligence. Pros: Extensive domain information, real-time data access, customizable API. Limitations: The API can be complex to integrate and may require technical expertise, and the pricing can be prohibitive for small-scale users."
+      "detail": "WhoisXML API is a robust whois lookup and domain research API designed for developers and businesses that require comprehensive domain information. The API provides real-time access to domain registration details, including domain ownership, registration history, and domain availability. Key features include support for multiple WHOIS servers, real-time domain search, and comprehensive domain reports. WhoisXML API is ideal for developers building domain-related applications, SEO specialists, and businesses conducting domain due diligence. Pros: Extensive domain information, real-time data access, customizable API. Limitations: The API can be complex to integrate and may require technical expertise, and the pricing can be prohibitive for small-scale users.",
+      "longtail": [
+        "WhoisXML API 批量处理怎么弄",
+        "WhoisXML API 中文乱码解决",
+        "WhoisXML API 免费版限制有哪些",
+        "WhoisXML API 替代工具推荐",
+        "WhoisXML API 新手上手要多久",
+        "WhoisXML API Mac 上能用吗",
+        "WhoisXML API 导出格式不支持怎么办",
+        "WhoisXML API 和同类工具怎么选",
+        "WhoisXML API 团队协作怎么用",
+        "WhoisXML API 大型企业适用吗"
+      ],
+      "keywords": "WhoisXML API 批量处理怎么弄,WhoisXML API 中文乱码解决,WhoisXML API 免费版限制有哪些"
     }
   ]
 }

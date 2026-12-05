@@ -12,12 +12,17 @@
         "AI tools"
       ],
       "category": "Guide",
-      "keywords": "AI Writer, content creation, AI tools",
+      "keywords": "AI Writer,content creation,AI tools,Articoolo vs. MarketMuse SEO 差异分析,Articoolo vs. MarketMuse 适用场景对比,Articoolo vs. MarketMuse 效果评估",
       "relatedTools": [
         "AI Writer",
         "Articoolo"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "longtail": [
+        "Articoolo vs. MarketMuse SEO 差异分析",
+        "Articoolo vs. MarketMuse 适用场景对比",
+        "Articoolo vs. MarketMuse 效果评估"
+      ]
     },
     {
       "slug": "comparison-of-ai-content-generators-articoolo-vs-marketmuse",
@@ -31,12 +36,17 @@
         "SEO"
       ],
       "category": "Comparison",
-      "keywords": "Articoolo, MarketMuse, AI content generators, SEO",
+      "keywords": "Articoolo,MarketMuse,AI content generators,SEO,Copysmith 提高内容生产效率技巧,Copysmith 适合营销团队吗,Copysmith 与其他营销工具对比",
       "relatedTools": [
         "Articoolo",
         "MarketMuse"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "longtail": [
+        "Copysmith 提高内容生产效率技巧",
+        "Copysmith 适合营销团队吗",
+        "Copysmith 与其他营销工具对比"
+      ]
     },
     {
       "slug": "maximizing-your-content-efficiency-with-copysmith",
@@ -49,12 +59,17 @@
         "AI content tools"
       ],
       "category": "Guide",
-      "keywords": "Copysmith, content efficiency, AI content tools",
+      "keywords": "Copysmith,content efficiency,AI content tools,Retrieval Augmented Generation 实施步骤,Retrieval Augmented Generation 与传统生成对比,Retrieval Augmented Generation 适合内容类型",
       "relatedTools": [
         "Copysmith",
         "Jasper"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "longtail": [
+        "Retrieval Augmented Generation 实施步骤",
+        "Retrieval Augmented Generation 与传统生成对比",
+        "Retrieval Augmented Generation 适合内容类型"
+      ]
     },
     {
       "slug": "implementing-retrieval-augmented-generation-in-your-content-strategy",
@@ -67,12 +82,17 @@
         "AI technology"
       ],
       "category": "Guide",
-      "keywords": "RAG, content strategy, AI technology",
+      "keywords": "RAG,content strategy,AI technology,RagAI 在教育行业的应用案例,RagAI 在新闻行业的应用分析,RagAI 在企业培训中的应用",
       "relatedTools": [
         "RagAI",
         "RetrieverGen"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "longtail": [
+        "RagAI 在教育行业的应用案例",
+        "RagAI 在新闻行业的应用分析",
+        "RagAI 在企业培训中的应用"
+      ]
     }
   ]
 }

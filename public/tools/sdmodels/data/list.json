@@ -37,7 +37,20 @@
         "Step: Review and save the result\nWhen done, the tool shows the result. Export, copy the link, or save locally.\nCheck:\nIf unhappy, click \"Regenerate\" or tweak the prompt and try again.",
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
-      "detail": "Stable Diffusion is an open-source AI model designed for text-to-image generation. It utilizes deep learning techniques to create high-quality images based on textual descriptions. Key features of Stable Diffusion include the ability to generate images from scratch, fine-tuning of existing images, and the capability to combine multiple text prompts to create complex images. It is suitable for artists, designers, and anyone interested in creating unique visual content. The tool is known for its ease of use and the flexibility it offers in terms of customization. However, it may require a significant amount of computational resources to run, and the learning curve can be steep for beginners."
+      "detail": "Stable Diffusion is an open-source AI model designed for text-to-image generation. It utilizes deep learning techniques to create high-quality images based on textual descriptions. Key features of Stable Diffusion include the ability to generate images from scratch, fine-tuning of existing images, and the capability to combine multiple text prompts to create complex images. It is suitable for artists, designers, and anyone interested in creating unique visual content. The tool is known for its ease of use and the flexibility it offers in terms of customization. However, it may require a significant amount of computational resources to run, and the learning curve can be steep for beginners.",
+      "longtail": [
+        "Stable Diffusion 生成动漫风格图片教程",
+        "LAION-5B 与 CompVis Diffusion 模型在中文文本上的表现对比",
+        "如何利用 CompVis 模型处理风景照片细节",
+        "Imaginary 工具在商业插画创作中的应用案例",
+        "DeepArt.io 转换照片成艺术作品的操作步骤",
+        "Deep Dream Generator 生成抽象艺术作品技巧",
+        "Artbreeder 调整模型参数制作个性化头像方法",
+        "Deep Dream Generator (DeepAI) 处理复杂图像的技巧",
+        "NightCafe Creator 适合新手的艺术创作教程",
+        "如何用 Stable Diffusion 制作肖像画教程"
+      ],
+      "keywords": "Stable Diffusion 生成动漫风格图片教程,LAION-5B 与 CompVis Diffusion 模型在中文文本上的表现对比,如何利用 CompVis 模型处理风景照片细节"
     },
     {
       "name": "LAION-5B",
@@ -75,7 +88,20 @@
         "Step: Review and save the result\nWhen done, the tool shows the result. Export, copy the link, or save locally.\nCheck:\nIf unhappy, click \"Regenerate\" or tweak the prompt and try again.",
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
-      "detail": "LAION-5B is a large-scale language model specifically designed for text-to-image generation. It is trained on a vast dataset of text and images, allowing it to generate highly accurate and diverse images based on textual inputs. Key features of LAION-5B include its ability to understand complex text descriptions, generate images with high resolution, and support for a wide range of image styles. It is ideal for professionals in the creative industry, such as graphic designers, illustrators, and content creators. While LAION-5B offers powerful capabilities, it may be limited by the computational resources required for training and inference, and it may not always produce the desired results without careful prompt engineering."
+      "detail": "LAION-5B is a large-scale language model specifically designed for text-to-image generation. It is trained on a vast dataset of text and images, allowing it to generate highly accurate and diverse images based on textual inputs. Key features of LAION-5B include its ability to understand complex text descriptions, generate images with high resolution, and support for a wide range of image styles. It is ideal for professionals in the creative industry, such as graphic designers, illustrators, and content creators. While LAION-5B offers powerful capabilities, it may be limited by the computational resources required for training and inference, and it may not always produce the desired results without careful prompt engineering.",
+      "longtail": [
+        "LAION-5B 模型在生成图像时常见问题及解决方法",
+        "在 Linux 系统上运行 CompVis Diffusion 模型的步骤",
+        "Imaginary 工具如何实现文字到风景图像的转换",
+        "DeepArt.io 转换照片成梵高风格的具体操作",
+        "Deep Dream Generator 生成星空效果参数设置",
+        "Artbreeder 制作动物图像的进阶技巧",
+        "Deep Dream Generator (DeepAI) 与其他 AI 图像生成工具的对比",
+        "NightCafe Creator 在手机端使用的操作指南",
+        "如何用 Stable Diffusion 制作具有文化特色的肖像画",
+        "Comparing CompVis Diffusion Models with LAION-5B 在实际项目中的应用"
+      ],
+      "keywords": "LAION-5B 模型在生成图像时常见问题及解决方法,在 Linux 系统上运行 CompVis Diffusion 模型的步骤,Imaginary 工具如何实现文字到风景图像的转换"
     },
     {
       "name": "CompVis Diffusion Models",
@@ -114,7 +140,20 @@
         "Step: Start and run your first task\nRun the example command from the project and watch the terminal output.\nCode:\n./run.sh\nCheck:\nIf the program prints results (no red Error text), you have it working.",
         "Step: Troubleshooting\nFailing the first local deploy is normal. Common issues:\n1. Dependency version mismatch → use the Python/Node version the repo recommends;\n2. Key not working → check your environment variables;\n3. Cannot reach the model API → switch mirror or provider.\nTip:\nSee more examples in \"Related tutorials\" below, or click \"Visit official site\"."
       ],
-      "detail": "CompVis Diffusion Models is a collection of diffusion models designed for image generation. These models are based on the principles of diffusion and denoising, which allow them to create realistic and detailed images from noise. Key features of CompVis Diffusion Models include the ability to generate images with high fidelity, support for various artistic styles, and the flexibility to combine different models for specific tasks. It is a valuable tool for researchers and developers in the field of computer vision and AI. However, the complexity of these models can make them challenging to implement and optimize, and they may require specialized knowledge to utilize effectively."
+      "detail": "CompVis Diffusion Models is a collection of diffusion models designed for image generation. These models are based on the principles of diffusion and denoising, which allow them to create realistic and detailed images from noise. Key features of CompVis Diffusion Models include the ability to generate images with high fidelity, support for various artistic styles, and the flexibility to combine different models for specific tasks. It is a valuable tool for researchers and developers in the field of computer vision and AI. However, the complexity of these models can make them challenging to implement and optimize, and they may require specialized knowledge to utilize effectively.",
+      "longtail": [
+        "Stable Diffusion 在设计行业中的使用案例",
+        "LAION-5B 模型在生成图像时的性能优化技巧",
+        "CompVis Diffusion 模型在处理复杂场景时的表现",
+        "Imaginary 工具如何结合用户需求定制图像",
+        "DeepArt.io 转换照片成电影海报的教程",
+        "Deep Dream Generator 生成人物肖像的细节处理",
+        "Artbreeder 制作卡通角色的设计灵感来源",
+        "Deep Dream Generator (DeepAI) 在艺术创作中的应用边界",
+        "NightCafe Creator 在儿童绘画教育中的应用",
+        "Mastering the Imaginary App for Creative Image Generation 的进阶教程"
+      ],
+      "keywords": "Stable Diffusion 在设计行业中的使用案例,LAION-5B 模型在生成图像时的性能优化技巧,CompVis Diffusion 模型在处理复杂场景时的表现"
     },
     {
       "name": "Imaginary",
@@ -152,7 +191,20 @@
         "Step: Review and save the result\nWhen done, the tool shows the result. Export, copy the link, or save locally.\nCheck:\nIf unhappy, click \"Regenerate\" or tweak the prompt and try again.",
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
-      "detail": "Imaginary is an AI-powered text-to-image generation tool that enables users to create images based on textual descriptions. It leverages advanced machine learning algorithms to transform text prompts into visually compelling images. Key features of Imaginary include a user-friendly interface, support for a wide range of image styles and genres, and the ability to generate images in real-time. It is suitable for content creators, educators, and anyone looking to produce unique visual content quickly and easily. While Imaginary offers a convenient and accessible way to create images, it may have limitations in terms of image quality and the complexity of the text prompts it can handle."
+      "detail": "Imaginary is an AI-powered text-to-image generation tool that enables users to create images based on textual descriptions. It leverages advanced machine learning algorithms to transform text prompts into visually compelling images. Key features of Imaginary include a user-friendly interface, support for a wide range of image styles and genres, and the ability to generate images in real-time. It is suitable for content creators, educators, and anyone looking to produce unique visual content quickly and easily. While Imaginary offers a convenient and accessible way to create images, it may have limitations in terms of image quality and the complexity of the text prompts it can handle.",
+      "longtail": [
+        "Stable Diffusion 模型在免费额度内如何高效使用",
+        "LAION-5B 模型与其他大型语言模型的成本对比",
+        "CompVis Diffusion 模型在运行时对硬件的要求",
+        "Imaginary 工具的免费版本功能限制",
+        "DeepArt.io 提供的付费服务有哪些",
+        "Deep Dream Generator 生成图像的速度优化",
+        "Artbreeder 在设计游戏角色时的成本控制",
+        "Deep Dream Generator (DeepAI) 的个性化定制服务",
+        "NightCafe Creator 的订阅模式介绍",
+        "How to Use Stable Diffusion for Portraits 的进阶技巧"
+      ],
+      "keywords": "Stable Diffusion 模型在免费额度内如何高效使用,LAION-5B 模型与其他大型语言模型的成本对比,CompVis Diffusion 模型在运行时对硬件的要求"
     },
     {
       "name": "DeepArt.io",
@@ -190,7 +242,20 @@
         "Step: Review and save the result\nWhen done, the tool shows the result. Export, copy the link, or save locally.\nCheck:\nIf unhappy, click \"Regenerate\" or tweak the prompt and try again.",
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
-      "detail": "DeepArt.io is an AI-powered tool that allows users to create art from photographs using deep learning algorithms. It analyzes the style of a chosen piece of art and applies it to a user's photograph, resulting in a unique and artistic transformation. Key features of DeepArt.io include a wide selection of artistic styles to choose from, the ability to adjust the level of style transfer, and the option to create multiple variations of the same image. It is perfect for artists, photographers, and anyone interested in experimenting with different artistic styles. However, DeepArt.io may not always produce the desired results, and the quality of the output can vary depending on the input image and the chosen style."
+      "detail": "DeepArt.io is an AI-powered tool that allows users to create art from photographs using deep learning algorithms. It analyzes the style of a chosen piece of art and applies it to a user's photograph, resulting in a unique and artistic transformation. Key features of DeepArt.io include a wide selection of artistic styles to choose from, the ability to adjust the level of style transfer, and the option to create multiple variations of the same image. It is perfect for artists, photographers, and anyone interested in experimenting with different artistic styles. However, DeepArt.io may not always produce the desired results, and the quality of the output can vary depending on the input image and the chosen style.",
+      "longtail": [
+        "Stable Diffusion 模型在 Mac 和 Windows 上的兼容性",
+        "LAION-5B 模型在移动设备上的运行表现",
+        "CompVis Diffusion 模型在跨平台使用时的注意事项",
+        "Imaginary 工具在不同操作系统上的运行速度对比",
+        "DeepArt.io 在线服务的稳定性和安全性",
+        "Deep Dream Generator 生成图像的跨浏览器兼容性",
+        "Artbreeder 在不同设计软件中的使用技巧",
+        "Deep Dream Generator (DeepAI) 的网络依赖性",
+        "NightCafe Creator 在不同屏幕尺寸下的显示效果",
+        "How to Use Stable Diffusion for Portraits 的跨平台教程"
+      ],
+      "keywords": "Stable Diffusion 模型在 Mac 和 Windows 上的兼容性,LAION-5B 模型在移动设备上的运行表现,CompVis Diffusion 模型在跨平台使用时的注意事项"
     },
     {
       "name": "Deep Dream Generator",
@@ -228,7 +293,20 @@
         "Step: Review and save the result\nWhen done, the tool shows the result. Export, copy the link, or save locally.\nCheck:\nIf unhappy, click \"Regenerate\" or tweak the prompt and try again.",
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
-      "detail": "Deep Dream Generator is an AI tool that creates dreamlike images from photographs by enhancing the features of the image using deep learning. It applies neural network filters to amplify the textures, patterns, and details in the image, resulting in surreal and visually striking outputs. Key features of Deep Dream Generator include a variety of filters and settings to customize the dreamlike effect, the ability to save and share generated images, and compatibility with a wide range of image formats. It is a popular tool among artists, photographers, and enthusiasts interested in exploring the creative possibilities of AI. However, the process of generating Deep Dream images can be computationally intensive, and the results may not always align with the user's expectations."
+      "detail": "Deep Dream Generator is an AI tool that creates dreamlike images from photographs by enhancing the features of the image using deep learning. It applies neural network filters to amplify the textures, patterns, and details in the image, resulting in surreal and visually striking outputs. Key features of Deep Dream Generator include a variety of filters and settings to customize the dreamlike effect, the ability to save and share generated images, and compatibility with a wide range of image formats. It is a popular tool among artists, photographers, and enthusiasts interested in exploring the creative possibilities of AI. However, the process of generating Deep Dream images can be computationally intensive, and the results may not always align with the user's expectations.",
+      "longtail": [
+        "Stable Diffusion 模型适合初学者的上手难度",
+        "LAION-5B 模型的学习曲线分析",
+        "CompVis Diffusion 模型的高级操作技巧",
+        "Imaginary 工具的快速入门教程",
+        "DeepArt.io 转换照片成艺术作品的进阶教程",
+        "Deep Dream Generator 生成图像的参数调整技巧",
+        "Artbreeder 制作图像的进阶设计方法",
+        "Deep Dream Generator (DeepAI) 的进阶使用技巧",
+        "NightCafe Creator 在艺术创作中的进阶应用",
+        "How to Use Stable Diffusion for Portraits 的进阶教程"
+      ],
+      "keywords": "Stable Diffusion 模型适合初学者的上手难度,LAION-5B 模型的学习曲线分析,CompVis Diffusion 模型的高级操作技巧"
     },
     {
       "name": "Artbreeder",
@@ -266,13 +344,26 @@
         "Step: Review and save the result\nWhen done, the tool shows the result. Export, copy the link, or save locally.\nCheck:\nIf unhappy, click \"Regenerate\" or tweak the prompt and try again.",
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
-      "detail": "Artbreeder is an AI-powered tool designed for creating and modifying images with ease. It leverages the power of artificial intelligence to allow users to generate unique and visually stunning images by combining various elements. Key features include a user-friendly interface, a vast library of images and styles, and the ability to fine-tune the results using intuitive sliders. Artbreeder is ideal for artists, designers, and anyone looking to explore the creative potential of AI in image creation. The tool is suitable for both beginners and experienced users, as it offers a range of pre-set options as well as full customization. Pros include its intuitive design, vast creative possibilities, and the ability to quickly generate new ideas. Limitations may include a learning curve for new users and the need for a reliable internet connection due to its cloud-based nature."
+      "detail": "Artbreeder is an AI-powered tool designed for creating and modifying images with ease. It leverages the power of artificial intelligence to allow users to generate unique and visually stunning images by combining various elements. Key features include a user-friendly interface, a vast library of images and styles, and the ability to fine-tune the results using intuitive sliders. Artbreeder is ideal for artists, designers, and anyone looking to explore the creative potential of AI in image creation. The tool is suitable for both beginners and experienced users, as it offers a range of pre-set options as well as full customization. Pros include its intuitive design, vast creative possibilities, and the ability to quickly generate new ideas. Limitations may include a learning curve for new users and the need for a reliable internet connection due to its cloud-based nature.",
+      "longtail": [
+        "Stable Diffusion 模型在制作海报设计时的应用",
+        "LAION-5B 模型在广告创意设计中的应用案例",
+        "CompVis Diffusion 模型在游戏角色设计中的应用",
+        "Imaginary 工具在书籍插图设计中的应用",
+        "DeepArt.io 转换照片成艺术作品的行业应用",
+        "Deep Dream Generator 生成图像在影视特效中的应用",
+        "Artbreeder 在时尚设计中的应用案例",
+        "Deep Dream Generator (DeepAI) 在虚拟现实中的应用",
+        "NightCafe Creator 在教育领域的应用案例",
+        "How to Use Stable Diffusion for Portraits 在摄影行业中的应用"
+      ],
+      "keywords": "Stable Diffusion 模型在制作海报设计时的应用,LAION-5B 模型在广告创意设计中的应用案例,CompVis Diffusion 模型在游戏角色设计中的应用"
     },
     {
       "name": "Deep Dream Generator (DeepAI)",
       "originName": "Deep Dream Generator (DeepAI)",
       "url": "https://deepai.org/tools/deep-dream-generator",
-      "desc": "AI tool for creating dreamlike images from photographs",
+      "desc": "利用AI技术从照片中生成梦幻般图像的工具",
       "category": "AI Guide",
       "tags": [
         "stable diffusion",
@@ -304,13 +395,26 @@
         "Step: Review and save the result\nWhen done, the tool shows the result. Export, copy the link, or save locally.\nCheck:\nIf unhappy, click \"Regenerate\" or tweak the prompt and try again.",
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
-      "detail": "Deep Dream Generator (DeepAI) is an AI tool that transforms photographs into dreamlike images, harnessing the power of deep learning algorithms. It allows users to explore the surreal and abstract aspects of their images by emphasizing features and patterns that the AI detects. Key features include a simple upload process, real-time preview of the transformation, and the ability to adjust the intensity of the dream effect. Deep Dream Generator is perfect for photographers, artists, and anyone interested in experimenting with the visual possibilities of AI. It is accessible to users of all skill levels, with no prior knowledge of AI required. Pros include its ease of use, the unique and creative results it produces, and the ability to quickly generate new images. Limitations may include the potential for less predictable outcomes and the need for high-quality input images to achieve the best results."
+      "detail": "Deep Dream Generator (DeepAI) is an AI tool that transforms photographs into dreamlike images, harnessing the power of deep learning algorithms. It allows users to explore the surreal and abstract aspects of their images by emphasizing features and patterns that the AI detects. Key features include a simple upload process, real-time preview of the transformation, and the ability to adjust the intensity of the dream effect. Deep Dream Generator is perfect for photographers, artists, and anyone interested in experimenting with the visual possibilities of AI. It is accessible to users of all skill levels, with no prior knowledge of AI required. Pros include its ease of use, the unique and creative results it produces, and the ability to quickly generate new images. Limitations may include the potential for less predictable outcomes and the need for high-quality input images to achieve the best results.",
+      "longtail": [
+        "Deep Dream Generator (DeepAI) 批量处理怎么弄",
+        "Deep Dream Generator (DeepAI) 中文乱码解决",
+        "Deep Dream Generator (DeepAI) 免费版限制有哪些",
+        "Deep Dream Generator (DeepAI) 替代工具推荐",
+        "Deep Dream Generator (DeepAI) 新手上手要多久",
+        "Deep Dream Generator (DeepAI) Mac 上能用吗",
+        "Deep Dream Generator (DeepAI) 导出格式不支持怎么办",
+        "Deep Dream Generator (DeepAI) 和同类工具怎么选",
+        "Deep Dream Generator (DeepAI) 团队协作怎么用",
+        "Deep Dream Generator (DeepAI) 大型企业适用吗"
+      ],
+      "keywords": "Deep Dream Generator (DeepAI) 批量处理怎么弄,Deep Dream Generator (DeepAI) 中文乱码解决,Deep Dream Generator (DeepAI) 免费版限制有哪些"
     },
     {
       "name": "NightCafe Creator",
       "originName": "NightCafe Creator",
       "url": "https://www.nightcafe.studio/",
-      "desc": "AI-powered tool for creating art from text descriptions",
+      "desc": "文本描述生成艺术作品的AI工具",
       "category": "AI Guide",
       "tags": [
         "stable diffusion",
@@ -342,7 +446,20 @@
         "Step: Review and save the result\nWhen done, the tool shows the result. Export, copy the link, or save locally.\nCheck:\nIf unhappy, click \"Regenerate\" or tweak the prompt and try again.",
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
-      "detail": "NightCafe Creator is an AI-powered tool that allows users to create art from text descriptions. By inputting a description of the desired scene or subject, NightCafe generates a corresponding piece of art, ranging from abstract to realistic, based on the AI's interpretation of the text. Key features include a wide range of artistic styles, the ability to adjust the generated art, and the option to create animations. This tool is perfect for writers, artists, and anyone looking to bring their imagination to life through visual art. It is particularly useful for visualizing book covers, concept art, and personalized gifts. Pros include its ability to produce unique and tailored art, the ease of use, and the flexibility to experiment with different artistic styles. Limitations may include the potential for the AI to misinterpret the text, resulting in images that don't exactly match the user's vision, and the need for clear and detailed text descriptions to achieve the best results."
+      "detail": "NightCafe Creator is an AI-powered tool that allows users to create art from text descriptions. By inputting a description of the desired scene or subject, NightCafe generates a corresponding piece of art, ranging from abstract to realistic, based on the AI's interpretation of the text. Key features include a wide range of artistic styles, the ability to adjust the generated art, and the option to create animations. This tool is perfect for writers, artists, and anyone looking to bring their imagination to life through visual art. It is particularly useful for visualizing book covers, concept art, and personalized gifts. Pros include its ability to produce unique and tailored art, the ease of use, and the flexibility to experiment with different artistic styles. Limitations may include the potential for the AI to misinterpret the text, resulting in images that don't exactly match the user's vision, and the need for clear and detailed text descriptions to achieve the best results.",
+      "longtail": [
+        "NightCafe Creator 批量处理怎么弄",
+        "NightCafe Creator 中文乱码解决",
+        "NightCafe Creator 免费版限制有哪些",
+        "NightCafe Creator 替代工具推荐",
+        "NightCafe Creator 新手上手要多久",
+        "NightCafe Creator Mac 上能用吗",
+        "NightCafe Creator 导出格式不支持怎么办",
+        "NightCafe Creator 和同类工具怎么选",
+        "NightCafe Creator 团队协作怎么用",
+        "NightCafe Creator 大型企业适用吗"
+      ],
+      "keywords": "NightCafe Creator 批量处理怎么弄,NightCafe Creator 中文乱码解决,NightCafe Creator 免费版限制有哪些"
     }
   ]
 }

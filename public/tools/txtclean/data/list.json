@@ -38,7 +38,20 @@
         "Step: 查看结果并保存\n工具处理完成后会显示结果。确认符合预期后可以导出、复制链接或保存到本地。\nCheck:\n如果结果不满意，可点击「重新生成」或调整提示词再试一次。",
         "Step: 进阶与省钱小技巧\n1. 先看官方 Quick Start / 文档，避免误用高消耗的模型；\n2. 关注免费额度用量，避免超额扣费；\n3. 本页「相关教程」里有国内访问与使用技巧，可继续参考。"
       ],
-      "detail": "古籍文本清洗 (TxtClean) is a core tool designed to streamline the process of cleaning ancient Chinese texts. It allows users to paste OCR-recognized text and then effortlessly remove any乱码 (random characters), excessive spaces, and empty lines. The tool also features automatic sentence segmentation and punctuation marking. Ideal for researchers, historians, and anyone dealing with ancient Chinese texts, TxtClean simplifies the process of preparing and analyzing these documents. Key features include OCR text input, automatic removal of errors and unnecessary spaces, and intelligent sentence segmentation. It is particularly useful for those working with scanned documents where text quality can be poor. However, it may not handle all types of ancient scripts or complex formatting issues effectively."
+      "detail": "古籍文本清洗 (TxtClean) is a core tool designed to streamline the process of cleaning ancient Chinese texts. It allows users to paste OCR-recognized text and then effortlessly remove any乱码 (random characters), excessive spaces, and empty lines. The tool also features automatic sentence segmentation and punctuation marking. Ideal for researchers, historians, and anyone dealing with ancient Chinese texts, TxtClean simplifies the process of preparing and analyzing these documents. Key features include OCR text input, automatic removal of errors and unnecessary spaces, and intelligent sentence segmentation. It is particularly useful for those working with scanned documents where text quality can be poor. However, it may not handle all types of ancient scripts or complex formatting issues effectively.",
+      "longtail": [
+        "古籍文本清洗 (TxtClean) 批量处理怎么弄",
+        "古籍文本清洗 (TxtClean) 中文乱码解决",
+        "古籍文本清洗 (TxtClean) 免费版限制有哪些",
+        "古籍文本清洗 (TxtClean) 替代工具推荐",
+        "古籍文本清洗 (TxtClean) 新手上手要多久",
+        "古籍文本清洗 (TxtClean) Mac 上能用吗",
+        "古籍文本清洗 (TxtClean) 导出格式不支持怎么办",
+        "古籍文本清洗 (TxtClean) 和同类工具怎么选",
+        "古籍文本清洗 (TxtClean) 团队协作怎么用",
+        "古籍文本清洗 (TxtClean) 大型企业适用吗"
+      ],
+      "keywords": "古籍文本清洗 (TxtClean) 批量处理怎么弄,古籍文本清洗 (TxtClean) 中文乱码解决,古籍文本清洗 (TxtClean) 免费版限制有哪些"
     },
     {
       "name": "开源繁简转换 (OpenCC)",
@@ -80,7 +93,20 @@
         "Step: 启动并运行你的第一个任务\n执行项目给出的示例命令，观察终端输出。\nCode:\ncode_run_default\nCheck:\n如果看到程序正常打印结果（没有红色 Error 字样），说明你已经跑通了。",
         "Step: 遇到困难看这里\n第一次本地部署失败很正常，常见问题：\n1. 依赖版本不对 → 用仓库推荐的 Python/Node 版本；\n2. Key 没生效 → 检查环境变量是否设置成功；\n3. 网络连不上模型 API → 换国内镜像或换模型商。\nTip:\n本页下方「相关教程」里有更多具体示例，也可点击「访问官网」查看官方文档。"
       ],
-      "detail": "OpenCC is a high-quality open-source library for converting between traditional and simplified Chinese characters, as well as between Hong Kong traditional and simplified characters. It is available in both command-line and API forms, making it suitable for batch conversion of literature. This tool is perfect for individuals and organizations that need to convert large volumes of text for various purposes, such as publishing, archiving, or research. Key features include support for both traditional and simplified Chinese, as well as Hong Kong traditional, and a command-line interface for batch processing. Its limitations include a learning curve for those unfamiliar with command-line tools and a lack of advanced formatting options."
+      "detail": "OpenCC is a high-quality open-source library for converting between traditional and simplified Chinese characters, as well as between Hong Kong traditional and simplified characters. It is available in both command-line and API forms, making it suitable for batch conversion of literature. This tool is perfect for individuals and organizations that need to convert large volumes of text for various purposes, such as publishing, archiving, or research. Key features include support for both traditional and simplified Chinese, as well as Hong Kong traditional, and a command-line interface for batch processing. Its limitations include a learning curve for those unfamiliar with command-line tools and a lack of advanced formatting options.",
+      "longtail": [
+        "开源繁简转换 (OpenCC) 批量处理怎么弄",
+        "开源繁简转换 (OpenCC) 中文乱码解决",
+        "开源繁简转换 (OpenCC) 免费版限制有哪些",
+        "开源繁简转换 (OpenCC) 替代工具推荐",
+        "开源繁简转换 (OpenCC) 新手上手要多久",
+        "开源繁简转换 (OpenCC) Mac 上能用吗",
+        "开源繁简转换 (OpenCC) 导出格式不支持怎么办",
+        "开源繁简转换 (OpenCC) 和同类工具怎么选",
+        "开源繁简转换 (OpenCC) 团队协作怎么用",
+        "开源繁简转换 (OpenCC) 大型企业适用吗"
+      ],
+      "keywords": "开源繁简转换 (OpenCC) 批量处理怎么弄,开源繁简转换 (OpenCC) 中文乱码解决,开源繁简转换 (OpenCC) 免费版限制有哪些"
     },
     {
       "name": "自动标点模型 (Punctuator)",
@@ -120,7 +146,20 @@
         "Step: 启动并运行你的第一个任务\n执行项目给出的示例命令，观察终端输出。\nCode:\ncode_run_default\nCheck:\n如果看到程序正常打印结果（没有红色 Error 字样），说明你已经跑通了。",
         "Step: 遇到困难看这里\n第一次本地部署失败很正常，常见问题：\n1. 依赖版本不对 → 用仓库推荐的 Python/Node 版本；\n2. Key 没生效 → 检查环境变量是否设置成功；\n3. 网络连不上模型 API → 换国内镜像或换模型商。\nTip:\n本页下方「相关教程」里有更多具体示例，也可点击「访问官网」查看官方文档。"
       ],
-      "detail": "The Automatic Punctuation Model (Punctuator) is a neural network-based tool designed to restore punctuation to transcribed text that lacks it. It effectively adds ellipses, commas, and periods to improve readability and comprehension. This tool is particularly useful for transcribers, researchers, and anyone working with handwritten or spoken text that requires punctuation. Key features include automatic punctuation restoration, support for various languages, and ease of integration into existing workflows. However, it may not always accurately predict the correct punctuation in complex sentences or texts with unique formatting."
+      "detail": "The Automatic Punctuation Model (Punctuator) is a neural network-based tool designed to restore punctuation to transcribed text that lacks it. It effectively adds ellipses, commas, and periods to improve readability and comprehension. This tool is particularly useful for transcribers, researchers, and anyone working with handwritten or spoken text that requires punctuation. Key features include automatic punctuation restoration, support for various languages, and ease of integration into existing workflows. However, it may not always accurately predict the correct punctuation in complex sentences or texts with unique formatting.",
+      "longtail": [
+        "自动标点模型 (Punctuator) 批量处理怎么弄",
+        "自动标点模型 (Punctuator) 中文乱码解决",
+        "自动标点模型 (Punctuator) 免费版限制有哪些",
+        "自动标点模型 (Punctuator) 替代工具推荐",
+        "自动标点模型 (Punctuator) 新手上手要多久",
+        "自动标点模型 (Punctuator) Mac 上能用吗",
+        "自动标点模型 (Punctuator) 导出格式不支持怎么办",
+        "自动标点模型 (Punctuator) 和同类工具怎么选",
+        "自动标点模型 (Punctuator) 团队协作怎么用",
+        "自动标点模型 (Punctuator) 大型企业适用吗"
+      ],
+      "keywords": "自动标点模型 (Punctuator) 批量处理怎么弄,自动标点模型 (Punctuator) 中文乱码解决,自动标点模型 (Punctuator) 免费版限制有哪些"
     },
     {
       "name": "在线去重空行工具 (TextClean)",
@@ -159,7 +198,20 @@
         "Step: 查看结果并保存\n工具处理完成后会显示结果。确认符合预期后可以导出、复制链接或保存到本地。\nCheck:\n如果结果不满意，可点击「重新生成」或调整提示词再试一次。",
         "Step: 进阶与省钱小技巧\n1. 先看官方 Quick Start / 文档，避免误用高消耗的模型；\n2. 关注免费额度用量，避免超额扣费；\n3. 本页「相关教程」里有国内访问与使用技巧，可继续参考。"
       ],
-      "detail": "The Online Duplicate Line Removal and Text Cleaning Tool (TextClean) is designed to clean up scanned documents by merging consecutive empty lines, removing leading and trailing spaces, and eliminating duplicate lines. This tool is specifically tailored for users who need to organize and clean up dirty text from scanned documents. Key features include easy-to-use interface, batch processing capabilities, and compatibility with various file formats. It is ideal for students, researchers, and anyone dealing with large volumes of scanned text. However, the tool may not handle complex formatting issues or recognize all types of duplicates effectively."
+      "detail": "The Online Duplicate Line Removal and Text Cleaning Tool (TextClean) is designed to clean up scanned documents by merging consecutive empty lines, removing leading and trailing spaces, and eliminating duplicate lines. This tool is specifically tailored for users who need to organize and clean up dirty text from scanned documents. Key features include easy-to-use interface, batch processing capabilities, and compatibility with various file formats. It is ideal for students, researchers, and anyone dealing with large volumes of scanned text. However, the tool may not handle complex formatting issues or recognize all types of duplicates effectively.",
+      "longtail": [
+        "在线去重空行工具 (TextClean) 批量处理怎么弄",
+        "在线去重空行工具 (TextClean) 中文乱码解决",
+        "在线去重空行工具 (TextClean) 免费版限制有哪些",
+        "在线去重空行工具 (TextClean) 替代工具推荐",
+        "在线去重空行工具 (TextClean) 新手上手要多久",
+        "在线去重空行工具 (TextClean) Mac 上能用吗",
+        "在线去重空行工具 (TextClean) 导出格式不支持怎么办",
+        "在线去重空行工具 (TextClean) 和同类工具怎么选",
+        "在线去重空行工具 (TextClean) 团队协作怎么用",
+        "在线去重空行工具 (TextClean) 大型企业适用吗"
+      ],
+      "keywords": "在线去重空行工具 (TextClean) 批量处理怎么弄,在线去重空行工具 (TextClean) 中文乱码解决,在线去重空行工具 (TextClean) 免费版限制有哪些"
     },
     {
       "name": "语义化知识管理 (Semantica)",
@@ -203,12 +255,25 @@
         "Step: 启动并运行你的第一个任务\n执行项目给出的示例命令，观察终端输出。\nCode:\ncode_run_default\nCheck:\n如果看到程序正常打印结果（没有红色 Error 字样），说明你已经跑通了。",
         "Step: 遇到困难看这里\n第一次本地部署失败很正常，常见问题：\n1. 依赖版本不对 → 用仓库推荐的 Python/Node 版本；\n2. Key 没生效 → 检查环境变量是否设置成功；\n3. 网络连不上模型 API → 换国内镜像或换模型商。\nTip:\n本页下方「相关教程」里有更多具体示例，也可点击「访问官网」查看官方文档。"
       ],
-      "detail": "Semantica is a text cleaning tool that supports both browser-based and local usage, making it accessible for users who want to quickly get started with text cleaning. It is designed to help users manage and organize their knowledge base effectively. Key features include a user-friendly interface, support for various file formats, and integration with other knowledge management tools. It is suitable for individuals, educators, and businesses looking to organize their information in a structured and efficient manner. However, Semantica may have limitations in handling very large datasets or complex text structures."
+      "detail": "Semantica is a text cleaning tool that supports both browser-based and local usage, making it accessible for users who want to quickly get started with text cleaning. It is designed to help users manage and organize their knowledge base effectively. Key features include a user-friendly interface, support for various file formats, and integration with other knowledge management tools. It is suitable for individuals, educators, and businesses looking to organize their information in a structured and efficient manner. However, Semantica may have limitations in handling very large datasets or complex text structures.",
+      "longtail": [
+        "语义化知识管理 (Semantica) 批量处理怎么弄",
+        "语义化知识管理 (Semantica) 中文乱码解决",
+        "语义化知识管理 (Semantica) 免费版限制有哪些",
+        "语义化知识管理 (Semantica) 替代工具推荐",
+        "语义化知识管理 (Semantica) 新手上手要多久",
+        "语义化知识管理 (Semantica) Mac 上能用吗",
+        "语义化知识管理 (Semantica) 导出格式不支持怎么办",
+        "语义化知识管理 (Semantica) 和同类工具怎么选",
+        "语义化知识管理 (Semantica) 团队协作怎么用",
+        "语义化知识管理 (Semantica) 大型企业适用吗"
+      ],
+      "keywords": "语义化知识管理 (Semantica) 批量处理怎么弄,语义化知识管理 (Semantica) 中文乱码解决,语义化知识管理 (Semantica) 免费版限制有哪些"
     },
     {
       "name": "RAGFlow 知识库 (Ragflow)",
       "url": "https://github.com/infiniflow/ragflow",
-      "desc": "Ragflow 是一款 文本清洗工具，支持在浏览器或本地直接使用，适合想快速上手的用户。",
+      "desc": "Ragflow：便捷文本清洗解决方案，适用于即时启动的浏览器和本地环境，便于新手快速掌握。",
       "tags": [
         "txtclean"
       ],
@@ -247,12 +312,25 @@
         "Step: 启动并运行你的第一个任务\n执行项目给出的示例命令，观察终端输出。\nCode:\ncode_run_default\nCheck:\n如果看到程序正常打印结果（没有红色 Error 字样），说明你已经跑通了。",
         "Step: 遇到困难看这里\n第一次本地部署失败很正常，常见问题：\n1. 依赖版本不对 → 用仓库推荐的 Python/Node 版本；\n2. Key 没生效 → 检查环境变量是否设置成功；\n3. 网络连不上模型 API → 换国内镜像或换模型商。\nTip:\n本页下方「相关教程」里有更多具体示例，也可点击「访问官网」查看官方文档。"
       ],
-      "detail": "RAGFlow is a text cleaning tool that allows users to work directly in a browser or on their local machine, making it convenient for those who want to quickly begin the text cleaning process. It is designed to help users manage and organize their knowledge base efficiently. Key features include a simple and intuitive interface, support for various file formats, and integration with other knowledge management systems. It is ideal for individuals, educators, and businesses seeking to streamline their information organization. However, RAGFlow may not be as robust as some other knowledge management tools when dealing with very large datasets or highly complex text structures."
+      "detail": "RAGFlow is a text cleaning tool that allows users to work directly in a browser or on their local machine, making it convenient for those who want to quickly begin the text cleaning process. It is designed to help users manage and organize their knowledge base efficiently. Key features include a simple and intuitive interface, support for various file formats, and integration with other knowledge management systems. It is ideal for individuals, educators, and businesses seeking to streamline their information organization. However, RAGFlow may not be as robust as some other knowledge management tools when dealing with very large datasets or highly complex text structures.",
+      "longtail": [
+        "RAGFlow 知识库 (Ragflow) 批量处理怎么弄",
+        "RAGFlow 知识库 (Ragflow) 中文乱码解决",
+        "RAGFlow 知识库 (Ragflow) 免费版限制有哪些",
+        "RAGFlow 知识库 (Ragflow) 替代工具推荐",
+        "RAGFlow 知识库 (Ragflow) 新手上手要多久",
+        "RAGFlow 知识库 (Ragflow) Mac 上能用吗",
+        "RAGFlow 知识库 (Ragflow) 导出格式不支持怎么办",
+        "RAGFlow 知识库 (Ragflow) 和同类工具怎么选",
+        "RAGFlow 知识库 (Ragflow) 团队协作怎么用",
+        "RAGFlow 知识库 (Ragflow) 大型企业适用吗"
+      ],
+      "keywords": "RAGFlow 知识库 (Ragflow) 批量处理怎么弄,RAGFlow 知识库 (Ragflow) 中文乱码解决,RAGFlow 知识库 (Ragflow) 免费版限制有哪些"
     },
     {
       "name": "PDF 结构检查 (PDF Inspector)",
       "url": "https://github.com/firecrawl/pdf-inspector",
-      "desc": "Pdf Inspector 是一款 文本清洗工具，支持在浏览器或本地直接使用，适合想快速上手的用户。",
+      "desc": "Pdf Inspector，一款便捷的文本清洗软件，可在浏览器或电脑端直接操作，特别适合希望快速掌握文本清洁技巧的用户使用。",
       "tags": [
         "txtclean"
       ],
@@ -291,7 +369,20 @@
         "Step: 启动并运行你的第一个任务\n执行项目给出的示例命令，观察终端输出。\nCode:\ncode_run_default\nCheck:\n如果看到程序正常打印结果（没有红色 Error 字样），说明你已经跑通了。",
         "Step: 遇到困难看这里\n第一次本地部署失败很正常，常见问题：\n1. 依赖版本不对 → 用仓库推荐的 Python/Node 版本；\n2. Key 没生效 → 检查环境变量是否设置成功；\n3. 网络连不上模型 API → 换国内镜像或换模型商。\nTip:\n本页下方「相关教程」里有更多具体示例，也可点击「访问官网」查看官方文档。"
       ],
-      "detail": "PDF Inspector is a comprehensive text cleaning tool designed to streamline the process of reviewing and organizing PDF documents. It offers users the ability to inspect the structure of PDF files directly within their web browser or on their local machine. Key features include the ability to easily navigate through the document's content, check for formatting issues, and identify any missing or misplaced text. This tool is particularly useful for users who need to ensure the accuracy and readability of their PDFs before distribution. It is suitable for a wide range of users, from individuals to businesses, as it caters to both simple and complex PDF cleaning needs. Pros include its user-friendly interface, real-time feedback, and the ability to handle multiple files simultaneously. Limitations may include a learning curve for some users and potential limitations in handling very large PDF files."
+      "detail": "PDF Inspector is a comprehensive text cleaning tool designed to streamline the process of reviewing and organizing PDF documents. It offers users the ability to inspect the structure of PDF files directly within their web browser or on their local machine. Key features include the ability to easily navigate through the document's content, check for formatting issues, and identify any missing or misplaced text. This tool is particularly useful for users who need to ensure the accuracy and readability of their PDFs before distribution. It is suitable for a wide range of users, from individuals to businesses, as it caters to both simple and complex PDF cleaning needs. Pros include its user-friendly interface, real-time feedback, and the ability to handle multiple files simultaneously. Limitations may include a learning curve for some users and potential limitations in handling very large PDF files.",
+      "longtail": [
+        "PDF 结构检查 (PDF Inspector) 批量处理怎么弄",
+        "PDF 结构检查 (PDF Inspector) 中文乱码解决",
+        "PDF 结构检查 (PDF Inspector) 免费版限制有哪些",
+        "PDF 结构检查 (PDF Inspector) 替代工具推荐",
+        "PDF 结构检查 (PDF Inspector) 新手上手要多久",
+        "PDF 结构检查 (PDF Inspector) Mac 上能用吗",
+        "PDF 结构检查 (PDF Inspector) 导出格式不支持怎么办",
+        "PDF 结构检查 (PDF Inspector) 和同类工具怎么选",
+        "PDF 结构检查 (PDF Inspector) 团队协作怎么用",
+        "PDF 结构检查 (PDF Inspector) 大型企业适用吗"
+      ],
+      "keywords": "PDF 结构检查 (PDF Inspector) 批量处理怎么弄,PDF 结构检查 (PDF Inspector) 中文乱码解决,PDF 结构检查 (PDF Inspector) 免费版限制有哪些"
     },
     {
       "name": "中文教材资源库 (ChinaTextbook)",
@@ -333,12 +424,25 @@
         "Step: 启动并运行你的第一个任务\n执行项目给出的示例命令，观察终端输出。\nCode:\ncode_run_default\nCheck:\n如果看到程序正常打印结果（没有红色 Error 字样），说明你已经跑通了。",
         "Step: 遇到困难看这里\n第一次本地部署失败很正常，常见问题：\n1. 依赖版本不对 → 用仓库推荐的 Python/Node 版本；\n2. Key 没生效 → 检查环境变量是否设置成功；\n3. 网络连不上模型 API → 换国内镜像或换模型商。\nTip:\n本页下方「相关教程」里有更多具体示例，也可点击「访问官网」查看官方文档。"
       ],
-      "detail": "ChinaTextbook is a specialized text cleaning tool that provides access to a vast library of Chinese educational resources, including primary, middle, and high school, as well as university-level PDF textbooks. This resource is particularly valuable for users involved in text cleaning scenarios, such as educators, researchers, and content creators. The tool offers a seamless and efficient way to access and manage educational materials, ensuring that the text is clean and ready for use. Key features include a comprehensive search function, easy-to-navigate interface, and the ability to download resources for offline use. It is ideal for those who require a ready-to-use collection of educational texts. Pros include the extensive range of resources and the convenience of a centralized library. Limitations may include the lack of customization options for text formatting and potential limitations in the availability of certain textbooks."
+      "detail": "ChinaTextbook is a specialized text cleaning tool that provides access to a vast library of Chinese educational resources, including primary, middle, and high school, as well as university-level PDF textbooks. This resource is particularly valuable for users involved in text cleaning scenarios, such as educators, researchers, and content creators. The tool offers a seamless and efficient way to access and manage educational materials, ensuring that the text is clean and ready for use. Key features include a comprehensive search function, easy-to-navigate interface, and the ability to download resources for offline use. It is ideal for those who require a ready-to-use collection of educational texts. Pros include the extensive range of resources and the convenience of a centralized library. Limitations may include the lack of customization options for text formatting and potential limitations in the availability of certain textbooks.",
+      "longtail": [
+        "中文教材资源库 (ChinaTextbook) 批量处理怎么弄",
+        "中文教材资源库 (ChinaTextbook) 中文乱码解决",
+        "中文教材资源库 (ChinaTextbook) 免费版限制有哪些",
+        "中文教材资源库 (ChinaTextbook) 替代工具推荐",
+        "中文教材资源库 (ChinaTextbook) 新手上手要多久",
+        "中文教材资源库 (ChinaTextbook) Mac 上能用吗",
+        "中文教材资源库 (ChinaTextbook) 导出格式不支持怎么办",
+        "中文教材资源库 (ChinaTextbook) 和同类工具怎么选",
+        "中文教材资源库 (ChinaTextbook) 团队协作怎么用",
+        "中文教材资源库 (ChinaTextbook) 大型企业适用吗"
+      ],
+      "keywords": "中文教材资源库 (ChinaTextbook) 批量处理怎么弄,中文教材资源库 (ChinaTextbook) 中文乱码解决,中文教材资源库 (ChinaTextbook) 免费版限制有哪些"
     },
     {
       "name": "自主 AI 智能体 (Prime Agent)",
       "url": "https://github.com/PrimeIntellect-ai/prime-agent",
-      "desc": "Prime Agent 是一款 文本清洗工具，支持在浏览器或本地直接使用，适合想快速上手的用户。",
+      "desc": "Prime Agent，一款便捷的文本清洗软件，可在浏览器或本地环境轻松应用，特别适合寻求高效操作体验的用户。",
       "tags": [
         "文本清洗"
       ],
@@ -377,12 +481,25 @@
         "Step: 启动并运行你的第一个任务\n执行项目给出的示例命令，观察终端输出。\nCode:\ncode_run_default\nCheck:\n如果看到程序正常打印结果（没有红色 Error 字样），说明你已经跑通了。",
         "Step: 遇到困难看这里\n第一次本地部署失败很正常，常见问题：\n1. 依赖版本不对 → 用仓库推荐的 Python/Node 版本；\n2. Key 没生效 → 检查环境变量是否设置成功；\n3. 网络连不上模型 API → 换国内镜像或换模型商。\nTip:\n本页下方「相关教程」里有更多具体示例，也可点击「访问官网」查看官方文档。"
       ],
-      "detail": "Prime Agent is an advanced text cleaning tool that leverages AI technology to enhance the efficiency and accuracy of text cleaning processes. It is designed to be used both in the browser and on local machines, making it accessible to a wide range of users. The tool offers a suite of features that include automatic text recognition, formatting correction, and language translation. It is particularly beneficial for users who need to process large volumes of text quickly and accurately. Prime Agent is suitable for professionals in fields such as data analysis, content creation, and research. Pros include its high level of automation, accuracy, and the ability to handle multiple languages. Limitations may include a higher learning curve for users unfamiliar with AI tools and potential limitations in handling highly complex text structures."
+      "detail": "Prime Agent is an advanced text cleaning tool that leverages AI technology to enhance the efficiency and accuracy of text cleaning processes. It is designed to be used both in the browser and on local machines, making it accessible to a wide range of users. The tool offers a suite of features that include automatic text recognition, formatting correction, and language translation. It is particularly beneficial for users who need to process large volumes of text quickly and accurately. Prime Agent is suitable for professionals in fields such as data analysis, content creation, and research. Pros include its high level of automation, accuracy, and the ability to handle multiple languages. Limitations may include a higher learning curve for users unfamiliar with AI tools and potential limitations in handling highly complex text structures.",
+      "longtail": [
+        "自主 AI 智能体 (Prime Agent) 批量处理怎么弄",
+        "自主 AI 智能体 (Prime Agent) 中文乱码解决",
+        "自主 AI 智能体 (Prime Agent) 免费版限制有哪些",
+        "自主 AI 智能体 (Prime Agent) 替代工具推荐",
+        "自主 AI 智能体 (Prime Agent) 新手上手要多久",
+        "自主 AI 智能体 (Prime Agent) Mac 上能用吗",
+        "自主 AI 智能体 (Prime Agent) 导出格式不支持怎么办",
+        "自主 AI 智能体 (Prime Agent) 和同类工具怎么选",
+        "自主 AI 智能体 (Prime Agent) 团队协作怎么用",
+        "自主 AI 智能体 (Prime Agent) 大型企业适用吗"
+      ],
+      "keywords": "自主 AI 智能体 (Prime Agent) 批量处理怎么弄,自主 AI 智能体 (Prime Agent) 中文乱码解决,自主 AI 智能体 (Prime Agent) 免费版限制有哪些"
     },
     {
       "name": "数据库关系图 (DrawDB)",
       "url": "https://github.com/drawdb-io/drawdb",
-      "desc": "Drawdb 是一款 文本清洗工具，支持在浏览器或本地直接使用，适合想快速上手的用户。",
+      "desc": "Drawdb是一款便捷的文本清洗软件，可在浏览器或本地环境操作，特别适合寻求快速操作的初学者使用。",
       "tags": [
         "文本清洗"
       ],
@@ -421,12 +538,25 @@
         "Step: 启动并运行你的第一个任务\n执行项目给出的示例命令，观察终端输出。\nCode:\ncode_run_default\nCheck:\n如果看到程序正常打印结果（没有红色 Error 字样），说明你已经跑通了。",
         "Step: 遇到困难看这里\n第一次本地部署失败很正常，常见问题：\n1. 依赖版本不对 → 用仓库推荐的 Python/Node 版本；\n2. Key 没生效 → 检查环境变量是否设置成功；\n3. 网络连不上模型 API → 换国内镜像或换模型商。\nTip:\n本页下方「相关教程」里有更多具体示例，也可点击「访问官网」查看官方文档。"
       ],
-      "detail": "DrawDB is a specialized text cleaning tool that focuses on visualizing database relationships. It allows users to create and edit database schema diagrams directly within their web browser or on their local machine. This tool is particularly useful for database administrators, developers, and anyone involved in database design and maintenance. Key features include an intuitive drag-and-drop interface, support for various database types, and the ability to export diagrams in multiple formats. DrawDB streamlines the process of database schema creation and management, making it easier to understand and maintain complex database structures. Pros include its ease of use, flexibility, and the ability to improve collaboration among team members. Limitations may include a steep learning curve for users with limited database knowledge and potential limitations in handling very large databases."
+      "detail": "DrawDB is a specialized text cleaning tool that focuses on visualizing database relationships. It allows users to create and edit database schema diagrams directly within their web browser or on their local machine. This tool is particularly useful for database administrators, developers, and anyone involved in database design and maintenance. Key features include an intuitive drag-and-drop interface, support for various database types, and the ability to export diagrams in multiple formats. DrawDB streamlines the process of database schema creation and management, making it easier to understand and maintain complex database structures. Pros include its ease of use, flexibility, and the ability to improve collaboration among team members. Limitations may include a steep learning curve for users with limited database knowledge and potential limitations in handling very large databases.",
+      "longtail": [
+        "数据库关系图 (DrawDB) 批量处理怎么弄",
+        "数据库关系图 (DrawDB) 中文乱码解决",
+        "数据库关系图 (DrawDB) 免费版限制有哪些",
+        "数据库关系图 (DrawDB) 替代工具推荐",
+        "数据库关系图 (DrawDB) 新手上手要多久",
+        "数据库关系图 (DrawDB) Mac 上能用吗",
+        "数据库关系图 (DrawDB) 导出格式不支持怎么办",
+        "数据库关系图 (DrawDB) 和同类工具怎么选",
+        "数据库关系图 (DrawDB) 团队协作怎么用",
+        "数据库关系图 (DrawDB) 大型企业适用吗"
+      ],
+      "keywords": "数据库关系图 (DrawDB) 批量处理怎么弄,数据库关系图 (DrawDB) 中文乱码解决,数据库关系图 (DrawDB) 免费版限制有哪些"
     },
     {
       "name": "法律文档自动化 (Macro)",
       "url": "https://github.com/macro-inc/macro",
-      "desc": "Macro 是一款 文本清洗工具，支持在浏览器或本地直接使用，适合想快速上手的用户。",
+      "desc": "文本清洗助手Macro，可在浏览器或本地环境中轻松操作，便于新手快速掌握。",
       "tags": [
         "文本清洗"
       ],
@@ -466,12 +596,25 @@
         "Step: 启动并运行你的第一个任务\n执行项目给出的示例命令，观察终端输出。\nCode:\ncode_run_default\nCheck:\n如果看到程序正常打印结果（没有红色 Error 字样），说明你已经跑通了。",
         "Step: 遇到困难看这里\n第一次本地部署失败很正常，常见问题：\n1. 依赖版本不对 → 用仓库推荐的 Python/Node 版本；\n2. Key 没生效 → 检查环境变量是否设置成功；\n3. 网络连不上模型 API → 换国内镜像或换模型商。\nTip:\n本页下方「相关教程」里有更多具体示例，也可点击「访问官网」查看官方文档。"
       ],
-      "detail": "Macro is a text cleaning tool designed specifically for legal document automation. It allows users to create and manage legal documents with ease, reducing the time and effort required for manual document preparation. The tool supports a range of features, including template creation, automated text insertion, and formatting tools. It is ideal for legal professionals, paralegals, and anyone involved in the creation and management of legal documents. Macro simplifies the process of drafting contracts, agreements, and other legal documents, ensuring consistency and accuracy. Pros include its time-saving capabilities, ease of use, and the ability to maintain document integrity. Limitations may include a limited range of document types supported and potential challenges in customizing templates for specific legal requirements."
+      "detail": "Macro is a text cleaning tool designed specifically for legal document automation. It allows users to create and manage legal documents with ease, reducing the time and effort required for manual document preparation. The tool supports a range of features, including template creation, automated text insertion, and formatting tools. It is ideal for legal professionals, paralegals, and anyone involved in the creation and management of legal documents. Macro simplifies the process of drafting contracts, agreements, and other legal documents, ensuring consistency and accuracy. Pros include its time-saving capabilities, ease of use, and the ability to maintain document integrity. Limitations may include a limited range of document types supported and potential challenges in customizing templates for specific legal requirements.",
+      "longtail": [
+        "法律文档自动化 (Macro) 批量处理怎么弄",
+        "法律文档自动化 (Macro) 中文乱码解决",
+        "法律文档自动化 (Macro) 免费版限制有哪些",
+        "法律文档自动化 (Macro) 替代工具推荐",
+        "法律文档自动化 (Macro) 新手上手要多久",
+        "法律文档自动化 (Macro) Mac 上能用吗",
+        "法律文档自动化 (Macro) 导出格式不支持怎么办",
+        "法律文档自动化 (Macro) 和同类工具怎么选",
+        "法律文档自动化 (Macro) 团队协作怎么用",
+        "法律文档自动化 (Macro) 大型企业适用吗"
+      ],
+      "keywords": "法律文档自动化 (Macro) 批量处理怎么弄,法律文档自动化 (Macro) 中文乱码解决,法律文档自动化 (Macro) 免费版限制有哪些"
     },
     {
       "name": "AI 视频生成模型 (LTX 2)",
       "url": "https://github.com/Lightricks/LTX-2",
-      "desc": "LTX 2 是一款 文本清洗工具，支持在浏览器或本地直接使用，适合想快速上手的用户。",
+      "desc": "LTX 2是一款文本清理软件，可在浏览器或本地环境下操作，便于新手快速掌握。",
       "tags": [
         "文本清洗"
       ],
@@ -510,12 +653,25 @@
         "Step: 启动并运行你的第一个任务\n执行项目给出的示例命令，观察终端输出。\nCode:\ncode_run_default\nCheck:\n如果看到程序正常打印结果（没有红色 Error 字样），说明你已经跑通了。",
         "Step: 遇到困难看这里\n第一次本地部署失败很正常，常见问题：\n1. 依赖版本不对 → 用仓库推荐的 Python/Node 版本；\n2. Key 没生效 → 检查环境变量是否设置成功；\n3. 网络连不上模型 API → 换国内镜像或换模型商。\nTip:\n本页下方「相关教程」里有更多具体示例，也可点击「访问官网」查看官方文档。"
       ],
-      "detail": "LTX 2 is a cutting-edge text cleaning tool that utilizes AI to generate video content from text input. It is designed to be used in various applications, including content creation, marketing, and education. The tool allows users to convert written text into engaging video content with minimal effort. Key features include automatic video generation, customizable templates, and support for multiple languages. LTX 2 is suitable for content creators, educators, and businesses looking to enhance their online presence with dynamic video content. Pros include its high level of automation, versatility, and the ability to create professional-looking videos quickly. Limitations may include the potential for limitations in text-to-video quality and the need for a certain level of technical expertise to fully utilize the tool's capabilities."
+      "detail": "LTX 2 is a cutting-edge text cleaning tool that utilizes AI to generate video content from text input. It is designed to be used in various applications, including content creation, marketing, and education. The tool allows users to convert written text into engaging video content with minimal effort. Key features include automatic video generation, customizable templates, and support for multiple languages. LTX 2 is suitable for content creators, educators, and businesses looking to enhance their online presence with dynamic video content. Pros include its high level of automation, versatility, and the ability to create professional-looking videos quickly. Limitations may include the potential for limitations in text-to-video quality and the need for a certain level of technical expertise to fully utilize the tool's capabilities.",
+      "longtail": [
+        "AI 视频生成模型 (LTX 2) 批量处理怎么弄",
+        "AI 视频生成模型 (LTX 2) 中文乱码解决",
+        "AI 视频生成模型 (LTX 2) 免费版限制有哪些",
+        "AI 视频生成模型 (LTX 2) 替代工具推荐",
+        "AI 视频生成模型 (LTX 2) 新手上手要多久",
+        "AI 视频生成模型 (LTX 2) Mac 上能用吗",
+        "AI 视频生成模型 (LTX 2) 导出格式不支持怎么办",
+        "AI 视频生成模型 (LTX 2) 和同类工具怎么选",
+        "AI 视频生成模型 (LTX 2) 团队协作怎么用",
+        "AI 视频生成模型 (LTX 2) 大型企业适用吗"
+      ],
+      "keywords": "AI 视频生成模型 (LTX 2) 批量处理怎么弄,AI 视频生成模型 (LTX 2) 中文乱码解决,AI 视频生成模型 (LTX 2) 免费版限制有哪些"
     },
     {
       "name": "Ladybird 浏览器 (Ladybird)",
       "url": "https://github.com/LadybirdBrowser/ladybird",
-      "desc": "Ladybird 是一款 文本清洗工具，支持在浏览器或本地直接使用，适合想快速上手的用户。",
+      "desc": "Ladybird文本清理软件，便于在网页或本地环境中操作，特别适合寻求便捷操作的用户使用。",
       "tags": [
         "文本清洗"
       ],
@@ -554,7 +710,20 @@
         "Step: 启动并运行你的第一个任务\n执行项目给出的示例命令，观察终端输出。\nCode:\ncode_run_default\nCheck:\n如果看到程序正常打印结果（没有红色 Error 字样），说明你已经跑通了。",
         "Step: 遇到困难看这里\n第一次本地部署失败很正常，常见问题：\n1. 依赖版本不对 → 用仓库推荐的 Python/Node 版本；\n2. Key 没生效 → 检查环境变量是否设置成功；\n3. 网络连不上模型 API → 换国内镜像或换模型商。\nTip:\n本页下方「相关教程」里有更多具体示例，也可点击「访问官网」查看官方文档。"
       ],
-      "detail": "Ladybird is a versatile text cleaning tool designed for users seeking a straightforward and efficient way to manage and clean their text data. It offers the convenience of being accessible directly through a web browser or as a downloadable application for local use. Key features of Ladybird include advanced text parsing capabilities, support for multiple file formats, and a user-friendly interface that makes it easy to navigate and utilize its functions. This tool is particularly beneficial for individuals and small to medium-sized businesses that require regular text cleaning for tasks such as data entry, content management, and data analysis. Ladybird's ability to quickly remove unwanted characters, correct formatting issues, and standardize text formats can significantly enhance productivity and accuracy. However, it may lack some advanced features found in more comprehensive text processing software, and its performance on very large datasets could be limited compared to specialized tools."
+      "detail": "Ladybird is a versatile text cleaning tool designed for users seeking a straightforward and efficient way to manage and clean their text data. It offers the convenience of being accessible directly through a web browser or as a downloadable application for local use. Key features of Ladybird include advanced text parsing capabilities, support for multiple file formats, and a user-friendly interface that makes it easy to navigate and utilize its functions. This tool is particularly beneficial for individuals and small to medium-sized businesses that require regular text cleaning for tasks such as data entry, content management, and data analysis. Ladybird's ability to quickly remove unwanted characters, correct formatting issues, and standardize text formats can significantly enhance productivity and accuracy. However, it may lack some advanced features found in more comprehensive text processing software, and its performance on very large datasets could be limited compared to specialized tools.",
+      "longtail": [
+        "Ladybird 浏览器 (Ladybird) 批量处理怎么弄",
+        "Ladybird 浏览器 (Ladybird) 中文乱码解决",
+        "Ladybird 浏览器 (Ladybird) 免费版限制有哪些",
+        "Ladybird 浏览器 (Ladybird) 替代工具推荐",
+        "Ladybird 浏览器 (Ladybird) 新手上手要多久",
+        "Ladybird 浏览器 (Ladybird) Mac 上能用吗",
+        "Ladybird 浏览器 (Ladybird) 导出格式不支持怎么办",
+        "Ladybird 浏览器 (Ladybird) 和同类工具怎么选",
+        "Ladybird 浏览器 (Ladybird) 团队协作怎么用",
+        "Ladybird 浏览器 (Ladybird) 大型企业适用吗"
+      ],
+      "keywords": "Ladybird 浏览器 (Ladybird) 批量处理怎么弄,Ladybird 浏览器 (Ladybird) 中文乱码解决,Ladybird 浏览器 (Ladybird) 免费版限制有哪些"
     },
     {
       "name": "thesysdev/openui",
@@ -565,7 +734,20 @@
       "updated": "2026-12-05",
       "aff": "",
       "affNetwork": "",
-      "affCommission": 0
+      "affCommission": 0,
+      "longtail": [
+        "thesysdev/openui 批量处理怎么弄",
+        "thesysdev/openui 中文乱码解决",
+        "thesysdev/openui 免费版限制有哪些",
+        "thesysdev/openui 替代工具推荐",
+        "thesysdev/openui 新手上手要多久",
+        "thesysdev/openui Mac 上能用吗",
+        "thesysdev/openui 导出格式不支持怎么办",
+        "thesysdev/openui 和同类工具怎么选",
+        "thesysdev/openui 团队协作怎么用",
+        "thesysdev/openui 大型企业适用吗"
+      ],
+      "keywords": "thesysdev/openui 批量处理怎么弄,thesysdev/openui 中文乱码解决,thesysdev/openui 免费版限制有哪些"
     },
     {
       "name": "ChromeDevTools/chrome-devtools-mcp",
@@ -576,7 +758,20 @@
       "updated": "2026-12-05",
       "aff": "",
       "affNetwork": "",
-      "affCommission": 0
+      "affCommission": 0,
+      "longtail": [
+        "ChromeDevTools/chrome-devtools-mcp 批量处理怎么弄",
+        "ChromeDevTools/chrome-devtools-mcp 中文乱码解决",
+        "ChromeDevTools/chrome-devtools-mcp 免费版限制有哪些",
+        "ChromeDevTools/chrome-devtools-mcp 替代工具推荐",
+        "ChromeDevTools/chrome-devtools-mcp 新手上手要多久",
+        "ChromeDevTools/chrome-devtools-mcp Mac 上能用吗",
+        "ChromeDevTools/chrome-devtools-mcp 导出格式不支持怎么办",
+        "ChromeDevTools/chrome-devtools-mcp 和同类工具怎么选",
+        "ChromeDevTools/chrome-devtools-mcp 团队协作怎么用",
+        "ChromeDevTools/chrome-devtools-mcp 大型企业适用吗"
+      ],
+      "keywords": "ChromeDevTools/chrome-devtools-mcp 批量处理怎么弄,ChromeDevTools/chrome-devtools-mcp 中文乱码解决,ChromeDevTools/chrome-devtools-mcp 免费版限制有哪些"
     },
     {
       "name": "HKUDS/CLI-Anything",
@@ -587,7 +782,20 @@
       "updated": "2026-12-05",
       "aff": "",
       "affNetwork": "",
-      "affCommission": 0
+      "affCommission": 0,
+      "longtail": [
+        "HKUDS/CLI-Anything 批量处理怎么弄",
+        "HKUDS/CLI-Anything 中文乱码解决",
+        "HKUDS/CLI-Anything 免费版限制有哪些",
+        "HKUDS/CLI-Anything 替代工具推荐",
+        "HKUDS/CLI-Anything 新手上手要多久",
+        "HKUDS/CLI-Anything Mac 上能用吗",
+        "HKUDS/CLI-Anything 导出格式不支持怎么办",
+        "HKUDS/CLI-Anything 和同类工具怎么选",
+        "HKUDS/CLI-Anything 团队协作怎么用",
+        "HKUDS/CLI-Anything 大型企业适用吗"
+      ],
+      "keywords": "HKUDS/CLI-Anything 批量处理怎么弄,HKUDS/CLI-Anything 中文乱码解决,HKUDS/CLI-Anything 免费版限制有哪些"
     },
     {
       "name": "stablyai/orca",
@@ -598,7 +806,20 @@
       "updated": "2026-12-05",
       "aff": "",
       "affNetwork": "",
-      "affCommission": 0
+      "affCommission": 0,
+      "longtail": [
+        "stablyai/orca 批量处理怎么弄",
+        "stablyai/orca 中文乱码解决",
+        "stablyai/orca 免费版限制有哪些",
+        "stablyai/orca 替代工具推荐",
+        "stablyai/orca 新手上手要多久",
+        "stablyai/orca Mac 上能用吗",
+        "stablyai/orca 导出格式不支持怎么办",
+        "stablyai/orca 和同类工具怎么选",
+        "stablyai/orca 团队协作怎么用",
+        "stablyai/orca 大型企业适用吗"
+      ],
+      "keywords": "stablyai/orca 批量处理怎么弄,stablyai/orca 中文乱码解决,stablyai/orca 免费版限制有哪些"
     }
   ]
 }

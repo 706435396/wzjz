@@ -12,11 +12,23 @@
         "HandBrake"
       ],
       "category": "Guide",
-      "keywords": "HandBrake, video compression, video quality, file size",
+      "keywords": "HandBrake,video compression,video quality,file size,How to Compress Video Files Efficiently with HandBrake 批量处理怎么弄,How to Compress Video Files Efficiently with HandBrake 中文乱码解决,How to Compress Video Files Efficiently with HandBrake 免费版限制有哪些",
       "relatedTools": [
         "HandBrake"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "longtail": [
+        "How to Compress Video Files Efficiently with HandBrake 批量处理怎么弄",
+        "How to Compress Video Files Efficiently with HandBrake 中文乱码解决",
+        "How to Compress Video Files Efficiently with HandBrake 免费版限制有哪些",
+        "How to Compress Video Files Efficiently with HandBrake 替代工具推荐",
+        "How to Compress Video Files Efficiently with HandBrake 新手上手要多久",
+        "How to Compress Video Files Efficiently with HandBrake Mac 上能用吗",
+        "How to Compress Video Files Efficiently with HandBrake 导出格式不支持怎么办",
+        "How to Compress Video Files Efficiently with HandBrake 和同类工具怎么选",
+        "How to Compress Video Files Efficiently with HandBrake 团队协作怎么用",
+        "How to Compress Video Files Efficiently with HandBrake 大型企业适用吗"
+      ]
     },
     {
       "slug": "comparing-ffmpeg-and-vlc-for-video-compression",
@@ -30,12 +42,24 @@
         "VLC Media Player"
       ],
       "category": "Comparison",
-      "keywords": "FFmpeg, VLC, video compression, command-line, graphical interface",
+      "keywords": "FFmpeg,VLC,video compression,command-line,graphical interface,Comparing FFmpeg and VLC for Video Compression 批量处理怎么弄,Comparing FFmpeg and VLC for Video Compression 中文乱码解决,Comparing FFmpeg and VLC for Video Compression 免费版限制有哪些",
       "relatedTools": [
         "FFmpeg",
         "VLC Media Player"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "longtail": [
+        "Comparing FFmpeg and VLC for Video Compression 批量处理怎么弄",
+        "Comparing FFmpeg and VLC for Video Compression 中文乱码解决",
+        "Comparing FFmpeg and VLC for Video Compression 免费版限制有哪些",
+        "Comparing FFmpeg and VLC for Video Compression 替代工具推荐",
+        "Comparing FFmpeg and VLC for Video Compression 新手上手要多久",
+        "Comparing FFmpeg and VLC for Video Compression Mac 上能用吗",
+        "Comparing FFmpeg and VLC for Video Compression 导出格式不支持怎么办",
+        "Comparing FFmpeg and VLC for Video Compression 和同类工具怎么选",
+        "Comparing FFmpeg and VLC for Video Compression 团队协作怎么用",
+        "Comparing FFmpeg and VLC for Video Compression 大型企业适用吗"
+      ]
     },
     {
       "slug": "best-video-compression-tools-for-streaming",
@@ -51,13 +75,25 @@
         "MediaCoder"
       ],
       "category": "Guide",
-      "keywords": "video compression, streaming, HandBrake, FFmpeg, MediaCoder, CloudConvert",
+      "keywords": "video compression,streaming,HandBrake,FFmpeg,MediaCoder,CloudConvert,Best Video Compression Tools for Streaming 批量处理怎么弄,Best Video Compression Tools for Streaming 中文乱码解决,Best Video Compression Tools for Streaming 免费版限制有哪些",
       "relatedTools": [
         "HandBrake",
         "FFmpeg",
         "MediaCoder"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "longtail": [
+        "Best Video Compression Tools for Streaming 批量处理怎么弄",
+        "Best Video Compression Tools for Streaming 中文乱码解决",
+        "Best Video Compression Tools for Streaming 免费版限制有哪些",
+        "Best Video Compression Tools for Streaming 替代工具推荐",
+        "Best Video Compression Tools for Streaming 新手上手要多久",
+        "Best Video Compression Tools for Streaming Mac 上能用吗",
+        "Best Video Compression Tools for Streaming 导出格式不支持怎么办",
+        "Best Video Compression Tools for Streaming 和同类工具怎么选",
+        "Best Video Compression Tools for Streaming 团队协作怎么用",
+        "Best Video Compression Tools for Streaming 大型企业适用吗"
+      ]
     },
     {
       "slug": "how-to-use-avidemux-for-video-compression-and-editing",
@@ -71,11 +107,23 @@
         "video editing"
       ],
       "category": "Guide",
-      "keywords": "Avidemux, video compression, video editing, free video editor",
+      "keywords": "Avidemux,video compression,video editing,free video editor,How to Use Avidemux for Video Compression and Editing 批量处理怎么弄,How to Use Avidemux for Video Compression and Editing 中文乱码解决,How to Use Avidemux for Video Compression and Editing 免费版限制有哪些",
       "relatedTools": [
         "Avidemux"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "longtail": [
+        "How to Use Avidemux for Video Compression and Editing 批量处理怎么弄",
+        "How to Use Avidemux for Video Compression and Editing 中文乱码解决",
+        "How to Use Avidemux for Video Compression and Editing 免费版限制有哪些",
+        "How to Use Avidemux for Video Compression and Editing 替代工具推荐",
+        "How to Use Avidemux for Video Compression and Editing 新手上手要多久",
+        "How to Use Avidemux for Video Compression and Editing Mac 上能用吗",
+        "How to Use Avidemux for Video Compression and Editing 导出格式不支持怎么办",
+        "How to Use Avidemux for Video Compression and Editing 和同类工具怎么选",
+        "How to Use Avidemux for Video Compression and Editing 团队协作怎么用",
+        "How to Use Avidemux for Video Compression and Editing 大型企业适用吗"
+      ]
     }
   ]
 }
