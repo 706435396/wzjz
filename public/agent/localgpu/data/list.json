@@ -581,6 +581,17 @@
       "aff": "",
       "affNetwork": "",
       "affCommission": 0
+    },
+    {
+      "name": "google-labs-code/stitch-skills",
+      "url": "https://github.com/google-labs-code/stitch-skills",
+      "desc": "A library of Agent Skills designed to work with the Stitch M",
+      "tags": [],
+      "category": "本地显卡",
+      "updated": "2026-12-05",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0
     }
   ]
 }

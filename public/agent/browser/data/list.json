@@ -590,6 +590,202 @@
       "aff": "",
       "affNetwork": "",
       "affCommission": 0
+    },
+    {
+      "name": "bitcoin/bitcoin",
+      "url": "https://github.com/bitcoin/bitcoin",
+      "desc": "Skills for Real Engineers",
+      "tags": [
+        "skills",
+        "realengineers"
+      ],
+      "category": "浏览器自动化",
+      "updated": "2026-12-05",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0
+    },
+    {
+      "name": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui",
+      "desc": "Open Standard for Generative UI",
+      "tags": [
+        "openui",
+        "generativeui"
+      ],
+      "category": "浏览器自动化",
+      "updated": "2026-12-05",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0
+    },
+    {
+      "name": "andrewyng/openworker",
+      "url": "https://github.com/andrewyng/openworker",
+      "desc": "Open-source platform for securing secrets（andrewyng/openworker）",
+      "tags": [
+        "infisical",
+        "security"
+      ],
+      "category": "浏览器自动化",
+      "updated": "2026-12-05",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0
+    },
+    {
+      "name": "Universidade-Livre/ciencia-da-computacao",
+      "url": "https://github.com/Universidade-Livre/ciencia-da-computacao",
+      "desc": "Cursor plugin specification",
+      "tags": [
+        "cursor",
+        "plugins"
+      ],
+      "category": "浏览器自动化",
+      "updated": "2026-12-05",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0
+    },
+    {
+      "name": "ravindu644/Droidspaces-OSS",
+      "url": "https://github.com/ravindu644/Droidspaces-OSS",
+      "desc": "Chrome DevTools for coding agents",
+      "tags": [
+        "ChromeDevTools",
+        "codingagents"
+      ],
+      "category": "浏览器自动化",
+      "updated": "2026-12-05",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0
+    },
+    {
+      "name": "cursor/plugins",
+      "url": "https://github.com/cursor/plugins",
+      "desc": "Training-free language model modification",
+      "tags": [
+        "heretic",
+        "language建模"
+      ],
+      "category": "浏览器自动化",
+      "updated": "2026-12-05",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0
+    },
+    {
+      "name": "ChromeDevTools/chrome-devtools-mcp",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "desc": "Collection of DESIGN.md files analysis",
+      "tags": [
+        "voltagent",
+        "design"
+      ],
+      "category": "浏览器自动化",
+      "updated": "2026-12-05",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0
+    },
+    {
+      "name": "TauricResearch/TradingAgents",
+      "url": "https://github.com/TauricResearch/TradingAgents",
+      "desc": "Editorial diagram design",
+      "tags": [
+        "cathrynlavery",
+        "diagram设计"
+      ],
+      "category": "浏览器自动化",
+      "updated": "2026-12-05",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0
+    },
+    {
+      "name": "anthropics/formal-math",
+      "url": "https://github.com/anthropics/formal-math",
+      "desc": "Making ALL Software Agent-Native",
+      "tags": [
+        "CLI-Anything",
+        "software"
+      ],
+      "category": "浏览器自动化",
+      "updated": "2026-12-05",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0
+    },
+    {
+      "name": "p-e-w/heretic",
+      "url": "https://github.com/p-e-w/heretic",
+      "desc": "Agentic skills framework",
+      "tags": [
+        "obra",
+        "skills"
+      ],
+      "category": "浏览器自动化",
+      "updated": "2026-12-05",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0
+    },
+    {
+      "name": "VoltAgent/awesome-design-md",
+      "url": "https://github.com/VoltAgent/awesome-design-md",
+      "desc": "Library of Agent Skills",
+      "tags": [
+        "google-labs-code",
+        "skills"
+      ],
+      "category": "浏览器自动化",
+      "updated": "2026-12-05",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0
+    },
+    {
+      "name": "cathrynlavery/diagram-design",
+      "url": "https://github.com/cathrynlavery/diagram-design",
+      "desc": "Run a fleet of bots",
+      "tags": [
+        "stablyai",
+        "orca"
+      ],
+      "category": "浏览器自动化",
+      "updated": "2026-12-05",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0
+    },
+    {
+      "name": "HKUDS/CLI-Anything",
+      "url": "https://github.com/HKUDS/CLI-Anything",
+      "desc": "Next-gen knowledge base",
+      "tags": [
+        "toeverything",
+        "AFFiNE"
+      ],
+      "category": "浏览器自动化",
+      "updated": "2026-12-05",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0
+    },
+    {
+      "name": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "desc": "Multiplayer agent harness for teams",
+      "tags": [
+        "yc-software",
+        "qm"
+      ],
+      "category": "浏览器自动化",
+      "updated": "2026-12-05",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0
     }
   ]
 }

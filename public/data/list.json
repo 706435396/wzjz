@@ -592,6 +592,202 @@
       "affCommission": 0
     },
     {
+      "name": "bitcoin/bitcoin",
+      "url": "https://github.com/bitcoin/bitcoin",
+      "desc": "Skills for Real Engineers",
+      "tags": [
+        "skills",
+        "realengineers"
+      ],
+      "category": "浏览器自动化",
+      "updated": "2026-12-05",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0
+    },
+    {
+      "name": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui",
+      "desc": "Open Standard for Generative UI",
+      "tags": [
+        "openui",
+        "generativeui"
+      ],
+      "category": "浏览器自动化",
+      "updated": "2026-12-05",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0
+    },
+    {
+      "name": "andrewyng/openworker",
+      "url": "https://github.com/andrewyng/openworker",
+      "desc": "Open-source platform for securing secrets（andrewyng/openworker）",
+      "tags": [
+        "infisical",
+        "security"
+      ],
+      "category": "浏览器自动化",
+      "updated": "2026-12-05",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0
+    },
+    {
+      "name": "Universidade-Livre/ciencia-da-computacao",
+      "url": "https://github.com/Universidade-Livre/ciencia-da-computacao",
+      "desc": "Cursor plugin specification",
+      "tags": [
+        "cursor",
+        "plugins"
+      ],
+      "category": "浏览器自动化",
+      "updated": "2026-12-05",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0
+    },
+    {
+      "name": "ravindu644/Droidspaces-OSS",
+      "url": "https://github.com/ravindu644/Droidspaces-OSS",
+      "desc": "Chrome DevTools for coding agents",
+      "tags": [
+        "ChromeDevTools",
+        "codingagents"
+      ],
+      "category": "浏览器自动化",
+      "updated": "2026-12-05",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0
+    },
+    {
+      "name": "cursor/plugins",
+      "url": "https://github.com/cursor/plugins",
+      "desc": "Training-free language model modification",
+      "tags": [
+        "heretic",
+        "language建模"
+      ],
+      "category": "浏览器自动化",
+      "updated": "2026-12-05",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0
+    },
+    {
+      "name": "ChromeDevTools/chrome-devtools-mcp",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "desc": "Collection of DESIGN.md files analysis",
+      "tags": [
+        "voltagent",
+        "design"
+      ],
+      "category": "浏览器自动化",
+      "updated": "2026-12-05",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0
+    },
+    {
+      "name": "TauricResearch/TradingAgents",
+      "url": "https://github.com/TauricResearch/TradingAgents",
+      "desc": "Editorial diagram design",
+      "tags": [
+        "cathrynlavery",
+        "diagram设计"
+      ],
+      "category": "浏览器自动化",
+      "updated": "2026-12-05",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0
+    },
+    {
+      "name": "anthropics/formal-math",
+      "url": "https://github.com/anthropics/formal-math",
+      "desc": "Making ALL Software Agent-Native",
+      "tags": [
+        "CLI-Anything",
+        "software"
+      ],
+      "category": "浏览器自动化",
+      "updated": "2026-12-05",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0
+    },
+    {
+      "name": "p-e-w/heretic",
+      "url": "https://github.com/p-e-w/heretic",
+      "desc": "Agentic skills framework",
+      "tags": [
+        "obra",
+        "skills"
+      ],
+      "category": "浏览器自动化",
+      "updated": "2026-12-05",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0
+    },
+    {
+      "name": "VoltAgent/awesome-design-md",
+      "url": "https://github.com/VoltAgent/awesome-design-md",
+      "desc": "Library of Agent Skills",
+      "tags": [
+        "google-labs-code",
+        "skills"
+      ],
+      "category": "浏览器自动化",
+      "updated": "2026-12-05",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0
+    },
+    {
+      "name": "cathrynlavery/diagram-design",
+      "url": "https://github.com/cathrynlavery/diagram-design",
+      "desc": "Run a fleet of bots",
+      "tags": [
+        "stablyai",
+        "orca"
+      ],
+      "category": "浏览器自动化",
+      "updated": "2026-12-05",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0
+    },
+    {
+      "name": "HKUDS/CLI-Anything",
+      "url": "https://github.com/HKUDS/CLI-Anything",
+      "desc": "Next-gen knowledge base",
+      "tags": [
+        "toeverything",
+        "AFFiNE"
+      ],
+      "category": "浏览器自动化",
+      "updated": "2026-12-05",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0
+    },
+    {
+      "name": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "desc": "Multiplayer agent harness for teams",
+      "tags": [
+        "yc-software",
+        "qm"
+      ],
+      "category": "浏览器自动化",
+      "updated": "2026-12-05",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0
+    },
+    {
       "name": "剪映国际版 (CapCut)",
       "url": "https://www.capcut.com",
       "desc": "字节旗下剪辑工具，内置多语言字幕、智能抠像与爆款模板，适合批量产出 TikTok 短视频。",
@@ -1021,17 +1217,6 @@
       "tags": [
         "tiktok"
       ],
-      "category": "跨境短视频",
-      "updated": "2026-12-05",
-      "aff": "",
-      "affNetwork": "",
-      "affCommission": 0
-    },
-    {
-      "name": "VoltAgent/awesome-design-md",
-      "url": "https://github.com/VoltAgent/awesome-design-md",
-      "desc": "A collection of DESIGN.md files analysis by popular brand de",
-      "tags": [],
       "category": "跨境短视频",
       "updated": "2026-12-05",
       "aff": "",
@@ -1512,31 +1697,9 @@
       ]
     },
     {
-      "name": "bitcoin/bitcoin",
-      "url": "https://github.com/bitcoin/bitcoin",
-      "desc": "Bitcoin Core integration/staging tree",
-      "tags": [],
-      "category": "本地显卡",
-      "updated": "2026-12-05",
-      "aff": "",
-      "affNetwork": "",
-      "affCommission": 0
-    },
-    {
-      "name": "cursor/plugins",
-      "url": "https://github.com/cursor/plugins",
-      "desc": "Cursor plugin specification and official plugins",
-      "tags": [],
-      "category": "本地显卡",
-      "updated": "2026-12-05",
-      "aff": "",
-      "affNetwork": "",
-      "affCommission": 0
-    },
-    {
-      "name": "cathrynlavery/diagram-design",
-      "url": "https://github.com/cathrynlavery/diagram-design",
-      "desc": "Editorial diagram design for Claude Code, Codex, GitHub Copi",
+      "name": "google-labs-code/stitch-skills",
+      "url": "https://github.com/google-labs-code/stitch-skills",
+      "desc": "A library of Agent Skills designed to work with the Stitch M",
       "tags": [],
       "category": "本地显卡",
       "updated": "2026-12-05",
@@ -2056,31 +2219,9 @@
       "detail": "Ladybird is a versatile text cleaning tool designed for users seeking a straightforward and efficient way to manage and clean their text data. It offers the convenience of being accessible directly through a web browser or as a downloadable application for local use. Key features of Ladybird include advanced text parsing capabilities, support for multiple file formats, and a user-friendly interface that makes it easy to navigate and utilize its functions. This tool is particularly beneficial for individuals and small to medium-sized businesses that require regular text cleaning for tasks such as data entry, content management, and data analysis. Ladybird's ability to quickly remove unwanted characters, correct formatting issues, and standardize text formats can significantly enhance productivity and accuracy. However, it may lack some advanced features found in more comprehensive text processing software, and its performance on very large datasets could be limited compared to specialized tools."
     },
     {
-      "name": "thesysdev/openui",
-      "url": "https://github.com/thesysdev/openui",
-      "desc": "The Open Standard for Generative UI",
-      "tags": [],
-      "category": "文本清洗",
-      "updated": "2026-12-05",
-      "aff": "",
-      "affNetwork": "",
-      "affCommission": 0
-    },
-    {
-      "name": "ChromeDevTools/chrome-devtools-mcp",
-      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
-      "desc": "Chrome DevTools for coding agents",
-      "tags": [],
-      "category": "文本清洗",
-      "updated": "2026-12-05",
-      "aff": "",
-      "affNetwork": "",
-      "affCommission": 0
-    },
-    {
-      "name": "HKUDS/CLI-Anything",
-      "url": "https://github.com/HKUDS/CLI-Anything",
-      "desc": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub:",
+      "name": "stablyai/orca",
+      "url": "https://github.com/stablyai/orca",
+      "desc": "Orca lets you run a fleet of bots with your own subscription",
       "tags": [],
       "category": "文本清洗",
       "updated": "2026-12-05",
@@ -2289,39 +2430,6 @@
         "Step: 遇到困难看这里\n第一次本地部署失败很正常，常见问题：\n1. 依赖版本不对 → 用仓库推荐的 Python/Node 版本；\n2. Key 没生效 → 检查环境变量是否设置成功；\n3. 网络连不上模型 API → 换国内镜像或换模型商。\nTip:\n本页下方「相关教程」里有更多具体示例，也可点击「访问官网」查看官方文档。"
       ],
       "detail": "DeepSeek Reasonix is an SEO tool designed to streamline the process of optimizing websites for search engines. It offers a user-friendly interface that allows users to access its features directly through their browser or by downloading the tool to their local device. This tool is particularly suitable for individuals who are looking to quickly improve their website's search engine rankings without the need for extensive technical knowledge. Key features of DeepSeek Reasonix include an automated keyword research tool, which helps users identify the most relevant and high-traffic keywords for their content. It also includes a backlink analysis feature that evaluates the quality and quantity of a website's backlinks, providing insights into potential areas for improvement. The tool is also equipped with a site audit function that scans a website for SEO issues, such as broken links, missing meta tags, and duplicate content. DeepSeek Reasonix is ideal for small to medium-sized businesses, content creators, and SEO professionals who need a comprehensive yet easy-to-use tool to enhance their SEO efforts. While the tool is highly effective and user-friendly, it may lack some advanced features that power users or large-scale businesses might require. Additionally, the depth of analysis provided by DeepSeek Reasonix might not match that of more sophisticated SEO platforms."
-    },
-    {
-      "name": "andrewyng/openworker",
-      "url": "https://github.com/andrewyng/openworker",
-      "desc": "",
-      "tags": [],
-      "category": "SEO工具",
-      "updated": "2026-12-05",
-      "aff": "",
-      "affNetwork": "",
-      "affCommission": 0
-    },
-    {
-      "name": "TauricResearch/TradingAgents",
-      "url": "https://github.com/TauricResearch/TradingAgents",
-      "desc": "TradingAgents: Towards Agentic Finance Research",
-      "tags": [],
-      "category": "SEO工具",
-      "updated": "2026-12-05",
-      "aff": "",
-      "affNetwork": "",
-      "affCommission": 0
-    },
-    {
-      "name": "obra/superpowers",
-      "url": "https://github.com/obra/superpowers",
-      "desc": "An agentic skills framework &amp; software development metho",
-      "tags": [],
-      "category": "SEO工具",
-      "updated": "2026-12-05",
-      "aff": "",
-      "affNetwork": "",
-      "affCommission": 0
     }
   ]
 }

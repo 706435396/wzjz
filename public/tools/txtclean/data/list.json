@@ -588,6 +588,17 @@
       "aff": "",
       "affNetwork": "",
       "affCommission": 0
+    },
+    {
+      "name": "stablyai/orca",
+      "url": "https://github.com/stablyai/orca",
+      "desc": "Orca lets you run a fleet of bots with your own subscription",
+      "tags": [],
+      "category": "文本清洗",
+      "updated": "2026-12-05",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0
     }
   ]
 }

@@ -539,6 +539,17 @@
       "aff": "",
       "affNetwork": "",
       "affCommission": 0
+    },
+    {
+      "name": "yc-software/qm",
+      "url": "https://github.com/yc-software/qm",
+      "desc": "Multiplayer agent harness for teams",
+      "tags": [],
+      "category": "Utilidades",
+      "updated": "2026-12-05",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0
     }
   ]
 }

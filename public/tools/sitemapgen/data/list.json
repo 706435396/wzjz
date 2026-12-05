@@ -587,6 +587,17 @@
       "aff": "",
       "affNetwork": "",
       "affCommission": 0
+    },
+    {
+      "name": "toeverything/AFFiNE",
+      "url": "https://github.com/toeverything/AFFiNE",
+      "desc": "There can be more than Notion and Miro. AFFiNE(pronounced [ə",
+      "tags": [],
+      "category": "SEO工具",
+      "updated": "2026-12-05",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0
     }
   ]
 }
