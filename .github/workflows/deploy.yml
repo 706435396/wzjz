@@ -10,9 +10,11 @@
 # ============================================================
 name: deploy
 
+# 2026-12-05 修复：wzjz Pages 项目已由 GitHub 集成自动部署（source=github, main），
+# push 到 main 会由 Cloudflare Pages 自动构建上线，无需本工作流再用 wrangler 部署。
+# 原配置部署到不存在的 toolnav 项目且缺 CF_API_TOKEN，每次 push 都失败。
+# 因此移除 push 触发，仅保留 workflow_dispatch 作为手动兜底（需先在 Secrets 配 CF_API_TOKEN/CF_ACCOUNT_ID）。
 on:
-  push:
-    branches: [main]
   workflow_dispatch:
 
 permissions:
@@ -59,7 +61,7 @@ jobs:
         run: |
           for i in 1 2 3; do
             echo "部署尝试 $i/3 ..."
-            npx --yes wrangler pages deploy public --project-name=toolnav --commit-dirty=true && { echo "✓ 部署成功"; exit 0; }
+            npx --yes wrangler pages deploy public --project-name=wzjz --commit-dirty=true && { echo "✓ 部署成功"; exit 0; }
             echo "部署失败，休眠 15s 后重试"
             sleep 15
           done

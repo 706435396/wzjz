@@ -24,6 +24,10 @@ jobs:
   crawl:
     runs-on: ubuntu-latest
     timeout-minutes: 40
+    # 注意：GitHub 禁止在 step 的 if 中直接引用 secrets 上下文（会导致整个 workflow 解析失败、jobs=0）。
+    # 正确做法：先在 job 级 env 转成普通变量，再用 env.HAS_ZHIPU_KEY 判断。
+    env:
+      HAS_ZHIPU_KEY: ${{ secrets.ZHIPU_API_KEY != '' }}
     steps:
       - name: 检出（完整历史）
         uses: actions/checkout@v4
@@ -51,14 +55,14 @@ jobs:
 
       # ③ 长尾词生成（有 API Key 才跑，省额度）
       - name: ③ 长尾问答词（可选）
-        if: ${{ secrets.ZHIPU_API_KEY != '' }}
+        if: env.HAS_ZHIPU_KEY == 'true'
         env:
           ZHIPU_API_KEY: ${{ secrets.ZHIPU_API_KEY }}
         run: node scripts/longtail-keywords.js
 
       # ④ 全文相似度去重改写（有 API Key 才跑）
       - name: ④ 防同质化改写（可选）
-        if: ${{ secrets.ZHIPU_API_KEY != '' }}
+        if: env.HAS_ZHIPU_KEY == 'true'
         env:
           ZHIPU_API_KEY: ${{ secrets.ZHIPU_API_KEY }}
         run: node scripts/article-duplicate-check.js --rewrite
@@ -66,7 +70,9 @@ jobs:
       # ⑤ 读取新增数
       - name: ⑤ 读取本次新增数
         id: stat
-        run: echo "added=$(node -e "try{console.log((require('./scripts/.last-run.json').added||0)+(require('./scripts/.last-run.json').articleAdded||0))}catch(e){console.log(0)}")" >> "$GITHUB_OUTPUT"
+        run: |
+          added=$(node -e 'try{const r=require("./scripts/.last-run.json");console.log((r.added||0)+(r.articleAdded||0))}catch(e){console.log(0)}')
+          echo "added=$added" >> "$GITHUB_OUTPUT"
 
       # ⑥ 提交到 temp-crawl（不部署，省构建额度）
       - name: ⑥ 提交到 temp-crawl 分支

@@ -10,6 +10,9 @@
 # ============================================================
 name: merge-crawl
 
+# 2026-12-05 修复：本工作流曾被 GitHub 因 60 天无活动自动停用（disabled_inactivity）。
+# 更新文件内容并推送到 main 可触发 GitHub 重新激活。
+
 on:
   schedule:
     - cron: '17 19 * * 1'       # 每周一 UTC 19:17（北京 03:17）
@@ -31,7 +34,7 @@ jobs:
         run: |
           git config user.name "toolnav-bot"
           git config user.email "bot@users.noreply.github.com"
-          git fetch origin temp-crawl
+          git fetch origin temp-crawl || { echo "temp-crawl 分支不存在（采集尚未成功），跳过合并"; exit 0; }
           git checkout main
           git merge origin/temp-crawl --no-ff -m "weekly: merge crawl data" || echo "无可合并内容"
           git push origin main
