@@ -1,5 +1,5 @@
 {
-  "updated": "2026-08-14",
+  "updated": "2026-12-05",
   "articles": [
     {
       "slug": "ocr-ancient-text-clean-pipeline",
@@ -204,6 +204,176 @@
         "TapXWorld/ChinaTextbook"
       ],
       "updated": "2026-08-14"
+    },
+    {
+      "slug": "如何使用-古籍文本清洗-txtclean-进行批量处理",
+      "title": "如何使用 古籍文本清洗 (TxtClean) 进行批量处理？",
+      "summary": "用 古籍文本清洗 (TxtClean) 做批量处理时，先把任务清单整理成结构化文件（CSV/JSON），通过其批量导入或",
+      "body": "<p>用 古籍文本清洗 (TxtClean) 做批量处理时，先把任务清单整理成结构化文件（CSV/JSON），通过其批量导入或队列功能一次性提交。处理前用 2–3 条样本验证输出格式与速度，确认无误再扩展到全量，避免大批量出错后难以回滚；若支持并发，可逐步上调并发数观察稳定性。</p><p>相关工具：<a href=\"https://txtclean.72tool.com\">古籍文本清洗 (TxtClean)</a></p>",
+      "tags": [
+        "古籍文本清洗 (TxtClean)",
+        "教程",
+        "问答"
+      ],
+      "category": "文本清洗",
+      "keywords": "古籍文本清洗 (TxtClean),教程,问答",
+      "relatedTools": [
+        "古籍文本清洗 (TxtClean)"
+      ],
+      "updated": "2026-12-05"
+    },
+    {
+      "slug": "开源繁简转换-opencc-支持哪些文件格式",
+      "title": "开源繁简转换 (OpenCC) 支持哪些文件格式？",
+      "summary": "开源繁简转换 (OpenCC) 具体支持的格式以官网文档为准，常见在线工具通常兼容 TXT、CSV、JSON、Markd",
+      "body": "<p>开源繁简转换 (OpenCC) 具体支持的格式以官网文档为准，常见在线工具通常兼容 TXT、CSV、JSON、Markdown 及主流图片/表格格式。上传前请确认编码为 UTF-8、单文件不超过站点限制，避免解析失败；批量场景建议统一格式后再一次性导入。</p><p>相关工具：<a href=\"https://github.com/BYVoid/OpenCC\">开源繁简转换 (OpenCC)</a></p>",
+      "tags": [
+        "开源繁简转换 (OpenCC)",
+        "教程",
+        "问答"
+      ],
+      "category": "文本清洗",
+      "keywords": "开源繁简转换 (OpenCC),教程,问答",
+      "relatedTools": [
+        "开源繁简转换 (OpenCC)"
+      ],
+      "updated": "2026-12-05"
+    },
+    {
+      "slug": "自动标点模型-punctuator-免费版有哪些限制",
+      "title": "自动标点模型 (Punctuator) 免费版有哪些限制？",
+      "summary": "自动标点模型 (Punctuator) 通常提供免费额度或试用次数，超出后需订阅付费版；免费版可能限制单次处理数量、文件",
+      "body": "<p>自动标点模型 (Punctuator) 通常提供免费额度或试用次数，超出后需订阅付费版；免费版可能限制单次处理数量、文件大小、并发数或导出格式。使用前在官网「定价」页核对当前套餐明细，按实际体量选择，避免生产环境触达上限中断。</p><p>相关工具：<a href=\"https://github.com/ottokart/punctuator2\">自动标点模型 (Punctuator)</a></p>",
+      "tags": [
+        "自动标点模型 (Punctuator)",
+        "教程",
+        "问答"
+      ],
+      "category": "文本清洗",
+      "keywords": "自动标点模型 (Punctuator),教程,问答",
+      "relatedTools": [
+        "自动标点模型 (Punctuator)"
+      ],
+      "updated": "2026-12-05"
+    },
+    {
+      "slug": "如何在-在线去重空行工具-textclean-中导出结果",
+      "title": "如何在 在线去重空行工具 (TextClean) 中导出结果？",
+      "summary": "处理完成后，在线去重空行工具 (TextClean) 一般在结果区右上角提供「导出 / 下载」按钮，可保存为 CSV、J",
+      "body": "<p>处理完成后，在线去重空行工具 (TextClean) 一般在结果区右上角提供「导出 / 下载」按钮，可保存为 CSV、JSON 或常见文档格式。若页面无明显入口，可在顶部工具栏或每条结果的操作菜单中查找；长期留存建议导出后本地备份，并留意是否含敏感字段。</p><p>相关工具：<a href=\"https://txtclean.72tool.com\">在线去重空行工具 (TextClean)</a></p>",
+      "tags": [
+        "在线去重空行工具 (TextClean)",
+        "教程",
+        "问答"
+      ],
+      "category": "文本清洗",
+      "keywords": "在线去重空行工具 (TextClean),教程,问答",
+      "relatedTools": [
+        "在线去重空行工具 (TextClean)"
+      ],
+      "updated": "2026-12-05"
+    },
+    {
+      "slug": "如何使用-语义化知识管理-semantica-进行批量处理",
+      "title": "如何使用 语义化知识管理 (Semantica) 进行批量处理？",
+      "summary": "用 语义化知识管理 (Semantica) 做批量处理时，先把任务清单整理成结构化文件（CSV/JSON），通过其批量导",
+      "body": "<p>用 语义化知识管理 (Semantica) 做批量处理时，先把任务清单整理成结构化文件（CSV/JSON），通过其批量导入或队列功能一次性提交。处理前用 2–3 条样本验证输出格式与速度，确认无误再扩展到全量，避免大批量出错后难以回滚；若支持并发，可逐步上调并发数观察稳定性。</p><p>相关工具：<a href=\"https://github.com/semantica-agi/semantica\">语义化知识管理 (Semantica)</a></p>",
+      "tags": [
+        "语义化知识管理 (Semantica)",
+        "教程",
+        "问答"
+      ],
+      "category": "文本清洗",
+      "keywords": "语义化知识管理 (Semantica),教程,问答",
+      "relatedTools": [
+        "语义化知识管理 (Semantica)"
+      ],
+      "updated": "2026-12-05"
+    },
+    {
+      "slug": "ragflow-知识库-ragflow-支持哪些文件格式",
+      "title": "RAGFlow 知识库 (Ragflow) 支持哪些文件格式？",
+      "summary": "RAGFlow 知识库 (Ragflow) 具体支持的格式以官网文档为准，常见在线工具通常兼容 TXT、CSV、JSON",
+      "body": "<p>RAGFlow 知识库 (Ragflow) 具体支持的格式以官网文档为准，常见在线工具通常兼容 TXT、CSV、JSON、Markdown 及主流图片/表格格式。上传前请确认编码为 UTF-8、单文件不超过站点限制，避免解析失败；批量场景建议统一格式后再一次性导入。</p><p>相关工具：<a href=\"https://github.com/infiniflow/ragflow\">RAGFlow 知识库 (Ragflow)</a></p>",
+      "tags": [
+        "RAGFlow 知识库 (Ragflow)",
+        "教程",
+        "问答"
+      ],
+      "category": "文本清洗",
+      "keywords": "RAGFlow 知识库 (Ragflow),教程,问答",
+      "relatedTools": [
+        "RAGFlow 知识库 (Ragflow)"
+      ],
+      "updated": "2026-12-05"
+    },
+    {
+      "slug": "pdf-结构检查-pdf-inspector-免费版有哪些限制",
+      "title": "PDF 结构检查 (PDF Inspector) 免费版有哪些限制？",
+      "summary": "PDF 结构检查 (PDF Inspector) 通常提供免费额度或试用次数，超出后需订阅付费版；免费版可能限制单次处理",
+      "body": "<p>PDF 结构检查 (PDF Inspector) 通常提供免费额度或试用次数，超出后需订阅付费版；免费版可能限制单次处理数量、文件大小、并发数或导出格式。使用前在官网「定价」页核对当前套餐明细，按实际体量选择，避免生产环境触达上限中断。</p><p>相关工具：<a href=\"https://github.com/firecrawl/pdf-inspector\">PDF 结构检查 (PDF Inspector)</a></p>",
+      "tags": [
+        "PDF 结构检查 (PDF Inspector)",
+        "教程",
+        "问答"
+      ],
+      "category": "文本清洗",
+      "keywords": "PDF 结构检查 (PDF Inspector),教程,问答",
+      "relatedTools": [
+        "PDF 结构检查 (PDF Inspector)"
+      ],
+      "updated": "2026-12-05"
+    },
+    {
+      "slug": "如何在-中文教材资源库-chinatextbook-中导出结果",
+      "title": "如何在 中文教材资源库 (ChinaTextbook) 中导出结果？",
+      "summary": "处理完成后，中文教材资源库 (ChinaTextbook) 一般在结果区右上角提供「导出 / 下载」按钮，可保存为 CS",
+      "body": "<p>处理完成后，中文教材资源库 (ChinaTextbook) 一般在结果区右上角提供「导出 / 下载」按钮，可保存为 CSV、JSON 或常见文档格式。若页面无明显入口，可在顶部工具栏或每条结果的操作菜单中查找；长期留存建议导出后本地备份，并留意是否含敏感字段。</p><p>相关工具：<a href=\"https://github.com/TapXWorld/ChinaTextbook\">中文教材资源库 (ChinaTextbook)</a></p>",
+      "tags": [
+        "中文教材资源库 (ChinaTextbook)",
+        "教程",
+        "问答"
+      ],
+      "category": "文本清洗",
+      "keywords": "中文教材资源库 (ChinaTextbook),教程,问答",
+      "relatedTools": [
+        "中文教材资源库 (ChinaTextbook)"
+      ],
+      "updated": "2026-12-05"
+    },
+    {
+      "slug": "如何使用-自主-ai-智能体-prime-agent-进行批量处理",
+      "title": "如何使用 自主 AI 智能体 (Prime Agent) 进行批量处理？",
+      "summary": "用 自主 AI 智能体 (Prime Agent) 做批量处理时，先把任务清单整理成结构化文件（CSV/JSON），通过",
+      "body": "<p>用 自主 AI 智能体 (Prime Agent) 做批量处理时，先把任务清单整理成结构化文件（CSV/JSON），通过其批量导入或队列功能一次性提交。处理前用 2–3 条样本验证输出格式与速度，确认无误再扩展到全量，避免大批量出错后难以回滚；若支持并发，可逐步上调并发数观察稳定性。</p><p>相关工具：<a href=\"https://github.com/PrimeIntellect-ai/prime-agent\">自主 AI 智能体 (Prime Agent)</a></p>",
+      "tags": [
+        "自主 AI 智能体 (Prime Agent)",
+        "教程",
+        "问答"
+      ],
+      "category": "文本清洗",
+      "keywords": "自主 AI 智能体 (Prime Agent),教程,问答",
+      "relatedTools": [
+        "自主 AI 智能体 (Prime Agent)"
+      ],
+      "updated": "2026-12-05"
+    },
+    {
+      "slug": "数据库关系图-drawdb-支持哪些文件格式",
+      "title": "数据库关系图 (DrawDB) 支持哪些文件格式？",
+      "summary": "数据库关系图 (DrawDB) 具体支持的格式以官网文档为准，常见在线工具通常兼容 TXT、CSV、JSON、Markd",
+      "body": "<p>数据库关系图 (DrawDB) 具体支持的格式以官网文档为准，常见在线工具通常兼容 TXT、CSV、JSON、Markdown 及主流图片/表格格式。上传前请确认编码为 UTF-8、单文件不超过站点限制，避免解析失败；批量场景建议统一格式后再一次性导入。</p><p>相关工具：<a href=\"https://github.com/drawdb-io/drawdb\">数据库关系图 (DrawDB)</a></p>",
+      "tags": [
+        "数据库关系图 (DrawDB)",
+        "教程",
+        "问答"
+      ],
+      "category": "文本清洗",
+      "keywords": "数据库关系图 (DrawDB),教程,问答",
+      "relatedTools": [
+        "数据库关系图 (DrawDB)"
+      ],
+      "updated": "2026-12-05"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-08-14",
+  "updated": "2026-12-05",
   "tools": [
     {
       "name": "古籍文本清洗 (TxtClean)",
@@ -555,6 +555,39 @@
         "Step: 遇到困难看这里\n第一次本地部署失败很正常，常见问题：\n1. 依赖版本不对 → 用仓库推荐的 Python/Node 版本；\n2. Key 没生效 → 检查环境变量是否设置成功；\n3. 网络连不上模型 API → 换国内镜像或换模型商。\nTip:\n本页下方「相关教程」里有更多具体示例，也可点击「访问官网」查看官方文档。"
       ],
       "detail": "Ladybird is a versatile text cleaning tool designed for users seeking a straightforward and efficient way to manage and clean their text data. It offers the convenience of being accessible directly through a web browser or as a downloadable application for local use. Key features of Ladybird include advanced text parsing capabilities, support for multiple file formats, and a user-friendly interface that makes it easy to navigate and utilize its functions. This tool is particularly beneficial for individuals and small to medium-sized businesses that require regular text cleaning for tasks such as data entry, content management, and data analysis. Ladybird's ability to quickly remove unwanted characters, correct formatting issues, and standardize text formats can significantly enhance productivity and accuracy. However, it may lack some advanced features found in more comprehensive text processing software, and its performance on very large datasets could be limited compared to specialized tools."
+    },
+    {
+      "name": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui",
+      "desc": "The Open Standard for Generative UI",
+      "tags": [],
+      "category": "文本清洗",
+      "updated": "2026-12-05",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0
+    },
+    {
+      "name": "ChromeDevTools/chrome-devtools-mcp",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "desc": "Chrome DevTools for coding agents",
+      "tags": [],
+      "category": "文本清洗",
+      "updated": "2026-12-05",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0
+    },
+    {
+      "name": "HKUDS/CLI-Anything",
+      "url": "https://github.com/HKUDS/CLI-Anything",
+      "desc": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub:",
+      "tags": [],
+      "category": "文本清洗",
+      "updated": "2026-12-05",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0
     }
   ]
 }

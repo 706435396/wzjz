@@ -1,5 +1,5 @@
 {
-  "updated": "2026-08-14",
+  "updated": "2026-12-05",
   "articles": [
     {
       "slug": "8g-vram-local-ai-agent-deploy",
@@ -193,6 +193,176 @@
         "altic-dev/FluidVoice"
       ],
       "updated": "2026-08-14"
+    },
+    {
+      "slug": "如何使用-本地大模型运行-ollama-进行批量处理",
+      "title": "如何使用 本地大模型运行 (Ollama) 进行批量处理？",
+      "summary": "用 本地大模型运行 (Ollama) 做批量处理时，先把任务清单整理成结构化文件（CSV/JSON），通过其批量导入或队",
+      "body": "<p>用 本地大模型运行 (Ollama) 做批量处理时，先把任务清单整理成结构化文件（CSV/JSON），通过其批量导入或队列功能一次性提交。处理前用 2–3 条样本验证输出格式与速度，确认无误再扩展到全量，避免大批量出错后难以回滚；若支持并发，可逐步上调并发数观察稳定性。</p><p>相关工具：<a href=\"https://ollama.com\">本地大模型运行 (Ollama)</a></p>",
+      "tags": [
+        "本地大模型运行 (Ollama)",
+        "教程",
+        "问答"
+      ],
+      "category": "本地显卡",
+      "keywords": "本地大模型运行 (Ollama),教程,问答",
+      "relatedTools": [
+        "本地大模型运行 (Ollama)"
+      ],
+      "updated": "2026-12-05"
+    },
+    {
+      "slug": "stable-diffusion-出图界面-stable-diffusion-webui-支持哪些文件格式",
+      "title": "Stable Diffusion 出图界面 (Stable Diffusion WebUI) 支持哪些文件格式？",
+      "summary": "Stable Diffusion 出图界面 (Stable Diffusion WebUI) 具体支持的格式以官网文档为",
+      "body": "<p>Stable Diffusion 出图界面 (Stable Diffusion WebUI) 具体支持的格式以官网文档为准，常见在线工具通常兼容 TXT、CSV、JSON、Markdown 及主流图片/表格格式。上传前请确认编码为 UTF-8、单文件不超过站点限制，避免解析失败；批量场景建议统一格式后再一次性导入。</p><p>相关工具：<a href=\"https://github.com/AUTOMATIC1111/stable-diffusion-webui\">Stable Diffusion 出图界面 (Stable Diffusion WebUI)</a></p>",
+      "tags": [
+        "Stable Diffusion 出图界面 (Stable Diffusion WebUI)",
+        "教程",
+        "问答"
+      ],
+      "category": "本地显卡",
+      "keywords": "Stable Diffusion 出图界面 (Stable Diffusion WebUI),教程,问答",
+      "relatedTools": [
+        "Stable Diffusion 出图界面 (Stable Diffusion WebUI)"
+      ],
+      "updated": "2026-12-05"
+    },
+    {
+      "slug": "大模型桌面客户端-lm-studio-免费版有哪些限制",
+      "title": "大模型桌面客户端 (LM Studio) 免费版有哪些限制？",
+      "summary": "大模型桌面客户端 (LM Studio) 通常提供免费额度或试用次数，超出后需订阅付费版；免费版可能限制单次处理数量、文",
+      "body": "<p>大模型桌面客户端 (LM Studio) 通常提供免费额度或试用次数，超出后需订阅付费版；免费版可能限制单次处理数量、文件大小、并发数或导出格式。使用前在官网「定价」页核对当前套餐明细，按实际体量选择，避免生产环境触达上限中断。</p><p>相关工具：<a href=\"https://lmstudio.ai\">大模型桌面客户端 (LM Studio)</a></p>",
+      "tags": [
+        "大模型桌面客户端 (LM Studio)",
+        "教程",
+        "问答"
+      ],
+      "category": "本地显卡",
+      "keywords": "大模型桌面客户端 (LM Studio),教程,问答",
+      "relatedTools": [
+        "大模型桌面客户端 (LM Studio)"
+      ],
+      "updated": "2026-12-05"
+    },
+    {
+      "slug": "如何在-私有知识库问答-privategpt-中导出结果",
+      "title": "如何在 私有知识库问答 (PrivateGPT) 中导出结果？",
+      "summary": "处理完成后，私有知识库问答 (PrivateGPT) 一般在结果区右上角提供「导出 / 下载」按钮，可保存为 CSV、J",
+      "body": "<p>处理完成后，私有知识库问答 (PrivateGPT) 一般在结果区右上角提供「导出 / 下载」按钮，可保存为 CSV、JSON 或常见文档格式。若页面无明显入口，可在顶部工具栏或每条结果的操作菜单中查找；长期留存建议导出后本地备份，并留意是否含敏感字段。</p><p>相关工具：<a href=\"https://github.com/Mintplex-Labs/anything-llm\">私有知识库问答 (PrivateGPT)</a></p>",
+      "tags": [
+        "私有知识库问答 (PrivateGPT)",
+        "教程",
+        "问答"
+      ],
+      "category": "本地显卡",
+      "keywords": "私有知识库问答 (PrivateGPT),教程,问答",
+      "relatedTools": [
+        "私有知识库问答 (PrivateGPT)"
+      ],
+      "updated": "2026-12-05"
+    },
+    {
+      "slug": "如何使用-大模型高效微调-unsloth-进行批量处理",
+      "title": "如何使用 大模型高效微调 (Unsloth) 进行批量处理？",
+      "summary": "用 大模型高效微调 (Unsloth) 做批量处理时，先把任务清单整理成结构化文件（CSV/JSON），通过其批量导入或",
+      "body": "<p>用 大模型高效微调 (Unsloth) 做批量处理时，先把任务清单整理成结构化文件（CSV/JSON），通过其批量导入或队列功能一次性提交。处理前用 2–3 条样本验证输出格式与速度，确认无误再扩展到全量，避免大批量出错后难以回滚；若支持并发，可逐步上调并发数观察稳定性。</p><p>相关工具：<a href=\"https://github.com/unslothai/unsloth\">大模型高效微调 (Unsloth)</a></p>",
+      "tags": [
+        "大模型高效微调 (Unsloth)",
+        "教程",
+        "问答"
+      ],
+      "category": "本地显卡",
+      "keywords": "大模型高效微调 (Unsloth),教程,问答",
+      "relatedTools": [
+        "大模型高效微调 (Unsloth)"
+      ],
+      "updated": "2026-12-05"
+    },
+    {
+      "slug": "模型路由编排-switchyard-支持哪些文件格式",
+      "title": "模型路由编排 (Switchyard) 支持哪些文件格式？",
+      "summary": "模型路由编排 (Switchyard) 具体支持的格式以官网文档为准，常见在线工具通常兼容 TXT、CSV、JSON、M",
+      "body": "<p>模型路由编排 (Switchyard) 具体支持的格式以官网文档为准，常见在线工具通常兼容 TXT、CSV、JSON、Markdown 及主流图片/表格格式。上传前请确认编码为 UTF-8、单文件不超过站点限制，避免解析失败；批量场景建议统一格式后再一次性导入。</p><p>相关工具：<a href=\"https://github.com/NVIDIA-NeMo/Switchyard\">模型路由编排 (Switchyard)</a></p>",
+      "tags": [
+        "模型路由编排 (Switchyard)",
+        "教程",
+        "问答"
+      ],
+      "category": "本地显卡",
+      "keywords": "模型路由编排 (Switchyard),教程,问答",
+      "relatedTools": [
+        "模型路由编排 (Switchyard)"
+      ],
+      "updated": "2026-12-05"
+    },
+    {
+      "slug": "模块化-ai-工具-modly-免费版有哪些限制",
+      "title": "模块化 AI 工具 (Modly) 免费版有哪些限制？",
+      "summary": "模块化 AI 工具 (Modly) 通常提供免费额度或试用次数，超出后需订阅付费版；免费版可能限制单次处理数量、文件大小",
+      "body": "<p>模块化 AI 工具 (Modly) 通常提供免费额度或试用次数，超出后需订阅付费版；免费版可能限制单次处理数量、文件大小、并发数或导出格式。使用前在官网「定价」页核对当前套餐明细，按实际体量选择，避免生产环境触达上限中断。</p><p>相关工具：<a href=\"https://github.com/lightningpixel/modly\">模块化 AI 工具 (Modly)</a></p>",
+      "tags": [
+        "模块化 AI 工具 (Modly)",
+        "教程",
+        "问答"
+      ],
+      "category": "本地显卡",
+      "keywords": "模块化 AI 工具 (Modly),教程,问答",
+      "relatedTools": [
+        "模块化 AI 工具 (Modly)"
+      ],
+      "updated": "2026-12-05"
+    },
+    {
+      "slug": "如何在-语音交互框架-fluidvoice-中导出结果",
+      "title": "如何在 语音交互框架 (Fluidvoice) 中导出结果？",
+      "summary": "处理完成后，语音交互框架 (Fluidvoice) 一般在结果区右上角提供「导出 / 下载」按钮，可保存为 CSV、JS",
+      "body": "<p>处理完成后，语音交互框架 (Fluidvoice) 一般在结果区右上角提供「导出 / 下载」按钮，可保存为 CSV、JSON 或常见文档格式。若页面无明显入口，可在顶部工具栏或每条结果的操作菜单中查找；长期留存建议导出后本地备份，并留意是否含敏感字段。</p><p>相关工具：<a href=\"https://github.com/altic-dev/FluidVoice\">语音交互框架 (Fluidvoice)</a></p>",
+      "tags": [
+        "语音交互框架 (Fluidvoice)",
+        "教程",
+        "问答"
+      ],
+      "category": "本地显卡",
+      "keywords": "语音交互框架 (Fluidvoice),教程,问答",
+      "relatedTools": [
+        "语音交互框架 (Fluidvoice)"
+      ],
+      "updated": "2026-12-05"
+    },
+    {
+      "slug": "如何使用-腾讯数据库智能体-tencentdb-agent-memory-进行批量处理",
+      "title": "如何使用 腾讯数据库智能体 (TencentDB Agent Memory) 进行批量处理？",
+      "summary": "用 腾讯数据库智能体 (TencentDB Agent Memory) 做批量处理时，先把任务清单整理成结构化文件（CS",
+      "body": "<p>用 腾讯数据库智能体 (TencentDB Agent Memory) 做批量处理时，先把任务清单整理成结构化文件（CSV/JSON），通过其批量导入或队列功能一次性提交。处理前用 2–3 条样本验证输出格式与速度，确认无误再扩展到全量，避免大批量出错后难以回滚；若支持并发，可逐步上调并发数观察稳定性。</p><p>相关工具：<a href=\"https://github.com/TencentCloud/TencentDB-Agent-Memory\">腾讯数据库智能体 (TencentDB Agent Memory)</a></p>",
+      "tags": [
+        "腾讯数据库智能体 (TencentDB Agent Memory)",
+        "教程",
+        "问答"
+      ],
+      "category": "本地显卡",
+      "keywords": "腾讯数据库智能体 (TencentDB Agent Memory),教程,问答",
+      "relatedTools": [
+        "腾讯数据库智能体 (TencentDB Agent Memory)"
+      ],
+      "updated": "2026-12-05"
+    },
+    {
+      "slug": "comfyui-工作流出图-comfyui-支持哪些文件格式",
+      "title": "ComfyUI 工作流出图 (ComfyUI) 支持哪些文件格式？",
+      "summary": "ComfyUI 工作流出图 (ComfyUI) 具体支持的格式以官网文档为准，常见在线工具通常兼容 TXT、CSV、JS",
+      "body": "<p>ComfyUI 工作流出图 (ComfyUI) 具体支持的格式以官网文档为准，常见在线工具通常兼容 TXT、CSV、JSON、Markdown 及主流图片/表格格式。上传前请确认编码为 UTF-8、单文件不超过站点限制，避免解析失败；批量场景建议统一格式后再一次性导入。</p><p>相关工具：<a href=\"https://github.com/Comfy-Org/ComfyUI\">ComfyUI 工作流出图 (ComfyUI)</a></p>",
+      "tags": [
+        "ComfyUI 工作流出图 (ComfyUI)",
+        "教程",
+        "问答"
+      ],
+      "category": "本地显卡",
+      "keywords": "ComfyUI 工作流出图 (ComfyUI),教程,问答",
+      "relatedTools": [
+        "ComfyUI 工作流出图 (ComfyUI)"
+      ],
+      "updated": "2026-12-05"
     }
   ]
 }

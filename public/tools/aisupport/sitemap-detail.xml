@@ -8,12 +8,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://aisupport.72tool.com/?tool=intercom</loc>
-    <lastmod>2026-08-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://aisupport.72tool.com/?tool=zendesk</loc>
     <lastmod>2026-08-15</lastmod>
     <changefreq>monthly</changefreq>
@@ -38,12 +32,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://aisupport.72tool.com/?tool=botpress</loc>
-    <lastmod>2026-08-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://aisupport.72tool.com/?tool=mindsay</loc>
     <lastmod>2026-08-15</lastmod>
     <changefreq>monthly</changefreq>
@@ -57,6 +45,18 @@
   </url>
   <url>
     <loc>https://aisupport.72tool.com/?tool=ibm-watson-assistant</loc>
+    <lastmod>2026-08-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://aisupport.72tool.com/?tool=ai-code</loc>
+    <lastmod>2026-08-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://aisupport.72tool.com/?tool=ai-image-enhancer</loc>
     <lastmod>2026-08-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
