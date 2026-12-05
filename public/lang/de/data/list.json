@@ -1,5 +1,5 @@
 {
-  "updated": "2026-08-14",
+  "updated": "2026-12-05",
   "tools": [
     {
       "name": "TxtClean Textbereinigung",
@@ -505,6 +505,39 @@
         "Step: Starten Sie Ihre erste Aufgabe\nFühren Sie das Beispiel-Skript aus und beobachten Sie die Ausgabe im Terminal.\nCode:\n./run.sh\nCheck:\nWenn das Programm Ergebnisse ausgibt und keine roten Error-Zeilen erscheinen, läuft es.",
         "Step: Bei Problemen\nLokale Bereitstellung schlägt oft beim ersten Mal fehl. Häufige Ursachen:\n1. Abhängigkeitsversion passt nicht → verwenden Sie die im Repository empfohlene Version;\n2. Key wird nicht erkannt → prüfen Sie die Umgebungsvariablen;\n3. Keine Verbindung zur Modell-API → wechseln Sie den Anbieter oder verwenden Sie einen Mirror.\nTip:\nWeitere Beispiele finden Sie unten unter „Verwandte Anleitungen“ oder auf der offiziellen Website."
       ]
+    },
+    {
+      "name": "ravindu644/Droidspaces-OSS",
+      "url": "https://github.com/ravindu644/Droidspaces-OSS",
+      "desc": "A lightweight, LXC-like container runtime for Android and Li",
+      "tags": [],
+      "category": "Utilities",
+      "updated": "2026-12-05",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0
+    },
+    {
+      "name": "p-e-w/heretic",
+      "url": "https://github.com/p-e-w/heretic",
+      "desc": "Training-free language model modification: Remove censorship",
+      "tags": [],
+      "category": "Utilities",
+      "updated": "2026-12-05",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0
+    },
+    {
+      "name": "stablyai/orca",
+      "url": "https://github.com/stablyai/orca",
+      "desc": "Orca lets you run a fleet of bots with your own subscription",
+      "tags": [],
+      "category": "Utilities",
+      "updated": "2026-12-05",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0
     }
   ]
 }

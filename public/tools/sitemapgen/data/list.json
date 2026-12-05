@@ -1,5 +1,5 @@
 {
-  "updated": "2026-08-14",
+  "updated": "2026-12-05",
   "tools": [
     {
       "name": "站点地图生成器 (SitemapGen)",
@@ -554,6 +554,39 @@
         "Step: 遇到困难看这里\n第一次本地部署失败很正常，常见问题：\n1. 依赖版本不对 → 用仓库推荐的 Python/Node 版本；\n2. Key 没生效 → 检查环境变量是否设置成功；\n3. 网络连不上模型 API → 换国内镜像或换模型商。\nTip:\n本页下方「相关教程」里有更多具体示例，也可点击「访问官网」查看官方文档。"
       ],
       "detail": "DeepSeek Reasonix is an SEO tool designed to streamline the process of optimizing websites for search engines. It offers a user-friendly interface that allows users to access its features directly through their browser or by downloading the tool to their local device. This tool is particularly suitable for individuals who are looking to quickly improve their website's search engine rankings without the need for extensive technical knowledge. Key features of DeepSeek Reasonix include an automated keyword research tool, which helps users identify the most relevant and high-traffic keywords for their content. It also includes a backlink analysis feature that evaluates the quality and quantity of a website's backlinks, providing insights into potential areas for improvement. The tool is also equipped with a site audit function that scans a website for SEO issues, such as broken links, missing meta tags, and duplicate content. DeepSeek Reasonix is ideal for small to medium-sized businesses, content creators, and SEO professionals who need a comprehensive yet easy-to-use tool to enhance their SEO efforts. While the tool is highly effective and user-friendly, it may lack some advanced features that power users or large-scale businesses might require. Additionally, the depth of analysis provided by DeepSeek Reasonix might not match that of more sophisticated SEO platforms."
+    },
+    {
+      "name": "andrewyng/openworker",
+      "url": "https://github.com/andrewyng/openworker",
+      "desc": "",
+      "tags": [],
+      "category": "SEO工具",
+      "updated": "2026-12-05",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0
+    },
+    {
+      "name": "TauricResearch/TradingAgents",
+      "url": "https://github.com/TauricResearch/TradingAgents",
+      "desc": "TradingAgents: Towards Agentic Finance Research",
+      "tags": [],
+      "category": "SEO工具",
+      "updated": "2026-12-05",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0
+    },
+    {
+      "name": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "desc": "An agentic skills framework &amp; software development metho",
+      "tags": [],
+      "category": "SEO工具",
+      "updated": "2026-12-05",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0
     }
   ]
 }

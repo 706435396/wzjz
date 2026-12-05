@@ -1,5 +1,5 @@
 {
-  "updated": "2026-08-14",
+  "updated": "2026-12-05",
   "tools": [
     {
       "name": "剪映国际版 (CapCut)",
@@ -539,6 +539,54 @@
         "Step: 启动并运行你的第一个任务\n执行项目给出的示例命令，观察终端输出。\nCode:\ncode_run_default\nCheck:\n如果看到程序正常打印结果（没有红色 Error 字样），说明你已经跑通了。",
         "Step: 遇到困难看这里\n第一次本地部署失败很正常，常见问题：\n1. 依赖版本不对 → 用仓库推荐的 Python/Node 版本；\n2. Key 没生效 → 检查环境变量是否设置成功；\n3. 网络连不上模型 API → 换国内镜像或换模型商。\nTip:\n本页下方「相关教程」里有更多具体示例，也可点击「访问官网」查看官方文档。"
       ]
+    },
+    {
+      "name": "zhouxiaoka/autoclip",
+      "url": "https://github.com/zhouxiaoka/autoclip",
+      "desc": "精选 zhouxiaoka/autoclip：AutoClip｜The open-source OpusClip al，",
+      "tags": [
+        "tiktok"
+      ],
+      "category": "跨境短视频",
+      "updated": "2026-12-05",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0
+    },
+    {
+      "name": "mvanhorn/last30days-skill",
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "desc": "精选 mvanhorn/last30days-skill：The #1 agentic social search en",
+      "tags": [
+        "tiktok"
+      ],
+      "category": "跨境短视频",
+      "updated": "2026-12-05",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0
+    },
+    {
+      "name": "VoltAgent/awesome-design-md",
+      "url": "https://github.com/VoltAgent/awesome-design-md",
+      "desc": "A collection of DESIGN.md files analysis by popular brand de",
+      "tags": [],
+      "category": "跨境短视频",
+      "updated": "2026-12-05",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0
+    },
+    {
+      "name": "yc-software/qm",
+      "url": "https://github.com/yc-software/qm",
+      "desc": "Multiplayer agent harness for teams",
+      "tags": [],
+      "category": "跨境短视频",
+      "updated": "2026-12-05",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0
     }
   ]
 }

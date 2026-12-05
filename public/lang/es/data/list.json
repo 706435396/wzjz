@@ -1,5 +1,5 @@
 {
-  "updated": "2026-08-14",
+  "updated": "2026-12-05",
   "tools": [
     {
       "name": "Limpiador de texto TxtClean",
@@ -506,6 +506,39 @@
         "Step: Ejecute su primera tarea\nEjecute el script de ejemplo y observe la salida en la terminal.\nCode:\n./run.sh\nCheck:\nSi el programa imprime resultados y no hay líneas rojas de Error, funciona correctamente.",
         "Step: Si tiene problemas\nLa implementación local a menudo falla al primer intento. Causas comunes:\n1. La versión de dependencias no coincide → use la versión recomendada en el repositorio;\n2. La clave no se reconoce → verifique las variables de entorno;\n3. No se conecta a la API del modelo → cambie de proveedor o use un espejo.\nTip:\nMás ejemplos en „Tutoriales relacionados“ o en el sitio oficial."
       ]
+    },
+    {
+      "name": "Universidade-Livre/ciencia-da-computacao",
+      "url": "https://github.com/Universidade-Livre/ciencia-da-computacao",
+      "desc": "🎓 Um caminho para a educação autodidata em Ciência da Compu",
+      "tags": [],
+      "category": "Utilidades",
+      "updated": "2026-12-05",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0
+    },
+    {
+      "name": "anthropics/formal-math",
+      "url": "https://github.com/anthropics/formal-math",
+      "desc": "",
+      "tags": [],
+      "category": "Utilidades",
+      "updated": "2026-12-05",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0
+    },
+    {
+      "name": "google-labs-code/stitch-skills",
+      "url": "https://github.com/google-labs-code/stitch-skills",
+      "desc": "A library of Agent Skills designed to work with the Stitch M",
+      "tags": [],
+      "category": "Utilidades",
+      "updated": "2026-12-05",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0
     }
   ]
 }

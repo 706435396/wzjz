@@ -1,5 +1,5 @@
 {
-  "updated": "2026-08-14",
+  "updated": "2026-12-05",
   "articles": [
     {
       "slug": "tiktok-batch-clip-workflow",
@@ -172,6 +172,198 @@
         "smicallef/spiderfoot"
       ],
       "updated": "2026-08-14"
+    },
+    {
+      "slug": "autoclip",
+      "title": "autoclip",
+      "summary": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping &amp; MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube",
+      "body": "<p>AutoClip｜The open-source OpusClip alternative — local-first AI clipping &amp; MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube</p>",
+      "tags": [],
+      "category": "跨境短视频",
+      "keywords": "",
+      "relatedTools": [],
+      "updated": "2026-12-05"
+    },
+    {
+      "slug": "last30days-skill",
+      "title": "last30days-skill",
+      "summary": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket &amp; 15+ sources.",
+      "body": "<p>The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket &amp; 15+ sources.</p>",
+      "tags": [],
+      "category": "跨境短视频",
+      "keywords": "",
+      "relatedTools": [],
+      "updated": "2026-12-05"
+    },
+    {
+      "slug": "如何使用-剪映国际版-capcut-进行批量处理",
+      "title": "如何使用 剪映国际版 (CapCut) 进行批量处理？",
+      "summary": "用 剪映国际版 (CapCut) 做批量处理时，先把任务清单整理成结构化文件（CSV/JSON），通过其批量导入或队列功",
+      "body": "<p>用 剪映国际版 (CapCut) 做批量处理时，先把任务清单整理成结构化文件（CSV/JSON），通过其批量导入或队列功能一次性提交。处理前用 2–3 条样本验证输出格式与速度，确认无误再扩展到全量，避免大批量出错后难以回滚；若支持并发，可逐步上调并发数观察稳定性。</p><p>相关工具：<a href=\"https://www.capcut.com\">剪映国际版 (CapCut)</a></p>",
+      "tags": [
+        "剪映国际版 (CapCut)",
+        "教程",
+        "问答"
+      ],
+      "category": "跨境短视频",
+      "keywords": "剪映国际版 (CapCut),教程,问答",
+      "relatedTools": [
+        "剪映国际版 (CapCut)"
+      ],
+      "updated": "2026-12-05"
+    },
+    {
+      "slug": "ai-短视频切片-opus-clip-支持哪些文件格式",
+      "title": "AI 短视频切片 (Opus Clip) 支持哪些文件格式？",
+      "summary": "AI 短视频切片 (Opus Clip) 具体支持的格式以官网文档为准，常见在线工具通常兼容 TXT、CSV、JSON、",
+      "body": "<p>AI 短视频切片 (Opus Clip) 具体支持的格式以官网文档为准，常见在线工具通常兼容 TXT、CSV、JSON、Markdown 及主流图片/表格格式。上传前请确认编码为 UTF-8、单文件不超过站点限制，避免解析失败；批量场景建议统一格式后再一次性导入。</p><p>相关工具：<a href=\"https://www.opus.pro\">AI 短视频切片 (Opus Clip)</a></p>",
+      "tags": [
+        "AI 短视频切片 (Opus Clip)",
+        "教程",
+        "问答"
+      ],
+      "category": "跨境短视频",
+      "keywords": "AI 短视频切片 (Opus Clip),教程,问答",
+      "relatedTools": [
+        "AI 短视频切片 (Opus Clip)"
+      ],
+      "updated": "2026-12-05"
+    },
+    {
+      "slug": "tiktok-数据分析-exolyt-免费版有哪些限制",
+      "title": "TikTok 数据分析 (Exolyt) 免费版有哪些限制？",
+      "summary": "TikTok 数据分析 (Exolyt) 通常提供免费额度或试用次数，超出后需订阅付费版；免费版可能限制单次处理数量、文",
+      "body": "<p>TikTok 数据分析 (Exolyt) 通常提供免费额度或试用次数，超出后需订阅付费版；免费版可能限制单次处理数量、文件大小、并发数或导出格式。使用前在官网「定价」页核对当前套餐明细，按实际体量选择，避免生产环境触达上限中断。</p><p>相关工具：<a href=\"https://exolyt.com\">TikTok 数据分析 (Exolyt)</a></p>",
+      "tags": [
+        "TikTok 数据分析 (Exolyt)",
+        "教程",
+        "问答"
+      ],
+      "category": "跨境短视频",
+      "keywords": "TikTok 数据分析 (Exolyt),教程,问答",
+      "relatedTools": [
+        "TikTok 数据分析 (Exolyt)"
+      ],
+      "updated": "2026-12-05"
+    },
+    {
+      "slug": "如何在-ai-内容生成-predis-ai-中导出结果",
+      "title": "如何在 AI 内容生成 (Predis.ai) 中导出结果？",
+      "summary": "处理完成后，AI 内容生成 (Predis.ai) 一般在结果区右上角提供「导出 / 下载」按钮，可保存为 CSV、JS",
+      "body": "<p>处理完成后，AI 内容生成 (Predis.ai) 一般在结果区右上角提供「导出 / 下载」按钮，可保存为 CSV、JSON 或常见文档格式。若页面无明显入口，可在顶部工具栏或每条结果的操作菜单中查找；长期留存建议导出后本地备份，并留意是否含敏感字段。</p><p>相关工具：<a href=\"https://predis.ai\">AI 内容生成 (Predis.ai)</a></p>",
+      "tags": [
+        "AI 内容生成 (Predis.ai)",
+        "教程",
+        "问答"
+      ],
+      "category": "跨境短视频",
+      "keywords": "AI 内容生成 (Predis.ai),教程,问答",
+      "relatedTools": [
+        "AI 内容生成 (Predis.ai)"
+      ],
+      "updated": "2026-12-05"
+    },
+    {
+      "slug": "如何使用-矩阵发布脚本-combo-creator-进行批量处理",
+      "title": "如何使用 矩阵发布脚本 (Combo Creator) 进行批量处理？",
+      "summary": "用 矩阵发布脚本 (Combo Creator) 做批量处理时，先把任务清单整理成结构化文件（CSV/JSON），通过其",
+      "body": "<p>用 矩阵发布脚本 (Combo Creator) 做批量处理时，先把任务清单整理成结构化文件（CSV/JSON），通过其批量导入或队列功能一次性提交。处理前用 2–3 条样本验证输出格式与速度，确认无误再扩展到全量，避免大批量出错后难以回滚；若支持并发，可逐步上调并发数观察稳定性。</p><p>相关工具：<a href=\"https://github.com/\">矩阵发布脚本 (Combo Creator)</a></p>",
+      "tags": [
+        "矩阵发布脚本 (Combo Creator)",
+        "教程",
+        "问答"
+      ],
+      "category": "跨境短视频",
+      "keywords": "矩阵发布脚本 (Combo Creator),教程,问答",
+      "relatedTools": [
+        "矩阵发布脚本 (Combo Creator)"
+      ],
+      "updated": "2026-12-05"
+    },
+    {
+      "slug": "短视频自动化-holaos-支持哪些文件格式",
+      "title": "短视频自动化 (Holaos) 支持哪些文件格式？",
+      "summary": "短视频自动化 (Holaos) 具体支持的格式以官网文档为准，常见在线工具通常兼容 TXT、CSV、JSON、Markd",
+      "body": "<p>短视频自动化 (Holaos) 具体支持的格式以官网文档为准，常见在线工具通常兼容 TXT、CSV、JSON、Markdown 及主流图片/表格格式。上传前请确认编码为 UTF-8、单文件不超过站点限制，避免解析失败；批量场景建议统一格式后再一次性导入。</p><p>相关工具：<a href=\"https://github.com/holaboss-ai/holaOS\">短视频自动化 (Holaos)</a></p>",
+      "tags": [
+        "短视频自动化 (Holaos)",
+        "教程",
+        "问答"
+      ],
+      "category": "跨境短视频",
+      "keywords": "短视频自动化 (Holaos),教程,问答",
+      "relatedTools": [
+        "短视频自动化 (Holaos)"
+      ],
+      "updated": "2026-12-05"
+    },
+    {
+      "slug": "图表设计-diagram-design-免费版有哪些限制",
+      "title": "图表设计 (Diagram Design) 免费版有哪些限制？",
+      "summary": "图表设计 (Diagram Design) 通常提供免费额度或试用次数，超出后需订阅付费版；免费版可能限制单次处理数量、",
+      "body": "<p>图表设计 (Diagram Design) 通常提供免费额度或试用次数，超出后需订阅付费版；免费版可能限制单次处理数量、文件大小、并发数或导出格式。使用前在官网「定价」页核对当前套餐明细，按实际体量选择，避免生产环境触达上限中断。</p><p>相关工具：<a href=\"https://github.com/cathrynlavery/diagram-design\">图表设计 (Diagram Design)</a></p>",
+      "tags": [
+        "图表设计 (Diagram Design)",
+        "教程",
+        "问答"
+      ],
+      "category": "跨境短视频",
+      "keywords": "图表设计 (Diagram Design),教程,问答",
+      "relatedTools": [
+        "图表设计 (Diagram Design)"
+      ],
+      "updated": "2026-12-05"
+    },
+    {
+      "slug": "如何在-开源情报收集-spiderfoot-中导出结果",
+      "title": "如何在 开源情报收集 (Spiderfoot) 中导出结果？",
+      "summary": "处理完成后，开源情报收集 (Spiderfoot) 一般在结果区右上角提供「导出 / 下载」按钮，可保存为 CSV、JS",
+      "body": "<p>处理完成后，开源情报收集 (Spiderfoot) 一般在结果区右上角提供「导出 / 下载」按钮，可保存为 CSV、JSON 或常见文档格式。若页面无明显入口，可在顶部工具栏或每条结果的操作菜单中查找；长期留存建议导出后本地备份，并留意是否含敏感字段。</p><p>相关工具：<a href=\"https://github.com/smicallef/spiderfoot\">开源情报收集 (Spiderfoot)</a></p>",
+      "tags": [
+        "开源情报收集 (Spiderfoot)",
+        "教程",
+        "问答"
+      ],
+      "category": "跨境短视频",
+      "keywords": "开源情报收集 (Spiderfoot),教程,问答",
+      "relatedTools": [
+        "开源情报收集 (Spiderfoot)"
+      ],
+      "updated": "2026-12-05"
+    },
+    {
+      "slug": "如何使用-ai-视频生成模型-ltx-2-进行批量处理",
+      "title": "如何使用 AI 视频生成模型 (LTX 2) 进行批量处理？",
+      "summary": "用 AI 视频生成模型 (LTX 2) 做批量处理时，先把任务清单整理成结构化文件（CSV/JSON），通过其批量导入或",
+      "body": "<p>用 AI 视频生成模型 (LTX 2) 做批量处理时，先把任务清单整理成结构化文件（CSV/JSON），通过其批量导入或队列功能一次性提交。处理前用 2–3 条样本验证输出格式与速度，确认无误再扩展到全量，避免大批量出错后难以回滚；若支持并发，可逐步上调并发数观察稳定性。</p><p>相关工具：<a href=\"https://github.com/Lightricks/LTX-2\">AI 视频生成模型 (LTX 2)</a></p>",
+      "tags": [
+        "AI 视频生成模型 (LTX 2)",
+        "教程",
+        "问答"
+      ],
+      "category": "跨境短视频",
+      "keywords": "AI 视频生成模型 (LTX 2),教程,问答",
+      "relatedTools": [
+        "AI 视频生成模型 (LTX 2)"
+      ],
+      "updated": "2026-12-05"
+    },
+    {
+      "slug": "智能体技能库-agent-skills-支持哪些文件格式",
+      "title": "智能体技能库 (Agent Skills) 支持哪些文件格式？",
+      "summary": "智能体技能库 (Agent Skills) 具体支持的格式以官网文档为准，常见在线工具通常兼容 TXT、CSV、JSON",
+      "body": "<p>智能体技能库 (Agent Skills) 具体支持的格式以官网文档为准，常见在线工具通常兼容 TXT、CSV、JSON、Markdown 及主流图片/表格格式。上传前请确认编码为 UTF-8、单文件不超过站点限制，避免解析失败；批量场景建议统一格式后再一次性导入。</p><p>相关工具：<a href=\"https://github.com/addyosmani/agent-skills\">智能体技能库 (Agent Skills)</a></p>",
+      "tags": [
+        "智能体技能库 (Agent Skills)",
+        "教程",
+        "问答"
+      ],
+      "category": "跨境短视频",
+      "keywords": "智能体技能库 (Agent Skills),教程,问答",
+      "relatedTools": [
+        "智能体技能库 (Agent Skills)"
+      ],
+      "updated": "2026-12-05"
     }
   ]
 }
