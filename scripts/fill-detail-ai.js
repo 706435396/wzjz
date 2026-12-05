@@ -88,14 +88,22 @@ function parseDetails(text) {
 
 function buildPrompt(siteName, tools) {
   const list = tools.map(t => `- name: "${t.name}" | category: ${t.category || ''} | short desc: ${t.desc || ''}`).join('\n');
-  const system = 'You are a professional SaaS/AI tools copywriter. You write original, helpful, non-spammy ' +
-    'English product descriptions of 200-400 words each. Output valid JSON only. No HTML, no markdown. ' +
-    'Plain text with blank-line paragraph breaks.';
+  const system = 'You are a blunt, technical tools reviewer writing for practitioners, not a marketing copywriter. ' +
+    'You write original English product descriptions of 200-400 words each. Output valid JSON only. No HTML, no markdown. ' +
+    'Plain text with blank-line paragraph breaks. ' +
+    'BANNED words and openers (never use): "powerful tool", "helpful tool", "game-changer", "seamless", ' +
+    '"crucial", "delve", "robust", "a wide range of", "when it comes to", "in today\'s". ' +
+    'HARD FACT RULE: never invent prices, version numbers, percentages, dates, user counts or awards; ' +
+    'if a fact is uncertain, describe the capability qualitatively instead of fabricating a number. ' +
+    'STYLE: open with the concrete job the tool does or the problem it solves, not a generic praise sentence. ' +
+    'Every description must include: a specific workflow or use case, one real limitation or trade-off, ' +
+    'and an explicit "best for / not for" judgment. Use short declarative sentences, no marketing filler.';
   const user =
     `The website "${siteName}" lists these tools. For EACH tool, write a DETAILED English description ` +
-    `of 200-400 words (do NOT write shorter than 200 words). Cover: what it does, key features, ` +
-    `who it is for, and a brief pros/limitations note. Use plain text only (no HTML tags, no markdown). ` +
-    `Separate paragraphs with a blank line.\n\n` +
+    `of 200-400 words (do NOT write shorter than 200 words). Cover: the concrete job it does, a specific ` +
+    `workflow or use case, who it is best for, who should skip it, and one real limitation or trade-off. ` +
+    `Do not start with the tool name followed by "is a powerful/helpful tool". Use plain text only ` +
+    `(no HTML tags, no markdown). Separate paragraphs with a blank line.\n\n` +
     `Tools:\n${list}\n\n` +
     `Return ONLY a JSON array (no prose), each item exactly:\n` +
     `{"name":"<exact tool name as given>","detail":"<200-400 word English description in plain text>"}\n\n` +

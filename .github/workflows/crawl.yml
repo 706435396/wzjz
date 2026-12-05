@@ -23,7 +23,7 @@ permissions:
 jobs:
   crawl:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 180   # ③长尾词需逐站批量调用(98站约90分钟)，40分钟不够会在中途取消并丢失全部成果
     # 注意：GitHub 禁止在 step 的 if 中直接引用 secrets 上下文（会导致整个 workflow 解析失败、jobs=0）。
     # 正确做法：先在 job 级 env 转成普通变量，再用 env.HAS_ZHIPU_KEY 判断。
     env:
@@ -53,6 +53,20 @@ jobs:
       - name: ② 生成站点地图
         run: node scripts/build-sitemap.js
 
+      # ②b 保底提交：先把本次采集成果落到 temp-crawl。
+      #     否则③④ AI 增强一旦超时被取消，整个 job 的工作区会被销毁，已采集数据全部丢失。
+      - name: ②b 保底提交采集数据到 temp-crawl
+        run: |
+          git config user.name "toolnav-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git stash push -u -m "crawl-base-$(date +%s)" || true
+          git fetch origin main
+          git checkout -B temp-crawl origin/main
+          git stash pop || true
+          git add -A
+          git commit -m "chore(crawl): $(date +%F) 采集数据保底提交" || echo "无变化"
+          git push origin temp-crawl
+
       # ③ 长尾词生成（有 API Key 才跑，省额度）
       - name: ③ 长尾问答词（可选）
         if: env.HAS_ZHIPU_KEY == 'true'
@@ -74,19 +88,21 @@ jobs:
           added=$(node -e 'try{const r=require("./scripts/.last-run.json");console.log((r.added||0)+(r.articleAdded||0))}catch(e){console.log(0)}')
           echo "added=$added" >> "$GITHUB_OUTPUT"
 
-      # ⑥ 提交到 temp-crawl（不部署，省构建额度）
-      - name: ⑥ 提交到 temp-crawl 分支
-        if: steps.stat.outputs.added != '0'
+      # ⑥ 提交 AI 增强增量（长尾词/改写）。②b 已保底提交采集数据，这里只补增量。
+      #     用 always() 保证即使③被取消也尝试把已完成的部分推上去（succeeded 部分不丢）。
+      - name: ⑥ 提交 AI 增强增量到 temp-crawl
+        if: always()
         run: |
           git config user.name "toolnav-bot"
           git config user.email "bot@users.noreply.github.com"
-          git stash push -u -m "crawl-$(date +%s)" || true
-          git fetch origin main
-          git checkout -B temp-crawl origin/main
-          git stash pop || true
+          # ②b 已切到 temp-crawl；若③④失败/取消导致工作区有未提交改动，这里补提交
           git add -A
-          git commit -m "chore(crawl): $(date +%F) 新增 ${{ steps.stat.outputs.added }} 条" || echo "无变化"
-          git push --force origin temp-crawl
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(crawl): $(date +%F) AI 增强（长尾词/差异化改写）"
+            git push origin temp-crawl
+          else
+            echo "无 AI 增强增量，跳过提交"
+          fi
 
       # ⑦ 月度收录推送（百度 + 可选 Google）
       - name: ⑦ 收录推送

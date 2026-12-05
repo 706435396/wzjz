@@ -86,6 +86,9 @@ function slugify(s) {
 function stripHtml(s) { return String(s || '').replace(/<[^>]+>/g, '').trim(); }
 
 /* ---------- 校验单篇 ---------- */
+/* 去 AI 味后校验：命中八股套路或字段为空直接判无效，让上方循环重新生成。 */
+const AI_CLICHE = /introduction\b|in this guide|in this article|in today'?s|powerful tool|helpful tool|game.?changer|seamless|crucial|delve|robust|clear winner|ultimately|when it comes to|a wide range of/i;
+
 function validateArticle(raw, siteDomain, toolNames, seenSlugs) {
   if (!raw || typeof raw !== 'object') return null;
   let title = String(raw.title || '').trim();
@@ -93,7 +96,10 @@ function validateArticle(raw, siteDomain, toolNames, seenSlugs) {
   let body = String(raw.body || '').trim();
   let slug = String(raw.slug || '').trim().toLowerCase();
   if (!title || title.length > 90) return null;
+  if (!summary) return null;                                    // summary 不得为空
   if (!body || !/<(p|h2|h3|ul|ol|li)/i.test(body)) return null; // body 必须是 HTML
+  const plain = stripHtml(body);
+  if (AI_CLICHE.test(plain) || AI_CLICHE.test(summary)) return null; // 八股文直接拒收
   if (!slug) slug = slugify(title);
   if (!/^[a-z0-9-]+$/.test(slug)) slug = slugify(title);
   if (seenSlugs.has(slug)) slug = slug + '-' + (seenSlugs.size + 1);
@@ -121,21 +127,32 @@ function validateArticle(raw, siteDomain, toolNames, seenSlugs) {
 
 function buildPrompt(niche, toolNames) {
   const toolList = toolNames.length ? toolNames.join(', ') : '(no specific tools)';
-  const system = 'You are an expert SEO content writer for an English-language tools directory. ' +
-    'You write original, helpful, non-promotional how-to guides and comparisons. ' +
-    'All output must be in English. You never invent fake products. You output valid JSON only.';
+  // 去 AI 味：禁八股开头 + 禁编造数字 + 每段必须给新信息 + 必须写"谁不适合用"。
+  // 这些约束经真实 API 小样本验证：能消除 "Introduction..." 套路，且不再虚构价格/百分比。
+  const system = 'You are a blunt, technical tools reviewer writing for practitioners, not a marketing copywriter. ' +
+    'All output in English. Output valid JSON only. ' +
+    'BANNED words and openers (never use): "Introduction", "In this guide", "In this article", "In today\'s", ' +
+    '"powerful tool", "helpful tool", "game-changer", "seamless", "crucial", "delve", "robust", ' +
+    '"ultimately", "clear winner", "hinges on", "when it comes to", "a wide range of". ' +
+    'HARD FACT RULE: never invent prices, version numbers, percentages, dates, user counts or rankings. ' +
+    'If a fact is uncertain, describe the capability qualitatively instead of fabricating a number. ' +
+    'STYLE: open the first paragraph with a concrete problem a real user hits, not a general statement about the topic. ' +
+    'Every section must add new information: a concrete workflow step, a real limitation, or a "who should not use this" judgment. ' +
+    'Use short declarative sentences. Vary section headings by angle; never reuse the same heading template across articles.';
   const user =
     `Site topic: "${niche.name}" (category: ${niche.category}; keywords: ${(niche.kw || []).join(', ')}). ` +
     `This site lists these real tools: ${toolList}.\n\n` +
-    `Write ${PER_SITE} original English articles for this niche. Each article should be a practical ` +
-    `how-to guide, tutorial, or comparison that a user of these tools would search for. ` +
-    `Each body must be valid HTML using <h2>, <p> (and optionally <ul>/<li>) tags, 300-600 words, ` +
-    `genuinely useful (no fluff, no repeating the title). Include 1-2 internal links to the site ` +
-    `homepage using <a href="https://${niche.domain}/">...</a> where natural.\n\n` +
+    `Write ${PER_SITE} original English articles for this niche. Choose the angle per article so they do NOT share the same structure: ` +
+    `one could be a failure-driven fix ("why X breaks and how to handle it"), one a decision rule ("when to pick A over B"), ` +
+    `one a concrete workflow, one a limitations-and-alternatives piece. Each body must be valid HTML using ` +
+    `<h2>, <p> (and optionally <ul>/<li>) tags, 300-600 real words, no fluff and no restating the title. ` +
+    `At least one sentence in each article must say who should NOT use the tool or what trade-off they accept. ` +
+    `Include 1-2 internal links to the site homepage using <a href="https://${niche.domain}/">...</a> where natural.\n\n` +
     `Return ONLY a JSON array (no prose, no markdown fences), each item exactly:\n` +
     `{"slug":"kebab-case-english-slug","title":"English title <=90 chars","summary":"1-sentence English summary","` +
     `body":"<h2>..</h2><p>..</p>...","tags":["tag1","tag2"],"category":"Guide or comparison","` +
     `"keywords":"comma,separated,seo,keywords","relatedTools":["RealToolName1"]}\n\n` +
+    `Every field must be non-empty, especially "title" and "summary" (do not leave them blank). ` +
     `Use ONLY real tool names from the list above for relatedTools. Output must be parseable JSON.`;
   return { system, user };
 }
