@@ -17,7 +17,9 @@
         "OBS Studio",
         "Camtasia"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "How to Record Screen with OBS Studio - Guide"
     },
     {
       "slug": "compare-camtasia-vs-bandicam",
@@ -36,7 +38,9 @@
         "Camtasia",
         "Bandicam"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Comparison.webp",
+      "alt": "Compare Camtasia vs Bandicam - Comparison"
     },
     {
       "slug": "best-free-screen-recorders-for-windows",
@@ -56,7 +60,9 @@
         "Apowersoft Screen Recorder",
         "Debut Video Capture Software"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Best Free Screen Recorders for Windows - Guide"
     },
     {
       "slug": "tips-for-improving-screen-recording-quality",
@@ -76,7 +82,9 @@
         "Camtasia",
         "Bandicam"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Tips for Improving Screen Recording Quality - Guide"
     }
   ]
 }

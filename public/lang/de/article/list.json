@@ -16,7 +16,9 @@
       "relatedTools": [
         "TxtClean Textbereinigung"
       ],
-      "updated": "2026-08-14"
+      "updated": "2026-08-14",
+      "img": "/icons/cat-Anleitung.webp",
+      "alt": "Alte Texte bereinigen: Schritt-für-Schritt-Anleitung - Anleitung"
     },
     {
       "slug": "如何使用-txtclean-textbereinigung-进行批量处理",
@@ -33,7 +35,9 @@
       "relatedTools": [
         "TxtClean Textbereinigung"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "img": "/icons/cat-Utilities.webp",
+      "alt": "如何使用 TxtClean Textbereinigung 进行批量处理？ - Utilities"
     },
     {
       "slug": "sitemap-generator-支持哪些文件格式",
@@ -50,7 +54,9 @@
       "relatedTools": [
         "Sitemap-Generator"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "img": "/icons/cat-Utilities.webp",
+      "alt": "Sitemap-Generator 支持哪些文件格式？ - Utilities"
     },
     {
       "slug": "ollama-lokale-ki-免费版有哪些限制",
@@ -67,7 +73,9 @@
       "relatedTools": [
         "Ollama (lokale KI)"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "img": "/icons/cat-Utilities.webp",
+      "alt": "Ollama (lokale KI) 免费版有哪些限制？ - Utilities"
     },
     {
       "slug": "如何在-skills-中导出结果",
@@ -84,7 +92,9 @@
       "relatedTools": [
         "Skills"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "img": "/icons/cat-Utilities.webp",
+      "alt": "如何在 Skills 中导出结果？ - Utilities"
     },
     {
       "slug": "如何使用-holehe-进行批量处理",
@@ -101,7 +111,9 @@
       "relatedTools": [
         "Holehe"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "img": "/icons/cat-Utilities.webp",
+      "alt": "如何使用 Holehe 进行批量处理？ - Utilities"
     },
     {
       "slug": "agency-agents-支持哪些文件格式",
@@ -118,7 +130,9 @@
       "relatedTools": [
         "Agency Agents"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "img": "/icons/cat-Utilities.webp",
+      "alt": "Agency Agents 支持哪些文件格式？ - Utilities"
     },
     {
       "slug": "macro-免费版有哪些限制",
@@ -135,7 +149,9 @@
       "relatedTools": [
         "Macro"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "img": "/icons/cat-Utilities.webp",
+      "alt": "Macro 免费版有哪些限制？ - Utilities"
     },
     {
       "slug": "如何在-manim-中导出结果",
@@ -152,7 +168,9 @@
       "relatedTools": [
         "Manim"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "img": "/icons/cat-Utilities.webp",
+      "alt": "如何在 Manim 中导出结果？ - Utilities"
     },
     {
       "slug": "如何使用-code-graph-rag-进行批量处理",
@@ -169,7 +187,9 @@
       "relatedTools": [
         "Code Graph Rag"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "img": "/icons/cat-Utilities.webp",
+      "alt": "如何使用 Code Graph Rag 进行批量处理？ - Utilities"
     },
     {
       "slug": "reverse-skill-支持哪些文件格式",
@@ -186,7 +206,9 @@
       "relatedTools": [
         "Reverse Skill"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "img": "/icons/cat-Utilities.webp",
+      "alt": "Reverse Skill 支持哪些文件格式？ - Utilities"
     }
   ]
 }

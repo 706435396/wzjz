@@ -17,7 +17,9 @@
         "Dialogflow",
         "IBM Watson Assistant"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-comparison.webp",
+      "alt": "Dialogflow vs IBM Watson Assistant: A Comprehensive Comparison - comparison"
     },
     {
       "slug": "how-to-create-a-no-code-chatbot-with-zendesk-chat",
@@ -34,7 +36,9 @@
       "relatedTools": [
         "Zendesk Chat"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "How to Create a No-Code Chatbot with Zendesk Chat - Guide"
     },
     {
       "slug": "miva-chat-vs-intercom",
@@ -52,7 +56,9 @@
         "MivaChat",
         "Intercom"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-comparison.webp",
+      "alt": "MivaChat vs Intercom: Choosing the Right Chatbot for Your Business - comparison"
     },
     {
       "slug": "building-a-conversational-ai-chatbot-with-botpress",
@@ -69,7 +75,9 @@
       "relatedTools": [
         "Botpress"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Building a Conversational AI Chatbot with Botpress - Guide"
     }
   ]
 }

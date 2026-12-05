@@ -16,7 +16,9 @@
       "relatedTools": [
         "Google Translate"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "How to Translate Voice with Google Translate - Guide"
     },
     {
       "slug": "compare-deep-l-translator-vs-microsoft-translator",
@@ -34,7 +36,9 @@
         "DeepL Translator",
         "Microsoft Translator"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Comparison.webp",
+      "alt": "Compare DeepL Translator vs Microsoft Translator - Comparison"
     },
     {
       "slug": "how-to-use-lingvanex-for-advanced-translation",
@@ -51,7 +55,9 @@
       "relatedTools": [
         "Lingvanex"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "How to Use Lingvanex for Advanced Translation - Guide"
     },
     {
       "slug": "best-practices-for-translating-with-papago",
@@ -68,7 +74,9 @@
       "relatedTools": [
         "Papago"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Best Practices for Translating with Papago - Guide"
     }
   ]
 }

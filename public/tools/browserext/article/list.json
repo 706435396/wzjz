@@ -16,7 +16,9 @@
       "relatedTools": [
         "Grammarly"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "How to Use LastPass for Password Management - Guide"
     },
     {
       "slug": "comparing-adblock-plus-and-adblocker-extension",
@@ -34,7 +36,9 @@
         "Grammarly",
         "OneTab"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Comparison.webp",
+      "alt": "Comparing Adblock Plus and AdBlocker Extension - Comparison"
     },
     {
       "slug": "how-to-use-json-viewer-for-efficient-json-inspection",
@@ -52,7 +56,9 @@
         "Tampermonkey",
         "Evernote Web Clipper"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "How to Use JSON Viewer for Efficient JSON Inspection - Guide"
     },
     {
       "slug": "how-to-improve-productivity-with-onetab",
@@ -70,7 +76,9 @@
         "Grammarly",
         "LastPass"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "How to Improve Productivity with OneTab - Guide"
     }
   ]
 }

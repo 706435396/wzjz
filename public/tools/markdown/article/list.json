@@ -18,7 +18,9 @@
         "Typora",
         "MarkdownPad"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Comparison.webp",
+      "alt": "Comparing Markdown and HTML: Which One Should You Use? - Comparison"
     },
     {
       "slug": "markdown-for-blogging",
@@ -37,7 +39,9 @@
         "StackEdit",
         "Marp"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "How to Use Markdown for Blogging: A Beginner's Guide - Guide"
     },
     {
       "slug": "markdown-in-visual-studio-code",
@@ -54,7 +58,9 @@
       "relatedTools": [
         "Visual Studio Code"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "How to Use Markdown in Visual Studio Code - Guide"
     },
     {
       "slug": "markdown-for-research-notes",
@@ -73,7 +79,9 @@
         "Zettlr",
         "MarkText"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "How to Use Markdown for Research Notes: A Practical Guide - Guide"
     }
   ]
 }

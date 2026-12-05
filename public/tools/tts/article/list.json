@@ -18,7 +18,9 @@
         "Google Cloud Text-to-Speech",
         "Amazon Polly"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-comparison.webp",
+      "alt": "Comparing Google Cloud Text-to-Speech and Amazon Polly - comparison"
     },
     {
       "slug": "how-to-improve-the-quality-of-your-text-to-speech-output",
@@ -38,7 +40,9 @@
         "Google Cloud Text-to-Speech",
         "Amazon Polly"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-guide.webp",
+      "alt": "How to Improve the Quality of Your Text-to-Speech Output - guide"
     },
     {
       "slug": "integrate-text-to-speech-into-your-website-with-voximplant",
@@ -56,7 +60,9 @@
       "relatedTools": [
         "Voximplant"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-guide.webp",
+      "alt": "Integrate Text-to-Speech into Your Website with Voximplant - guide"
     },
     {
       "slug": "using-ibm-watson-text-to-speech-for-voice-automation",
@@ -74,7 +80,9 @@
       "relatedTools": [
         "Google Cloud Text-to-Speech"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-guide.webp",
+      "alt": "Using IBM Watson Text-to-Speech for Voice Automation - guide"
     }
   ]
 }

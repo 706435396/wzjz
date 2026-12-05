@@ -16,7 +16,9 @@
       "relatedTools": [
         "Postman"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "How to Use Postman for API Testing - Guide"
     },
     {
       "slug": "comparison-of-rest-client-vs-postman",
@@ -33,7 +35,9 @@
       "relatedTools": [
         "Postman"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Comparison.webp",
+      "alt": "Comparison of REST Client vs Postman - Comparison"
     },
     {
       "slug": "best-practices-for-api-performance-testing",
@@ -52,7 +56,9 @@
         "LoadRunner",
         "SoapUI"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Best Practices for API Performance Testing - Guide"
     },
     {
       "slug": "using-apigee-for-api-security-testing",
@@ -70,7 +76,9 @@
         "Apigee",
         "API Fortress"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Using Apigee for API Security Testing - Guide"
     }
   ]
 }

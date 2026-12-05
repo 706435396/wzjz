@@ -16,7 +16,9 @@
       "relatedTools": [
         "Windows Remote Desktop"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "How to Set Up TeamViewer for Remote Access - Guide"
     },
     {
       "slug": "compare-anydesk-vs-ultravnc",
@@ -34,7 +36,9 @@
         "RealVNC",
         "TightVNC"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Comparison.webp",
+      "alt": "AnyDesk vs UltraVNC: A Comprehensive Comparison - Comparison"
     },
     {
       "slug": "using-remote-desktop-connection-manager-for-multiple-connections",
@@ -52,7 +56,9 @@
         "TeamViewer",
         "GoToMyPC"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "How to Use Remote Desktop Connection Manager for Multiple Connections - Guide"
     },
     {
       "slug": "access-your-mac-computer-from-anywhere-with-chrome-remote-desktop",
@@ -70,7 +76,9 @@
         "Windows Remote Desktop",
         "Remote Desktop Connection (MacOS)"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Access Your Mac Computer from Anywhere with Chrome Remote Desktop - Guide"
     }
   ]
 }

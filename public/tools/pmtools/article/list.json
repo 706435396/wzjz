@@ -19,7 +19,9 @@
         "Trello",
         "Monday.com"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "How to Choose the Right Project Management Tool - Guide"
     },
     {
       "slug": "maximizing-productivity-with-smartsheet",
@@ -37,7 +39,9 @@
       "relatedTools": [
         "Smartsheet"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Maximizing Productivity with Smartsheet - Guide"
     },
     {
       "slug": "comparing-jira-vs-basecamp-for-project-management",
@@ -57,7 +61,9 @@
         "Jira",
         "Basecamp"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Comparison.webp",
+      "alt": "Comparing Jira vs Basecamp for Project Management - Comparison"
     },
     {
       "slug": "implementing-a-gantt-chart-in-microsoft-project",
@@ -75,7 +81,9 @@
       "relatedTools": [
         "Microsoft Project"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Implementing a Gantt Chart in Microsoft Project - Guide"
     }
   ]
 }

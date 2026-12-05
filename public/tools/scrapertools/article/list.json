@@ -16,7 +16,9 @@
       "relatedTools": [
         "Beautiful Soup"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Beautiful Soup Web Scraping Tutorial - Guide"
     },
     {
       "slug": "scrapy-vs-scrapy-nyi-web-scraping-tools",
@@ -34,7 +36,9 @@
       "relatedTools": [
         "Scrapy"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Comparison.webp",
+      "alt": "Scrapy vs Scrapy-nyi: A Comparison of Web Scraping Tools - Comparison"
     },
     {
       "slug": "using-selenium-for-web-scraping",
@@ -52,7 +56,9 @@
       "relatedTools": [
         "Selenium"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Using Selenium for Web Scraping - Guide"
     },
     {
       "slug": "puppeteer-vs-parsehub-web-scraping-battle",
@@ -71,7 +77,9 @@
         "Puppeteer",
         "ParseHub"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Comparison.webp",
+      "alt": "Puppeteer vs ParseHub: A Web Scraping Battle - Comparison"
     }
   ]
 }

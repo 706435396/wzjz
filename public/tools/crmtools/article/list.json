@@ -17,7 +17,9 @@
       "relatedTools": [
         "Salesforce"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Maximizing Salesforce for CRM Success - Guide"
     },
     {
       "slug": "comparing-hubspot-zoho-crm",
@@ -37,7 +39,9 @@
         "HubSpot",
         "Zoho CRM"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Comparison.webp",
+      "alt": "Comparing HubSpot and Zoho CRM: Which One is Right for Your Business? - Comparison"
     },
     {
       "slug": "implementing-pipedrive-sales-processes",
@@ -56,7 +60,9 @@
       "relatedTools": [
         "Pipedrive"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Implementing Sales Processes with Pipedrive - Guide"
     },
     {
       "slug": "choosing-the-right-crm-for-your-business",
@@ -77,7 +83,9 @@
         "HubSpot",
         "Zoho CRM"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Choosing the Right CRM for Your Business: A Comprehensive Guide - Guide"
     }
   ]
 }

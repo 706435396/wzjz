@@ -17,7 +17,9 @@
         "DeepArt.io",
         "ThisPersonDoesNotExist.com"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "How to Create a Personalized Profile Picture with AI Avatars - Guide"
     },
     {
       "slug": "comparing-the-best-ai-avatar-generators-for-unique-creations",
@@ -37,7 +39,9 @@
         "ThisPersonDoesNotExist.com",
         "MyMiniFace"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Comparison.webp",
+      "alt": "Comparing the Best AI Avatar Generators for Unique Creations - Comparison"
     },
     {
       "slug": "step-by-step-guide-to-creating-an-anime-style-avatar-with-faceyourmanga",
@@ -55,7 +59,9 @@
       "relatedTools": [
         "FaceYourManga"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Step-by-Step Guide to Creating an Anime Style Avatar with FaceYourManga - Guide"
     },
     {
       "slug": "the-top-features-to-look-for-in-an-ai-avatar-generator",
@@ -75,7 +81,9 @@
         "ThisPersonDoesNotExist.com",
         "Avatars.com"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "The Top Features to Look for in an AI Avatar Generator - Guide"
     }
   ]
 }

@@ -16,7 +16,9 @@
       "relatedTools": [
         "Canva Logo Maker"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "How to Create a Logo with Canva Logo Maker - Guide"
     },
     {
       "slug": "compare-designevo-logo-maker-with-adobe-spark-logo-maker",
@@ -35,7 +37,9 @@
         "DesignEvo Logo Maker",
         "Adobe Spark Logo Maker"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Comparison.webp",
+      "alt": "Compare DesignEvo Logo Maker with Adobe Spark Logo Maker - Comparison"
     },
     {
       "slug": "logo-makr-vs-hatchful-for-brand-logo-creation",
@@ -54,7 +58,9 @@
         "LogoMakr",
         "Hatchful"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Comparison.webp",
+      "alt": "LogoMakr vs. Hatchful for Brand Logo Creation - Comparison"
     },
     {
       "slug": "tailor-brands-vs-logaster-for-your-brand-identity",
@@ -73,7 +79,9 @@
         "Tailor Brands",
         "Logaster"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Comparison.webp",
+      "alt": "Tailor Brands vs. Logaster for Your Brand Identity - Comparison"
     }
   ]
 }

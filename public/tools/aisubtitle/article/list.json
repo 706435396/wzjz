@@ -18,7 +18,9 @@
         "Descript",
         "Otter.ai"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "How to Use AI Subtitle Generator for Videos - Guide"
     },
     {
       "slug": "comparing-ai-subtitle-generators-for-educational-videos",
@@ -37,7 +39,9 @@
         "HappyScribe",
         "Transcribe.io"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Comparison.webp",
+      "alt": "Comparing AI Subtitle Generators for Educational Videos - Comparison"
     },
     {
       "slug": "best-practices-for-ai-generated-subtitles",
@@ -55,7 +59,9 @@
         "GoReact",
         "Temi"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Best Practices for AI-Generated Subtitles - Guide"
     },
     {
       "slug": "integrating-ai-subtitle-generators-into-your-workflow",
@@ -73,7 +79,9 @@
         "Captionify",
         "Cogi"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Integrating AI Subtitle Generators into Your Workflow - Guide"
     }
   ]
 }

@@ -16,7 +16,9 @@
       "relatedTools": [
         "Adobe Photoshop Fix"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "How to Restore Old Photos with Adobe Photoshop Fix - Guide"
     },
     {
       "slug": "comparing-gimpshop-vs-gimp-for-photo-restoration",
@@ -35,7 +37,9 @@
         "GIMP",
         "GIMPshop"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Comparison.webp",
+      "alt": "Comparing GIMPshop vs. GIMP for Photo Restoration - Comparison"
     },
     {
       "slug": "top-features-of-dxo-photolab-for-old-photo-restoration",
@@ -53,7 +57,9 @@
       "relatedTools": [
         "DxO PhotoLab"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Top Features of DxO PhotoLab for Old Photo Restoration - Guide"
     },
     {
       "slug": "using-topaz-denoise-ai-for-high-quality-photo-restoration",
@@ -71,7 +77,9 @@
       "relatedTools": [
         "Topaz DeNoise AI"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Using Topaz DeNoise AI for High-Quality Photo Restoration - Guide"
     }
   ]
 }

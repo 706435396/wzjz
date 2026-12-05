@@ -17,7 +17,9 @@
         "QR Code Generator",
         "QR Stuff"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "How to Create a QR Code with QR Code Generator - Guide"
     },
     {
       "slug": "comparing-qr-code-generator-tools",
@@ -36,7 +38,9 @@
         "QR Stuff",
         "QR Code Generator by Scanova"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Comparison.webp",
+      "alt": "Comparing QR Code Generator Tools - Comparison"
     },
     {
       "slug": "best-qr-code-generator-for-mobile-apps",
@@ -55,7 +59,9 @@
         "QR Stuff",
         "QR Code Generator by Scanova"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Best QR Code Generator for Mobile Apps - Guide"
     },
     {
       "slug": "how-to-use-qr-codes-for-marketing",
@@ -74,7 +80,9 @@
         "QR Stuff",
         "QR Code Generator by Scanova"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "How to Use QR Codes for Marketing - Guide"
     }
   ]
 }

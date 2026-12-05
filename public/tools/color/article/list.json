@@ -17,7 +17,9 @@
         "Adobe Color",
         "Coolors"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "How to Use Adobe Color for Web Design - Guide"
     },
     {
       "slug": "comparing-color-picker-tools-colorschemer-vs-colorsnapper",
@@ -36,7 +38,9 @@
         "ColorSchemer",
         "ColorSnapper"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Comparison.webp",
+      "alt": "Comparing Color Picker Tools: ColorSchemer vs ColorSnapper - Comparison"
     },
     {
       "slug": "mastering-color-harmony-with-paletton",
@@ -55,7 +59,9 @@
         "Paletton",
         "Adobe Color"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Mastering Color Harmony with Paletton - Guide"
     },
     {
       "slug": "best-color-picker-tools-for-chrome-users",
@@ -73,7 +79,9 @@
       "relatedTools": [
         "ColorZilla for Chrome"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Best Color Picker Tools for Chrome Users - Guide"
     }
   ]
 }

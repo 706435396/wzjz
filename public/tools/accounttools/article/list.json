@@ -17,7 +17,9 @@
         "QuickBooks Online",
         "FreshBooks"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "How to Set Up Invoicing in QuickBooks Online - Guide"
     },
     {
       "slug": "comparing-xero-vs-freshbooks",
@@ -36,7 +38,9 @@
         "FreshBooks",
         "Wave"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Comparison.webp",
+      "alt": "Comparing Xero vs FreshBooks - Comparison"
     },
     {
       "slug": "maximizing-your-bookkeeping-efficiency-with-zoho-books",
@@ -54,7 +58,9 @@
         "Zoho Books",
         "Sage 50cloud"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Maximizing Your Bookkeeping Efficiency with Zoho Books - Guide"
     },
     {
       "slug": "using-wave-for-small-business-accounting",
@@ -72,7 +78,9 @@
         "Wave",
         "GnuCash"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Using Wave for Small Business Accounting - Guide"
     }
   ]
 }

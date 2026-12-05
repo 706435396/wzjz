@@ -16,7 +16,9 @@
       "relatedTools": [
         "Lucidchart"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "How to Create a Flowchart in Lucidchart - Guide"
     },
     {
       "slug": "microsoft-visio-vs-creately",
@@ -34,7 +36,9 @@
         "Microsoft Visio",
         "Creately"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Comparison.webp",
+      "alt": "Microsoft Visio vs Creately: A Comprehensive Comparison - Comparison"
     },
     {
       "slug": "draw-io-tutorial-for-beginners",
@@ -51,7 +55,9 @@
       "relatedTools": [
         "draw.io"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Draw.io Tutorial for Beginners - Guide"
     },
     {
       "slug": "edraw-max-vs-cacoo",
@@ -69,7 +75,9 @@
         "Edraw Max",
         "Cacoo"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Comparison.webp",
+      "alt": "Edraw Max vs Cacoo: Which is the Best for Flowcharting? - Comparison"
     }
   ]
 }

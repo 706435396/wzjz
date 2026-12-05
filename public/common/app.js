@@ -93,6 +93,21 @@
     if (metaDesc) metaDesc.setAttribute('content', cfg.description || '');
     var canonical = document.getElementById('canonical');
     if (canonical) canonical.setAttribute('href', location.origin + '/');
+    // 社交分享图：动态注入 og/twitter image，覆盖全站 99 个子域（避免改 99 个 HTML）。
+    // 首页用站点统一图；详情页在 renderDetail 中改为对应工具的图标横幅。
+    var ogImg = location.origin + '/icons/og-default.webp';
+    [
+      ['property', 'og:image', ogImg],
+      ['property', 'og:image:width', '1200'],
+      ['property', 'og:image:height', '630'],
+      ['name', 'twitter:card', 'summary_large_image'],
+      ['name', 'twitter:image', ogImg]
+    ].forEach(function (m) {
+      var sel = 'meta[' + m[0] + '="' + m[1] + '"]';
+      var el = document.head.querySelector(sel);
+      if (!el) { el = document.createElement('meta'); el.setAttribute(m[0], m[1]); document.head.appendChild(el); }
+      el.setAttribute('content', m[2]);
+    });
   }
   function renderNav(cfg) {
     // 多语言导航：config.theme.navOrder 支持字符串（中文站向后兼容）或对象 {key, label}
@@ -336,10 +351,17 @@
   }
 
   /* ---------- 资讯模块：最新教程条 + 工具相关教程双向内链 ---------- */
+  // 文章卡片配图（分类主题图，懒加载 + alt SEO）
+  function artImgHTML(a) {
+    return a.img
+      ? '<img class="card-img" src="' + esc(a.img) + '" alt="' + esc(a.alt || a.title || '') + '" loading="lazy" decoding="async">'
+      : '';
+  }
   function tutCardHTML(a) {
     var tags = (a.tags || []).map(function (x) { return '<span class="tag">' + esc(x) + '</span>'; }).join('');
     return '' +
       '<article class="card tut-card" itemscope itemtype="https://schema.org/Article">' +
+        artImgHTML(a) +
         '<h3 class="card-title"><a itemprop="url" href="/article/' + esc(a.slug) + '">' + esc(a.title) + '</a></h3>' +
         '<p class="card-desc" itemprop="description">' + esc(a.summary || '') + '</p>' +
         '<div class="card-tags">' + tags + '</div>' +
@@ -483,6 +505,7 @@
     var tags = (a.tags || []).map(function (x) { return '<span class="tag">' + esc(x) + '</span>'; }).join('');
     return '' +
       '<article class="card tut-card" itemscope itemtype="https://schema.org/Article">' +
+        artImgHTML(a) +
         '<h3 class="card-title"><a itemprop="url" href="/article/' + esc(a.slug) + '">' + esc(a.title) + '</a></h3>' +
         '<p class="card-desc" itemprop="description">' + esc(a.summary || '') + '</p>' +
         '<div class="card-tags">' + tags + '</div>' +
@@ -617,6 +640,14 @@
       var plat = (tool.meta && tool.meta.platforms) ? (uiText(cfg, 'platforms') + ' ' + tool.meta.platforms.join('/') + '。') : '';
       var detailMeta = uiText(cfg, 'detailInfoTitle') + '、' + uiText(cfg, 'detailUsageTitle') + '、' + uiText(cfg, 'detailProsTitle') + ' ' + uiText(cfg, 'detailConsTitle') + ' ' + uiText(cfg, 'detailRelTutorials');
       md.setAttribute('content', (tool.desc || '') + plat + detailMeta);
+    }
+    // 详情页分享图用该工具自己的图标横幅（无图则回退到站点统一图）
+    if (tool.img) {
+      var og = document.head.querySelector('meta[property="og:image"]');
+      var tw = document.head.querySelector('meta[name="twitter:image"]');
+      var absImg = location.origin + String(tool.img).replace(/^\/+/, '/');
+      if (og) og.setAttribute('content', absImg);
+      if (tw) tw.setAttribute('content', absImg);
     }
 
     ensureToTop();

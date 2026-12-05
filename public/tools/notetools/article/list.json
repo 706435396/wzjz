@@ -17,7 +17,9 @@
         "Evernote",
         "Microsoft OneNote"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Comparison.webp",
+      "alt": "Evernote vs Microsoft OneNote: A Comprehensive Comparison - Comparison"
     },
     {
       "slug": "how-to-use-google-keep-for-organizing-your-life",
@@ -35,7 +37,9 @@
       "relatedTools": [
         "Google Keep"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "How to Use Google Keep for Organizing Your Life - Guide"
     },
     {
       "slug": "notion-vs-trello-which-is-right-for-you",
@@ -54,7 +58,9 @@
         "Notion",
         "Trello"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Comparison.webp",
+      "alt": "Notion vs Trello: Which Is Right for You? - Comparison"
     },
     {
       "slug": "maximizing-productivity-with-apple-notes",
@@ -72,7 +78,9 @@
       "relatedTools": [
         "Apple Notes"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Maximizing Productivity with Apple Notes - Guide"
     }
   ]
 }

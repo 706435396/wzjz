@@ -18,7 +18,9 @@
       "relatedTools": [
         "ELK Stack"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "How to Configure the ELK Stack for Log Analysis - Guide"
     },
     {
       "slug": "compare-splunk-vs-graylog-log-analysis-tools",
@@ -38,7 +40,9 @@
         "Splunk",
         "Graylog"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Comparison.webp",
+      "alt": "Compare Splunk vs Graylog: Log Analysis Tools - Comparison"
     },
     {
       "slug": "best-practices-for-log-gathering-with-wazuh",
@@ -57,7 +61,9 @@
       "relatedTools": [
         "Wazuh"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Best Practices for Log Gathering with Wazuh - Guide"
     },
     {
       "slug": "datadog-vs-sumo-logic-log-analysis-comparison",
@@ -77,7 +83,9 @@
         "Datadog",
         "Sumo Logic"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Comparison.webp",
+      "alt": "Datadog vs Sumo Logic: Log Analysis Comparison - Comparison"
     },
     {
       "slug": "implementing-loggly-for-effective-log-management",
@@ -96,7 +104,9 @@
       "relatedTools": [
         "Loggly"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Implementing Loggly for Effective Log Management - Guide"
     },
     {
       "slug": "using-apache-flume-for-log-transport",
@@ -115,7 +125,9 @@
       "relatedTools": [
         "Apache Flume"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Using Apache Flume for Log Transport - Guide"
     }
   ]
 }

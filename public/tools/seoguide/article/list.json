@@ -16,7 +16,9 @@
       "relatedTools": [
         "Moz Pro"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Mastering Keyword Research with Moz Pro - Guide"
     },
     {
       "slug": "comparing-semrush-vs-ahrefs",
@@ -35,7 +37,9 @@
         "SEMrush",
         "Ahrefs"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Comparison.webp",
+      "alt": "SEMrush vs Ahrefs: Which SEO Tool is Best for You? - Comparison"
     },
     {
       "slug": "introduction-to-google-search-console-for-seo",
@@ -52,7 +56,9 @@
       "relatedTools": [
         "Google Search Console"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "The Ultimate Guide to Google Search Console for SEO - Guide"
     },
     {
       "slug": "yoast-seo-vs-seobuddy",
@@ -71,7 +77,9 @@
         "Yoast SEO",
         "SEObuddy"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Comparison.webp",
+      "alt": "Yoast SEO vs SEObuddy: A Comprehensive Comparison - Comparison"
     }
   ]
 }

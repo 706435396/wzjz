@@ -17,7 +17,9 @@
         "Google Cloud Speech-to-Text",
         "IBM Watson Speech to Text"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "How to Improve Speech to Text Accuracy with Top Tools - Guide"
     },
     {
       "slug": "compare-speech-to-text-platforms",
@@ -36,7 +38,9 @@
         "IBM Watson Speech to Text",
         "Microsoft Azure Speech Services"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Comparison.webp",
+      "alt": "Compare Speech to Text Platforms: Google, IBM, Microsoft & More - Comparison"
     },
     {
       "slug": "integrate-speech-to-text-into-your-app",
@@ -54,7 +58,9 @@
         "Google Cloud Speech-to-Text",
         "IBM Watson Speech to Text"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "How to Integrate Speech to Text into Your App with Google Cloud and IBM Watson - Guide"
     },
     {
       "slug": "best-practices-for-speech-to-text-transcription",
@@ -73,7 +79,9 @@
         "IBM Watson Speech to Text",
         "Microsoft Azure Speech Services"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Best Practices for Speech to Text Transcription - Guide"
     }
   ]
 }

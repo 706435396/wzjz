@@ -17,7 +17,9 @@
         "GitHub Copilot",
         "TabNine"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "How to Improve Code Completion with GitHub Copilot - Guide"
     },
     {
       "slug": "comparing-tabnine-vs-intellicode-for-code-completion",
@@ -37,7 +39,9 @@
         "IntelliCode",
         "CodeWhisperer"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Comparison.webp",
+      "alt": "Comparing TabNine vs IntelliCode for Code Completion - Comparison"
     },
     {
       "slug": "mastering-code-whisperer-for-efficient-coding",
@@ -57,7 +61,9 @@
         "Repl.it Code Assistant",
         "AI Code"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Mastering CodeWhisperer for Efficient Coding - Guide"
     },
     {
       "slug": "using-tabnine-for-efficient-coding-with-tab-completion",
@@ -77,7 +83,9 @@
         "Kite",
         "IntelliCode"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Using TabNine for Efficient Coding with Tab Completion - Guide"
     }
   ]
 }

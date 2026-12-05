@@ -16,7 +16,9 @@
       "relatedTools": [
         "Slidesgo"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "How to Create a Professional Presentation with Slidesgo - Guide"
     },
     {
       "slug": "comparison-of-free-ppt-makers-canva-vs-slidesgo",
@@ -35,7 +37,9 @@
         "Canva",
         "Slidesgo"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Comparison.webp",
+      "alt": "Comparison of Free PPT Makers: Canva vs Slidesgo - Comparison"
     },
     {
       "slug": "using-visme-to-create-engaging-ppt-presentations",
@@ -53,7 +57,9 @@
       "relatedTools": [
         "Visme"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Using Visme to Create Engaging PPT Presentations - Guide"
     },
     {
       "slug": "tips-for-creating-effective-ppt-presentations-with-prezi",
@@ -71,7 +77,9 @@
       "relatedTools": [
         "Prezi"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Tips for Creating Effective PPT Presentations with Prezi - Guide"
     }
   ]
 }

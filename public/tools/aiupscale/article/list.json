@@ -18,7 +18,9 @@
         "Topaz Labs Gigapixel AI",
         "AI Image Enhancer"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-comparison.webp",
+      "alt": "How to Compare AI Image Upscalers - comparison"
     },
     {
       "slug": "best-practices-for-ai-image-upscaling",
@@ -36,7 +38,9 @@
         "Neural Photo Enhancer",
         "AI Image Magic"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Best Practices for AI Image Upscaling - Guide"
     },
     {
       "slug": "guide-to-ai-image-enhancer-tools",
@@ -54,7 +58,9 @@
         "GIMP AI",
         "AI Photo Enhancer"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Guide to AI Image Enhancer Tools - Guide"
     },
     {
       "slug": "upscale-your-images-with-top-tools",
@@ -72,7 +78,9 @@
         "Ganpaint",
         "AI Image Resizer"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Upscale Your Images with Top AI Tools - Guide"
     }
   ]
 }

@@ -16,7 +16,9 @@
       "relatedTools": [
         "Browser Use"
       ],
-      "updated": "2026-08-14"
+      "updated": "2026-08-14",
+      "img": "/icons/cat-部署教程.webp",
+      "alt": "Browser Use 本地部署教程：5 分钟跑通浏览器自动化 AI 智能体 - 部署教程"
     },
     {
       "slug": "playwright-vs-puppeteer-2026",
@@ -34,7 +36,9 @@
         "Playwright",
         "Puppeteer"
       ],
-      "updated": "2026-08-13"
+      "updated": "2026-08-13",
+      "img": "/icons/cat-选型对比.webp",
+      "alt": "Playwright 还是 Puppeteer？2026 浏览器自动化框架选型对比 - 选型对比"
     },
     {
       "slug": "browser-agent-captcha-avoid",
@@ -52,7 +56,9 @@
         "Browser Use",
         "AgentQL"
       ],
-      "updated": "2026-08-12"
+      "updated": "2026-08-12",
+      "img": "/icons/cat-避坑指南.webp",
+      "alt": "浏览器 Agent 遇到验证码怎么办？5 个合规避坑技巧 - 避坑指南"
     },
     {
       "slug": "如何使用-browser-use-进行批量处理",
@@ -69,7 +75,9 @@
       "relatedTools": [
         "Browser Use"
       ],
-      "updated": "2026-08-14"
+      "updated": "2026-08-14",
+      "img": "/icons/cat-浏览器自动化.webp",
+      "alt": "如何使用 Browser Use 进行批量处理？ - 浏览器自动化"
     },
     {
       "slug": "playwright-支持哪些文件格式",
@@ -86,7 +94,9 @@
       "relatedTools": [
         "Playwright"
       ],
-      "updated": "2026-08-14"
+      "updated": "2026-08-14",
+      "img": "/icons/cat-浏览器自动化.webp",
+      "alt": "Playwright 支持哪些文件格式？ - 浏览器自动化"
     },
     {
       "slug": "puppeteer-免费版有哪些限制",
@@ -103,7 +113,9 @@
       "relatedTools": [
         "Puppeteer"
       ],
-      "updated": "2026-08-14"
+      "updated": "2026-08-14",
+      "img": "/icons/cat-浏览器自动化.webp",
+      "alt": "Puppeteer 免费版有哪些限制？ - 浏览器自动化"
     },
     {
       "slug": "如何在-agentql-中导出结果",
@@ -120,7 +132,9 @@
       "relatedTools": [
         "AgentQL"
       ],
-      "updated": "2026-08-14"
+      "updated": "2026-08-14",
+      "img": "/icons/cat-浏览器自动化.webp",
+      "alt": "如何在 AgentQL 中导出结果？ - 浏览器自动化"
     },
     {
       "slug": "如何使用-skyvern-进行批量处理",
@@ -137,7 +151,9 @@
       "relatedTools": [
         "Skyvern"
       ],
-      "updated": "2026-08-14"
+      "updated": "2026-08-14",
+      "img": "/icons/cat-浏览器自动化.webp",
+      "alt": "如何使用 Skyvern 进行批量处理？ - 浏览器自动化"
     },
     {
       "slug": "smicallef-spiderfoot-支持哪些文件格式",
@@ -154,7 +170,9 @@
       "relatedTools": [
         "smicallef/spiderfoot"
       ],
-      "updated": "2026-08-14"
+      "updated": "2026-08-14",
+      "img": "/icons/cat-浏览器自动化.webp",
+      "alt": "Spiderfoot 支持哪些文件格式？ - 浏览器自动化"
     },
     {
       "slug": "lightricks-ltx-2-免费版有哪些限制",
@@ -171,7 +189,9 @@
       "relatedTools": [
         "Lightricks/LTX-2"
       ],
-      "updated": "2026-08-14"
+      "updated": "2026-08-14",
+      "img": "/icons/cat-浏览器自动化.webp",
+      "alt": "LTX 2 免费版有哪些限制？ - 浏览器自动化"
     },
     {
       "slug": "如何在-megadose-holehe-中导出结果",
@@ -188,7 +208,9 @@
       "relatedTools": [
         "megadose/holehe"
       ],
-      "updated": "2026-08-14"
+      "updated": "2026-08-14",
+      "img": "/icons/cat-浏览器自动化.webp",
+      "alt": "如何在 Holehe 中导出结果？ - 浏览器自动化"
     },
     {
       "slug": "如何使用-浏览器使用-browser-use-进行批量处理",
@@ -205,7 +227,9 @@
       "relatedTools": [
         "浏览器使用 (Browser Use)"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "img": "/icons/cat-浏览器自动化.webp",
+      "alt": "如何使用 浏览器使用 (Browser Use) 进行批量处理？ - 浏览器自动化"
     },
     {
       "slug": "跨浏览器自动化框架-playwright-支持哪些文件格式",
@@ -222,7 +246,9 @@
       "relatedTools": [
         "跨浏览器自动化框架 (Playwright)"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "img": "/icons/cat-浏览器自动化.webp",
+      "alt": "跨浏览器自动化框架 (Playwright) 支持哪些文件格式？ - 浏览器自动化"
     },
     {
       "slug": "浏览器控制库-puppeteer-免费版有哪些限制",
@@ -239,7 +265,9 @@
       "relatedTools": [
         "浏览器控制库 (Puppeteer)"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "img": "/icons/cat-浏览器自动化.webp",
+      "alt": "浏览器控制库 (Puppeteer) 免费版有哪些限制？ - 浏览器自动化"
     },
     {
       "slug": "如何在-语义化数据提取-agentql-中导出结果",
@@ -256,7 +284,9 @@
       "relatedTools": [
         "语义化数据提取 (AgentQL)"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "img": "/icons/cat-浏览器自动化.webp",
+      "alt": "如何在 语义化数据提取 (AgentQL) 中导出结果？ - 浏览器自动化"
     },
     {
       "slug": "如何使用-视觉网页智能体-skyvern-进行批量处理",
@@ -273,7 +303,9 @@
       "relatedTools": [
         "视觉网页智能体 (Skyvern)"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "img": "/icons/cat-浏览器自动化.webp",
+      "alt": "如何使用 视觉网页智能体 (Skyvern) 进行批量处理？ - 浏览器自动化"
     },
     {
       "slug": "开源情报收集-spiderfoot-支持哪些文件格式",
@@ -290,7 +322,9 @@
       "relatedTools": [
         "开源情报收集 (Spiderfoot)"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "img": "/icons/cat-浏览器自动化.webp",
+      "alt": "开源情报收集 (Spiderfoot) 支持哪些文件格式？ - 浏览器自动化"
     },
     {
       "slug": "ai-视频生成模型-ltx-2-免费版有哪些限制",
@@ -307,7 +341,9 @@
       "relatedTools": [
         "AI 视频生成模型 (LTX 2)"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "img": "/icons/cat-浏览器自动化.webp",
+      "alt": "AI 视频生成模型 (LTX 2) 免费版有哪些限制？ - 浏览器自动化"
     },
     {
       "slug": "如何在-邮箱账号探测-holehe-中导出结果",
@@ -324,7 +360,9 @@
       "relatedTools": [
         "邮箱账号探测 (Holehe)"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "img": "/icons/cat-浏览器自动化.webp",
+      "alt": "如何在 邮箱账号探测 (Holehe) 中导出结果？ - 浏览器自动化"
     },
     {
       "slug": "如何使用-代理智能体框架-agency-agents-进行批量处理",
@@ -341,7 +379,9 @@
       "relatedTools": [
         "代理智能体框架 (Agency Agents)"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "img": "/icons/cat-浏览器自动化.webp",
+      "alt": "如何使用 代理智能体框架 (Agency Agents) 进行批量处理？ - 浏览器自动化"
     },
     {
       "slug": "浏览器自动化-loopx-支持哪些文件格式",
@@ -358,7 +398,9 @@
       "relatedTools": [
         "浏览器自动化 (Loopx)"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "img": "/icons/cat-浏览器自动化.webp",
+      "alt": "浏览器自动化 (Loopx) 支持哪些文件格式？ - 浏览器自动化"
     },
     {
       "slug": "tiktok-batch-clip-workflow",
@@ -376,7 +418,9 @@
         "CapCut 跨境版",
         "Opus Clip"
       ],
-      "updated": "2026-08-14"
+      "updated": "2026-08-14",
+      "img": "/icons/cat-部署教程.webp",
+      "alt": "跨境短视频批量剪辑工作流：CapCut + Opus Clip 一天产出 50 条 - 部署教程"
     },
     {
       "slug": "tiktok-cross-border-compliance",
@@ -394,7 +438,9 @@
         "Predis.ai",
         "Combo Creator"
       ],
-      "updated": "2026-08-13"
+      "updated": "2026-08-13",
+      "img": "/icons/cat-避坑指南.webp",
+      "alt": "TikTok 跨境内容合规避坑：音乐、带货与文案红线 - 避坑指南"
     },
     {
       "slug": "如何使用-capcut-跨境版-进行批量处理",
@@ -411,7 +457,9 @@
       "relatedTools": [
         "CapCut 跨境版"
       ],
-      "updated": "2026-08-14"
+      "updated": "2026-08-14",
+      "img": "/icons/cat-跨境短视频.webp",
+      "alt": "如何使用 CapCut 跨境版 进行批量处理？ - 跨境短视频"
     },
     {
       "slug": "opus-clip-支持哪些文件格式",
@@ -428,7 +476,9 @@
       "relatedTools": [
         "Opus Clip"
       ],
-      "updated": "2026-08-14"
+      "updated": "2026-08-14",
+      "img": "/icons/cat-跨境短视频.webp",
+      "alt": "Opus Clip 支持哪些文件格式？ - 跨境短视频"
     },
     {
       "slug": "exolyt-免费版有哪些限制",
@@ -445,7 +495,9 @@
       "relatedTools": [
         "Exolyt"
       ],
-      "updated": "2026-08-14"
+      "updated": "2026-08-14",
+      "img": "/icons/cat-跨境短视频.webp",
+      "alt": "Exolyt 免费版有哪些限制？ - 跨境短视频"
     },
     {
       "slug": "如何在-predis-ai-中导出结果",
@@ -462,7 +514,9 @@
       "relatedTools": [
         "Predis.ai"
       ],
-      "updated": "2026-08-14"
+      "updated": "2026-08-14",
+      "img": "/icons/cat-跨境短视频.webp",
+      "alt": "如何在 Predis.ai 中导出结果？ - 跨境短视频"
     },
     {
       "slug": "如何使用-combo-creator-进行批量处理",
@@ -479,7 +533,9 @@
       "relatedTools": [
         "Combo Creator"
       ],
-      "updated": "2026-08-14"
+      "updated": "2026-08-14",
+      "img": "/icons/cat-跨境短视频.webp",
+      "alt": "如何使用 Combo Creator 进行批量处理？ - 跨境短视频"
     },
     {
       "slug": "holaboss-ai-holaos-支持哪些文件格式",
@@ -496,7 +552,9 @@
       "relatedTools": [
         "holaboss-ai/holaOS"
       ],
-      "updated": "2026-08-14"
+      "updated": "2026-08-14",
+      "img": "/icons/cat-跨境短视频.webp",
+      "alt": "Holaos 支持哪些文件格式？ - 跨境短视频"
     },
     {
       "slug": "cathrynlavery-diagram-design-免费版有哪些限制",
@@ -513,7 +571,9 @@
       "relatedTools": [
         "cathrynlavery/diagram-design"
       ],
-      "updated": "2026-08-14"
+      "updated": "2026-08-14",
+      "img": "/icons/cat-跨境短视频.webp",
+      "alt": "Diagram Design 免费版有哪些限制？ - 跨境短视频"
     },
     {
       "slug": "如何在-smicallef-spiderfoot-中导出结果",
@@ -530,7 +590,9 @@
       "relatedTools": [
         "smicallef/spiderfoot"
       ],
-      "updated": "2026-08-14"
+      "updated": "2026-08-14",
+      "img": "/icons/cat-跨境短视频.webp",
+      "alt": "如何在 Spiderfoot 中导出结果？ - 跨境短视频"
     },
     {
       "slug": "autoclip",
@@ -541,7 +603,9 @@
       "category": "跨境短视频",
       "keywords": "",
       "relatedTools": [],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "img": "/icons/cat-跨境短视频.webp",
+      "alt": "autoclip - 跨境短视频"
     },
     {
       "slug": "last30days-skill",
@@ -552,7 +616,9 @@
       "category": "跨境短视频",
       "keywords": "",
       "relatedTools": [],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "img": "/icons/cat-跨境短视频.webp",
+      "alt": "last30days-skill - 跨境短视频"
     },
     {
       "slug": "如何使用-剪映国际版-capcut-进行批量处理",
@@ -569,7 +635,9 @@
       "relatedTools": [
         "剪映国际版 (CapCut)"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "img": "/icons/cat-跨境短视频.webp",
+      "alt": "如何使用 剪映国际版 (CapCut) 进行批量处理？ - 跨境短视频"
     },
     {
       "slug": "ai-短视频切片-opus-clip-支持哪些文件格式",
@@ -586,7 +654,9 @@
       "relatedTools": [
         "AI 短视频切片 (Opus Clip)"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "img": "/icons/cat-跨境短视频.webp",
+      "alt": "AI 短视频切片 (Opus Clip) 支持哪些文件格式？ - 跨境短视频"
     },
     {
       "slug": "tiktok-数据分析-exolyt-免费版有哪些限制",
@@ -603,7 +673,9 @@
       "relatedTools": [
         "TikTok 数据分析 (Exolyt)"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "img": "/icons/cat-跨境短视频.webp",
+      "alt": "TikTok 数据分析 (Exolyt) 免费版有哪些限制？ - 跨境短视频"
     },
     {
       "slug": "如何在-ai-内容生成-predis-ai-中导出结果",
@@ -620,7 +692,9 @@
       "relatedTools": [
         "AI 内容生成 (Predis.ai)"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "img": "/icons/cat-跨境短视频.webp",
+      "alt": "如何在 AI 内容生成 (Predis.ai) 中导出结果？ - 跨境短视频"
     },
     {
       "slug": "如何使用-矩阵发布脚本-combo-creator-进行批量处理",
@@ -637,7 +711,9 @@
       "relatedTools": [
         "矩阵发布脚本 (Combo Creator)"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "img": "/icons/cat-跨境短视频.webp",
+      "alt": "如何使用 矩阵发布脚本 (Combo Creator) 进行批量处理？ - 跨境短视频"
     },
     {
       "slug": "短视频自动化-holaos-支持哪些文件格式",
@@ -654,7 +730,9 @@
       "relatedTools": [
         "短视频自动化 (Holaos)"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "img": "/icons/cat-跨境短视频.webp",
+      "alt": "短视频自动化 (Holaos) 支持哪些文件格式？ - 跨境短视频"
     },
     {
       "slug": "图表设计-diagram-design-免费版有哪些限制",
@@ -671,7 +749,9 @@
       "relatedTools": [
         "图表设计 (Diagram Design)"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "img": "/icons/cat-跨境短视频.webp",
+      "alt": "图表设计 (Diagram Design) 免费版有哪些限制？ - 跨境短视频"
     },
     {
       "slug": "如何在-开源情报收集-spiderfoot-中导出结果",
@@ -688,7 +768,9 @@
       "relatedTools": [
         "开源情报收集 (Spiderfoot)"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "img": "/icons/cat-跨境短视频.webp",
+      "alt": "如何在 开源情报收集 (Spiderfoot) 中导出结果？ - 跨境短视频"
     },
     {
       "slug": "如何使用-ai-视频生成模型-ltx-2-进行批量处理",
@@ -705,7 +787,9 @@
       "relatedTools": [
         "AI 视频生成模型 (LTX 2)"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "img": "/icons/cat-跨境短视频.webp",
+      "alt": "如何使用 AI 视频生成模型 (LTX 2) 进行批量处理？ - 跨境短视频"
     },
     {
       "slug": "智能体技能库-agent-skills-支持哪些文件格式",
@@ -722,7 +806,9 @@
       "relatedTools": [
         "智能体技能库 (Agent Skills)"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "img": "/icons/cat-跨境短视频.webp",
+      "alt": "智能体技能库 (Agent Skills) 支持哪些文件格式？ - 跨境短视频"
     },
     {
       "slug": "8g-vram-local-ai-agent-deploy",
@@ -740,7 +826,9 @@
         "Ollama",
         "LM Studio"
       ],
-      "updated": "2026-08-14"
+      "updated": "2026-08-14",
+      "img": "/icons/cat-部署教程.webp",
+      "alt": "8G 显存本地 AI Agent 怎么部署？Ollama + 工具链实操 - 部署教程"
     },
     {
       "slug": "comfyui-vs-webui-choose",
@@ -757,7 +845,9 @@
       "relatedTools": [
         "Stable Diffusion WebUI"
       ],
-      "updated": "2026-08-12"
+      "updated": "2026-08-12",
+      "img": "/icons/cat-选型对比.webp",
+      "alt": "ComfyUI 还是 SD WebUI？本地出图界面选型对比 - 选型对比"
     },
     {
       "slug": "如何使用-ollama-进行批量处理",
@@ -774,7 +864,9 @@
       "relatedTools": [
         "Ollama"
       ],
-      "updated": "2026-08-14"
+      "updated": "2026-08-14",
+      "img": "/icons/cat-本地显卡.webp",
+      "alt": "如何使用 Ollama 进行批量处理？ - 本地显卡"
     },
     {
       "slug": "tencentdb-agent-memory",
@@ -785,7 +877,9 @@
       "category": "本地显卡",
       "keywords": "",
       "relatedTools": [],
-      "updated": "2026-08-14"
+      "updated": "2026-08-14",
+      "img": "/icons/cat-本地显卡.webp",
+      "alt": "TencentDB-Agent-Memory - 本地显卡"
     },
     {
       "slug": "comfyui",
@@ -796,7 +890,9 @@
       "category": "本地显卡",
       "keywords": "",
       "relatedTools": [],
-      "updated": "2026-08-14"
+      "updated": "2026-08-14",
+      "img": "/icons/cat-本地显卡.webp",
+      "alt": "ComfyUI - 本地显卡"
     },
     {
       "slug": "stable-diffusion-webui-支持哪些文件格式",
@@ -813,7 +909,9 @@
       "relatedTools": [
         "Stable Diffusion WebUI"
       ],
-      "updated": "2026-08-14"
+      "updated": "2026-08-14",
+      "img": "/icons/cat-本地显卡.webp",
+      "alt": "Stable Diffusion WebUI 支持哪些文件格式？ - 本地显卡"
     },
     {
       "slug": "lm-studio-免费版有哪些限制",
@@ -830,7 +928,9 @@
       "relatedTools": [
         "LM Studio"
       ],
-      "updated": "2026-08-14"
+      "updated": "2026-08-14",
+      "img": "/icons/cat-本地显卡.webp",
+      "alt": "LM Studio 免费版有哪些限制？ - 本地显卡"
     },
     {
       "slug": "如何在-privategpt-中导出结果",
@@ -847,7 +947,9 @@
       "relatedTools": [
         "PrivateGPT"
       ],
-      "updated": "2026-08-14"
+      "updated": "2026-08-14",
+      "img": "/icons/cat-本地显卡.webp",
+      "alt": "如何在 PrivateGPT 中导出结果？ - 本地显卡"
     },
     {
       "slug": "如何使用-unslothai-unsloth-进行批量处理",
@@ -864,7 +966,9 @@
       "relatedTools": [
         "unslothai/unsloth"
       ],
-      "updated": "2026-08-14"
+      "updated": "2026-08-14",
+      "img": "/icons/cat-本地显卡.webp",
+      "alt": "如何使用 Unsloth 进行批量处理？ - 本地显卡"
     },
     {
       "slug": "nvidia-nemo-switchyard-支持哪些文件格式",
@@ -881,7 +985,9 @@
       "relatedTools": [
         "NVIDIA-NeMo/Switchyard"
       ],
-      "updated": "2026-08-14"
+      "updated": "2026-08-14",
+      "img": "/icons/cat-本地显卡.webp",
+      "alt": "Switchyard 支持哪些文件格式？ - 本地显卡"
     },
     {
       "slug": "lightningpixel-modly-免费版有哪些限制",
@@ -898,7 +1004,9 @@
       "relatedTools": [
         "lightningpixel/modly"
       ],
-      "updated": "2026-08-14"
+      "updated": "2026-08-14",
+      "img": "/icons/cat-本地显卡.webp",
+      "alt": "Modly 免费版有哪些限制？ - 本地显卡"
     },
     {
       "slug": "如何在-altic-dev-fluidvoice-中导出结果",
@@ -915,7 +1023,9 @@
       "relatedTools": [
         "altic-dev/FluidVoice"
       ],
-      "updated": "2026-08-14"
+      "updated": "2026-08-14",
+      "img": "/icons/cat-本地显卡.webp",
+      "alt": "如何在 Fluidvoice 中导出结果？ - 本地显卡"
     },
     {
       "slug": "如何使用-本地大模型运行-ollama-进行批量处理",
@@ -932,7 +1042,9 @@
       "relatedTools": [
         "本地大模型运行 (Ollama)"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "img": "/icons/cat-本地显卡.webp",
+      "alt": "如何使用 本地大模型运行 (Ollama) 进行批量处理？ - 本地显卡"
     },
     {
       "slug": "stable-diffusion-出图界面-stable-diffusion-webui-支持哪些文件格式",
@@ -949,7 +1061,9 @@
       "relatedTools": [
         "Stable Diffusion 出图界面 (Stable Diffusion WebUI)"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "img": "/icons/cat-本地显卡.webp",
+      "alt": "Stable Diffusion 出图界面 (Stable Diffusion WebUI) 支持哪些文件格式？ - 本地显卡"
     },
     {
       "slug": "大模型桌面客户端-lm-studio-免费版有哪些限制",
@@ -966,7 +1080,9 @@
       "relatedTools": [
         "大模型桌面客户端 (LM Studio)"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "img": "/icons/cat-本地显卡.webp",
+      "alt": "大模型桌面客户端 (LM Studio) 免费版有哪些限制？ - 本地显卡"
     },
     {
       "slug": "如何在-私有知识库问答-privategpt-中导出结果",
@@ -983,7 +1099,9 @@
       "relatedTools": [
         "私有知识库问答 (PrivateGPT)"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "img": "/icons/cat-本地显卡.webp",
+      "alt": "如何在 私有知识库问答 (PrivateGPT) 中导出结果？ - 本地显卡"
     },
     {
       "slug": "如何使用-大模型高效微调-unsloth-进行批量处理",
@@ -1000,7 +1118,9 @@
       "relatedTools": [
         "大模型高效微调 (Unsloth)"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "img": "/icons/cat-本地显卡.webp",
+      "alt": "如何使用 大模型高效微调 (Unsloth) 进行批量处理？ - 本地显卡"
     },
     {
       "slug": "模型路由编排-switchyard-支持哪些文件格式",
@@ -1017,7 +1137,9 @@
       "relatedTools": [
         "模型路由编排 (Switchyard)"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "img": "/icons/cat-本地显卡.webp",
+      "alt": "模型路由编排 (Switchyard) 支持哪些文件格式？ - 本地显卡"
     },
     {
       "slug": "模块化-ai-工具-modly-免费版有哪些限制",
@@ -1034,7 +1156,9 @@
       "relatedTools": [
         "模块化 AI 工具 (Modly)"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "img": "/icons/cat-本地显卡.webp",
+      "alt": "模块化 AI 工具 (Modly) 免费版有哪些限制？ - 本地显卡"
     },
     {
       "slug": "如何在-语音交互框架-fluidvoice-中导出结果",
@@ -1051,7 +1175,9 @@
       "relatedTools": [
         "语音交互框架 (Fluidvoice)"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "img": "/icons/cat-本地显卡.webp",
+      "alt": "如何在 语音交互框架 (Fluidvoice) 中导出结果？ - 本地显卡"
     },
     {
       "slug": "如何使用-腾讯数据库智能体-tencentdb-agent-memory-进行批量处理",
@@ -1068,7 +1194,9 @@
       "relatedTools": [
         "腾讯数据库智能体 (TencentDB Agent Memory)"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "img": "/icons/cat-本地显卡.webp",
+      "alt": "如何使用 腾讯数据库智能体 (TencentDB Agent Memory) 进行批量处理？ - 本地显卡"
     },
     {
       "slug": "comfyui-工作流出图-comfyui-支持哪些文件格式",
@@ -1085,7 +1213,9 @@
       "relatedTools": [
         "ComfyUI 工作流出图 (ComfyUI)"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "img": "/icons/cat-本地显卡.webp",
+      "alt": "ComfyUI 工作流出图 (ComfyUI) 支持哪些文件格式？ - 本地显卡"
     },
     {
       "slug": "ocr-ancient-text-clean-pipeline",
@@ -1103,7 +1233,9 @@
         "TxtClean 古籍清洗",
         "OpenCC 开源繁简转换"
       ],
-      "updated": "2026-08-14"
+      "updated": "2026-08-14",
+      "img": "/icons/cat-部署教程.webp",
+      "alt": "OCR 古籍文本清洗全流程：从乱码到规范标点 - 部署教程"
     },
     {
       "slug": "auto-punctuation-compare",
@@ -1120,7 +1252,9 @@
       "relatedTools": [
         "Punctuator 自动标点"
       ],
-      "updated": "2026-08-11"
+      "updated": "2026-08-11",
+      "img": "/icons/cat-选型对比.webp",
+      "alt": "自动标点工具怎么选？Punctuator 与规则方案对比 - 选型对比"
     },
     {
       "slug": "如何使用-txtclean-古籍清洗-进行批量处理",
@@ -1137,7 +1271,9 @@
       "relatedTools": [
         "TxtClean 古籍清洗"
       ],
-      "updated": "2026-08-14"
+      "updated": "2026-08-14",
+      "img": "/icons/cat-文本清洗.webp",
+      "alt": "如何使用 TxtClean 古籍清洗 进行批量处理？ - 文本清洗"
     },
     {
       "slug": "semantica",
@@ -1148,7 +1284,9 @@
       "category": "文本清洗",
       "keywords": "",
       "relatedTools": [],
-      "updated": "2026-08-14"
+      "updated": "2026-08-14",
+      "img": "/icons/cat-文本清洗.webp",
+      "alt": "semantica - 文本清洗"
     },
     {
       "slug": "pdf-inspector",
@@ -1159,7 +1297,9 @@
       "category": "文本清洗",
       "keywords": "",
       "relatedTools": [],
-      "updated": "2026-08-14"
+      "updated": "2026-08-14",
+      "img": "/icons/cat-文本清洗.webp",
+      "alt": "pdf-inspector - 文本清洗"
     },
     {
       "slug": "chinatextbook",
@@ -1170,7 +1310,9 @@
       "category": "文本清洗",
       "keywords": "",
       "relatedTools": [],
-      "updated": "2026-08-14"
+      "updated": "2026-08-14",
+      "img": "/icons/cat-文本清洗.webp",
+      "alt": "ChinaTextbook - 文本清洗"
     },
     {
       "slug": "opencc-开源繁简转换-支持哪些文件格式",
@@ -1187,7 +1329,9 @@
       "relatedTools": [
         "OpenCC 开源繁简转换"
       ],
-      "updated": "2026-08-14"
+      "updated": "2026-08-14",
+      "img": "/icons/cat-文本清洗.webp",
+      "alt": "OpenCC 开源繁简转换 支持哪些文件格式？ - 文本清洗"
     },
     {
       "slug": "punctuator-自动标点-免费版有哪些限制",
@@ -1204,7 +1348,9 @@
       "relatedTools": [
         "Punctuator 自动标点"
       ],
-      "updated": "2026-08-14"
+      "updated": "2026-08-14",
+      "img": "/icons/cat-文本清洗.webp",
+      "alt": "Punctuator 自动标点 免费版有哪些限制？ - 文本清洗"
     },
     {
       "slug": "如何在-在线去重空行工具-中导出结果",
@@ -1221,7 +1367,9 @@
       "relatedTools": [
         "在线去重空行工具"
       ],
-      "updated": "2026-08-14"
+      "updated": "2026-08-14",
+      "img": "/icons/cat-文本清洗.webp",
+      "alt": "如何在 在线去重空行工具 中导出结果？ - 文本清洗"
     },
     {
       "slug": "如何使用-semantica-agi-semantica-进行批量处理",
@@ -1238,7 +1386,9 @@
       "relatedTools": [
         "semantica-agi/semantica"
       ],
-      "updated": "2026-08-14"
+      "updated": "2026-08-14",
+      "img": "/icons/cat-文本清洗.webp",
+      "alt": "如何使用 Semantica 进行批量处理？ - 文本清洗"
     },
     {
       "slug": "infiniflow-ragflow-支持哪些文件格式",
@@ -1255,7 +1405,9 @@
       "relatedTools": [
         "infiniflow/ragflow"
       ],
-      "updated": "2026-08-14"
+      "updated": "2026-08-14",
+      "img": "/icons/cat-文本清洗.webp",
+      "alt": "Ragflow 支持哪些文件格式？ - 文本清洗"
     },
     {
       "slug": "firecrawl-pdf-inspector-免费版有哪些限制",
@@ -1272,7 +1424,9 @@
       "relatedTools": [
         "firecrawl/pdf-inspector"
       ],
-      "updated": "2026-08-14"
+      "updated": "2026-08-14",
+      "img": "/icons/cat-文本清洗.webp",
+      "alt": "Pdf Inspector 免费版有哪些限制？ - 文本清洗"
     },
     {
       "slug": "如何在-tapxworld-chinatextbook-中导出结果",
@@ -1289,7 +1443,9 @@
       "relatedTools": [
         "TapXWorld/ChinaTextbook"
       ],
-      "updated": "2026-08-14"
+      "updated": "2026-08-14",
+      "img": "/icons/cat-文本清洗.webp",
+      "alt": "如何在 Chinatextbook 中导出结果？ - 文本清洗"
     },
     {
       "slug": "如何使用-古籍文本清洗-txtclean-进行批量处理",
@@ -1306,7 +1462,9 @@
       "relatedTools": [
         "古籍文本清洗 (TxtClean)"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "img": "/icons/cat-文本清洗.webp",
+      "alt": "如何使用 古籍文本清洗 (TxtClean) 进行批量处理？ - 文本清洗"
     },
     {
       "slug": "开源繁简转换-opencc-支持哪些文件格式",
@@ -1323,7 +1481,9 @@
       "relatedTools": [
         "开源繁简转换 (OpenCC)"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "img": "/icons/cat-文本清洗.webp",
+      "alt": "开源繁简转换 (OpenCC) 支持哪些文件格式？ - 文本清洗"
     },
     {
       "slug": "自动标点模型-punctuator-免费版有哪些限制",
@@ -1340,7 +1500,9 @@
       "relatedTools": [
         "自动标点模型 (Punctuator)"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "img": "/icons/cat-文本清洗.webp",
+      "alt": "自动标点模型 (Punctuator) 免费版有哪些限制？ - 文本清洗"
     },
     {
       "slug": "如何在-在线去重空行工具-textclean-中导出结果",
@@ -1357,7 +1519,9 @@
       "relatedTools": [
         "在线去重空行工具 (TextClean)"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "img": "/icons/cat-文本清洗.webp",
+      "alt": "如何在 在线去重空行工具 (TextClean) 中导出结果？ - 文本清洗"
     },
     {
       "slug": "如何使用-语义化知识管理-semantica-进行批量处理",
@@ -1374,7 +1538,9 @@
       "relatedTools": [
         "语义化知识管理 (Semantica)"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "img": "/icons/cat-文本清洗.webp",
+      "alt": "如何使用 语义化知识管理 (Semantica) 进行批量处理？ - 文本清洗"
     },
     {
       "slug": "ragflow-知识库-ragflow-支持哪些文件格式",
@@ -1391,7 +1557,9 @@
       "relatedTools": [
         "RAGFlow 知识库 (Ragflow)"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "img": "/icons/cat-文本清洗.webp",
+      "alt": "RAGFlow 知识库 (Ragflow) 支持哪些文件格式？ - 文本清洗"
     },
     {
       "slug": "pdf-结构检查-pdf-inspector-免费版有哪些限制",
@@ -1408,7 +1576,9 @@
       "relatedTools": [
         "PDF 结构检查 (PDF Inspector)"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "img": "/icons/cat-文本清洗.webp",
+      "alt": "PDF 结构检查 (PDF Inspector) 免费版有哪些限制？ - 文本清洗"
     },
     {
       "slug": "如何在-中文教材资源库-chinatextbook-中导出结果",
@@ -1425,7 +1595,9 @@
       "relatedTools": [
         "中文教材资源库 (ChinaTextbook)"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "img": "/icons/cat-文本清洗.webp",
+      "alt": "如何在 中文教材资源库 (ChinaTextbook) 中导出结果？ - 文本清洗"
     },
     {
       "slug": "如何使用-自主-ai-智能体-prime-agent-进行批量处理",
@@ -1442,7 +1614,9 @@
       "relatedTools": [
         "自主 AI 智能体 (Prime Agent)"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "img": "/icons/cat-文本清洗.webp",
+      "alt": "如何使用 自主 AI 智能体 (Prime Agent) 进行批量处理？ - 文本清洗"
     },
     {
       "slug": "数据库关系图-drawdb-支持哪些文件格式",
@@ -1459,7 +1633,9 @@
       "relatedTools": [
         "数据库关系图 (DrawDB)"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "img": "/icons/cat-文本清洗.webp",
+      "alt": "数据库关系图 (DrawDB) 支持哪些文件格式？ - 文本清洗"
     },
     {
       "slug": "submit-sitemap-google-baidu",
@@ -1477,7 +1653,9 @@
         "SitemapGen 在线生成",
         "Google Search Console"
       ],
-      "updated": "2026-08-14"
+      "updated": "2026-08-14",
+      "img": "/icons/cat-使用技巧.webp",
+      "alt": "网站地图提交全攻略：Google Search Console 与百度站长平台 - 使用技巧"
     },
     {
       "slug": "如何使用-sitemapgen-在线生成-进行批量处理",
@@ -1494,7 +1672,9 @@
       "relatedTools": [
         "SitemapGen 在线生成"
       ],
-      "updated": "2026-08-14"
+      "updated": "2026-08-14",
+      "img": "/icons/cat-SEO工具.webp",
+      "alt": "如何使用 SitemapGen 在线生成 进行批量处理？ - SEO工具"
     },
     {
       "slug": "screaming-frog-seo-spider-支持哪些文件格式",
@@ -1511,7 +1691,9 @@
       "relatedTools": [
         "Screaming Frog SEO Spider"
       ],
-      "updated": "2026-08-14"
+      "updated": "2026-08-14",
+      "img": "/icons/cat-SEO工具.webp",
+      "alt": "Screaming Frog SEO Spider 支持哪些文件格式？ - SEO工具"
     },
     {
       "slug": "xml-sitemap-生成库-免费版有哪些限制",
@@ -1528,7 +1710,9 @@
       "relatedTools": [
         "xml-sitemap 生成库"
       ],
-      "updated": "2026-08-14"
+      "updated": "2026-08-14",
+      "img": "/icons/cat-SEO工具.webp",
+      "alt": "xml-sitemap 生成库 免费版有哪些限制？ - SEO工具"
     },
     {
       "slug": "如何在-google-search-console-中导出结果",
@@ -1545,7 +1729,9 @@
       "relatedTools": [
         "Google Search Console"
       ],
-      "updated": "2026-08-14"
+      "updated": "2026-08-14",
+      "img": "/icons/cat-SEO工具.webp",
+      "alt": "如何在 Google Search Console 中导出结果？ - SEO工具"
     },
     {
       "slug": "如何使用-cactus-compute-needle-进行批量处理",
@@ -1562,7 +1748,9 @@
       "relatedTools": [
         "cactus-compute/needle"
       ],
-      "updated": "2026-08-14"
+      "updated": "2026-08-14",
+      "img": "/icons/cat-SEO工具.webp",
+      "alt": "如何使用 Needle 进行批量处理？ - SEO工具"
     },
     {
       "slug": "kepano-obsidian-skills-支持哪些文件格式",
@@ -1579,7 +1767,9 @@
       "relatedTools": [
         "kepano/obsidian-skills"
       ],
-      "updated": "2026-08-14"
+      "updated": "2026-08-14",
+      "img": "/icons/cat-SEO工具.webp",
+      "alt": "Obsidian Skills 支持哪些文件格式？ - SEO工具"
     },
     {
       "slug": "anthropics-skills-免费版有哪些限制",
@@ -1596,7 +1786,9 @@
       "relatedTools": [
         "anthropics/skills"
       ],
-      "updated": "2026-08-14"
+      "updated": "2026-08-14",
+      "img": "/icons/cat-SEO工具.webp",
+      "alt": "Skills 免费版有哪些限制？ - SEO工具"
     },
     {
       "slug": "如何在-holaboss-ai-holaos-中导出结果",
@@ -1613,7 +1805,9 @@
       "relatedTools": [
         "holaboss-ai/holaOS"
       ],
-      "updated": "2026-08-14"
+      "updated": "2026-08-14",
+      "img": "/icons/cat-SEO工具.webp",
+      "alt": "如何在 Holaos 中导出结果？ - SEO工具"
     },
     {
       "slug": "如何使用-站点地图生成器-sitemapgen-进行批量处理",
@@ -1630,7 +1824,9 @@
       "relatedTools": [
         "站点地图生成器 (SitemapGen)"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "img": "/icons/cat-SEO工具.webp",
+      "alt": "如何使用 站点地图生成器 (SitemapGen) 进行批量处理？ - SEO工具"
     },
     {
       "slug": "尖叫青蛙-seo-爬虫-screaming-frog-支持哪些文件格式",
@@ -1647,7 +1843,9 @@
       "relatedTools": [
         "尖叫青蛙 SEO 爬虫 (Screaming Frog)"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "img": "/icons/cat-SEO工具.webp",
+      "alt": "尖叫青蛙 SEO 爬虫 (Screaming Frog) 支持哪些文件格式？ - SEO工具"
     },
     {
       "slug": "sitemap-生成库-xml-sitemap-免费版有哪些限制",
@@ -1664,7 +1862,9 @@
       "relatedTools": [
         "Sitemap 生成库 (xml-sitemap)"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "img": "/icons/cat-SEO工具.webp",
+      "alt": "Sitemap 生成库 (xml-sitemap) 免费版有哪些限制？ - SEO工具"
     },
     {
       "slug": "如何在-谷歌搜索控制台-google-search-console-中导出结果",
@@ -1681,7 +1881,9 @@
       "relatedTools": [
         "谷歌搜索控制台 (Google Search Console)"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "img": "/icons/cat-SEO工具.webp",
+      "alt": "如何在 谷歌搜索控制台 (Google Search Console) 中导出结果？ - SEO工具"
     },
     {
       "slug": "如何使用-数据索引框架-needle-进行批量处理",
@@ -1698,7 +1900,9 @@
       "relatedTools": [
         "数据索引框架 (Needle)"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "img": "/icons/cat-SEO工具.webp",
+      "alt": "如何使用 数据索引框架 (Needle) 进行批量处理？ - SEO工具"
     },
     {
       "slug": "obsidian-技能插件-obsidian-skills-支持哪些文件格式",
@@ -1715,7 +1919,9 @@
       "relatedTools": [
         "Obsidian 技能插件 (Obsidian Skills)"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "img": "/icons/cat-SEO工具.webp",
+      "alt": "Obsidian 技能插件 (Obsidian Skills) 支持哪些文件格式？ - SEO工具"
     },
     {
       "slug": "智能体技能库-skills-免费版有哪些限制",
@@ -1732,7 +1938,9 @@
       "relatedTools": [
         "智能体技能库 (Skills)"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "img": "/icons/cat-SEO工具.webp",
+      "alt": "智能体技能库 (Skills) 免费版有哪些限制？ - SEO工具"
     },
     {
       "slug": "如何在-短视频自动化-holaos-中导出结果",
@@ -1749,7 +1957,9 @@
       "relatedTools": [
         "短视频自动化 (Holaos)"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "img": "/icons/cat-SEO工具.webp",
+      "alt": "如何在 短视频自动化 (Holaos) 中导出结果？ - SEO工具"
     },
     {
       "slug": "如何使用-智能体技能库-skills-进行批量处理",
@@ -1766,7 +1976,9 @@
       "relatedTools": [
         "智能体技能库 (Skills)"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "img": "/icons/cat-SEO工具.webp",
+      "alt": "如何使用 智能体技能库 (Skills) 进行批量处理？ - SEO工具"
     },
     {
       "slug": "ladybird-浏览器-ladybird-支持哪些文件格式",
@@ -1783,7 +1995,9 @@
       "relatedTools": [
         "Ladybird 浏览器 (Ladybird)"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "img": "/icons/cat-SEO工具.webp",
+      "alt": "Ladybird 浏览器 (Ladybird) 支持哪些文件格式？ - SEO工具"
     }
   ]
 }

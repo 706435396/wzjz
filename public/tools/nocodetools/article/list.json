@@ -16,7 +16,9 @@
       "relatedTools": [
         "Bubble"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "How to Build a No-Code E-commerce Site with Bubble - Guide"
     },
     {
       "slug": "comparing-adalo-vs-webflow-for-no-code-app-development",
@@ -35,7 +37,9 @@
         "Adalo",
         "Webflow"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Comparison.webp",
+      "alt": "Comparing Adalo vs Webflow for No-Code App Development - Comparison"
     },
     {
       "slug": "using-airtable-and-zapier-to-automate-your-workflows",
@@ -54,7 +58,9 @@
         "Airtable",
         "Zapier"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Using Airtable and Zapier to Automate Your Workflows - Guide"
     },
     {
       "slug": "building-a-custom-app-with-appsheet",
@@ -72,7 +78,9 @@
       "relatedTools": [
         "AppSheet"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Building a Custom App with AppSheet - Guide"
     }
   ]
 }

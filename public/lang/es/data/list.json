@@ -36,7 +36,9 @@
         "Step: Cree su primera tarea / proyecto\nHaga clic en „Nuevo\" o „Create New\" y siga las instrucciones. Para empezar, elija la primera plantilla.\nTip:\nPruebe primero con una solicitud simple, por ejemplo: „Resume este texto en 3 puntos\".",
         "Step: Revise y guarde los resultados\nLa herramienta mostrará el resultado. Expórtelo, cópielo o guárdelo según necesite.\nCheck:\nSi el resultado no es correcto, ajuste la entrada e inténtelo de nuevo.",
         "Step: Consejos avanzados y ahorro\n1. Lea la documentación oficial para evitar modelos costosos;\n2. Controle el uso del nivel gratuito para evitar cargos extras;\n3. Más consejos en „Tutoriales relacionados\"."
-      ]
+      ],
+      "img": "/icons/72tool.com.webp",
+      "alt": "Limpiador de texto TxtClean - Limpieza de texto"
     },
     {
       "name": "Generador de sitemap",
@@ -73,7 +75,9 @@
         "Step: Cree su primera tarea / proyecto\nHaga clic en „Nuevo\" o „Create New\" y siga las instrucciones. Para empezar, elija la primera plantilla.\nTip:\nPruebe primero con una solicitud simple, por ejemplo: „Resume este texto en 3 puntos\".",
         "Step: Revise y guarde los resultados\nLa herramienta mostrará el resultado. Expórtelo, cópielo o guárdelo según necesite.\nCheck:\nSi el resultado no es correcto, ajuste la entrada e inténtelo de nuevo.",
         "Step: Consejos avanzados y ahorro\n1. Lea la documentación oficial para evitar modelos costosos;\n2. Controle el uso del nivel gratuito para evitar cargos extras;\n3. Más consejos en „Tutoriales relacionados\"."
-      ]
+      ],
+      "img": "/icons/72tool.com.webp",
+      "alt": "Generador de sitemap - SEO"
     },
     {
       "name": "Ollama (IA local)",
@@ -112,7 +116,9 @@
         "Step: Cree su primera tarea / proyecto\nHaga clic en „Nuevo\" o „Create New\" y siga las instrucciones. Para empezar, elija la primera plantilla.\nTip:\nPruebe primero con una solicitud simple, por ejemplo: „Resume este texto en 3 puntos\".",
         "Step: Revise y guarde los resultados\nLa herramienta mostrará el resultado. Expórtelo, cópielo o guárdelo según necesite.\nCheck:\nSi el resultado no es correcto, ajuste la entrada e inténtelo de nuevo.",
         "Step: Consejos avanzados y ahorro\n1. Lea la documentación oficial para evitar modelos costosos;\n2. Controle el uso del nivel gratuito para evitar cargos extras;\n3. Más consejos en „Tutoriales relacionados\"."
-      ]
+      ],
+      "img": "/icons/ollama.com.webp",
+      "alt": "Ollama (IA local) - Inteligencia artificial"
     },
     {
       "name": "Diagram Design",
@@ -151,7 +157,9 @@
         "Step: Ingrese API-Key / configuración\nMuchas herramientas de IA requieren una API-Key. Ingrésela según el README.\nCode:\n# Ejemplo: reemplace xxx por su clave real\nexport OPENAI_API_KEY=\"sk-xxx\"\nTip:\nNo comparta su clave en grupos públicos. Use una clave económica para pruebas.",
         "Step: Ejecute su primera tarea\nEjecute el script de ejemplo y observe la salida en la terminal.\nCode:\n./run.sh\nCheck:\nSi el programa imprime resultados y no hay líneas rojas de Error, funciona correctamente.",
         "Step: Si tiene problemas\nLa implementación local a menudo falla al primer intento. Causas comunes:\n1. La versión de dependencias no coincide → use la versión recomendada en el repositorio;\n2. La clave no se reconoce → verifique las variables de entorno;\n3. No se conecta a la API del modelo → cambie de proveedor o use un espejo.\nTip:\nMás ejemplos en „Tutoriales relacionados“ o en el sitio oficial."
-      ]
+      ],
+      "img": "/icons/github.com.webp",
+      "alt": "Diagram Design - Utilidades"
     },
     {
       "name": "Macro",
@@ -191,7 +199,9 @@
         "Step: Ingrese API-Key / configuración\nMuchas herramientas de IA requieren una API-Key. Ingrésela según el README.\nCode:\n# Ejemplo: reemplace xxx por su clave real\nexport OPENAI_API_KEY=\"sk-xxx\"\nTip:\nNo comparta su clave en grupos públicos. Use una clave económica para pruebas.",
         "Step: Ejecute su primera tarea\nEjecute el script de ejemplo y observe la salida en la terminal.\nCode:\n./run.sh\nCheck:\nSi el programa imprime resultados y no hay líneas rojas de Error, funciona correctamente.",
         "Step: Si tiene problemas\nLa implementación local a menudo falla al primer intento. Causas comunes:\n1. La versión de dependencias no coincide → use la versión recomendada en el repositorio;\n2. La clave no se reconoce → verifique las variables de entorno;\n3. No se conecta a la API del modelo → cambie de proveedor o use un espejo.\nTip:\nMás ejemplos en „Tutoriales relacionados“ o en el sitio oficial."
-      ]
+      ],
+      "img": "/icons/github.com.webp",
+      "alt": "Macro - Utilidades"
     },
     {
       "name": "Manim",
@@ -230,7 +240,9 @@
         "Step: Ingrese API-Key / configuración\nMuchas herramientas de IA requieren una API-Key. Ingrésela según el README.\nCode:\n# Ejemplo: reemplace xxx por su clave real\nexport OPENAI_API_KEY=\"sk-xxx\"\nTip:\nNo comparta su clave en grupos públicos. Use una clave económica para pruebas.",
         "Step: Ejecute su primera tarea\nEjecute el script de ejemplo y observe la salida en la terminal.\nCode:\n./run.sh\nCheck:\nSi el programa imprime resultados y no hay líneas rojas de Error, funciona correctamente.",
         "Step: Si tiene problemas\nLa implementación local a menudo falla al primer intento. Causas comunes:\n1. La versión de dependencias no coincide → use la versión recomendada en el repositorio;\n2. La clave no se reconoce → verifique las variables de entorno;\n3. No se conecta a la API del modelo → cambie de proveedor o use un espejo.\nTip:\nMás ejemplos en „Tutoriales relacionados“ o en el sitio oficial."
-      ]
+      ],
+      "img": "/icons/github.com.webp",
+      "alt": "Manim - Utilidades"
     },
     {
       "name": "Needle",
@@ -269,7 +281,9 @@
         "Step: Ingrese API-Key / configuración\nMuchas herramientas de IA requieren una API-Key. Ingrésela según el README.\nCode:\n# Ejemplo: reemplace xxx por su clave real\nexport OPENAI_API_KEY=\"sk-xxx\"\nTip:\nNo comparta su clave en grupos públicos. Use una clave económica para pruebas.",
         "Step: Ejecute su primera tarea\nEjecute el script de ejemplo y observe la salida en la terminal.\nCode:\n./run.sh\nCheck:\nSi el programa imprime resultados y no hay líneas rojas de Error, funciona correctamente.",
         "Step: Si tiene problemas\nLa implementación local a menudo falla al primer intento. Causas comunes:\n1. La versión de dependencias no coincide → use la versión recomendada en el repositorio;\n2. La clave no se reconoce → verifique las variables de entorno;\n3. No se conecta a la API del modelo → cambie de proveedor o use un espejo.\nTip:\nMás ejemplos en „Tutoriales relacionados“ o en el sitio oficial."
-      ]
+      ],
+      "img": "/icons/github.com.webp",
+      "alt": "Needle - Utilidades"
     },
     {
       "name": "Obsidian Skills",
@@ -308,7 +322,9 @@
         "Step: Ingrese API-Key / configuración\nMuchas herramientas de IA requieren una API-Key. Ingrésela según el README.\nCode:\n# Ejemplo: reemplace xxx por su clave real\nexport OPENAI_API_KEY=\"sk-xxx\"\nTip:\nNo comparta su clave en grupos públicos. Use una clave económica para pruebas.",
         "Step: Ejecute su primera tarea\nEjecute el script de ejemplo y observe la salida en la terminal.\nCode:\n./run.sh\nCheck:\nSi el programa imprime resultados y no hay líneas rojas de Error, funciona correctamente.",
         "Step: Si tiene problemas\nLa implementación local a menudo falla al primer intento. Causas comunes:\n1. La versión de dependencias no coincide → use la versión recomendada en el repositorio;\n2. La clave no se reconoce → verifique las variables de entorno;\n3. No se conecta a la API del modelo → cambie de proveedor o use un espejo.\nTip:\nMás ejemplos en „Tutoriales relacionados“ o en el sitio oficial."
-      ]
+      ],
+      "img": "/icons/github.com.webp",
+      "alt": "Obsidian Skills - Utilidades"
     },
     {
       "name": "Computer",
@@ -349,7 +365,9 @@
         "Step: Ingrese API-Key / configuración\nMuchas herramientas de IA requieren una API-Key. Ingrésela según el README.\nCode:\n# Ejemplo: reemplace xxx por su clave real\nexport OPENAI_API_KEY=\"sk-xxx\"\nTip:\nNo comparta su clave en grupos públicos. Use una clave económica para pruebas.",
         "Step: Ejecute su primera tarea\nEjecute el script de ejemplo y observe la salida en la terminal.\nCode:\n./run.sh\nCheck:\nSi el programa imprime resultados y no hay líneas rojas de Error, funciona correctamente.",
         "Step: Si tiene problemas\nLa implementación local a menudo falla al primer intento. Causas comunes:\n1. La versión de dependencias no coincide → use la versión recomendada en el repositorio;\n2. La clave no se reconoce → verifique las variables de entorno;\n3. No se conecta a la API del modelo → cambie de proveedor o use un espejo.\nTip:\nMás ejemplos en „Tutoriales relacionados“ o en el sitio oficial."
-      ]
+      ],
+      "img": "/icons/github.com.webp",
+      "alt": "Computer - Utilidades"
     },
     {
       "name": "Deepseek Reasonix",
@@ -388,7 +406,9 @@
         "Step: Ingrese API-Key / configuración\nMuchas herramientas de IA requieren una API-Key. Ingrésela según el README.\nCode:\n# Ejemplo: reemplace xxx por su clave real\nexport OPENAI_API_KEY=\"sk-xxx\"\nTip:\nNo comparta su clave en grupos públicos. Use una clave económica para pruebas.",
         "Step: Ejecute su primera tarea\nEjecute el script de ejemplo y observe la salida en la terminal.\nCode:\n./run.sh\nCheck:\nSi el programa imprime resultados y no hay líneas rojas de Error, funciona correctamente.",
         "Step: Si tiene problemas\nLa implementación local a menudo falla al primer intento. Causas comunes:\n1. La versión de dependencias no coincide → use la versión recomendada en el repositorio;\n2. La clave no se reconoce → verifique las variables de entorno;\n3. No se conecta a la API del modelo → cambie de proveedor o use un espejo.\nTip:\nMás ejemplos en „Tutoriales relacionados“ o en el sitio oficial."
-      ]
+      ],
+      "img": "/icons/github.com.webp",
+      "alt": "Deepseek Reasonix - Utilidades"
     },
     {
       "name": "Spiderfoot",
@@ -427,7 +447,9 @@
         "Step: Ingrese API-Key / configuración\nMuchas herramientas de IA requieren una API-Key. Ingrésela según el README.\nCode:\n# Ejemplo: reemplace xxx por su clave real\nexport OPENAI_API_KEY=\"sk-xxx\"\nTip:\nNo comparta su clave en grupos públicos. Use una clave económica para pruebas.",
         "Step: Ejecute su primera tarea\nEjecute el script de ejemplo y observe la salida en la terminal.\nCode:\n./run.sh\nCheck:\nSi el programa imprime resultados y no hay líneas rojas de Error, funciona correctamente.",
         "Step: Si tiene problemas\nLa implementación local a menudo falla al primer intento. Causas comunes:\n1. La versión de dependencias no coincide → use la versión recomendada en el repositorio;\n2. La clave no se reconoce → verifique las variables de entorno;\n3. No se conecta a la API del modelo → cambie de proveedor o use un espejo.\nTip:\nMás ejemplos en „Tutoriales relacionados“ o en el sitio oficial."
-      ]
+      ],
+      "img": "/icons/github.com.webp",
+      "alt": "Spiderfoot - Utilidades"
     },
     {
       "name": "Skills",
@@ -466,7 +488,9 @@
         "Step: Ingrese API-Key / configuración\nMuchas herramientas de IA requieren una API-Key. Ingrésela según el README.\nCode:\n# Ejemplo: reemplace xxx por su clave real\nexport OPENAI_API_KEY=\"sk-xxx\"\nTip:\nNo comparta su clave en grupos públicos. Use una clave económica para pruebas.",
         "Step: Ejecute su primera tarea\nEjecute el script de ejemplo y observe la salida en la terminal.\nCode:\n./run.sh\nCheck:\nSi el programa imprime resultados y no hay líneas rojas de Error, funciona correctamente.",
         "Step: Si tiene problemas\nLa implementación local a menudo falla al primer intento. Causas comunes:\n1. La versión de dependencias no coincide → use la versión recomendada en el repositorio;\n2. La clave no se reconoce → verifique las variables de entorno;\n3. No se conecta a la API del modelo → cambie de proveedor o use un espejo.\nTip:\nMás ejemplos en „Tutoriales relacionados“ o en el sitio oficial."
-      ]
+      ],
+      "img": "/icons/github.com.webp",
+      "alt": "Skills - Utilidades"
     },
     {
       "name": "Reverse Skill",
@@ -505,7 +529,9 @@
         "Step: Ingrese API-Key / configuración\nMuchas herramientas de IA requieren una API-Key. Ingrésela según el README.\nCode:\n# Ejemplo: reemplace xxx por su clave real\nexport OPENAI_API_KEY=\"sk-xxx\"\nTip:\nNo comparta su clave en grupos públicos. Use una clave económica para pruebas.",
         "Step: Ejecute su primera tarea\nEjecute el script de ejemplo y observe la salida en la terminal.\nCode:\n./run.sh\nCheck:\nSi el programa imprime resultados y no hay líneas rojas de Error, funciona correctamente.",
         "Step: Si tiene problemas\nLa implementación local a menudo falla al primer intento. Causas comunes:\n1. La versión de dependencias no coincide → use la versión recomendada en el repositorio;\n2. La clave no se reconoce → verifique las variables de entorno;\n3. No se conecta a la API del modelo → cambie de proveedor o use un espejo.\nTip:\nMás ejemplos en „Tutoriales relacionados“ o en el sitio oficial."
-      ]
+      ],
+      "img": "/icons/github.com.webp",
+      "alt": "Reverse Skill - Utilidades"
     },
     {
       "name": "Universidade-Livre/ciencia-da-computacao",
@@ -516,7 +542,9 @@
       "updated": "2026-12-05",
       "aff": "",
       "affNetwork": "",
-      "affCommission": 0
+      "affCommission": 0,
+      "img": "/icons/github.com.webp",
+      "alt": "Universidade-Livre/ciencia-da-computacao - Utilidades"
     },
     {
       "name": "anthropics/formal-math",
@@ -527,7 +555,9 @@
       "updated": "2026-12-05",
       "aff": "",
       "affNetwork": "",
-      "affCommission": 0
+      "affCommission": 0,
+      "img": "/icons/github.com.webp",
+      "alt": "anthropics/formal-math - Utilidades"
     },
     {
       "name": "google-labs-code/stitch-skills",
@@ -538,7 +568,9 @@
       "updated": "2026-12-05",
       "aff": "",
       "affNetwork": "",
-      "affCommission": 0
+      "affCommission": 0,
+      "img": "/icons/github.com.webp",
+      "alt": "google-labs-code/stitch-skills - Utilidades"
     }
   ]
 }

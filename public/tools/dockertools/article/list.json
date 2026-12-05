@@ -18,7 +18,9 @@
         "Docker Compose",
         "Docker Desktop"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Comparison.webp",
+      "alt": "Comparing Docker Compose and Docker Desktop - Comparison"
     },
     {
       "slug": "setting-up-docker-hub-accounts-for-container-sharing",
@@ -36,7 +38,9 @@
       "relatedTools": [
         "Docker Hub"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "How to Set Up Docker Hub Accounts for Container Sharing - Guide"
     },
     {
       "slug": "using-portainer-to-manage-docker-containers",
@@ -54,7 +58,9 @@
       "relatedTools": [
         "Portainer"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Using Portainer to Manage Docker Containers - Guide"
     },
     {
       "slug": "securing-your-docker-containers-with-docker-bench-for-security",
@@ -72,7 +78,9 @@
       "relatedTools": [
         "Docker Bench for Security"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Securing Your Docker Containers with Docker Bench for Security - Guide"
     }
   ]
 }

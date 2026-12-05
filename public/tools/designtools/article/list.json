@@ -18,7 +18,9 @@
         "Adobe XD",
         "Sketch"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Figma Tips for Efficient Design Workflows - Guide"
     },
     {
       "slug": "comparing-figma-vs-adobe-xd",
@@ -37,7 +39,9 @@
         "Adobe XD",
         "Sketch"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Comparison.webp",
+      "alt": "Comparing Figma vs Adobe XD - Comparison"
     },
     {
       "slug": "best-practices-for-using-sketch-for-web-design",
@@ -56,7 +60,9 @@
         "Figma",
         "Adobe XD"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Best Practices for Using Sketch for Web Design - Guide"
     },
     {
       "slug": "how-to-use-invision-for-prototyping-mobile-apps",
@@ -75,7 +81,9 @@
         "Figma",
         "Zeplin"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "How to Use InVision for Prototyping Mobile Apps - Guide"
     }
   ]
 }

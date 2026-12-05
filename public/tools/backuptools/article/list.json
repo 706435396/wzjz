@@ -18,7 +18,9 @@
         "Duplicati",
         "Macrium Reflect"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "How to Backup Your Computer Using Acronis True Image - Guide"
     },
     {
       "slug": "compare-backup-software-carbonite-vs-idrive",
@@ -38,7 +40,9 @@
         "IDrive",
         "Backblaze"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Comparison.webp",
+      "alt": "Compare Backup Software: Carbonite vs IDrive - Comparison"
     },
     {
       "slug": "best-practices-for-backup-and-recovery-with-veeam-backup-replication",
@@ -58,7 +62,9 @@
         "Acronis True Image",
         "Norton Ghost"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Best Practices for Backup and Recovery with Veeam Backup & Replication - Guide"
     },
     {
       "slug": "how-to-use-synbackfree-for-automated-backup-of-your-files",
@@ -78,7 +84,9 @@
         "Duplicati",
         "Macrium Reflect"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "How to Use SyncBackFree for Automated Backup of Your Files - Guide"
     }
   ]
 }

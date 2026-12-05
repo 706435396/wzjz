@@ -19,7 +19,9 @@
         "Let's Encrypt",
         "Certbot"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "How to Install Let's Encrypt with Certbot - Guide"
     },
     {
       "slug": "comparing-ssl-tools-lets-encrypt-vs-comodo-ca",
@@ -39,7 +41,9 @@
         "Let's Encrypt",
         "Comodo CA"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Comparison.webp",
+      "alt": "Comparing SSL Tools: Let's Encrypt vs Comodo CA - Comparison"
     },
     {
       "slug": "configuring-openssl-for-ssl-tls-encryption",
@@ -58,7 +62,9 @@
       "relatedTools": [
         "OpenSSL"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "How to Configure OpenSSL for SSL/TLS Encryption - Guide"
     },
     {
       "slug": "acme-server-configuration-for-ssl-certificates",
@@ -78,7 +84,9 @@
         "ACME Server",
         "Let's Encrypt"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "How to Configure ACME Server for SSL Certificates - Guide"
     }
   ]
 }

@@ -16,7 +16,9 @@
       "relatedTools": [
         "vidIQ"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Maximizing Your YouTube Growth with vidIQ - Guide"
     },
     {
       "slug": "using-tubebuddy-for-youtube-content-optimization",
@@ -34,7 +36,9 @@
       "relatedTools": [
         "TubeBuddy"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Using TubeBuddy for YouTube Content Optimization - Guide"
     },
     {
       "slug": "social-blade-for-youtube-channel-analysis",
@@ -52,7 +56,9 @@
       "relatedTools": [
         "Social Blade"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Social Blade for YouTube Channel Analysis - Guide"
     },
     {
       "slug": "canva-for-creating-eye-catching-youtube-video-thumbnails",
@@ -70,7 +76,9 @@
       "relatedTools": [
         "Canva"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Canva for Creating Eye-Catching YouTube Video Thumbnails - Guide"
     }
   ]
 }

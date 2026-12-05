@@ -18,7 +18,9 @@
         "Adobe Acrobat Pro DC",
         "Smallpdf"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "How to Convert PDF to Word with Adobe Acrobat Pro DC - Guide"
     },
     {
       "slug": "comparison-of-free-file-converter-tools",
@@ -38,7 +40,9 @@
         "iLovePDF",
         "Online-Convert"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Comparison.webp",
+      "alt": "Comparison of Free File Converter Tools - Comparison"
     },
     {
       "slug": "how-to-compress-files-with-winrar",
@@ -57,7 +61,9 @@
         "WinRAR",
         "7-Zip"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "How to Compress Files with WinRAR - Guide"
     },
     {
       "slug": "best-file-converter-for-large-files",
@@ -77,7 +83,9 @@
         "Convertio",
         "Online-Convert"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Comparison.webp",
+      "alt": "Best File Converter for Large Files - Comparison"
     }
   ]
 }

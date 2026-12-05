@@ -17,7 +17,9 @@
       "relatedTools": [
         "Adobe Acrobat Pro DC"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "How to Merge PDFs Using Adobe Acrobat Pro DC - Guide"
     },
     {
       "slug": "comparing-pdf-editors-foxit-phantompdf-vs-wondershare-pdfelement",
@@ -37,7 +39,9 @@
         "Foxit PhantomPDF",
         "Wondershare PDFelement"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Comparison.webp",
+      "alt": "Comparing PDF Editors: Foxit PhantomPDF vs Wondershare PDFelement - Comparison"
     },
     {
       "slug": "how-to-insert-images-into-a-pdf-with-nitro-pro",
@@ -55,7 +59,9 @@
       "relatedTools": [
         "Nitro Pro"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "How to Insert Images into a PDF with Nitro Pro - Guide"
     },
     {
       "slug": "best-free-pdf-tools-for-quick-edits",
@@ -75,7 +81,9 @@
         "PDF2Go",
         "PDFescape"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Best Free PDF Tools for Quick Edits - Guide"
     }
   ]
 }

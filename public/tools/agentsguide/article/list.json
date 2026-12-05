@@ -16,7 +16,9 @@
       "relatedTools": [
         "Dialogflow"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Building a Conversational AI Agent with Dialogflow - Guide"
     },
     {
       "slug": "comparing-ai-agents-rasa-vs-dialogflow",
@@ -35,7 +37,9 @@
         "Rasa",
         "Dialogflow"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Comparison.webp",
+      "alt": "Comparing AI Agents: Rasa vs Dialogflow - Comparison"
     },
     {
       "slug": "how-to-integrate-your-ai-agent-with-microsoft-bot-framework",
@@ -53,7 +57,9 @@
       "relatedTools": [
         "Microsoft Bot Framework"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "How to Integrate Your AI Agent with Microsoft Bot Framework - Guide"
     },
     {
       "slug": "maximizing-conversational-experience-with-ada",
@@ -71,7 +77,9 @@
       "relatedTools": [
         "Ada"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Maximizing the Conversational Experience with Ada - Guide"
     }
   ]
 }

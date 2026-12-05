@@ -17,7 +17,9 @@
         "Resoomer",
         "SummarizeBot"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "How to Use AI Summary Tools Effectively - Guide"
     },
     {
       "slug": "comparing-ai-text-summarizers-for-accuracy",
@@ -36,7 +38,9 @@
         "SummarizeBot",
         "SummarizeThis"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Comparison.webp",
+      "alt": "Comparing AI Text Summarizers for Accuracy - Comparison"
     },
     {
       "slug": "maximizing-the-potential-of-summarizebot",
@@ -53,7 +57,9 @@
       "relatedTools": [
         "SummarizeBot"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Maximizing the Potential of SummarizeBot - Guide"
     },
     {
       "slug": "choosing-the-right-ai-summary-tool-for-your-needs",
@@ -72,7 +78,9 @@
         "SummarizeBot",
         "SummarizeThis"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Choosing the Right AI Summary Tool for Your Needs - Guide"
     }
   ]
 }

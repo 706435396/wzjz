@@ -18,7 +18,9 @@
         "Midjourney AI",
         "Artbreeder"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "How to Use Midjourney AI for Creative Projects - Guide"
     },
     {
       "slug": "comparison-of-deep-dream-generator-and-deepart-io",
@@ -37,7 +39,9 @@
         "Deep Dream Generator",
         "DeepArt.io"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Comparison.webp",
+      "alt": "Comparison of Deep Dream Generator and DeepArt.io - Comparison"
     },
     {
       "slug": "mastering-the-runwayml-platform-for-ai-creations",
@@ -56,7 +60,9 @@
         "RunwayML",
         "NightCafe Creator"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Mastering the RunwayML Platform for AI Creations - Guide"
     },
     {
       "slug": "unlocking-your-creativity-with-nightcafe-creator",
@@ -75,7 +81,9 @@
         "NightCafe Creator",
         "Artisto"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Unlocking Your Creativity with NightCafe Creator - Guide"
     }
   ]
 }

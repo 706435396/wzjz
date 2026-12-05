@@ -16,7 +16,9 @@
       "relatedTools": [
         "DeepArt.io"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "How to Use DeepArt.io for Transforming Your Photos - Guide"
     },
     {
       "slug": "comparing-artbreeder-vs-ganpaint-for-generative-art",
@@ -35,7 +37,9 @@
         "Artbreeder",
         "GANPaint"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Comparison.webp",
+      "alt": "Comparing Artbreeder vs GANPaint for Generative Art - Comparison"
     },
     {
       "slug": "mastering-the-deep-dream-generator-for-creative-exploration",
@@ -53,7 +57,9 @@
       "relatedTools": [
         "Deep Dream Generator"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Mastering the Deep Dream Generator for Creative Exploration - Guide"
     },
     {
       "slug": "unlocking-the-potential-of-artisto-ai-for-video-enhancement",
@@ -71,7 +77,9 @@
       "relatedTools": [
         "Artisto AI"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Unlocking the Potential of Artisto AI for Video Enhancement - Guide"
     }
   ]
 }

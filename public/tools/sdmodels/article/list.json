@@ -17,7 +17,9 @@
         "Stable Diffusion",
         "DeepArt.io"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "How to Use Stable Diffusion for Portraits - Guide"
     },
     {
       "slug": "comparing-compvis-diffusion-models-with-laion-5b",
@@ -36,7 +38,9 @@
         "CompVis Diffusion Models",
         "LAION-5B"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Comparison.webp",
+      "alt": "Comparing CompVis Diffusion Models with LAION-5B - Comparison"
     },
     {
       "slug": "mastering-the-imaginary-app-for-creative-image-generation",
@@ -54,7 +58,9 @@
       "relatedTools": [
         "Imaginary"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Mastering the Imaginary App for Creative Image Generation - Guide"
     },
     {
       "slug": "deep-dive-into-the-deep-dream-generator-for-unique-creations",
@@ -72,7 +78,9 @@
       "relatedTools": [
         "Deep Dream Generator"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Deep Dive into the Deep Dream Generator for Unique Creations - Guide"
     }
   ]
 }

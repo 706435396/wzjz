@@ -16,7 +16,9 @@
       "relatedTools": [
         "Shopify SEO Manager"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Optimizing Your Shopify Store with Shopify SEO Manager - Guide"
     },
     {
       "slug": "maximizing-your-sales-with-shopify-pos",
@@ -33,7 +35,9 @@
       "relatedTools": [
         "Shopify POS"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Maximizing Your Sales with Shopify POS - Guide"
     },
     {
       "slug": "streamlining-your-email-marketing-with-shopify-mailchimp-integration",
@@ -50,7 +54,9 @@
       "relatedTools": [
         "Shopify Mailchimp Integration"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Streamlining Your Email Marketing with Shopify Mailchimp Integration - Guide"
     },
     {
       "slug": "expanding-your-product-offering-with-shopify-printful-integration",
@@ -67,7 +73,9 @@
       "relatedTools": [
         "Shopify Printful Integration"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Expanding Your Product Offering with Shopify Printful Integration - Guide"
     }
   ]
 }

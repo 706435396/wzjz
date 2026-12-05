@@ -17,7 +17,9 @@
       "relatedTools": [
         "Hugging Face Transformers"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "How to Fine-Tune LoRA Models with Hugging Face Transformers - Guide"
     },
     {
       "slug": "comparing-transformers-js-and-torchhub-for-lora-models",
@@ -36,7 +38,9 @@
         "Transformers.js",
         "TorchHub"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Comparison.webp",
+      "alt": "Comparing Transformers.js and TorchHub for LoRA Models - Comparison"
     },
     {
       "slug": "using-fastai-for-efficient-lora-model-training",
@@ -54,7 +58,9 @@
       "relatedTools": [
         "FastAI"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Using FastAI for Efficient LoRA Model Training - Guide"
     },
     {
       "slug": "fine-tuning-lora-models-with-stanford-nlp-group-tools",
@@ -72,7 +78,9 @@
       "relatedTools": [
         "Stanford NLP Group"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Fine-Tuning LoRA Models with Stanford NLP Group Tools - Guide"
     }
   ]
 }

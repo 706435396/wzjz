@@ -17,7 +17,9 @@
         "Microsoft Whiteboard",
         "Lucidchart"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "How to Use Miro for Remote Teams - Guide"
     },
     {
       "slug": "comparing-google-jamboard-vs-slido",
@@ -36,7 +38,9 @@
         "Miro",
         "Lucidchart"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Comparison.webp",
+      "alt": "Comparing Google Jamboard vs Slido - Comparison"
     },
     {
       "slug": "maximizing-productivity-with-realtimeboard",
@@ -54,7 +58,9 @@
         "Miro",
         "Trello"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Maximizing Productivity with RealtimeBoard - Guide"
     },
     {
       "slug": "using-canvas-for-creative-whiteboarding",
@@ -73,7 +79,9 @@
         "Miro",
         "Google Jamboard"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Using Canva for Creative Whiteboarding - Guide"
     }
   ]
 }

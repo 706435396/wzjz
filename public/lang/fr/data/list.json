@@ -38,7 +38,9 @@
         "Step: 进阶与省钱小技巧\n1. 先看官方 Quick Start / 文档，避免误用高消耗的模型；\n2. 关注免费额度用量，避免超额扣费；\n3. 本页「相关教程」里有国内访问与使用技巧，可继续参考。"
       ],
       "originName": "TxtClean",
-      "slug": "txtclean"
+      "slug": "txtclean",
+      "img": "/icons/72tool.com.webp",
+      "alt": "TxtClean - Nettoyage de texte"
     },
     {
       "name": "Générateur de sitemap",
@@ -77,7 +79,9 @@
         "Step: 进阶与省钱小技巧\n1. 先看官方 Quick Start / 文档，避免误用高消耗的模型；\n2. 关注免费额度用量，避免超额扣费；\n3. 本页「相关教程」里有国内访问与使用技巧，可继续参考。"
       ],
       "originName": "SitemapGen",
-      "slug": "sitemapgen"
+      "slug": "sitemapgen",
+      "img": "/icons/72tool.com.webp",
+      "alt": "SitemapGen - SEO"
     },
     {
       "name": "Ollama (IA locale)",
@@ -118,7 +122,9 @@
         "Step: 进阶与省钱小技巧\n1. 先看官方 Quick Start / 文档，避免误用高消耗的模型；\n2. 关注免费额度用量，避免超额扣费；\n3. 本页「相关教程」里有国内访问与使用技巧，可继续参考。"
       ],
       "originName": "Ollama",
-      "slug": "ollama"
+      "slug": "ollama",
+      "img": "/icons/ollama.com.webp",
+      "alt": "Ollama - Intelligence artificielle"
     },
     {
       "name": "Diagram Design",
@@ -159,7 +165,9 @@
         "Step: 遇到困难看这里\n第一次本地部署失败很正常，常见问题：\n1. 依赖版本不对 → 用仓库推荐的 Python/Node 版本；\n2. Key 没生效 → 检查环境变量是否设置成功；\n3. 网络连不上模型 API → 换国内镜像或换模型商。\nTip:\n本页下方「相关教程」里有更多具体示例，也可点击「访问官网」查看官方文档。"
       ],
       "originName": "Diagram Design",
-      "slug": "diagram-design"
+      "slug": "diagram-design",
+      "img": "/icons/github.com.webp",
+      "alt": "Diagram Design - Utilitaires"
     },
     {
       "name": "Macro",
@@ -201,7 +209,9 @@
         "Step: 遇到困难看这里\n第一次本地部署失败很正常，常见问题：\n1. 依赖版本不对 → 用仓库推荐的 Python/Node 版本；\n2. Key 没生效 → 检查环境变量是否设置成功；\n3. 网络连不上模型 API → 换国内镜像或换模型商。\nTip:\n本页下方「相关教程」里有更多具体示例，也可点击「访问官网」查看官方文档。"
       ],
       "originName": "Macro",
-      "slug": "macro"
+      "slug": "macro",
+      "img": "/icons/github.com.webp",
+      "alt": "Macro - Utilitaires"
     },
     {
       "name": "Manim",
@@ -244,7 +254,9 @@
         "Step: 遇到困难看这里\n第一次本地部署失败很正常，常见问题：\n1. 依赖版本不对 → 用仓库推荐的 Python/Node 版本；\n2. Key 没生效 → 检查环境变量是否设置成功；\n3. 网络连不上模型 API → 换国内镜像或换模型商。\nTip:\n本页下方「相关教程」里有更多具体示例，也可点击「访问官网」查看官方文档。"
       ],
       "originName": "Manim",
-      "slug": "manim"
+      "slug": "manim",
+      "img": "/icons/github.com.webp",
+      "alt": "Manim - Utilitaires"
     },
     {
       "name": "Needle",
@@ -285,7 +297,9 @@
         "Step: 遇到困难看这里\n第一次本地部署失败很正常，常见问题：\n1. 依赖版本不对 → 用仓库推荐的 Python/Node 版本；\n2. Key 没生效 → 检查环境变量是否设置成功；\n3. 网络连不上模型 API → 换国内镜像或换模型商。\nTip:\n本页下方「相关教程」里有更多具体示例，也可点击「访问官网」查看官方文档。"
       ],
       "originName": "Needle",
-      "slug": "needle"
+      "slug": "needle",
+      "img": "/icons/github.com.webp",
+      "alt": "Needle - Utilitaires"
     },
     {
       "name": "Obsidian Skills",
@@ -326,7 +340,9 @@
         "Step: 遇到困难看这里\n第一次本地部署失败很正常，常见问题：\n1. 依赖版本不对 → 用仓库推荐的 Python/Node 版本；\n2. Key 没生效 → 检查环境变量是否设置成功；\n3. 网络连不上模型 API → 换国内镜像或换模型商。\nTip:\n本页下方「相关教程」里有更多具体示例，也可点击「访问官网」查看官方文档。"
       ],
       "originName": "Obsidian Skills",
-      "slug": "obsidian-skills"
+      "slug": "obsidian-skills",
+      "img": "/icons/github.com.webp",
+      "alt": "Obsidian Skills - Utilitaires"
     },
     {
       "name": "Computer",
@@ -369,7 +385,9 @@
         "Step: 遇到困难看这里\n第一次本地部署失败很正常，常见问题：\n1. 依赖版本不对 → 用仓库推荐的 Python/Node 版本；\n2. Key 没生效 → 检查环境变量是否设置成功；\n3. 网络连不上模型 API → 换国内镜像或换模型商。\nTip:\n本页下方「相关教程」里有更多具体示例，也可点击「访问官网」查看官方文档。"
       ],
       "originName": "Computer",
-      "slug": "computer"
+      "slug": "computer",
+      "img": "/icons/github.com.webp",
+      "alt": "Computer - Utilitaires"
     },
     {
       "name": "DeepSeek Reasonix",
@@ -410,7 +428,9 @@
         "Step: 遇到困难看这里\n第一次本地部署失败很正常，常见问题：\n1. 依赖版本不对 → 用仓库推荐的 Python/Node 版本；\n2. Key 没生效 → 检查环境变量是否设置成功；\n3. 网络连不上模型 API → 换国内镜像或换模型商。\nTip:\n本页下方「相关教程」里有更多具体示例，也可点击「访问官网」查看官方文档。"
       ],
       "originName": "DeepSeek Reasonix",
-      "slug": "deepseek-reasonix"
+      "slug": "deepseek-reasonix",
+      "img": "/icons/github.com.webp",
+      "alt": "DeepSeek Reasonix - Utilitaires"
     },
     {
       "name": "Spiderfoot",
@@ -451,7 +471,9 @@
         "Step: 遇到困难看这里\n第一次本地部署失败很正常，常见问题：\n1. 依赖版本不对 → 用仓库推荐的 Python/Node 版本；\n2. Key 没生效 → 检查环境变量是否设置成功；\n3. 网络连不上模型 API → 换国内镜像或换模型商。\nTip:\n本页下方「相关教程」里有更多具体示例，也可点击「访问官网」查看官方文档。"
       ],
       "originName": "Spiderfoot",
-      "slug": "spiderfoot"
+      "slug": "spiderfoot",
+      "img": "/icons/github.com.webp",
+      "alt": "Spiderfoot - Utilitaires"
     },
     {
       "name": "Skills",
@@ -492,7 +514,9 @@
         "Step: 遇到困难看这里\n第一次本地部署失败很正常，常见问题：\n1. 依赖版本不对 → 用仓库推荐的 Python/Node 版本；\n2. Key 没生效 → 检查环境变量是否设置成功；\n3. 网络连不上模型 API → 换国内镜像或换模型商。\nTip:\n本页下方「相关教程」里有更多具体示例，也可点击「访问官网」查看官方文档。"
       ],
       "originName": "Skills",
-      "slug": "skills"
+      "slug": "skills",
+      "img": "/icons/github.com.webp",
+      "alt": "Skills - Utilitaires"
     },
     {
       "name": "Reverse Skill",
@@ -533,7 +557,9 @@
         "Step: 遇到困难看这里\n第一次本地部署失败很正常，常见问题：\n1. 依赖版本不对 → 用仓库推荐的 Python/Node 版本；\n2. Key 没生效 → 检查环境变量是否设置成功；\n3. 网络连不上模型 API → 换国内镜像或换模型商。\nTip:\n本页下方「相关教程」里有更多具体示例，也可点击「访问官网」查看官方文档。"
       ],
       "originName": "Reverse Skill",
-      "slug": "reverse-skill"
+      "slug": "reverse-skill",
+      "img": "/icons/github.com.webp",
+      "alt": "Reverse Skill - Utilitaires"
     }
   ]
 }

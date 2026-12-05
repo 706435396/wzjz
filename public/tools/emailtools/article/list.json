@@ -16,7 +16,9 @@
       "relatedTools": [
         "Mailchimp"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "How to Create an Email Newsletter with Mailchimp - Guide"
     },
     {
       "slug": "comparing-email-marketing-tools-constant-contact-vs-sendinblue",
@@ -34,7 +36,9 @@
         "Constant Contact",
         "Sendinblue"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Comparison.webp",
+      "alt": "Comparing Email Marketing Tools: Constant Contact vs Sendinblue - Comparison"
     },
     {
       "slug": "maximizing-your-email-campaigns-with-getresponse",
@@ -51,7 +55,9 @@
       "relatedTools": [
         "GetResponse"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Maximizing Your Email Campaigns with GetResponse - Guide"
     },
     {
       "slug": "activecampaign-vs-campaign-monitor-which-is-right-for-you",
@@ -69,7 +75,9 @@
         "ActiveCampaign",
         "Campaign Monitor"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Comparison.webp",
+      "alt": "ActiveCampaign vs Campaign Monitor: Which is Right for You? - Comparison"
     }
   ]
 }

@@ -16,7 +16,9 @@
       "relatedTools": [
         "Helium 10"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "How to Analyze Your Amazon Product Performance with Helium 10 - Guide"
     },
     {
       "slug": "comparing-jungle-scout-vs-junglespy-for-amazon-sellers",
@@ -35,7 +37,9 @@
         "Jungle Scout",
         "JungleSpy"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Comparison.webp",
+      "alt": "Comparing Jungle Scout vs JungleSpy for Amazon Sellers - Comparison"
     },
     {
       "slug": "mastering-the-art-of-keyword-research-with-amzscout",
@@ -53,7 +57,9 @@
       "relatedTools": [
         "AMZScout"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Mastering the Art of Keyword Research with AMZScout - Guide"
     },
     {
       "slug": "using-keepa-to-track-pricing-and-sales-data-for-your-amazon-products",
@@ -71,7 +77,9 @@
       "relatedTools": [
         "Keepa"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Using Keepa to Track Pricing and Sales Data for Your Amazon Products - Guide"
     }
   ]
 }

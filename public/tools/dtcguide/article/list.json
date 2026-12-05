@@ -16,7 +16,9 @@
       "relatedTools": [
         "Shopify"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "How to Set Up a Shopify Store: Step-by-Step Guide - Guide"
     },
     {
       "slug": "bigcommerce-vs-woocommerce-which-one-is-right-for-your-business",
@@ -34,7 +36,9 @@
         "BigCommerce",
         "WooCommerce"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Comparison.webp",
+      "alt": "BigCommerce vs WooCommerce: Which One Is Right for Your Business? - Comparison"
     },
     {
       "slug": "best-email-marketing-tools-for-ecommerce-platforms",
@@ -51,7 +55,9 @@
       "relatedTools": [
         "Klaviyo"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Best Email Marketing Tools for Ecommerce Platforms - Guide"
     },
     {
       "slug": "how-to-optimize-your-ecommerce-store-for-mobile-devices",
@@ -70,7 +76,9 @@
         "BigCommerce",
         "WooCommerce"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "How to Optimize Your Ecommerce Store for Mobile Devices - Guide"
     }
   ]
 }

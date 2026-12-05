@@ -16,7 +16,9 @@
       "relatedTools": [
         "FaceSwap"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "How to Get Started with FaceRig - Guide"
     },
     {
       "slug": "compare-face-swap-pro-vs-face-swap-ai",
@@ -35,7 +37,9 @@
         "FaceSwap",
         "Face Swap Live"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Comparison.webp",
+      "alt": "Compare Face Swap Pro vs. Face Swap AI - Comparison"
     },
     {
       "slug": "create-3d-face-swaps-with-face-swap-3d",
@@ -53,7 +57,9 @@
       "relatedTools": [
         "Face Swap VR"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Create 3D Face Swaps with Face Swap 3D - Guide"
     },
     {
       "slug": "use-face-swap-live-studio-for-interactive-live-streaming",
@@ -71,7 +77,9 @@
       "relatedTools": [
         "Face Swap VR"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Use Face Swap Live Studio for Interactive Live Streaming - Guide"
     }
   ]
 }

@@ -17,7 +17,9 @@
         "AdBlock Plus",
         "uBlock Origin"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "How to Install AdBlock on Your Browser - Guide"
     },
     {
       "slug": "comparing-adblock-fast-vs-adguard",
@@ -35,7 +37,9 @@
         "AdBlock Fast",
         "AdGuard"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Comparison.webp",
+      "alt": "Comparing AdBlock Fast vs AdGuard - Comparison"
     },
     {
       "slug": "how-to-block-youtube-ads-with-adblock",
@@ -52,7 +56,9 @@
       "relatedTools": [
         "AdBlocker for YouTube"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "How to Block YouTube Ads with AdBlock - Guide"
     },
     {
       "slug": "choosing-the-right-adblocker-for-your-needs",
@@ -71,7 +77,9 @@
         "uBlock Origin",
         "AdGuard"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Comparison.webp",
+      "alt": "Choosing the Right AdBlocker for Your Needs - Comparison"
     }
   ]
 }

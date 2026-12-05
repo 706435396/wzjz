@@ -17,7 +17,9 @@
         "JotForm",
         "Google Forms"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "How to Create an Effective Survey with JotForm - Guide"
     },
     {
       "slug": "comparing-typeform-vs-surveymonkey",
@@ -36,7 +38,9 @@
         "Typeform",
         "SurveyMonkey"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Comparison.webp",
+      "alt": "Comparing Typeform vs SurveyMonkey - Comparison"
     },
     {
       "slug": "best-practices-for-designing-effective-surveys-with-google-forms",
@@ -54,7 +58,9 @@
         "Google Forms",
         "Formsite"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Best Practices for Designing Effective Surveys with Google Forms - Guide"
     },
     {
       "slug": "maximizing-your-survey-response-rates-with-formstack",
@@ -72,7 +78,9 @@
         "Formstack",
         "Kissflow"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Maximizing Your Survey Response Rates with Formstack - Guide"
     }
   ]
 }

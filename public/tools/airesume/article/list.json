@@ -16,7 +16,9 @@
       "relatedTools": [
         "Resume Genius"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "How to Write a Resume Using Resume Genius - Guide"
     },
     {
       "slug": "comparing-resumego-vs-resumenow",
@@ -35,7 +37,9 @@
         "ResumeGo",
         "ResumeNow"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Comparison.webp",
+      "alt": "Comparing ResumeGo vs ResumeNow - Comparison"
     },
     {
       "slug": "best-practices-for-creating-a-resume-with-zety",
@@ -53,7 +57,9 @@
       "relatedTools": [
         "Zety"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Best Practices for Creating a Resume with Zety - Guide"
     },
     {
       "slug": "using-jobscan-to-optimize-your-resume",
@@ -71,7 +77,9 @@
       "relatedTools": [
         "Jobscan"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Using Jobscan to Optimize Your Resume - Guide"
     }
   ]
 }

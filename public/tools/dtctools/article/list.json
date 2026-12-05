@@ -17,7 +17,9 @@
       "relatedTools": [
         "Klaviyo"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Optimizing Direct to Consumer Email Marketing with Klaviyo - Guide"
     },
     {
       "slug": "comparing-ecommerce-platforms-shopify-vs-magento",
@@ -36,7 +38,9 @@
         "Shopify",
         "Magento"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Comparison.webp",
+      "alt": "Comparing Ecommerce Platforms: Shopify vs Magento - Comparison"
     },
     {
       "slug": "leveraging-criteo-for-dtc-retargeting-strategies",
@@ -54,7 +58,9 @@
       "relatedTools": [
         "Criteo"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Leveraging Criteo for Direct-to-Consumer Retargeting Strategies - Guide"
     },
     {
       "slug": "building-a-dtc-brand-with-zoho-commerce",
@@ -72,7 +78,9 @@
       "relatedTools": [
         "Zoho Commerce"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Building a Direct-to-Consumer Brand with Zoho Commerce - Guide"
     }
   ]
 }

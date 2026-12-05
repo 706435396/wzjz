@@ -16,7 +16,9 @@
       "relatedTools": [
         "Browser Use"
       ],
-      "updated": "2026-08-14"
+      "updated": "2026-08-14",
+      "img": "/icons/cat-部署教程.webp",
+      "alt": "Browser Use 本地部署教程：5 分钟跑通浏览器自动化 AI 智能体 - 部署教程"
     },
     {
       "slug": "playwright-vs-puppeteer-2026",
@@ -34,7 +36,9 @@
         "Playwright",
         "Puppeteer"
       ],
-      "updated": "2026-08-13"
+      "updated": "2026-08-13",
+      "img": "/icons/cat-选型对比.webp",
+      "alt": "Playwright 还是 Puppeteer？2026 浏览器自动化框架选型对比 - 选型对比"
     },
     {
       "slug": "browser-agent-captcha-avoid",
@@ -52,7 +56,9 @@
         "Browser Use",
         "AgentQL"
       ],
-      "updated": "2026-08-12"
+      "updated": "2026-08-12",
+      "img": "/icons/cat-避坑指南.webp",
+      "alt": "浏览器 Agent 遇到验证码怎么办？5 个合规避坑技巧 - 避坑指南"
     },
     {
       "slug": "如何使用-browser-use-进行批量处理",
@@ -69,7 +75,9 @@
       "relatedTools": [
         "Browser Use"
       ],
-      "updated": "2026-08-14"
+      "updated": "2026-08-14",
+      "img": "/icons/cat-浏览器自动化.webp",
+      "alt": "如何使用 Browser Use 进行批量处理？ - 浏览器自动化"
     },
     {
       "slug": "playwright-支持哪些文件格式",
@@ -86,7 +94,9 @@
       "relatedTools": [
         "Playwright"
       ],
-      "updated": "2026-08-14"
+      "updated": "2026-08-14",
+      "img": "/icons/cat-浏览器自动化.webp",
+      "alt": "Playwright 支持哪些文件格式？ - 浏览器自动化"
     },
     {
       "slug": "puppeteer-免费版有哪些限制",
@@ -103,7 +113,9 @@
       "relatedTools": [
         "Puppeteer"
       ],
-      "updated": "2026-08-14"
+      "updated": "2026-08-14",
+      "img": "/icons/cat-浏览器自动化.webp",
+      "alt": "Puppeteer 免费版有哪些限制？ - 浏览器自动化"
     },
     {
       "slug": "如何在-agentql-中导出结果",
@@ -120,7 +132,9 @@
       "relatedTools": [
         "AgentQL"
       ],
-      "updated": "2026-08-14"
+      "updated": "2026-08-14",
+      "img": "/icons/cat-浏览器自动化.webp",
+      "alt": "如何在 AgentQL 中导出结果？ - 浏览器自动化"
     },
     {
       "slug": "如何使用-skyvern-进行批量处理",
@@ -137,7 +151,9 @@
       "relatedTools": [
         "Skyvern"
       ],
-      "updated": "2026-08-14"
+      "updated": "2026-08-14",
+      "img": "/icons/cat-浏览器自动化.webp",
+      "alt": "如何使用 Skyvern 进行批量处理？ - 浏览器自动化"
     },
     {
       "slug": "smicallef-spiderfoot-支持哪些文件格式",
@@ -154,7 +170,9 @@
       "relatedTools": [
         "smicallef/spiderfoot"
       ],
-      "updated": "2026-08-14"
+      "updated": "2026-08-14",
+      "img": "/icons/cat-浏览器自动化.webp",
+      "alt": "Spiderfoot 支持哪些文件格式？ - 浏览器自动化"
     },
     {
       "slug": "lightricks-ltx-2-免费版有哪些限制",
@@ -171,7 +189,9 @@
       "relatedTools": [
         "Lightricks/LTX-2"
       ],
-      "updated": "2026-08-14"
+      "updated": "2026-08-14",
+      "img": "/icons/cat-浏览器自动化.webp",
+      "alt": "LTX 2 免费版有哪些限制？ - 浏览器自动化"
     },
     {
       "slug": "如何在-megadose-holehe-中导出结果",
@@ -188,7 +208,9 @@
       "relatedTools": [
         "megadose/holehe"
       ],
-      "updated": "2026-08-14"
+      "updated": "2026-08-14",
+      "img": "/icons/cat-浏览器自动化.webp",
+      "alt": "如何在 Holehe 中导出结果？ - 浏览器自动化"
     },
     {
       "slug": "如何使用-浏览器使用-browser-use-进行批量处理",
@@ -205,7 +227,9 @@
       "relatedTools": [
         "浏览器使用 (Browser Use)"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "img": "/icons/cat-浏览器自动化.webp",
+      "alt": "如何使用 浏览器使用 (Browser Use) 进行批量处理？ - 浏览器自动化"
     },
     {
       "slug": "跨浏览器自动化框架-playwright-支持哪些文件格式",
@@ -222,7 +246,9 @@
       "relatedTools": [
         "跨浏览器自动化框架 (Playwright)"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "img": "/icons/cat-浏览器自动化.webp",
+      "alt": "跨浏览器自动化框架 (Playwright) 支持哪些文件格式？ - 浏览器自动化"
     },
     {
       "slug": "浏览器控制库-puppeteer-免费版有哪些限制",
@@ -239,7 +265,9 @@
       "relatedTools": [
         "浏览器控制库 (Puppeteer)"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "img": "/icons/cat-浏览器自动化.webp",
+      "alt": "浏览器控制库 (Puppeteer) 免费版有哪些限制？ - 浏览器自动化"
     },
     {
       "slug": "如何在-语义化数据提取-agentql-中导出结果",
@@ -256,7 +284,9 @@
       "relatedTools": [
         "语义化数据提取 (AgentQL)"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "img": "/icons/cat-浏览器自动化.webp",
+      "alt": "如何在 语义化数据提取 (AgentQL) 中导出结果？ - 浏览器自动化"
     },
     {
       "slug": "如何使用-视觉网页智能体-skyvern-进行批量处理",
@@ -273,7 +303,9 @@
       "relatedTools": [
         "视觉网页智能体 (Skyvern)"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "img": "/icons/cat-浏览器自动化.webp",
+      "alt": "如何使用 视觉网页智能体 (Skyvern) 进行批量处理？ - 浏览器自动化"
     },
     {
       "slug": "开源情报收集-spiderfoot-支持哪些文件格式",
@@ -290,7 +322,9 @@
       "relatedTools": [
         "开源情报收集 (Spiderfoot)"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "img": "/icons/cat-浏览器自动化.webp",
+      "alt": "开源情报收集 (Spiderfoot) 支持哪些文件格式？ - 浏览器自动化"
     },
     {
       "slug": "ai-视频生成模型-ltx-2-免费版有哪些限制",
@@ -307,7 +341,9 @@
       "relatedTools": [
         "AI 视频生成模型 (LTX 2)"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "img": "/icons/cat-浏览器自动化.webp",
+      "alt": "AI 视频生成模型 (LTX 2) 免费版有哪些限制？ - 浏览器自动化"
     },
     {
       "slug": "如何在-邮箱账号探测-holehe-中导出结果",
@@ -324,7 +360,9 @@
       "relatedTools": [
         "邮箱账号探测 (Holehe)"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "img": "/icons/cat-浏览器自动化.webp",
+      "alt": "如何在 邮箱账号探测 (Holehe) 中导出结果？ - 浏览器自动化"
     },
     {
       "slug": "如何使用-代理智能体框架-agency-agents-进行批量处理",
@@ -341,7 +379,9 @@
       "relatedTools": [
         "代理智能体框架 (Agency Agents)"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "img": "/icons/cat-浏览器自动化.webp",
+      "alt": "如何使用 代理智能体框架 (Agency Agents) 进行批量处理？ - 浏览器自动化"
     },
     {
       "slug": "浏览器自动化-loopx-支持哪些文件格式",
@@ -358,7 +398,9 @@
       "relatedTools": [
         "浏览器自动化 (Loopx)"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "img": "/icons/cat-浏览器自动化.webp",
+      "alt": "浏览器自动化 (Loopx) 支持哪些文件格式？ - 浏览器自动化"
     }
   ]
 }

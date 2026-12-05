@@ -18,7 +18,9 @@
         "Inkscape",
         "Vectornator"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "How to Create Vector Logos with Adobe Illustrator - Guide"
     },
     {
       "slug": "comparing-vector-editing-tools-inkscape-vs-vectornator",
@@ -37,7 +39,9 @@
         "Vectornator",
         "Affinity Designer"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Comparison.webp",
+      "alt": "Comparing Vector Editing Tools: Inkscape vs Vectornator - Comparison"
     },
     {
       "slug": "tips-for-efficient-vector-design-with-gravit-designer",
@@ -56,7 +60,9 @@
         "Sketch",
         "Figma"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Tips for Efficient Vector Design with Gravit Designer - Guide"
     },
     {
       "slug": "best-practices-for-optimizing-svg-images-for-web",
@@ -75,7 +81,9 @@
         "Bohemian Tools",
         "CorelDRAW"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Best Practices for Optimizing SVG Images for the Web - Guide"
     }
   ]
 }

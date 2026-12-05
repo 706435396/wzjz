@@ -18,7 +18,9 @@
         "AIVA",
         "Amper Music"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "How to Use AI Music Generator for Karaoke - Guide"
     },
     {
       "slug": "compare-ai-music-generators-for-hip-hop",
@@ -39,7 +41,9 @@
         "FLUX Music",
         "AI Symphony"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Comparison.webp",
+      "alt": "Compare AI Music Generators for Hip-Hop - Comparison"
     },
     {
       "slug": "best-ai-music-generator-for-instrumental-tracks",
@@ -60,7 +64,9 @@
         "Musicool",
         "AI Music Studio"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Best AI Music Generator for Instrumental Tracks - Guide"
     },
     {
       "slug": "create-a-personalized-soundtrack-with-ai-music-box",
@@ -78,7 +84,9 @@
       "relatedTools": [
         "AI Music Box"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Create a Personalized Soundtrack with AI Music Box - Guide"
     }
   ]
 }

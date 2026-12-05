@@ -18,7 +18,9 @@
         "MySQL Workbench",
         "Microsoft SQL Server Management Studio"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Comparison.webp",
+      "alt": "Comparing MySQL Workbench and SQL Server Management Studio - Comparison"
     },
     {
       "slug": "using-postgresql-with-phpmyadmin-for-effective-database-management",
@@ -38,7 +40,9 @@
         "phpMyAdmin",
         "PostgreSQL"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Using PostgreSQL with phpMyAdmin for Effective Database Management - Guide"
     },
     {
       "slug": "optimizing-your-database-with-sqlyog-for-mysql",
@@ -58,7 +62,9 @@
         "MySQL Workbench",
         "SQLyog"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Optimizing Your Database with SQLyog for MySQL - Guide"
     },
     {
       "slug": "mastering-the-postgresql-administration-with-pgadmin",
@@ -78,7 +84,9 @@
         "PostgreSQL",
         "pgAdmin"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Mastering PostgreSQL Administration with pgAdmin - Guide"
     }
   ]
 }

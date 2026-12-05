@@ -17,7 +17,9 @@
         "DomainTools",
         "WhoisXML API"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "How to Use Whois to Find Domain Ownership - Guide"
     },
     {
       "slug": "comparing-dns-stuff-vs-dnscheckerorg",
@@ -34,7 +36,9 @@
       "relatedTools": [
         "DNS Stuff"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Comparison.webp",
+      "alt": "Comparing DNS Stuff vs. DNSChecker.org - Comparison"
     },
     {
       "slug": "best-practices-for-dns-configuration",
@@ -52,7 +56,9 @@
         "DomainTools",
         "GoDaddy"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Best Practices for DNS Configuration - Guide"
     },
     {
       "slug": "choosing-the-right-domain-registrar",
@@ -71,7 +77,9 @@
         "Namecheap",
         "NameSilo"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Choosing the Right Domain Registrar - Guide"
     }
   ]
 }

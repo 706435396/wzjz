@@ -17,7 +17,9 @@
         "AI Writer",
         "Articoolo"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "How to Use AI Writer for Content Creation - Guide"
     },
     {
       "slug": "comparison-of-ai-content-generators-articoolo-vs-marketmuse",
@@ -36,7 +38,9 @@
         "Articoolo",
         "MarketMuse"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Comparison.webp",
+      "alt": "Comparison of AI Content Generators: Articoolo vs. MarketMuse - Comparison"
     },
     {
       "slug": "maximizing-your-content-efficiency-with-copysmith",
@@ -54,7 +58,9 @@
         "Copysmith",
         "Jasper"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Maximizing Your Content Efficiency with Copysmith - Guide"
     },
     {
       "slug": "implementing-retrieval-augmented-generation-in-your-content-strategy",
@@ -72,7 +78,9 @@
         "RagAI",
         "RetrieverGen"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Implementing Retrieval Augmented Generation in Your Content Strategy - Guide"
     }
   ]
 }

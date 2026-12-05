@@ -16,7 +16,9 @@
       "relatedTools": [
         "RegexBuddy"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Mastering Regex Pattern Creation with RegexBuddy - Guide"
     },
     {
       "slug": "comparing-regexr-and-regexr-regex-one",
@@ -35,7 +37,9 @@
         "RegExr",
         "RegExr - Regex One"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Comparison.webp",
+      "alt": "A Comparative Review of Regexr and Regexr Regex One - Comparison"
     },
     {
       "slug": "regex-crossword-solving-tips",
@@ -52,7 +56,9 @@
       "relatedTools": [
         "Regex Crossword"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Expert Tips for Solving Regex Crossword Puzzles - Guide"
     },
     {
       "slug": "regex-golf-a-fun-way-to-learn-regex",
@@ -69,7 +75,9 @@
       "relatedTools": [
         "Regex Golf"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "How to Get Started with Regex Golf - Guide"
     }
   ]
 }

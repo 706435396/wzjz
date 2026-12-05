@@ -19,7 +19,9 @@
         "AffTrack",
         "Post Affiliate Pro"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Comparison.webp",
+      "alt": "Best Affiliate Tracking Tools: A Comprehensive Comparison - Comparison"
     },
     {
       "slug": "setting-up-affiliate-marketing-with-clickbank",
@@ -37,7 +39,9 @@
       "relatedTools": [
         "ClickBank"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "How to Set Up Affiliate Marketing with ClickBank - Guide"
     },
     {
       "slug": "maximizing-your-affiliate-income-with-jvzoo",
@@ -55,7 +59,9 @@
       "relatedTools": [
         "JvZoo"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Maximizing Your Affiliate Income with JvZoo - Guide"
     },
     {
       "slug": "comparing-affiliatewp-and-post-affiliate-pro",
@@ -74,7 +80,9 @@
         "AffiliateWP",
         "Post Affiliate Pro"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Comparison.webp",
+      "alt": "Comparing AffiliateWP and Post Affiliate Pro - Comparison"
     }
   ]
 }

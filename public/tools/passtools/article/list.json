@@ -18,7 +18,9 @@
         "LastPass",
         "Dashlane"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "How to Set Up a Password Manager on Your iPhone - Guide"
     },
     {
       "slug": "compare-password-managers-for-small-business",
@@ -37,7 +39,9 @@
         "Dashlane",
         "NordPass"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Comparison.webp",
+      "alt": "Compare Password Managers for Small Business - Comparison"
     },
     {
       "slug": "best-password-manager-for-mac-users",
@@ -56,7 +60,9 @@
         "Bitwarden",
         "Enpass"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Best Password Manager for Mac Users - Guide"
     },
     {
       "slug": "import-passwords-into-your-password-manager",
@@ -75,7 +81,9 @@
         "Dashlane",
         "Bitwarden"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "How to Import Passwords into Your Password Manager - Guide"
     }
   ]
 }

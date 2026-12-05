@@ -17,7 +17,9 @@
         "Hashcat",
         "John the Ripper"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "How to Use Hashcat for Password Cracking - Guide"
     },
     {
       "slug": "comparing-gnupg-with-bouncy-castle",
@@ -36,7 +38,9 @@
         "GnuPG",
         "Bouncy Castle"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Comparison.webp",
+      "alt": "Comparing GnuPG with Bouncy Castle - Comparison"
     },
     {
       "slug": "best-practices-for-securing-your-crypto-tools",
@@ -55,7 +59,9 @@
         "OpenSSL",
         "Libsodium"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Best Practices for Securing Your Crypto Tools - Guide"
     },
     {
       "slug": "understanding-the-difference-between-7-zip-and-winrar",
@@ -74,7 +80,9 @@
         "7-Zip",
         "WinRAR"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Comparison.webp",
+      "alt": "Understanding the Difference Between 7-Zip and WinRAR - Comparison"
     }
   ]
 }

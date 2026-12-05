@@ -17,7 +17,9 @@
         "World Time Buddy",
         "Time.is"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "How to Use World Time Buddy for International Calls - Guide"
     },
     {
       "slug": "compare-time-converter-tools-world-time-buddy-vs-time24",
@@ -36,7 +38,9 @@
         "Time24",
         "Time.is"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Comparison.webp",
+      "alt": "Compare Time Converter Tools: World Time Buddy vs Time24 - Comparison"
     },
     {
       "slug": "mastering-time-conversion-time-and-date-guide",
@@ -55,7 +59,9 @@
         "World Time Buddy",
         "ConvertWorldTime"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Mastering Time Conversion with TimeAndDate - Guide"
     },
     {
       "slug": "time-converter-time24-vs-convertworldtime",
@@ -74,7 +80,9 @@
         "ConvertWorldTime",
         "World Time Buddy"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Comparison.webp",
+      "alt": "Time Converter Comparison: Time24 vs ConvertWorldTime - Comparison"
     }
   ]
 }

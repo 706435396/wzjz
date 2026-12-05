@@ -16,7 +16,9 @@
       "relatedTools": [
         "HandBrake"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "How to Compress Video Files Efficiently with HandBrake - Guide"
     },
     {
       "slug": "comparing-ffmpeg-and-vlc-for-video-compression",
@@ -35,7 +37,9 @@
         "FFmpeg",
         "VLC Media Player"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Comparison.webp",
+      "alt": "Comparing FFmpeg and VLC for Video Compression - Comparison"
     },
     {
       "slug": "best-video-compression-tools-for-streaming",
@@ -57,7 +61,9 @@
         "FFmpeg",
         "MediaCoder"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Best Video Compression Tools for Streaming - Guide"
     },
     {
       "slug": "how-to-use-avidemux-for-video-compression-and-editing",
@@ -75,7 +81,9 @@
       "relatedTools": [
         "Avidemux"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "How to Use Avidemux for Video Compression and Editing - Guide"
     }
   ]
 }

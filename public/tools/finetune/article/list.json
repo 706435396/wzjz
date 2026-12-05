@@ -17,7 +17,9 @@
         "Hugging Face Transformers",
         "TensorFlow"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "How to Fine-Tune Transformers with Hugging Face - Guide"
     },
     {
       "slug": "fine-tuning-keras-tensorflow",
@@ -35,7 +37,9 @@
         "TensorFlow",
         "Keras"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Fine-Tuning Models with Keras and TensorFlow - Guide"
     },
     {
       "slug": "fine-tuning-pytorch-fastai",
@@ -53,7 +57,9 @@
         "PyTorch",
         "FastAI"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Fine-Tuning with PyTorch and FastAI - Guide"
     },
     {
       "slug": "fine-tuning-nltk-spacy",
@@ -71,7 +77,9 @@
         "NLTK",
         "spaCy"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Fine-Tuning Natural Language Processing Models with NLTK and spaCy - Guide"
     }
   ]
 }

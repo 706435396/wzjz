@@ -17,7 +17,9 @@
         "Canva",
         "Snappa"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "How to Create Social Media Graphics with Canva - Guide"
     },
     {
       "slug": "compare-adobe-spark-vs-crello",
@@ -36,7 +38,9 @@
         "Adobe Spark",
         "Crello"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Comparison.webp",
+      "alt": "Compare Adobe Spark vs. Crello: Which Is Best for Influencers? - Comparison"
     },
     {
       "slug": "optimize-your-schedule-with-later",
@@ -56,7 +60,9 @@
         "Hootsuite",
         "Buffer"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "How to Optimize Your Social Media Schedule with Later - Guide"
     },
     {
       "slug": "create-video-content-with-hootsuite",
@@ -75,7 +81,9 @@
         "Hootsuite",
         "Buffer"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "How to Create Video Content with Hootsuite - Guide"
     }
   ]
 }

@@ -17,7 +17,9 @@
         "TinyPNG",
         "ImageOptim"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "How to Compress Images for the Web - Guide"
     },
     {
       "slug": "best-webp-image-compression-tools",
@@ -36,7 +38,9 @@
         "ImageOptim",
         "Compressor.io"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Comparison.webp",
+      "alt": "Best WebP Image Compression Tools - Comparison"
     },
     {
       "slug": "comparing-image-compression-tools-tinypng-vs-imageoptim",
@@ -55,7 +59,9 @@
         "TinyPNG",
         "ImageOptim"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Comparison.webp",
+      "alt": "Comparing Image Compression Tools: TinyPNG vs ImageOptim - Comparison"
     },
     {
       "slug": "using-optimizilla-for-image-compression",
@@ -74,7 +80,9 @@
         "TinyPNG",
         "ImageOptim"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Using Optimizilla for Image Compression - Guide"
     }
   ]
 }

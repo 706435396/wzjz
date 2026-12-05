@@ -18,7 +18,9 @@
         "TensorFlow",
         "PyTorch"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Implementing Model Context Protocol with TensorFlow and PyTorch - Guide"
     },
     {
       "slug": "comparing-hugging-face-transformers-with-spacy",
@@ -37,7 +39,9 @@
         "Hugging Face Transformers",
         "spaCy"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Comparison.webp",
+      "alt": "Comparing Hugging Face Transformers with spaCy - Comparison"
     },
     {
       "slug": "openai-gpt-3-usage-with-bert-for-enhanced-nlp",
@@ -56,7 +60,9 @@
         "OpenAI GPT-3",
         "BERT"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Using OpenAI GPT-3 with BERT for Enhanced NLP - Guide"
     },
     {
       "slug": "implementing-ai-workflows-with-kubeflow-and-databricks",
@@ -75,7 +81,9 @@
         "Kubeflow",
         "Databricks"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Implementing AI Workflows with Kubeflow and Databricks - Guide"
     }
   ]
 }

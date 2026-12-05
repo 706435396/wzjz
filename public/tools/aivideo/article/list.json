@@ -16,7 +16,9 @@
       "relatedTools": [
         "Descript"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "How to Create Text-to-Video Using Descript - Guide"
     },
     {
       "slug": "comparison-between-renderforest-and-invideo",
@@ -35,7 +37,9 @@
         "Renderforest",
         "InVideo"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Comparison.webp",
+      "alt": "Comparison Between Renderforest and InVideo - Comparison"
     },
     {
       "slug": "best-practices-for-ai-video-generation-with-synthesia",
@@ -53,7 +57,9 @@
       "relatedTools": [
         "Synthesia"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Best Practices for AI Video Generation with Synthesia - Guide"
     },
     {
       "slug": "using-veed-for-efficient-video-editing",
@@ -71,7 +77,9 @@
       "relatedTools": [
         "Veed"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Using Veed for Efficient Video Editing - Guide"
     }
   ]
 }

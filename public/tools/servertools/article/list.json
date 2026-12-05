@@ -16,7 +16,9 @@
       "relatedTools": [
         "Apache"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Setting Up Apache Web Server on Ubuntu - Guide"
     },
     {
       "slug": "comparing-nginx-and-apache-for-web-servers",
@@ -35,7 +37,9 @@
         "Apache",
         "Nginx"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Comparison.webp",
+      "alt": "Comparing Nginx and Apache for Web Servers - Comparison"
     },
     {
       "slug": "configuring-docker-for-postgresql-database",
@@ -54,7 +58,9 @@
         "Docker",
         "PostgreSQL"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Configuring Docker for PostgreSQL Database - Guide"
     },
     {
       "slug": "using-ansible-for-automated-server-deployment",
@@ -72,7 +78,9 @@
       "relatedTools": [
         "Ansible"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Using Ansible for Automated Server Deployment - Guide"
     }
   ]
 }

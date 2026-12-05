@@ -35,7 +35,9 @@
         "Step: Erste Aufgabe / Projekt erstellen\nKlicken Sie auf „Neu“ oder „Create New“ und folgen Sie den Anleitungen. Wählen Sie für den Einstieg die erste Vorlage.\nTip:\nTesten Sie zuerst mit einer einfachen Anfrage, z.B. „Fasse diesen Text in 3 Punkten zusammen“.",
         "Step: Ergebnis prüfen und speichern\nDas Tool zeigt das Ergebnis an. Exportieren, kopieren oder speichern Sie es bei Bedarf.\nCheck:\nBei falschen Ergebnissen können Sie die Eingabe anpassen und es erneut versuchen.",
         "Step: Profitechniken & Kostensparmöglichkeiten\n1. Lesen Sie die offizielle Dokumentation, um teure Modelle zu vermeiden;\n2. Beobachten Sie das kostenlose Kontingent, um Überkosten zu vermeiden;\n3. Weitere Tipps finden Sie in den „Verwandte Anleitungen“."
-      ]
+      ],
+      "img": "/icons/72tool.com.webp",
+      "alt": "TxtClean Textbereinigung - Textbereinigung"
     },
     {
       "name": "Sitemap-Generator",
@@ -72,7 +74,9 @@
         "Step: Erste Aufgabe / Projekt erstellen\nKlicken Sie auf „Neu“ oder „Create New“ und folgen Sie den Anleitungen. Wählen Sie für den Einstieg die erste Vorlage.\nTip:\nTesten Sie zuerst mit einer einfachen Anfrage, z.B. „Fasse diesen Text in 3 Punkten zusammen“.",
         "Step: Ergebnis prüfen und speichern\nDas Tool zeigt das Ergebnis an. Exportieren, kopieren oder speichern Sie es bei Bedarf.\nCheck:\nBei falschen Ergebnissen können Sie die Eingabe anpassen und es erneut versuchen.",
         "Step: Profitechniken & Kostensparmöglichkeiten\n1. Lesen Sie die offizielle Dokumentation, um teure Modelle zu vermeiden;\n2. Beobachten Sie das kostenlose Kontingent, um Überkosten zu vermeiden;\n3. Weitere Tipps finden Sie in den „Verwandte Anleitungen“."
-      ]
+      ],
+      "img": "/icons/72tool.com.webp",
+      "alt": "Sitemap-Generator - SEO"
     },
     {
       "name": "Ollama (lokale KI)",
@@ -111,7 +115,9 @@
         "Step: Erste Aufgabe / Projekt erstellen\nKlicken Sie auf „Neu“ oder „Create New“ und folgen Sie den Anleitungen. Wählen Sie für den Einstieg die erste Vorlage.\nTip:\nTesten Sie zuerst mit einer einfachen Anfrage, z.B. „Fasse diesen Text in 3 Punkten zusammen“.",
         "Step: Ergebnis prüfen und speichern\nDas Tool zeigt das Ergebnis an. Exportieren, kopieren oder speichern Sie es bei Bedarf.\nCheck:\nBei falschen Ergebnissen können Sie die Eingabe anpassen und es erneut versuchen.",
         "Step: Profitechniken & Kostensparmöglichkeiten\n1. Lesen Sie die offizielle Dokumentation, um teure Modelle zu vermeiden;\n2. Beobachten Sie das kostenlose Kontingent, um Überkosten zu vermeiden;\n3. Weitere Tipps finden Sie in den „Verwandte Anleitungen“."
-      ]
+      ],
+      "img": "/icons/ollama.com.webp",
+      "alt": "Ollama (lokale KI) - Künstliche Intelligenz"
     },
     {
       "name": "Skills",
@@ -150,7 +156,9 @@
         "Step: API-Key / Konfiguration eintragen\nViele KI-Tools benötigen einen API-Key. Tragen Sie ihn gemäß README ein.\nCode:\n# Beispiel: Ersetzen Sie xxx durch Ihren echten Key\nexport OPENAI_API_KEY=\"sk-xxx\"\nTip:\nTeilen Sie Ihren Key nicht in öffentlichen Gruppen. Verwenden Sie für Tests einen günstigen Key.",
         "Step: Starten Sie Ihre erste Aufgabe\nFühren Sie das Beispiel-Skript aus und beobachten Sie die Ausgabe im Terminal.\nCode:\n./run.sh\nCheck:\nWenn das Programm Ergebnisse ausgibt und keine roten Error-Zeilen erscheinen, läuft es.",
         "Step: Bei Problemen\nLokale Bereitstellung schlägt oft beim ersten Mal fehl. Häufige Ursachen:\n1. Abhängigkeitsversion passt nicht → verwenden Sie die im Repository empfohlene Version;\n2. Key wird nicht erkannt → prüfen Sie die Umgebungsvariablen;\n3. Keine Verbindung zur Modell-API → wechseln Sie den Anbieter oder verwenden Sie einen Mirror.\nTip:\nWeitere Beispiele finden Sie unten unter „Verwandte Anleitungen“ oder auf der offiziellen Website."
-      ]
+      ],
+      "img": "/icons/github.com.webp",
+      "alt": "Skills - Utilities"
     },
     {
       "name": "Holehe",
@@ -189,7 +197,9 @@
         "Step: API-Key / Konfiguration eintragen\nViele KI-Tools benötigen einen API-Key. Tragen Sie ihn gemäß README ein.\nCode:\n# Beispiel: Ersetzen Sie xxx durch Ihren echten Key\nexport OPENAI_API_KEY=\"sk-xxx\"\nTip:\nTeilen Sie Ihren Key nicht in öffentlichen Gruppen. Verwenden Sie für Tests einen günstigen Key.",
         "Step: Starten Sie Ihre erste Aufgabe\nFühren Sie das Beispiel-Skript aus und beobachten Sie die Ausgabe im Terminal.\nCode:\n./run.sh\nCheck:\nWenn das Programm Ergebnisse ausgibt und keine roten Error-Zeilen erscheinen, läuft es.",
         "Step: Bei Problemen\nLokale Bereitstellung schlägt oft beim ersten Mal fehl. Häufige Ursachen:\n1. Abhängigkeitsversion passt nicht → verwenden Sie die im Repository empfohlene Version;\n2. Key wird nicht erkannt → prüfen Sie die Umgebungsvariablen;\n3. Keine Verbindung zur Modell-API → wechseln Sie den Anbieter oder verwenden Sie einen Mirror.\nTip:\nWeitere Beispiele finden Sie unten unter „Verwandte Anleitungen“ oder auf der offiziellen Website."
-      ]
+      ],
+      "img": "/icons/github.com.webp",
+      "alt": "Holehe - Utilities"
     },
     {
       "name": "Agency Agents",
@@ -228,7 +238,9 @@
         "Step: API-Key / Konfiguration eintragen\nViele KI-Tools benötigen einen API-Key. Tragen Sie ihn gemäß README ein.\nCode:\n# Beispiel: Ersetzen Sie xxx durch Ihren echten Key\nexport OPENAI_API_KEY=\"sk-xxx\"\nTip:\nTeilen Sie Ihren Key nicht in öffentlichen Gruppen. Verwenden Sie für Tests einen günstigen Key.",
         "Step: Starten Sie Ihre erste Aufgabe\nFühren Sie das Beispiel-Skript aus und beobachten Sie die Ausgabe im Terminal.\nCode:\n./run.sh\nCheck:\nWenn das Programm Ergebnisse ausgibt und keine roten Error-Zeilen erscheinen, läuft es.",
         "Step: Bei Problemen\nLokale Bereitstellung schlägt oft beim ersten Mal fehl. Häufige Ursachen:\n1. Abhängigkeitsversion passt nicht → verwenden Sie die im Repository empfohlene Version;\n2. Key wird nicht erkannt → prüfen Sie die Umgebungsvariablen;\n3. Keine Verbindung zur Modell-API → wechseln Sie den Anbieter oder verwenden Sie einen Mirror.\nTip:\nWeitere Beispiele finden Sie unten unter „Verwandte Anleitungen“ oder auf der offiziellen Website."
-      ]
+      ],
+      "img": "/icons/github.com.webp",
+      "alt": "Agency Agents - Utilities"
     },
     {
       "name": "Macro",
@@ -268,7 +280,9 @@
         "Step: API-Key / Konfiguration eintragen\nViele KI-Tools benötigen einen API-Key. Tragen Sie ihn gemäß README ein.\nCode:\n# Beispiel: Ersetzen Sie xxx durch Ihren echten Key\nexport OPENAI_API_KEY=\"sk-xxx\"\nTip:\nTeilen Sie Ihren Key nicht in öffentlichen Gruppen. Verwenden Sie für Tests einen günstigen Key.",
         "Step: Starten Sie Ihre erste Aufgabe\nFühren Sie das Beispiel-Skript aus und beobachten Sie die Ausgabe im Terminal.\nCode:\n./run.sh\nCheck:\nWenn das Programm Ergebnisse ausgibt und keine roten Error-Zeilen erscheinen, läuft es.",
         "Step: Bei Problemen\nLokale Bereitstellung schlägt oft beim ersten Mal fehl. Häufige Ursachen:\n1. Abhängigkeitsversion passt nicht → verwenden Sie die im Repository empfohlene Version;\n2. Key wird nicht erkannt → prüfen Sie die Umgebungsvariablen;\n3. Keine Verbindung zur Modell-API → wechseln Sie den Anbieter oder verwenden Sie einen Mirror.\nTip:\nWeitere Beispiele finden Sie unten unter „Verwandte Anleitungen“ oder auf der offiziellen Website."
-      ]
+      ],
+      "img": "/icons/github.com.webp",
+      "alt": "Macro - Utilities"
     },
     {
       "name": "Manim",
@@ -307,7 +321,9 @@
         "Step: API-Key / Konfiguration eintragen\nViele KI-Tools benötigen einen API-Key. Tragen Sie ihn gemäß README ein.\nCode:\n# Beispiel: Ersetzen Sie xxx durch Ihren echten Key\nexport OPENAI_API_KEY=\"sk-xxx\"\nTip:\nTeilen Sie Ihren Key nicht in öffentlichen Gruppen. Verwenden Sie für Tests einen günstigen Key.",
         "Step: Starten Sie Ihre erste Aufgabe\nFühren Sie das Beispiel-Skript aus und beobachten Sie die Ausgabe im Terminal.\nCode:\n./run.sh\nCheck:\nWenn das Programm Ergebnisse ausgibt und keine roten Error-Zeilen erscheinen, läuft es.",
         "Step: Bei Problemen\nLokale Bereitstellung schlägt oft beim ersten Mal fehl. Häufige Ursachen:\n1. Abhängigkeitsversion passt nicht → verwenden Sie die im Repository empfohlene Version;\n2. Key wird nicht erkannt → prüfen Sie die Umgebungsvariablen;\n3. Keine Verbindung zur Modell-API → wechseln Sie den Anbieter oder verwenden Sie einen Mirror.\nTip:\nWeitere Beispiele finden Sie unten unter „Verwandte Anleitungen“ oder auf der offiziellen Website."
-      ]
+      ],
+      "img": "/icons/github.com.webp",
+      "alt": "Manim - Utilities"
     },
     {
       "name": "Code Graph Rag",
@@ -346,7 +362,9 @@
         "Step: API-Key / Konfiguration eintragen\nViele KI-Tools benötigen einen API-Key. Tragen Sie ihn gemäß README ein.\nCode:\n# Beispiel: Ersetzen Sie xxx durch Ihren echten Key\nexport OPENAI_API_KEY=\"sk-xxx\"\nTip:\nTeilen Sie Ihren Key nicht in öffentlichen Gruppen. Verwenden Sie für Tests einen günstigen Key.",
         "Step: Starten Sie Ihre erste Aufgabe\nFühren Sie das Beispiel-Skript aus und beobachten Sie die Ausgabe im Terminal.\nCode:\n./run.sh\nCheck:\nWenn das Programm Ergebnisse ausgibt und keine roten Error-Zeilen erscheinen, läuft es.",
         "Step: Bei Problemen\nLokale Bereitstellung schlägt oft beim ersten Mal fehl. Häufige Ursachen:\n1. Abhängigkeitsversion passt nicht → verwenden Sie die im Repository empfohlene Version;\n2. Key wird nicht erkannt → prüfen Sie die Umgebungsvariablen;\n3. Keine Verbindung zur Modell-API → wechseln Sie den Anbieter oder verwenden Sie einen Mirror.\nTip:\nWeitere Beispiele finden Sie unten unter „Verwandte Anleitungen“ oder auf der offiziellen Website."
-      ]
+      ],
+      "img": "/icons/github.com.webp",
+      "alt": "Code Graph Rag - Utilities"
     },
     {
       "name": "Reverse Skill",
@@ -385,7 +403,9 @@
         "Step: API-Key / Konfiguration eintragen\nViele KI-Tools benötigen einen API-Key. Tragen Sie ihn gemäß README ein.\nCode:\n# Beispiel: Ersetzen Sie xxx durch Ihren echten Key\nexport OPENAI_API_KEY=\"sk-xxx\"\nTip:\nTeilen Sie Ihren Key nicht in öffentlichen Gruppen. Verwenden Sie für Tests einen günstigen Key.",
         "Step: Starten Sie Ihre erste Aufgabe\nFühren Sie das Beispiel-Skript aus und beobachten Sie die Ausgabe im Terminal.\nCode:\n./run.sh\nCheck:\nWenn das Programm Ergebnisse ausgibt und keine roten Error-Zeilen erscheinen, läuft es.",
         "Step: Bei Problemen\nLokale Bereitstellung schlägt oft beim ersten Mal fehl. Häufige Ursachen:\n1. Abhängigkeitsversion passt nicht → verwenden Sie die im Repository empfohlene Version;\n2. Key wird nicht erkannt → prüfen Sie die Umgebungsvariablen;\n3. Keine Verbindung zur Modell-API → wechseln Sie den Anbieter oder verwenden Sie einen Mirror.\nTip:\nWeitere Beispiele finden Sie unten unter „Verwandte Anleitungen“ oder auf der offiziellen Website."
-      ]
+      ],
+      "img": "/icons/github.com.webp",
+      "alt": "Reverse Skill - Utilities"
     },
     {
       "name": "Holaos",
@@ -424,7 +444,9 @@
         "Step: API-Key / Konfiguration eintragen\nViele KI-Tools benötigen einen API-Key. Tragen Sie ihn gemäß README ein.\nCode:\n# Beispiel: Ersetzen Sie xxx durch Ihren echten Key\nexport OPENAI_API_KEY=\"sk-xxx\"\nTip:\nTeilen Sie Ihren Key nicht in öffentlichen Gruppen. Verwenden Sie für Tests einen günstigen Key.",
         "Step: Starten Sie Ihre erste Aufgabe\nFühren Sie das Beispiel-Skript aus und beobachten Sie die Ausgabe im Terminal.\nCode:\n./run.sh\nCheck:\nWenn das Programm Ergebnisse ausgibt und keine roten Error-Zeilen erscheinen, läuft es.",
         "Step: Bei Problemen\nLokale Bereitstellung schlägt oft beim ersten Mal fehl. Häufige Ursachen:\n1. Abhängigkeitsversion passt nicht → verwenden Sie die im Repository empfohlene Version;\n2. Key wird nicht erkannt → prüfen Sie die Umgebungsvariablen;\n3. Keine Verbindung zur Modell-API → wechseln Sie den Anbieter oder verwenden Sie einen Mirror.\nTip:\nWeitere Beispiele finden Sie unten unter „Verwandte Anleitungen“ oder auf der offiziellen Website."
-      ]
+      ],
+      "img": "/icons/github.com.webp",
+      "alt": "Holaos - Utilities"
     },
     {
       "name": "Computer",
@@ -465,7 +487,9 @@
         "Step: API-Key / Konfiguration eintragen\nViele KI-Tools benötigen einen API-Key. Tragen Sie ihn gemäß README ein.\nCode:\n# Beispiel: Ersetzen Sie xxx durch Ihren echten Key\nexport OPENAI_API_KEY=\"sk-xxx\"\nTip:\nTeilen Sie Ihren Key nicht in öffentlichen Gruppen. Verwenden Sie für Tests einen günstigen Key.",
         "Step: Starten Sie Ihre erste Aufgabe\nFühren Sie das Beispiel-Skript aus und beobachten Sie die Ausgabe im Terminal.\nCode:\n./run.sh\nCheck:\nWenn das Programm Ergebnisse ausgibt und keine roten Error-Zeilen erscheinen, läuft es.",
         "Step: Bei Problemen\nLokale Bereitstellung schlägt oft beim ersten Mal fehl. Häufige Ursachen:\n1. Abhängigkeitsversion passt nicht → verwenden Sie die im Repository empfohlene Version;\n2. Key wird nicht erkannt → prüfen Sie die Umgebungsvariablen;\n3. Keine Verbindung zur Modell-API → wechseln Sie den Anbieter oder verwenden Sie einen Mirror.\nTip:\nWeitere Beispiele finden Sie unten unter „Verwandte Anleitungen“ oder auf der offiziellen Website."
-      ]
+      ],
+      "img": "/icons/github.com.webp",
+      "alt": "Computer - Utilities"
     },
     {
       "name": "Book To Skill",
@@ -504,7 +528,9 @@
         "Step: API-Key / Konfiguration eintragen\nViele KI-Tools benötigen einen API-Key. Tragen Sie ihn gemäß README ein.\nCode:\n# Beispiel: Ersetzen Sie xxx durch Ihren echten Key\nexport OPENAI_API_KEY=\"sk-xxx\"\nTip:\nTeilen Sie Ihren Key nicht in öffentlichen Gruppen. Verwenden Sie für Tests einen günstigen Key.",
         "Step: Starten Sie Ihre erste Aufgabe\nFühren Sie das Beispiel-Skript aus und beobachten Sie die Ausgabe im Terminal.\nCode:\n./run.sh\nCheck:\nWenn das Programm Ergebnisse ausgibt und keine roten Error-Zeilen erscheinen, läuft es.",
         "Step: Bei Problemen\nLokale Bereitstellung schlägt oft beim ersten Mal fehl. Häufige Ursachen:\n1. Abhängigkeitsversion passt nicht → verwenden Sie die im Repository empfohlene Version;\n2. Key wird nicht erkannt → prüfen Sie die Umgebungsvariablen;\n3. Keine Verbindung zur Modell-API → wechseln Sie den Anbieter oder verwenden Sie einen Mirror.\nTip:\nWeitere Beispiele finden Sie unten unter „Verwandte Anleitungen“ oder auf der offiziellen Website."
-      ]
+      ],
+      "img": "/icons/github.com.webp",
+      "alt": "Book To Skill - Utilities"
     },
     {
       "name": "ravindu644/Droidspaces-OSS",
@@ -515,7 +541,9 @@
       "updated": "2026-12-05",
       "aff": "",
       "affNetwork": "",
-      "affCommission": 0
+      "affCommission": 0,
+      "img": "/icons/github.com.webp",
+      "alt": "ravindu644/Droidspaces-OSS - Utilities"
     },
     {
       "name": "p-e-w/heretic",
@@ -526,7 +554,9 @@
       "updated": "2026-12-05",
       "aff": "",
       "affNetwork": "",
-      "affCommission": 0
+      "affCommission": 0,
+      "img": "/icons/github.com.webp",
+      "alt": "p-e-w/heretic - Utilities"
     },
     {
       "name": "stablyai/orca",
@@ -537,7 +567,9 @@
       "updated": "2026-12-05",
       "aff": "",
       "affNetwork": "",
-      "affCommission": 0
+      "affCommission": 0,
+      "img": "/icons/github.com.webp",
+      "alt": "stablyai/orca - Utilities"
     }
   ]
 }

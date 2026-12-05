@@ -17,7 +17,9 @@
         "Remove.bg",
         "Canva"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "How to Use Remove.bg for Background Removal - Guide"
     },
     {
       "slug": "comparing-background-burner-vs-fotor",
@@ -36,7 +38,9 @@
         "Background Burner",
         "Fotor"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Comparison.webp",
+      "alt": "Comparing Background Burner vs Fotor: Which is Better? - Comparison"
     },
     {
       "slug": "mastering-the-photoshop-express-background-remover",
@@ -53,7 +57,9 @@
       "relatedTools": [
         "Adobe Photoshop Express"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Mastering the Photoshop Express Background Remover - Guide"
     },
     {
       "slug": "using-canva-for-background-removal-and-image-enhancement",
@@ -70,7 +76,9 @@
       "relatedTools": [
         "Canva"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Using Canva for Background Removal and Image Enhancement - Guide"
     }
   ]
 }

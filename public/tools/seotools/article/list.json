@@ -16,7 +16,9 @@
       "relatedTools": [
         "SEMrush"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "How to Conduct Effective Keyword Research with SEMrush - Guide"
     },
     {
       "slug": "comparing-seo-tools-ahrefs-vs-moz-pro",
@@ -35,7 +37,9 @@
         "Ahrefs",
         "Moz Pro"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Comparison.webp",
+      "alt": "Comparing SEO Tools: Ahrefs vs Moz Pro - Comparison"
     },
     {
       "slug": "using-serpwatcher-for-effective-rank-tracking",
@@ -52,7 +56,9 @@
       "relatedTools": [
         "SERPWatcher"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Using SERPWatcher for Effective Rank Tracking - Guide"
     },
     {
       "slug": "mastering-keyword-optimization-with-serpstat",
@@ -69,7 +75,9 @@
       "relatedTools": [
         "SERPstat"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Mastering Keyword Optimization with SERPstat - Guide"
     }
   ]
 }

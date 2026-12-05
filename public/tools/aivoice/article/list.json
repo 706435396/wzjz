@@ -16,7 +16,9 @@
       "relatedTools": [
         "Descript"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "How to Create a Voice Clone Using Descript - Guide"
     },
     {
       "slug": "comparing-voicery-vs-voxbone-for-text-to-speech",
@@ -35,7 +37,9 @@
         "Voicery",
         "Voxbone"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Comparison.webp",
+      "alt": "Comparing Voicery vs. Voxbone for Text-to-Speech - Comparison"
     },
     {
       "slug": "best-practices-for-voice-creation-with-lovo",
@@ -52,7 +56,9 @@
       "relatedTools": [
         "Lovo"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Best Practices for Voice Creation with Lovo - Guide"
     },
     {
       "slug": "choosing-the-right-text-to-speech-service-for-your-project",
@@ -71,7 +77,9 @@
         "Voicery",
         "Resemble AI"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Choosing the Right Text-to-Speech Service for Your Project - Guide"
     }
   ]
 }

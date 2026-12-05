@@ -16,7 +16,9 @@
       "relatedTools": [
         "Selenium"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Get Started with Selenium for Web Automation - Guide"
     },
     {
       "slug": "using-pyautogui-for-screen-automation",
@@ -33,7 +35,9 @@
       "relatedTools": [
         "PyAutoGUI"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Using PyAutoGUI for Screen Automation - Guide"
     },
     {
       "slug": "data-analysis-with-pandas-in-python",
@@ -50,7 +54,9 @@
       "relatedTools": [
         "Pandas"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Data Analysis with Pandas in Python - Guide"
     },
     {
       "slug": "scrapy-tutorial-for-web-scraping",
@@ -67,7 +73,9 @@
       "relatedTools": [
         "Scrapy"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Scrapy Tutorial for Web Scraping - Guide"
     }
   ]
 }

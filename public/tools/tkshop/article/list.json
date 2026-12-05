@@ -18,7 +18,9 @@
         "TikTok Ads Manager",
         "TikTok Shop Analytics by Socialinsider"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "How to Use TikTok for Business to Maximize Live Commerce - Guide"
     },
     {
       "slug": "compare-shopify-vs-tiktok-shop-tools",
@@ -35,7 +37,9 @@
       "relatedTools": [
         "Shopify"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Comparison.webp",
+      "alt": "Comparing Shopify vs. TikTok Shop: Which E-commerce Platform is Right for You? - Comparison"
     },
     {
       "slug": "tiktok-ads-manager-guide-for-marketers",
@@ -52,7 +56,9 @@
       "relatedTools": [
         "TikTok Ads Manager"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "A Comprehensive Guide to Using TikTok Ads Manager for Marketers - Guide"
     },
     {
       "slug": "maximizing-impact-with-tiktok-shop-api",
@@ -69,7 +75,9 @@
       "relatedTools": [
         "TikTok Shop API"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Maximizing Your Impact with the TikTok Shop API - Guide"
     }
   ]
 }

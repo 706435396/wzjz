@@ -16,7 +16,9 @@
       "relatedTools": [
         "JSONLint"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "How to Validate JSON with JSONLint - Guide"
     },
     {
       "slug": "comparing-json-editors-online-json-editor-vs-json-formatter",
@@ -34,7 +36,9 @@
         "Online JSON Editor",
         "JSON Formatter"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Comparison.webp",
+      "alt": "Comparing JSON Editors: Online JSON Editor vs JSON Formatter - Comparison"
     },
     {
       "slug": "using-jsonpath-for-json-data-navigation",
@@ -51,7 +55,9 @@
       "relatedTools": [
         "JSONPath"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Using JSONPath for JSON Data Navigation - Guide"
     },
     {
       "slug": "best-practices-for-json-formatting",
@@ -69,7 +75,9 @@
         "JSONLint",
         "JSON Formatter"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Best Practices for JSON Formatting - Guide"
     }
   ]
 }

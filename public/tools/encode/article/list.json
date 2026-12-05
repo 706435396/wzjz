@@ -16,7 +16,9 @@
       "relatedTools": [
         "HTML Encoder/Decoder"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "How to Encode HTML Special Characters for Safe Display - Guide"
     },
     {
       "slug": "compare-base64-url-encoding",
@@ -34,7 +36,9 @@
         "Base64 Encoder/Decoder",
         "URL Encoder/Decoder"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Comparison.webp",
+      "alt": "Base64 vs URL Encoding: Understanding the Differences - Comparison"
     },
     {
       "slug": "json-encoding-guide",
@@ -51,7 +55,9 @@
       "relatedTools": [
         "JSON Encoder/Decoder"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "A Comprehensive Guide to JSON Encoding - Guide"
     },
     {
       "slug": "binary-hex-encoding-difference",
@@ -69,7 +75,9 @@
         "Binary Encoder/Decoder",
         "Hex Encoder/Decoder"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Comparison.webp",
+      "alt": "Understanding the Difference Between Binary and Hex Encoding - Comparison"
     }
   ]
 }

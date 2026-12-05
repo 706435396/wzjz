@@ -17,7 +17,9 @@
         "Labelbox",
         "CVAT.io"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "How to Improve Accuracy in AI Data Labeling - Guide"
     },
     {
       "slug": "comparing-annotation-tools-for-ai-data-labeling",
@@ -36,7 +38,9 @@
         "Label Studio",
         "TurboLabel"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Comparison.webp",
+      "alt": "Comparing Annotation Tools for AI Data Labeling - Comparison"
     },
     {
       "slug": "maximizing-efficiency-in-ai-data-labeling-workflows",
@@ -54,7 +58,9 @@
         "Label Insight",
         "Label Studio"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Maximizing Efficiency in AI Data Labeling Workflows - Guide"
     },
     {
       "slug": "best-practices-for-ai-data-labeling-teams",
@@ -72,7 +78,9 @@
         "Label Studio",
         "CVAT.io"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Best Practices for AI Data Labeling Teams - Guide"
     }
   ]
 }

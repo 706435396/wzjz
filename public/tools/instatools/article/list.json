@@ -17,7 +17,9 @@
         "Later",
         "Tailwind"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Maximizing Instagram Management with Later - Guide"
     },
     {
       "slug": "comparison-of-buffer-and-hootsuite-for-instagram",
@@ -35,7 +37,9 @@
         "Buffer",
         "Hootsuite"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Comparison.webp",
+      "alt": "Buffer vs Hootsuite: Choosing the Best Instagram Tool - Comparison"
     },
     {
       "slug": "tailwind-vs-iconosquare-for-instagram-engagement",
@@ -53,7 +57,9 @@
         "Tailwind",
         "Iconosquare"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Comparison.webp",
+      "alt": "Tailwind vs Iconosquare: Boosting Engagement on Instagram - Comparison"
     },
     {
       "slug": "using-sprout-social-to-enhance-your-instagram-strategy",
@@ -70,7 +76,9 @@
       "relatedTools": [
         "Sprout Social"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Enhancing Your Instagram Strategy with Sprout Social - Guide"
     }
   ]
 }

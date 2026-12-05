@@ -17,7 +17,9 @@
       "relatedTools": [
         "Airtable"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "How to Boost Your Workflow with ComfyUI and Airtable - Guide"
     },
     {
       "slug": "maximizing-productivity-with-comfyui-and-miro",
@@ -35,7 +37,9 @@
       "relatedTools": [
         "Miro"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Maximizing Productivity with ComfyUI and Miro - Guide"
     },
     {
       "slug": "comparing-comfyui-workflows-with-asana",
@@ -54,7 +58,9 @@
       "relatedTools": [
         "Asana"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Comparison.webp",
+      "alt": "Comparing ComfyUI Workflows with Asana - Comparison"
     },
     {
       "slug": "streamlining-your-communication-with-comfyui-and-slack",
@@ -72,7 +78,9 @@
       "relatedTools": [
         "Slack"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Streamlining Your Communication with ComfyUI and Slack - Guide"
     }
   ]
 }

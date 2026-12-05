@@ -17,7 +17,9 @@
         "CapCut 跨境版",
         "Opus Clip"
       ],
-      "updated": "2026-08-14"
+      "updated": "2026-08-14",
+      "img": "/icons/cat-部署教程.webp",
+      "alt": "跨境短视频批量剪辑工作流：CapCut + Opus Clip 一天产出 50 条 - 部署教程"
     },
     {
       "slug": "tiktok-cross-border-compliance",
@@ -35,7 +37,9 @@
         "Predis.ai",
         "Combo Creator"
       ],
-      "updated": "2026-08-13"
+      "updated": "2026-08-13",
+      "img": "/icons/cat-避坑指南.webp",
+      "alt": "TikTok 跨境内容合规避坑：音乐、带货与文案红线 - 避坑指南"
     },
     {
       "slug": "如何使用-capcut-跨境版-进行批量处理",
@@ -52,7 +56,9 @@
       "relatedTools": [
         "CapCut 跨境版"
       ],
-      "updated": "2026-08-14"
+      "updated": "2026-08-14",
+      "img": "/icons/cat-跨境短视频.webp",
+      "alt": "如何使用 CapCut 跨境版 进行批量处理？ - 跨境短视频"
     },
     {
       "slug": "opus-clip-支持哪些文件格式",
@@ -69,7 +75,9 @@
       "relatedTools": [
         "Opus Clip"
       ],
-      "updated": "2026-08-14"
+      "updated": "2026-08-14",
+      "img": "/icons/cat-跨境短视频.webp",
+      "alt": "Opus Clip 支持哪些文件格式？ - 跨境短视频"
     },
     {
       "slug": "exolyt-免费版有哪些限制",
@@ -86,7 +94,9 @@
       "relatedTools": [
         "Exolyt"
       ],
-      "updated": "2026-08-14"
+      "updated": "2026-08-14",
+      "img": "/icons/cat-跨境短视频.webp",
+      "alt": "Exolyt 免费版有哪些限制？ - 跨境短视频"
     },
     {
       "slug": "如何在-predis-ai-中导出结果",
@@ -103,7 +113,9 @@
       "relatedTools": [
         "Predis.ai"
       ],
-      "updated": "2026-08-14"
+      "updated": "2026-08-14",
+      "img": "/icons/cat-跨境短视频.webp",
+      "alt": "如何在 Predis.ai 中导出结果？ - 跨境短视频"
     },
     {
       "slug": "如何使用-combo-creator-进行批量处理",
@@ -120,7 +132,9 @@
       "relatedTools": [
         "Combo Creator"
       ],
-      "updated": "2026-08-14"
+      "updated": "2026-08-14",
+      "img": "/icons/cat-跨境短视频.webp",
+      "alt": "如何使用 Combo Creator 进行批量处理？ - 跨境短视频"
     },
     {
       "slug": "holaboss-ai-holaos-支持哪些文件格式",
@@ -137,7 +151,9 @@
       "relatedTools": [
         "holaboss-ai/holaOS"
       ],
-      "updated": "2026-08-14"
+      "updated": "2026-08-14",
+      "img": "/icons/cat-跨境短视频.webp",
+      "alt": "Holaos 支持哪些文件格式？ - 跨境短视频"
     },
     {
       "slug": "cathrynlavery-diagram-design-免费版有哪些限制",
@@ -154,7 +170,9 @@
       "relatedTools": [
         "cathrynlavery/diagram-design"
       ],
-      "updated": "2026-08-14"
+      "updated": "2026-08-14",
+      "img": "/icons/cat-跨境短视频.webp",
+      "alt": "Diagram Design 免费版有哪些限制？ - 跨境短视频"
     },
     {
       "slug": "如何在-smicallef-spiderfoot-中导出结果",
@@ -171,7 +189,9 @@
       "relatedTools": [
         "smicallef/spiderfoot"
       ],
-      "updated": "2026-08-14"
+      "updated": "2026-08-14",
+      "img": "/icons/cat-跨境短视频.webp",
+      "alt": "如何在 Spiderfoot 中导出结果？ - 跨境短视频"
     },
     {
       "slug": "autoclip",
@@ -182,7 +202,9 @@
       "category": "跨境短视频",
       "keywords": "",
       "relatedTools": [],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "img": "/icons/cat-跨境短视频.webp",
+      "alt": "autoclip - 跨境短视频"
     },
     {
       "slug": "last30days-skill",
@@ -193,7 +215,9 @@
       "category": "跨境短视频",
       "keywords": "",
       "relatedTools": [],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "img": "/icons/cat-跨境短视频.webp",
+      "alt": "last30days-skill - 跨境短视频"
     },
     {
       "slug": "如何使用-剪映国际版-capcut-进行批量处理",
@@ -210,7 +234,9 @@
       "relatedTools": [
         "剪映国际版 (CapCut)"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "img": "/icons/cat-跨境短视频.webp",
+      "alt": "如何使用 剪映国际版 (CapCut) 进行批量处理？ - 跨境短视频"
     },
     {
       "slug": "ai-短视频切片-opus-clip-支持哪些文件格式",
@@ -227,7 +253,9 @@
       "relatedTools": [
         "AI 短视频切片 (Opus Clip)"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "img": "/icons/cat-跨境短视频.webp",
+      "alt": "AI 短视频切片 (Opus Clip) 支持哪些文件格式？ - 跨境短视频"
     },
     {
       "slug": "tiktok-数据分析-exolyt-免费版有哪些限制",
@@ -244,7 +272,9 @@
       "relatedTools": [
         "TikTok 数据分析 (Exolyt)"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "img": "/icons/cat-跨境短视频.webp",
+      "alt": "TikTok 数据分析 (Exolyt) 免费版有哪些限制？ - 跨境短视频"
     },
     {
       "slug": "如何在-ai-内容生成-predis-ai-中导出结果",
@@ -261,7 +291,9 @@
       "relatedTools": [
         "AI 内容生成 (Predis.ai)"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "img": "/icons/cat-跨境短视频.webp",
+      "alt": "如何在 AI 内容生成 (Predis.ai) 中导出结果？ - 跨境短视频"
     },
     {
       "slug": "如何使用-矩阵发布脚本-combo-creator-进行批量处理",
@@ -278,7 +310,9 @@
       "relatedTools": [
         "矩阵发布脚本 (Combo Creator)"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "img": "/icons/cat-跨境短视频.webp",
+      "alt": "如何使用 矩阵发布脚本 (Combo Creator) 进行批量处理？ - 跨境短视频"
     },
     {
       "slug": "短视频自动化-holaos-支持哪些文件格式",
@@ -295,7 +329,9 @@
       "relatedTools": [
         "短视频自动化 (Holaos)"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "img": "/icons/cat-跨境短视频.webp",
+      "alt": "短视频自动化 (Holaos) 支持哪些文件格式？ - 跨境短视频"
     },
     {
       "slug": "图表设计-diagram-design-免费版有哪些限制",
@@ -312,7 +348,9 @@
       "relatedTools": [
         "图表设计 (Diagram Design)"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "img": "/icons/cat-跨境短视频.webp",
+      "alt": "图表设计 (Diagram Design) 免费版有哪些限制？ - 跨境短视频"
     },
     {
       "slug": "如何在-开源情报收集-spiderfoot-中导出结果",
@@ -329,7 +367,9 @@
       "relatedTools": [
         "开源情报收集 (Spiderfoot)"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "img": "/icons/cat-跨境短视频.webp",
+      "alt": "如何在 开源情报收集 (Spiderfoot) 中导出结果？ - 跨境短视频"
     },
     {
       "slug": "如何使用-ai-视频生成模型-ltx-2-进行批量处理",
@@ -346,7 +386,9 @@
       "relatedTools": [
         "AI 视频生成模型 (LTX 2)"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "img": "/icons/cat-跨境短视频.webp",
+      "alt": "如何使用 AI 视频生成模型 (LTX 2) 进行批量处理？ - 跨境短视频"
     },
     {
       "slug": "智能体技能库-agent-skills-支持哪些文件格式",
@@ -363,7 +405,9 @@
       "relatedTools": [
         "智能体技能库 (Agent Skills)"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "img": "/icons/cat-跨境短视频.webp",
+      "alt": "智能体技能库 (Agent Skills) 支持哪些文件格式？ - 跨境短视频"
     }
   ]
 }

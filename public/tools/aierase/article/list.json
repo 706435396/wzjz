@@ -17,7 +17,9 @@
         "Adobe Photoshop",
         "Corel PaintShop Pro"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "How to Use Adobe Photoshop for AI Object Removal - Guide"
     },
     {
       "slug": "compare-ai-object-removal-tools-gimp-vs-clipping-magic",
@@ -37,7 +39,9 @@
         "Clipping Magic",
         "PicsArt"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Comparison.webp",
+      "alt": "Compare AI Object Removal Tools: GIMP vs Clipping Magic - Comparison"
     },
     {
       "slug": "best-practices-for-ai-object-removal-in-photos",
@@ -56,7 +60,9 @@
         "Fotor",
         "Canva"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Best Practices for AI Object Removal in Photos - Guide"
     },
     {
       "slug": "tips-for-erasing-objects-in-photos-with-photoscape-x",
@@ -75,7 +81,9 @@
         "Wondershare FonePaw",
         "Paint.NET"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Tips for Erasing Objects in Photos with PhotoScape X - Guide"
     }
   ]
 }

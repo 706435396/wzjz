@@ -17,7 +17,9 @@
         "Zendesk",
         "Freshdesk"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Implementing a Helpdesk System in Your Organization - Guide"
     },
     {
       "slug": "best-practices-for-helpdesk-tickets-management",
@@ -35,7 +37,9 @@
         "Jira Service Desk",
         "Freshservice"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Best Practices for Helpdesk Ticket Management - Guide"
     },
     {
       "slug": "comparing-helpdesk-tools-zendesk-vs-intercom",
@@ -53,7 +57,9 @@
         "Zendesk",
         "Intercom"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Comparison.webp",
+      "alt": "Comparing Helpdesk Tools: Zendesk vs Intercom - Comparison"
     },
     {
       "slug": "maximizing-your-helpdesk-efficiency-with-smartsupp",
@@ -72,7 +78,9 @@
         "Help Scout",
         "Freshdesk"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Maximizing Your Helpdesk Efficiency with Smartsupp - Guide"
     }
   ]
 }

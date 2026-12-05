@@ -20,7 +20,9 @@
         "Google Drive",
         "Microsoft OneDrive"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-comparison.webp",
+      "alt": "Best Cloud Storage for Small Business: A Comprehensive Comparison - comparison"
     },
     {
       "slug": "how-to-backup-your-computer-to-cloud-storage",
@@ -41,7 +43,9 @@
         "Google Drive",
         "Microsoft OneDrive"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "How to Backup Your Computer to Cloud Storage: A Step-by-Step Guide - Guide"
     },
     {
       "slug": "cloud-storage-security-comparison",
@@ -62,7 +66,9 @@
         "Google Drive",
         "Microsoft OneDrive"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-comparison.webp",
+      "alt": "Cloud Storage Security Comparison: Protecting Your Data - comparison"
     },
     {
       "slug": "syncing-and-sharing-files-with-cloud-storage",
@@ -84,7 +90,9 @@
         "Google Drive",
         "Microsoft OneDrive"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Syncing and Sharing Files with Cloud Storage: A Comprehensive Guide - Guide"
     }
   ]
 }

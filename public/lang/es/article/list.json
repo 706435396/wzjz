@@ -16,7 +16,9 @@
       "relatedTools": [
         "Limpiador de texto TxtClean"
       ],
-      "updated": "2026-08-14"
+      "updated": "2026-08-14",
+      "img": "/icons/cat-Tutorial.webp",
+      "alt": "Cómo limpiar texto antiguo de forma gratuita (guía 2026) - Tutorial"
     },
     {
       "slug": "如何使用-limpiador-de-texto-txtclean-进行批量处理",
@@ -33,7 +35,9 @@
       "relatedTools": [
         "Limpiador de texto TxtClean"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "img": "/icons/cat-Utilidades.webp",
+      "alt": "如何使用 Limpiador de texto TxtClean 进行批量处理？ - Utilidades"
     },
     {
       "slug": "generador-de-sitemap-支持哪些文件格式",
@@ -50,7 +54,9 @@
       "relatedTools": [
         "Generador de sitemap"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "img": "/icons/cat-Utilidades.webp",
+      "alt": "Generador de sitemap 支持哪些文件格式？ - Utilidades"
     },
     {
       "slug": "ollama-ia-local-免费版有哪些限制",
@@ -67,7 +73,9 @@
       "relatedTools": [
         "Ollama (IA local)"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "img": "/icons/cat-Utilidades.webp",
+      "alt": "Ollama (IA local) 免费版有哪些限制？ - Utilidades"
     },
     {
       "slug": "如何在-diagram-design-中导出结果",
@@ -84,7 +92,9 @@
       "relatedTools": [
         "Diagram Design"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "img": "/icons/cat-Utilidades.webp",
+      "alt": "如何在 Diagram Design 中导出结果？ - Utilidades"
     },
     {
       "slug": "如何使用-macro-进行批量处理",
@@ -101,7 +111,9 @@
       "relatedTools": [
         "Macro"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "img": "/icons/cat-Utilidades.webp",
+      "alt": "如何使用 Macro 进行批量处理？ - Utilidades"
     },
     {
       "slug": "manim-支持哪些文件格式",
@@ -118,7 +130,9 @@
       "relatedTools": [
         "Manim"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "img": "/icons/cat-Utilidades.webp",
+      "alt": "Manim 支持哪些文件格式？ - Utilidades"
     },
     {
       "slug": "needle-免费版有哪些限制",
@@ -135,7 +149,9 @@
       "relatedTools": [
         "Needle"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "img": "/icons/cat-Utilidades.webp",
+      "alt": "Needle 免费版有哪些限制？ - Utilidades"
     },
     {
       "slug": "如何在-obsidian-skills-中导出结果",
@@ -152,7 +168,9 @@
       "relatedTools": [
         "Obsidian Skills"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "img": "/icons/cat-Utilidades.webp",
+      "alt": "如何在 Obsidian Skills 中导出结果？ - Utilidades"
     },
     {
       "slug": "如何使用-computer-进行批量处理",
@@ -169,7 +187,9 @@
       "relatedTools": [
         "Computer"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "img": "/icons/cat-Utilidades.webp",
+      "alt": "如何使用 Computer 进行批量处理？ - Utilidades"
     },
     {
       "slug": "deepseek-reasonix-支持哪些文件格式",
@@ -186,7 +206,9 @@
       "relatedTools": [
         "Deepseek Reasonix"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "img": "/icons/cat-Utilidades.webp",
+      "alt": "Deepseek Reasonix 支持哪些文件格式？ - Utilidades"
     }
   ]
 }

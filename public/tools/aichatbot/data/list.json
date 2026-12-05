@@ -36,7 +36,9 @@
         "Step: Review and save the result\nWhen done, the tool shows the result. Export, copy the link, or save locally.\nCheck:\nIf unhappy, click \"Regenerate\" or tweak the prompt and try again.",
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
-      "detail": "IBM Watson Assistant is an AI-powered chatbot platform that enables users to create and deploy chatbots with ease. It offers a drag-and-drop interface for building conversational flows and provides advanced AI capabilities for understanding and responding to user queries. Key features include natural language understanding, sentiment analysis, and automated responses. IBM Watson Assistant is suitable for businesses of all sizes and can be integrated with a wide range of applications and services. Pros include its strong AI capabilities, scalability, and robust support. Limitations may include a higher cost for enterprise-level features and a steeper learning curve for complex configurations."
+      "detail": "IBM Watson Assistant is an AI-powered chatbot platform that enables users to create and deploy chatbots with ease. It offers a drag-and-drop interface for building conversational flows and provides advanced AI capabilities for understanding and responding to user queries. Key features include natural language understanding, sentiment analysis, and automated responses. IBM Watson Assistant is suitable for businesses of all sizes and can be integrated with a wide range of applications and services. Pros include its strong AI capabilities, scalability, and robust support. Limitations may include a higher cost for enterprise-level features and a steeper learning curve for complex configurations.",
+      "img": "/icons/ibm.com.webp",
+      "alt": "IBM Watson Assistant - AI Tools"
     },
     {
       "name": "Microsoft Bot Framework",
@@ -73,7 +75,9 @@
         "Step: Review and save the result\nWhen done, the tool shows the result. Export, copy the link, or save locally.\nCheck:\nIf unhappy, click \"Regenerate\" or tweak the prompt and try again.",
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
-      "detail": "The Microsoft Bot Framework is a comprehensive platform for building and connecting intelligent bots to interact with users naturally across a variety of channels, including web, mobile, and messaging platforms. It provides tools and services to create bots that can understand and respond to user inputs in a conversational manner. Key features include language understanding, dialog management, and bot hosting. The framework is suitable for developers with a background in C# or Node.js. Pros include its extensive documentation, community support, and seamless integration with Microsoft's ecosystem. Limitations include a more complex setup process and a learning curve for those unfamiliar with Microsoft's development tools."
+      "detail": "The Microsoft Bot Framework is a comprehensive platform for building and connecting intelligent bots to interact with users naturally across a variety of channels, including web, mobile, and messaging platforms. It provides tools and services to create bots that can understand and respond to user inputs in a conversational manner. Key features include language understanding, dialog management, and bot hosting. The framework is suitable for developers with a background in C# or Node.js. Pros include its extensive documentation, community support, and seamless integration with Microsoft's ecosystem. Limitations include a more complex setup process and a learning curve for those unfamiliar with Microsoft's development tools.",
+      "img": "/icons/docs.microsoft.com.webp",
+      "alt": "Microsoft Bot Framework - AI Tools"
     },
     {
       "name": "Zendesk Chat",
@@ -110,7 +114,9 @@
         "Step: Review and save the result\nWhen done, the tool shows the result. Export, copy the link, or save locally.\nCheck:\nIf unhappy, click \"Regenerate\" or tweak the prompt and try again.",
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
-      "detail": "Zendesk Chat is an integrated platform that allows businesses to easily create and manage chatbots. It offers a user-friendly interface and a range of features to build and customize chatbots for customer service, sales, and support. Key features include automated responses, proactive messaging, and integration with other Zendesk products. It is suitable for businesses of all sizes and can be used on websites, mobile apps, and messaging platforms. Pros include its ease of use, strong integration capabilities, and scalability. Limitations may include a lack of advanced AI features and potential costs for additional features or higher usage levels."
+      "detail": "Zendesk Chat is an integrated platform that allows businesses to easily create and manage chatbots. It offers a user-friendly interface and a range of features to build and customize chatbots for customer service, sales, and support. Key features include automated responses, proactive messaging, and integration with other Zendesk products. It is suitable for businesses of all sizes and can be used on websites, mobile apps, and messaging platforms. Pros include its ease of use, strong integration capabilities, and scalability. Limitations may include a lack of advanced AI features and potential costs for additional features or higher usage levels.",
+      "img": "/icons/zendesk.com.webp",
+      "alt": "Zendesk Chat - AI Tools"
     },
     {
       "name": "Botsify",
@@ -147,7 +153,9 @@
         "Step: Review and save the result\nWhen done, the tool shows the result. Export, copy the link, or save locally.\nCheck:\nIf unhappy, click \"Regenerate\" or tweak the prompt and try again.",
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
-      "detail": "Botsify is a no-code chatbot builder designed for businesses of all sizes. It allows users to create and deploy chatbots without any coding knowledge. The platform offers a drag-and-drop interface for building conversational flows and provides a range of templates and customization options. Key features include natural language processing, automated responses, and integration with popular messaging platforms. Botsify is suitable for small businesses and startups looking to quickly launch chatbots. Pros include its ease of use, affordability, and quick deployment. Limitations may include limited advanced AI features and a less robust API compared to other platforms."
+      "detail": "Botsify is a no-code chatbot builder designed for businesses of all sizes. It allows users to create and deploy chatbots without any coding knowledge. The platform offers a drag-and-drop interface for building conversational flows and provides a range of templates and customization options. Key features include natural language processing, automated responses, and integration with popular messaging platforms. Botsify is suitable for small businesses and startups looking to quickly launch chatbots. Pros include its ease of use, affordability, and quick deployment. Limitations may include limited advanced AI features and a less robust API compared to other platforms.",
+      "img": "/icons/botsify.com.webp",
+      "alt": "Botsify - AI Tools"
     },
     {
       "name": "Drift",
@@ -184,7 +192,9 @@
         "Step: Review and save the result\nWhen done, the tool shows the result. Export, copy the link, or save locally.\nCheck:\nIf unhappy, click \"Regenerate\" or tweak the prompt and try again.",
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
-      "detail": "Drift is an AI-powered chatbot platform designed to enhance customer engagement and streamline lead management. It allows businesses to engage with leads and customers in real-time through live chat, chatbots, and email. Key features include automated lead qualification, personalized messaging, and seamless integration with CRM systems. Drift is ideal for sales and marketing teams looking to improve their customer interactions and streamline the sales process. Pros include its ease of use, robust integration capabilities, and the ability to automate repetitive tasks. Limitations may include a learning curve for some users and the potential for high costs if the platform is overused or not properly managed."
+      "detail": "Drift is an AI-powered chatbot platform designed to enhance customer engagement and streamline lead management. It allows businesses to engage with leads and customers in real-time through live chat, chatbots, and email. Key features include automated lead qualification, personalized messaging, and seamless integration with CRM systems. Drift is ideal for sales and marketing teams looking to improve their customer interactions and streamline the sales process. Pros include its ease of use, robust integration capabilities, and the ability to automate repetitive tasks. Limitations may include a learning curve for some users and the potential for high costs if the platform is overused or not properly managed.",
+      "img": "/icons/drift.com.webp",
+      "alt": "Drift - AI Tools"
     },
     {
       "name": "MivaChat",
@@ -221,7 +231,9 @@
         "Step: Review and save the result\nWhen done, the tool shows the result. Export, copy the link, or save locally.\nCheck:\nIf unhappy, click \"Regenerate\" or tweak the prompt and try again.",
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
-      "detail": "MivaChat is a user-friendly tool that enables businesses to create chatbots for their websites without the need for coding skills. It offers a drag-and-drop interface for building chatbot workflows and supports a range of functionalities such as live chat, automated responses, and customer data collection. MivaChat is suitable for small to medium-sized businesses that want to enhance customer support and engagement without the complexity of custom development. Key features include customizable chatbot designs, multilingual support, and analytics to track chatbot performance. Pros include its simplicity, affordability, and the ability to quickly deploy chatbots. Limitations may include limited advanced features compared to more sophisticated chatbot platforms and potential limitations in customization options."
+      "detail": "MivaChat is a user-friendly tool that enables businesses to create chatbots for their websites without the need for coding skills. It offers a drag-and-drop interface for building chatbot workflows and supports a range of functionalities such as live chat, automated responses, and customer data collection. MivaChat is suitable for small to medium-sized businesses that want to enhance customer support and engagement without the complexity of custom development. Key features include customizable chatbot designs, multilingual support, and analytics to track chatbot performance. Pros include its simplicity, affordability, and the ability to quickly deploy chatbots. Limitations may include limited advanced features compared to more sophisticated chatbot platforms and potential limitations in customization options.",
+      "img": "/icons/miva.com.webp",
+      "alt": "MivaChat - AI Tools"
     },
     {
       "name": "AI Code",
@@ -258,7 +270,9 @@
         "Step: Review and save the result\nWhen done, the tool shows the result. Export, copy the link, or save locally.\nCheck:\nIf unhappy, click \"Regenerate\" or tweak the prompt and try again.",
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
-      "detail": "AI Code is an all-encompassing AI-powered code completion tool that supports a variety of programming languages, including but not limited to Python, Java, C++, and Ruby. This tool uses machine learning to analyze code patterns and provide intelligent suggestions that can help developers write code faster and with fewer errors. Key features include multi-language support, customizable code templates, and integration with popular IDEs and code editors. AI Code is suitable for developers working across different programming languages and environments. Its pros include a broad language support, ease of integration, and the ability to enhance code quality. However, some users may find the learning curve steep, and there could be limitations in handling very complex or niche programming languages."
+      "detail": "AI Code is an all-encompassing AI-powered code completion tool that supports a variety of programming languages, including but not limited to Python, Java, C++, and Ruby. This tool uses machine learning to analyze code patterns and provide intelligent suggestions that can help developers write code faster and with fewer errors. Key features include multi-language support, customizable code templates, and integration with popular IDEs and code editors. AI Code is suitable for developers working across different programming languages and environments. Its pros include a broad language support, ease of integration, and the ability to enhance code quality. However, some users may find the learning curve steep, and there could be limitations in handling very complex or niche programming languages.",
+      "img": "/icons/aicode.io.webp",
+      "alt": "AI Code - AI Tools"
     },
     {
       "name": "AI Image Enhancer",
@@ -295,7 +309,9 @@
         "Step: Review and save the result\nWhen done, the tool shows the result. Export, copy the link, or save locally.\nCheck:\nIf unhappy, click \"Regenerate\" or tweak the prompt and try again.",
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
-      "detail": "AI Image Enhancer is an AI-driven tool designed to enhance the clarity and detail of images. It uses advanced neural networks to analyze and improve the quality of photos, making them appear sharper and more vibrant. The tool is suitable for a wide range of users, from amateur photographers to professionals, and it can be used to improve the quality of images taken in low light or with poor camera settings. Key features include noise reduction, contrast enhancement, and color correction. Pros include its ease of use, fast processing times, and the ability to significantly improve the quality of images. Limitations may include the potential for over-enhancement and the need for a high-quality source image to achieve the best results."
+      "detail": "AI Image Enhancer is an AI-driven tool designed to enhance the clarity and detail of images. It uses advanced neural networks to analyze and improve the quality of photos, making them appear sharper and more vibrant. The tool is suitable for a wide range of users, from amateur photographers to professionals, and it can be used to improve the quality of images taken in low light or with poor camera settings. Key features include noise reduction, contrast enhancement, and color correction. Pros include its ease of use, fast processing times, and the ability to significantly improve the quality of images. Limitations may include the potential for over-enhancement and the need for a high-quality source image to achieve the best results.",
+      "img": "/icons/aiimageenhancer.com.webp",
+      "alt": "AI Image Enhancer - AI Tools"
     },
     {
       "name": "AI Image Magic",
@@ -332,7 +348,9 @@
         "Step: Review and save the result\nWhen done, the tool shows the result. Export, copy the link, or save locally.\nCheck:\nIf unhappy, click \"Regenerate\" or tweak the prompt and try again.",
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
-      "detail": "AI Image Magic is a comprehensive image enhancement and upscaling service that leverages AI technology to transform images with a single click. The tool offers a wide range of features, including automatic color correction, noise reduction, sharpening, and upscaling. It is suitable for users who want to quickly enhance their images without the need for complex editing. AI Image Magic is ideal for social media influencers, bloggers, and anyone looking to improve the visual appeal of their images. The tool is easy to use and can be accessed through a web interface. Pros include its simplicity, fast processing times, and the ability to enhance images with minimal effort. Limitations may include a lack of advanced editing features and potential limitations in handling very large image files."
+      "detail": "AI Image Magic is a comprehensive image enhancement and upscaling service that leverages AI technology to transform images with a single click. The tool offers a wide range of features, including automatic color correction, noise reduction, sharpening, and upscaling. It is suitable for users who want to quickly enhance their images without the need for complex editing. AI Image Magic is ideal for social media influencers, bloggers, and anyone looking to improve the visual appeal of their images. The tool is easy to use and can be accessed through a web interface. Pros include its simplicity, fast processing times, and the ability to enhance images with minimal effort. Limitations may include a lack of advanced editing features and potential limitations in handling very large image files.",
+      "img": "/icons/aiimagemagic.com.webp",
+      "alt": "AI Image Magic - AI Tools"
     }
   ]
 }

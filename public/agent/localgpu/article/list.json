@@ -17,7 +17,9 @@
         "Ollama",
         "LM Studio"
       ],
-      "updated": "2026-08-14"
+      "updated": "2026-08-14",
+      "img": "/icons/cat-部署教程.webp",
+      "alt": "8G 显存本地 AI Agent 怎么部署？Ollama + 工具链实操 - 部署教程"
     },
     {
       "slug": "comfyui-vs-webui-choose",
@@ -34,7 +36,9 @@
       "relatedTools": [
         "Stable Diffusion WebUI"
       ],
-      "updated": "2026-08-12"
+      "updated": "2026-08-12",
+      "img": "/icons/cat-选型对比.webp",
+      "alt": "ComfyUI 还是 SD WebUI？本地出图界面选型对比 - 选型对比"
     },
     {
       "slug": "如何使用-ollama-进行批量处理",
@@ -51,7 +55,9 @@
       "relatedTools": [
         "Ollama"
       ],
-      "updated": "2026-08-14"
+      "updated": "2026-08-14",
+      "img": "/icons/cat-本地显卡.webp",
+      "alt": "如何使用 Ollama 进行批量处理？ - 本地显卡"
     },
     {
       "slug": "tencentdb-agent-memory",
@@ -62,7 +68,9 @@
       "category": "本地显卡",
       "keywords": "",
       "relatedTools": [],
-      "updated": "2026-08-14"
+      "updated": "2026-08-14",
+      "img": "/icons/cat-本地显卡.webp",
+      "alt": "TencentDB-Agent-Memory - 本地显卡"
     },
     {
       "slug": "comfyui",
@@ -73,7 +81,9 @@
       "category": "本地显卡",
       "keywords": "",
       "relatedTools": [],
-      "updated": "2026-08-14"
+      "updated": "2026-08-14",
+      "img": "/icons/cat-本地显卡.webp",
+      "alt": "ComfyUI - 本地显卡"
     },
     {
       "slug": "stable-diffusion-webui-支持哪些文件格式",
@@ -90,7 +100,9 @@
       "relatedTools": [
         "Stable Diffusion WebUI"
       ],
-      "updated": "2026-08-14"
+      "updated": "2026-08-14",
+      "img": "/icons/cat-本地显卡.webp",
+      "alt": "Stable Diffusion WebUI 支持哪些文件格式？ - 本地显卡"
     },
     {
       "slug": "lm-studio-免费版有哪些限制",
@@ -107,7 +119,9 @@
       "relatedTools": [
         "LM Studio"
       ],
-      "updated": "2026-08-14"
+      "updated": "2026-08-14",
+      "img": "/icons/cat-本地显卡.webp",
+      "alt": "LM Studio 免费版有哪些限制？ - 本地显卡"
     },
     {
       "slug": "如何在-privategpt-中导出结果",
@@ -124,7 +138,9 @@
       "relatedTools": [
         "PrivateGPT"
       ],
-      "updated": "2026-08-14"
+      "updated": "2026-08-14",
+      "img": "/icons/cat-本地显卡.webp",
+      "alt": "如何在 PrivateGPT 中导出结果？ - 本地显卡"
     },
     {
       "slug": "如何使用-unslothai-unsloth-进行批量处理",
@@ -141,7 +157,9 @@
       "relatedTools": [
         "unslothai/unsloth"
       ],
-      "updated": "2026-08-14"
+      "updated": "2026-08-14",
+      "img": "/icons/cat-本地显卡.webp",
+      "alt": "如何使用 Unsloth 进行批量处理？ - 本地显卡"
     },
     {
       "slug": "nvidia-nemo-switchyard-支持哪些文件格式",
@@ -158,7 +176,9 @@
       "relatedTools": [
         "NVIDIA-NeMo/Switchyard"
       ],
-      "updated": "2026-08-14"
+      "updated": "2026-08-14",
+      "img": "/icons/cat-本地显卡.webp",
+      "alt": "Switchyard 支持哪些文件格式？ - 本地显卡"
     },
     {
       "slug": "lightningpixel-modly-免费版有哪些限制",
@@ -175,7 +195,9 @@
       "relatedTools": [
         "lightningpixel/modly"
       ],
-      "updated": "2026-08-14"
+      "updated": "2026-08-14",
+      "img": "/icons/cat-本地显卡.webp",
+      "alt": "Modly 免费版有哪些限制？ - 本地显卡"
     },
     {
       "slug": "如何在-altic-dev-fluidvoice-中导出结果",
@@ -192,7 +214,9 @@
       "relatedTools": [
         "altic-dev/FluidVoice"
       ],
-      "updated": "2026-08-14"
+      "updated": "2026-08-14",
+      "img": "/icons/cat-本地显卡.webp",
+      "alt": "如何在 Fluidvoice 中导出结果？ - 本地显卡"
     },
     {
       "slug": "如何使用-本地大模型运行-ollama-进行批量处理",
@@ -209,7 +233,9 @@
       "relatedTools": [
         "本地大模型运行 (Ollama)"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "img": "/icons/cat-本地显卡.webp",
+      "alt": "如何使用 本地大模型运行 (Ollama) 进行批量处理？ - 本地显卡"
     },
     {
       "slug": "stable-diffusion-出图界面-stable-diffusion-webui-支持哪些文件格式",
@@ -226,7 +252,9 @@
       "relatedTools": [
         "Stable Diffusion 出图界面 (Stable Diffusion WebUI)"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "img": "/icons/cat-本地显卡.webp",
+      "alt": "Stable Diffusion 出图界面 (Stable Diffusion WebUI) 支持哪些文件格式？ - 本地显卡"
     },
     {
       "slug": "大模型桌面客户端-lm-studio-免费版有哪些限制",
@@ -243,7 +271,9 @@
       "relatedTools": [
         "大模型桌面客户端 (LM Studio)"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "img": "/icons/cat-本地显卡.webp",
+      "alt": "大模型桌面客户端 (LM Studio) 免费版有哪些限制？ - 本地显卡"
     },
     {
       "slug": "如何在-私有知识库问答-privategpt-中导出结果",
@@ -260,7 +290,9 @@
       "relatedTools": [
         "私有知识库问答 (PrivateGPT)"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "img": "/icons/cat-本地显卡.webp",
+      "alt": "如何在 私有知识库问答 (PrivateGPT) 中导出结果？ - 本地显卡"
     },
     {
       "slug": "如何使用-大模型高效微调-unsloth-进行批量处理",
@@ -277,7 +309,9 @@
       "relatedTools": [
         "大模型高效微调 (Unsloth)"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "img": "/icons/cat-本地显卡.webp",
+      "alt": "如何使用 大模型高效微调 (Unsloth) 进行批量处理？ - 本地显卡"
     },
     {
       "slug": "模型路由编排-switchyard-支持哪些文件格式",
@@ -294,7 +328,9 @@
       "relatedTools": [
         "模型路由编排 (Switchyard)"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "img": "/icons/cat-本地显卡.webp",
+      "alt": "模型路由编排 (Switchyard) 支持哪些文件格式？ - 本地显卡"
     },
     {
       "slug": "模块化-ai-工具-modly-免费版有哪些限制",
@@ -311,7 +347,9 @@
       "relatedTools": [
         "模块化 AI 工具 (Modly)"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "img": "/icons/cat-本地显卡.webp",
+      "alt": "模块化 AI 工具 (Modly) 免费版有哪些限制？ - 本地显卡"
     },
     {
       "slug": "如何在-语音交互框架-fluidvoice-中导出结果",
@@ -328,7 +366,9 @@
       "relatedTools": [
         "语音交互框架 (Fluidvoice)"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "img": "/icons/cat-本地显卡.webp",
+      "alt": "如何在 语音交互框架 (Fluidvoice) 中导出结果？ - 本地显卡"
     },
     {
       "slug": "如何使用-腾讯数据库智能体-tencentdb-agent-memory-进行批量处理",
@@ -345,7 +385,9 @@
       "relatedTools": [
         "腾讯数据库智能体 (TencentDB Agent Memory)"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "img": "/icons/cat-本地显卡.webp",
+      "alt": "如何使用 腾讯数据库智能体 (TencentDB Agent Memory) 进行批量处理？ - 本地显卡"
     },
     {
       "slug": "comfyui-工作流出图-comfyui-支持哪些文件格式",
@@ -362,7 +404,9 @@
       "relatedTools": [
         "ComfyUI 工作流出图 (ComfyUI)"
       ],
-      "updated": "2026-12-05"
+      "updated": "2026-12-05",
+      "img": "/icons/cat-本地显卡.webp",
+      "alt": "ComfyUI 工作流出图 (ComfyUI) 支持哪些文件格式？ - 本地显卡"
     }
   ]
 }

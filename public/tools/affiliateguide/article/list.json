@@ -16,7 +16,9 @@
       "relatedTools": [
         "AffTrack"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "How to Set Up an Affiliate Program with AffTrack - Guide"
     },
     {
       "slug": "comparing-clickbank-vs-jvzoo-for-affiliate-marketing",
@@ -34,7 +36,9 @@
         "ClickBank",
         "JvZoo"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Comparison.webp",
+      "alt": "Comparing ClickBank vs JvZoo for Affiliate Marketing - Comparison"
     },
     {
       "slug": "maximizing-your-earnings-with-affiliatly",
@@ -51,7 +55,9 @@
       "relatedTools": [
         "Affiliatly"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Maximizing Your Earnings with Affiliatly - Guide"
     },
     {
       "slug": "best-practices-for-creating-effective-affiliate-email-campaigns",
@@ -68,7 +74,9 @@
       "relatedTools": [
         "Affiliatly"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Best Practices for Creating Effective Affiliate Email Campaigns - Guide"
     }
   ]
 }

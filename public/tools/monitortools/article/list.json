@@ -16,7 +16,9 @@
       "relatedTools": [
         "Uptime Robot"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "How to Set Up Uptime Monitoring with Uptime Robot - Guide"
     },
     {
       "slug": "comparing-pingdom-vs-statuspage-for-status-monitoring",
@@ -34,7 +36,9 @@
         "Pingdom",
         "StatusPage.io"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Comparison.webp",
+      "alt": "Comparing Pingdom vs StatusPage for Status Monitoring - Comparison"
     },
     {
       "slug": "monitor-your-infrastructure-with-monitis-and-nagios",
@@ -52,7 +56,9 @@
         "Monitis",
         "Nagios"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Monitor Your Infrastructure with Monitis and Nagios - Guide"
     },
     {
       "slug": "using-zabbix-for-comprehensive-server-and-network-monitoring",
@@ -69,7 +75,9 @@
       "relatedTools": [
         "Zabbix"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Using Zabbix for Comprehensive Server and Network Monitoring - Guide"
     }
   ]
 }

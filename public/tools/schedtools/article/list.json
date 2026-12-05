@@ -16,7 +16,9 @@
       "relatedTools": [
         "Google Calendar"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "How to Set Up a Shared Calendar in Google Calendar - Guide"
     },
     {
       "slug": "comparing-scheduling-tools-calendly-vs-doodle",
@@ -35,7 +37,9 @@
         "Calendly",
         "Doodle"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Comparison.webp",
+      "alt": "Comparing Scheduling Tools: Calendly vs Doodle - Comparison"
     },
     {
       "slug": "best-practices-for-managing-appointments-with-appointlet",
@@ -52,7 +56,9 @@
       "relatedTools": [
         "Appointlet"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Best Practices for Managing Appointments with Appointlet - Guide"
     },
     {
       "slug": "choosing-the-right-scheduling-tool-for-your-team",
@@ -71,7 +77,9 @@
         "Microsoft Outlook",
         "Calendly"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Choosing the Right Scheduling Tool for Your Team - Guide"
     }
   ]
 }

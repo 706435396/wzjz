@@ -17,7 +17,9 @@
         "Grammarly",
         "ProWritingAid"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "How to Improve Your Writing with AI Assistants - Guide"
     },
     {
       "slug": "comparison-grammarly-vs-prowritingaid",
@@ -35,7 +37,9 @@
         "Grammarly",
         "ProWritingAid"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Comparison.webp",
+      "alt": "Comparison: Grammarly vs ProWritingAid - Comparison"
     },
     {
       "slug": "using-hemingway-editor-for-better-readability",
@@ -52,7 +56,9 @@
       "relatedTools": [
         "Hemingway Editor"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Using Hemingway Editor for Better Readability - Guide"
     },
     {
       "slug": "choosing-the-right-ai-writer-for-your-needs",
@@ -70,7 +76,9 @@
         "Jasper",
         "Copysmith"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Choosing the Right AI Writer for Your Needs - Guide"
     }
   ]
 }

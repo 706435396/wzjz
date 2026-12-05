@@ -18,7 +18,9 @@
         "XMind",
         "MindMeister"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "How to Create a Mind Map for Projects - Guide"
     },
     {
       "slug": "best-mind-mapping-tools-for-brainstorming",
@@ -39,7 +41,9 @@
         "Coggle",
         "MindMup"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Comparison.webp",
+      "alt": "Best Mind Mapping Tools for Brainstorming - Comparison"
     },
     {
       "slug": "using-mind-node-for-iphone-and-ipad",
@@ -58,7 +62,9 @@
       "relatedTools": [
         "MindNode"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Guide.webp",
+      "alt": "Using MindNode for iPhone and iPad - Guide"
     },
     {
       "slug": "comparing-mindmanager-and-mindmup",
@@ -77,7 +83,9 @@
         "MindManager",
         "MindMup"
       ],
-      "updated": "2026-08-16"
+      "updated": "2026-08-16",
+      "img": "/icons/cat-Comparison.webp",
+      "alt": "Comparing MindManager and MindMup - Comparison"
     }
   ]
 }
