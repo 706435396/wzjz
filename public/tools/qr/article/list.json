@@ -12,14 +12,24 @@
         "how to"
       ],
       "category": "Guide",
-      "keywords": "qr code, qr generator, create qr code, qr code generator",
+      "keywords": "qr code,qr generator,create qr code,qr code generator,如何使用ABBYY FineReader批量转换文档,ABBYY FineReader识别中文乱码问题解决,ABBYY FineReader文档转换速度优化",
       "relatedTools": [
         "QR Code Generator",
         "QR Stuff"
       ],
       "updated": "2026-08-16",
+<<<<<<< HEAD
       "img": "/icons/cat-Guide.webp",
       "alt": "How to Create a QR Code with QR Code Generator - Guide"
+=======
+      "longtail": [
+        "如何使用ABBYY FineReader批量转换文档",
+        "ABBYY FineReader识别中文乱码问题解决",
+        "ABBYY FineReader文档转换速度优化",
+        "ABBYY FineReader文档格式转换限制",
+        "ABBYY FineReader软件价格查询"
+      ]
+>>>>>>> origin/temp-crawl
     },
     {
       "slug": "comparing-qr-code-generator-tools",
@@ -32,15 +42,25 @@
         "comparison"
       ],
       "category": "Comparison",
-      "keywords": "qr code generator tools, compare qr code generators, qr code generator comparison",
+      "keywords": "qr code generator tools,compare qr code generators,qr code generator comparison,二维码生成器教程：如何用QR Code Generator制作二维码,QR Code Generator软件操作步骤详解,QR Code Generator软件界面介绍",
       "relatedTools": [
         "QR Code Generator",
         "QR Stuff",
         "QR Code Generator by Scanova"
       ],
       "updated": "2026-08-16",
+<<<<<<< HEAD
       "img": "/icons/cat-Comparison.webp",
       "alt": "Comparing QR Code Generator Tools - Comparison"
+=======
+      "longtail": [
+        "二维码生成器教程：如何用QR Code Generator制作二维码",
+        "QR Code Generator软件操作步骤详解",
+        "QR Code Generator软件界面介绍",
+        "QR Code Generator软件功能特点",
+        "QR Code Generator软件使用心得"
+      ]
+>>>>>>> origin/temp-crawl
     },
     {
       "slug": "best-qr-code-generator-for-mobile-apps",
@@ -53,15 +73,25 @@
         "mobile app"
       ],
       "category": "Guide",
-      "keywords": "best qr code generator for mobile apps, qr code generator for app marketing, qr code generator for app development",
+      "keywords": "best qr code generator for mobile apps,qr code generator for app marketing,qr code generator for app development,不同二维码生成工具对比分析,二维码生成工具优缺点比较,二维码生成工具适用场景介绍",
       "relatedTools": [
         "QR Code Generator",
         "QR Stuff",
         "QR Code Generator by Scanova"
       ],
       "updated": "2026-08-16",
+<<<<<<< HEAD
       "img": "/icons/cat-Guide.webp",
       "alt": "Best QR Code Generator for Mobile Apps - Guide"
+=======
+      "longtail": [
+        "不同二维码生成工具对比分析",
+        "二维码生成工具优缺点比较",
+        "二维码生成工具适用场景介绍",
+        "二维码生成工具市场占有率分析",
+        "二维码生成工具发展趋势预测"
+      ]
+>>>>>>> origin/temp-crawl
     },
     {
       "slug": "how-to-use-qr-codes-for-marketing",
@@ -74,15 +104,25 @@
         "engagement"
       ],
       "category": "Guide",
-      "keywords": "use qr codes for marketing, qr code marketing strategy, qr code in marketing",
+      "keywords": "use qr codes for marketing,qr code marketing strategy,qr code in marketing,适用于移动应用的二维码生成工具推荐,移动端二维码生成器下载安装教程,移动端二维码生成器操作简便性评价",
       "relatedTools": [
         "QR Code Generator",
         "QR Stuff",
         "QR Code Generator by Scanova"
       ],
       "updated": "2026-08-16",
+<<<<<<< HEAD
       "img": "/icons/cat-Guide.webp",
       "alt": "How to Use QR Codes for Marketing - Guide"
+=======
+      "longtail": [
+        "适用于移动应用的二维码生成工具推荐",
+        "移动端二维码生成器下载安装教程",
+        "移动端二维码生成器操作简便性评价",
+        "移动端二维码生成器界面设计分析",
+        "移动端二维码生成器功能特点"
+      ]
+>>>>>>> origin/temp-crawl
     }
   ]
 }

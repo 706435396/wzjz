@@ -37,8 +37,24 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "World Time Buddy is a versatile time zone converter designed for developers and individuals who need to manage multiple time zones efficiently. It allows users to convert time across the world with ease, making it an essential tool for those working in global teams or managing international projects. Key features include a user-friendly interface, the ability to convert time for any date and time, and the option to add favorite time zones for quick access. It is also capable of showing the time difference between two time zones, which is particularly useful for scheduling meetings or coordinating tasks across different regions. World Time Buddy is suitable for a wide range of users, from freelancers to corporate teams, and is particularly beneficial for those who need to stay on top of time zone changes. Pros include its simplicity, accuracy, and the ability to handle a vast number of time zones. Limitations might include a lack of advanced features for more complex time management tasks, and it may not be as robust as some enterprise-level solutions.",
+<<<<<<< HEAD
       "img": "/icons/worldtimebuddy.com.webp",
       "alt": "World Time Buddy - Dev"
+=======
+      "longtail": [
+        "World Time Buddy 批量处理怎么弄",
+        "World Time Buddy 中文乱码解决",
+        "World Time Buddy 免费版限制有哪些",
+        "World Time Buddy 替代工具推荐",
+        "World Time Buddy 新手上手要多久",
+        "World Time Buddy Mac 上能用吗",
+        "World Time Buddy 导出格式不支持怎么办",
+        "World Time Buddy 和同类工具怎么选",
+        "World Time Buddy 团队协作怎么用",
+        "World Time Buddy 大型企业适用吗"
+      ],
+      "keywords": "World Time Buddy 批量处理怎么弄,World Time Buddy 中文乱码解决,World Time Buddy 免费版限制有哪些"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "Time.is",
@@ -76,14 +92,30 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "Time.is is a versatile world clock and time zone converter designed for developers and users who need to manage multiple time zones efficiently. It provides a user-friendly interface that displays the current time in various time zones simultaneously, allowing users to easily compare and convert times across the globe. Key features include a real-time world clock that updates every second, a time zone converter with a simple input and output format, and the ability to search for specific cities or time zones. This tool is particularly useful for developers working on global projects, remote teams coordinating across different time zones, and individuals who frequently travel or communicate with people in different parts of the world. Pros include its ease of use, accurate time display, and comprehensive time zone support. Limitations may include a lack of advanced features for complex time management tasks and the absence of a mobile app.",
+<<<<<<< HEAD
       "img": "/icons/time.is.webp",
       "alt": "Time.is - Dev"
+=======
+      "longtail": [
+        "Time.is 批量处理怎么弄",
+        "Time.is 中文乱码解决",
+        "Time.is 免费版限制有哪些",
+        "Time.is 替代工具推荐",
+        "Time.is 新手上手要多久",
+        "Time.is Mac 上能用吗",
+        "Time.is 导出格式不支持怎么办",
+        "Time.is 和同类工具怎么选",
+        "Time.is 团队协作怎么用",
+        "Time.is 大型企业适用吗"
+      ],
+      "keywords": "Time.is 批量处理怎么弄,Time.is 中文乱码解决,Time.is 免费版限制有哪些"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "TimeAndDate",
       "originName": "TimeAndDate",
       "url": "https://www.timeanddate.com/worldclock/",
-      "desc": "Time zone converter and world clock",
+      "desc": "时区转换器与全球时钟工具",
       "category": "Dev",
       "tags": [
         "timezone",
@@ -115,14 +147,30 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "TimeAndDate is a comprehensive time zone converter and world clock that caters to the needs of developers, businesses, and individuals who require accurate and up-to-date time information worldwide. The tool offers a wide range of features, including time zone conversion, world clock display, and the ability to track time changes and daylight saving adjustments. It is particularly useful for those managing international travel, scheduling global meetings, or simply curious about the time in different parts of the world. TimeAndDate features a user-friendly interface, making it easy to navigate and find the information needed. It is suitable for a diverse user base, from travelers and students to corporate teams and government organizations. The pros of TimeAndDate include its extensive range of features, accuracy, and ease of use. However, some users may find the interface slightly overwhelming due to the abundance of options, and it may lack some advanced features that power users might seek.",
+<<<<<<< HEAD
       "img": "/icons/timeanddate.com.webp",
       "alt": "TimeAndDate - Dev"
+=======
+      "longtail": [
+        "TimeAndDate 批量处理怎么弄",
+        "TimeAndDate 中文乱码解决",
+        "TimeAndDate 免费版限制有哪些",
+        "TimeAndDate 替代工具推荐",
+        "TimeAndDate 新手上手要多久",
+        "TimeAndDate Mac 上能用吗",
+        "TimeAndDate 导出格式不支持怎么办",
+        "TimeAndDate 和同类工具怎么选",
+        "TimeAndDate 团队协作怎么用",
+        "TimeAndDate 大型企业适用吗"
+      ],
+      "keywords": "TimeAndDate 批量处理怎么弄,TimeAndDate 中文乱码解决,TimeAndDate 免费版限制有哪些"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "Time24",
       "originName": "Time24",
       "url": "https://www.time24.net/",
-      "desc": "Time zone converter and world clock",
+      "desc": "时区转换器与全球时钟工具",
       "category": "Dev",
       "tags": [
         "timezone",
@@ -154,14 +202,30 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "Time24 is a straightforward time zone converter and world clock designed for developers and users who require quick and reliable time zone conversions. It offers a simple, no-frills interface that focuses on the core functionality of converting time between different time zones and displaying the current time in various parts of the world. Key features include a time zone converter with a straightforward input and output format, a world clock that updates in real-time, and the ability to search for specific cities or time zones. This tool is ideal for developers who need to integrate time zone data into their applications, individuals managing global schedules, and anyone who needs to quickly determine the time in another location. Pros include its simplicity, speed, and accuracy. Limitations may include a lack of advanced features for complex time management tasks and the absence of additional time-related tools or services.",
+<<<<<<< HEAD
       "img": "/icons/time24.net.webp",
       "alt": "Time24 - Dev"
+=======
+      "longtail": [
+        "Time24 批量处理怎么弄",
+        "Time24 中文乱码解决",
+        "Time24 免费版限制有哪些",
+        "Time24 替代工具推荐",
+        "Time24 新手上手要多久",
+        "Time24 Mac 上能用吗",
+        "Time24 导出格式不支持怎么办",
+        "Time24 和同类工具怎么选",
+        "Time24 团队协作怎么用",
+        "Time24 大型企业适用吗"
+      ],
+      "keywords": "Time24 批量处理怎么弄,Time24 中文乱码解决,Time24 免费版限制有哪些"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "ConvertWorldTime",
       "originName": "ConvertWorldTime",
       "url": "https://www.convertworldtime.com/",
-      "desc": "Convert time across the globe",
+      "desc": "全球时间转换指南\n轻松实现不同时区的换算",
       "category": "Dev",
       "tags": [
         "timezone",
@@ -193,8 +257,24 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "ConvertWorldTime is a dedicated tool for converting time across the globe, designed with developers and users in mind who require accurate and efficient time zone conversions. It provides a straightforward interface that allows users to quickly convert time between any two time zones, making it an essential tool for anyone dealing with global time management. Key features include a user-friendly time zone converter, the ability to input and output time in various formats, and support for a wide range of time zones. This tool is particularly useful for developers working on international projects, individuals managing global teams, and anyone who needs to communicate or coordinate across different time zones. Pros include its accuracy, ease of use, and comprehensive time zone support. Limitations may include a lack of additional time-related features, such as a world clock or time zone database updates, and the absence of a mobile app for on-the-go access.",
+<<<<<<< HEAD
       "img": "/icons/convertworldtime.com.webp",
       "alt": "ConvertWorldTime - Dev"
+=======
+      "longtail": [
+        "ConvertWorldTime 批量处理怎么弄",
+        "ConvertWorldTime 中文乱码解决",
+        "ConvertWorldTime 免费版限制有哪些",
+        "ConvertWorldTime 替代工具推荐",
+        "ConvertWorldTime 新手上手要多久",
+        "ConvertWorldTime Mac 上能用吗",
+        "ConvertWorldTime 导出格式不支持怎么办",
+        "ConvertWorldTime 和同类工具怎么选",
+        "ConvertWorldTime 团队协作怎么用",
+        "ConvertWorldTime 大型企业适用吗"
+      ],
+      "keywords": "ConvertWorldTime 批量处理怎么弄,ConvertWorldTime 中文乱码解决,ConvertWorldTime 免费版限制有哪些"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "Google Calendar",
@@ -231,8 +311,24 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "Google Calendar is a free, web-based calendar service that allows users to schedule and manage personal and team events. It integrates seamlessly with other Google services like Google Drive and Google Meet, making it a versatile tool for both individual and collaborative planning. Key features include the ability to create and share events, set reminders, and view multiple calendars side by side. It supports various calendar views such as daily, weekly, and monthly, and offers customization options for event colors and descriptions. Google Calendar is ideal for individuals, students, and small to medium-sized teams looking for a straightforward and efficient scheduling solution. While it offers robust functionality, some users may find the interface less intuitive than other calendar tools, and it lacks advanced features such as resource management.",
+<<<<<<< HEAD
       "img": "/icons/calendar.google.com.webp",
       "alt": "Google Calendar - Productivity"
+=======
+      "longtail": [
+        "Google Calendar 批量处理怎么弄",
+        "Google Calendar 中文乱码解决",
+        "Google Calendar 免费版限制有哪些",
+        "Google Calendar 替代工具推荐",
+        "Google Calendar 新手上手要多久",
+        "Google Calendar Mac 上能用吗",
+        "Google Calendar 导出格式不支持怎么办",
+        "Google Calendar 和同类工具怎么选",
+        "Google Calendar 团队协作怎么用",
+        "Google Calendar 大型企业适用吗"
+      ],
+      "keywords": "Google Calendar 批量处理怎么弄,Google Calendar 中文乱码解决,Google Calendar 免费版限制有哪些"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "Doodle",
@@ -270,8 +366,24 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "Doodle is a simple scheduling tool that helps find meeting times that work for everyone involved. It is ideal for small groups or teams that need to coordinate schedules without the complexity of other scheduling tools. Key features include a straightforward interface, easy-to-use poll creation, and the ability to view availability across different time zones. Doodle is particularly useful for scheduling casual meetings, interviews, or events. It offers basic integrations with popular calendar services. However, Doodle lacks advanced scheduling features and may not be suitable for complex scheduling needs or large teams.",
+<<<<<<< HEAD
       "img": "/icons/doodle.com.webp",
       "alt": "Doodle - Productivity"
+=======
+      "longtail": [
+        "Doodle 批量处理怎么弄",
+        "Doodle 中文乱码解决",
+        "Doodle 免费版限制有哪些",
+        "Doodle 替代工具推荐",
+        "Doodle 新手上手要多久",
+        "Doodle Mac 上能用吗",
+        "Doodle 导出格式不支持怎么办",
+        "Doodle 和同类工具怎么选",
+        "Doodle 团队协作怎么用",
+        "Doodle 大型企业适用吗"
+      ],
+      "keywords": "Doodle 批量处理怎么弄,Doodle 中文乱码解决,Doodle 免费版限制有哪些"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "Teamup",
@@ -308,8 +420,24 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "Teamup is a free online calendar and scheduling tool designed for teams and families. It allows users to create and share calendars, schedule events, and manage resources. Key features include a simple and intuitive interface, the ability to create multiple calendars, and the option to invite others to view or edit events. Teamup is suitable for a wide range of users, from sports teams and clubs to families and small businesses. Its pros include its ease of use, flexibility, and the ability to collaborate with others. Limitations may include limited advanced features and the potential for data privacy concerns when sharing calendars with external users.",
+<<<<<<< HEAD
       "img": "/icons/teamup.com.webp",
       "alt": "Teamup - Productivity"
+=======
+      "longtail": [
+        "Teamup 批量处理怎么弄",
+        "Teamup 中文乱码解决",
+        "Teamup 免费版限制有哪些",
+        "Teamup 替代工具推荐",
+        "Teamup 新手上手要多久",
+        "Teamup Mac 上能用吗",
+        "Teamup 导出格式不支持怎么办",
+        "Teamup 和同类工具怎么选",
+        "Teamup 团队协作怎么用",
+        "Teamup 大型企业适用吗"
+      ],
+      "keywords": "Teamup 批量处理怎么弄,Teamup 中文乱码解决,Teamup 免费版限制有哪些"
+>>>>>>> origin/temp-crawl
     }
   ]
 }

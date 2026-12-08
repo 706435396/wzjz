@@ -37,8 +37,24 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "Adobe Illustrator is a professional vector graphic design software renowned for its versatility and robust feature set. It is designed for graphic designers, illustrators, and artists who require a high level of precision and control over their designs. Key features include a wide range of vector drawing tools, advanced typography options, and powerful effects. Illustrator supports multiple artboards, allowing users to work on various designs simultaneously. It also integrates seamlessly with other Adobe Creative Suite applications, such as Photoshop and InDesign. This tool is ideal for creating logos, illustrations, icons, and complex graphics. While Adobe Illustrator offers extensive capabilities, it can be expensive for individual users, and the learning curve can be steep for beginners.",
+<<<<<<< HEAD
       "img": "/icons/adobe.com.webp",
       "alt": "Adobe Illustrator - Design"
+=======
+      "longtail": [
+        "矢量图设计教程",
+        "AI软件绘制路径技巧",
+        "Inkscape与Vectornator对比",
+        "iOS矢量设计应用推荐",
+        "Affinity Designer软件功能介绍",
+        "CorelDRAW在Windows上的使用技巧",
+        "Sketch Mac矢量设计工具",
+        "Figma协作设计工具使用心得",
+        "Gravit Designer免费矢量设计软件",
+        "SVG编辑器在线使用方法"
+      ],
+      "keywords": "矢量图设计教程,AI软件绘制路径技巧,Inkscape与Vectornator对比"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "Inkscape",
@@ -75,8 +91,24 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "Inkscape is a free and open-source vector graphics editor that provides a comprehensive set of tools for creating and editing vector graphics. It is suitable for both beginners and experienced designers. Inkscape supports SVG (Scalable Vector Graphics) format, which ensures high-quality images at any resolution. The software includes features like path editing, node manipulation, and a variety of drawing tools. Inkscape also supports object grouping, cloning, and layers, making it easy to manage complex designs. It is a great choice for creating illustrations, icons, logos, and technical diagrams. However, Inkscape lacks some advanced features found in commercial software, and its user interface may not be as intuitive for new users.",
+<<<<<<< HEAD
       "img": "/icons/inkscape.org.webp",
       "alt": "Inkscape - Design"
+=======
+      "longtail": [
+        "Illustrator批量处理PDF中文乱码",
+        "没有信用卡如何使用Inkscape",
+        "Vectornator与Sketch在Mac上的差异",
+        "矢量设计软件上手难度分析",
+        "Affinity Designer进阶使用技巧",
+        "CorelDRAW在平面设计中的应用场景",
+        "Sketch设计工具价格对比",
+        "Figma跨平台兼容性如何",
+        "Gravit Designer免费版功能限制",
+        "SVG编辑器在线使用教程"
+      ],
+      "keywords": "Illustrator批量处理PDF中文乱码,没有信用卡如何使用Inkscape,Vectornator与Sketch在Mac上的差异"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "Vectornator",
@@ -114,8 +146,24 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "Vectornator is an intuitive vector design app designed for iOS and Android devices. It is ideal for designers who want to create vector graphics on the go or work on projects that require mobility. The app features a user-friendly interface and a variety of drawing tools that make it easy to create precise shapes and paths. Vectornator also includes features like layers, text editing, and object manipulation. Users can export their designs in various formats, including SVG, PDF, and PNG. This tool is perfect for creating social media graphics, UI/UX designs, and quick illustrations. However, Vectornator's feature set is more limited compared to desktop vector graphics software, and it may not be suitable for complex projects.",
+<<<<<<< HEAD
       "img": "/icons/vectornator.com.webp",
       "alt": "Vectornator - Design"
+=======
+      "longtail": [
+        "矢量图形设计软件免费资源",
+        "Inkscape矢量编辑器安装教程",
+        "Vectornator矢量设计应用案例",
+        "Affinity Designer矢量设计教程",
+        "CorelDRAW矢量设计教程",
+        "Sketch矢量设计教程",
+        "Figma界面设计教程",
+        "Gravit Designer矢量设计教程",
+        "Vector Magic矢量转换技巧",
+        "Bohemian Tools SVG编辑器使用方法"
+      ],
+      "keywords": "矢量图形设计软件免费资源,Inkscape矢量编辑器安装教程,Vectornator矢量设计应用案例"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "Affinity Designer",
@@ -153,14 +201,30 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "Affinity Designer is a powerful vector graphic design software that offers a comprehensive set of tools for both print and digital design. It is available for Windows and macOS, making it accessible to a wide range of users. The software features a non-destructive workflow, which allows users to experiment with their designs without permanently altering the original files. Affinity Designer includes a range of vector drawing tools, advanced typography options, and a robust set of effects and filters. It also supports multiple artboards and layer styles. This tool is suitable for creating logos, illustrations, icons, and complex graphics for various purposes. While Affinity Designer is a one-time purchase, it may be more expensive than subscription-based software, and its steep learning curve can be a barrier for some users.",
+<<<<<<< HEAD
       "img": "/icons/affinity.serif.com.webp",
       "alt": "Affinity Designer - Design"
+=======
+      "longtail": [
+        "在线SVG编辑器操作步骤",
+        "如何使用SVG-edit进行矢量编辑",
+        "SVG图像优化技巧",
+        "创建矢量Logo步骤详解",
+        "Inkscape与Vectornator对比分析",
+        "Gravit Designer高效设计技巧",
+        "SVG图像优化最佳实践",
+        "如何优化SVG图像大小",
+        "SVG图像优化工具推荐",
+        "SVG图像优化教程"
+      ],
+      "keywords": "在线SVG编辑器操作步骤,如何使用SVG-edit进行矢量编辑,SVG图像优化技巧"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "CorelDRAW",
       "originName": "CorelDRAW",
       "url": "https://www.coreldraw.com/",
-      "desc": "Vector graphic design software for Windows",
+      "desc": "Windows平台矢量图形设计应用",
       "category": "Design",
       "tags": [
         "vector graphics",
@@ -191,8 +255,24 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "CorelDRAW is a vector graphic design software specifically designed for Windows users. It has been a staple in the design industry for over three decades and offers a wide range of features for creating professional-quality graphics. CorelDRAW includes tools for vector illustration, page layout, photo editing, and web graphics. The software features a customizable workspace, advanced typography options, and a variety of effects and filters. It also supports multiple artboards and layer styles. This tool is ideal for creating logos, brochures, flyers, and technical drawings. However, CorelDRAW may have a higher learning curve than some other vector graphics software, and it does not support macOS or Linux platforms.",
+<<<<<<< HEAD
       "img": "/icons/coreldraw.com.webp",
       "alt": "CorelDRAW - Design"
+=======
+      "longtail": [
+        "Illustrator矢量设计软件价格",
+        "Inkscape免费矢量设计软件",
+        "Vectornator矢量设计应用免费版",
+        "Affinity Designer矢量设计软件价格",
+        "CorelDRAW矢量设计软件价格",
+        "Sketch矢量设计工具价格",
+        "Figma界面设计工具免费版",
+        "Gravit Designer矢量设计软件免费版",
+        "Vector Magic矢量转换工具免费版",
+        "Bohemian Tools SVG编辑器免费版"
+      ],
+      "keywords": "Illustrator矢量设计软件价格,Inkscape免费矢量设计软件,Vectornator矢量设计应用免费版"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "Sketch",
@@ -229,8 +309,24 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "Sketch is a vector-based design tool specifically designed for Mac users, with a strong focus on UI/UX design. It is widely used by web and app designers for creating interfaces and prototypes. Sketch features a simple and intuitive interface, making it easy for users to create vector graphics, add text, and apply effects. The software supports symbols, styles, and artboards, which help in managing complex designs efficiently. Sketch also integrates well with other design tools and services, such as Zeplin and InVision. This tool is perfect for designing websites, mobile apps, and other digital products. However, Sketch is limited to Mac users, and it may not be the best choice for print design projects. Additionally, the software's feature set is not as extensive as some other vector graphics software.",
+<<<<<<< HEAD
       "img": "/icons/sketch.com.webp",
       "alt": "Sketch - Design"
+=======
+      "longtail": [
+        "如何使用Illustrator进行矢量图形设计",
+        "Inkscape矢量编辑器操作指南",
+        "Vectornator矢量设计软件教程",
+        "Affinity Designer矢量设计教程",
+        "CorelDRAW矢量设计教程",
+        "Sketch矢量设计教程",
+        "Figma界面设计教程",
+        "Gravit Designer矢量设计教程",
+        "Vector Magic矢量转换教程",
+        "Bohemian Tools SVG编辑器教程"
+      ],
+      "keywords": "如何使用Illustrator进行矢量图形设计,Inkscape矢量编辑器操作指南,Vectornator矢量设计软件教程"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "Figma",
@@ -268,14 +364,30 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "Figma is a collaborative interface design tool that enables real-time editing and sharing of design work. It is designed for teams of all sizes and offers a wide range of features to streamline the design process. Key features include a vector-based canvas, real-time collaboration, and a library of pre-made components. Users can create, edit, and review designs together, making it an ideal tool for remote teams. Figma is suitable for designers, product managers, and developers who need to work on UI/UX designs. The platform is web-based, which means it can be accessed from any device with an internet connection. Pros include seamless collaboration, a user-friendly interface, and extensive design capabilities. However, limitations may include a learning curve for new users and potential performance issues with large files.",
+<<<<<<< HEAD
       "img": "/icons/figma.com.webp",
       "alt": "Figma - Design"
+=======
+      "longtail": [
+        "Illustrator矢量设计软件替代方案",
+        "Inkscape矢量编辑器替代工具",
+        "Vectornator矢量设计软件替代方案",
+        "Affinity Designer矢量设计软件替代方案",
+        "CorelDRAW矢量设计软件替代方案",
+        "Sketch矢量设计工具替代方案",
+        "Figma界面设计工具替代方案",
+        "Gravit Designer矢量设计软件替代方案",
+        "Vector Magic矢量转换工具替代方案",
+        "Bohemian Tools SVG编辑器替代方案"
+      ],
+      "keywords": "Illustrator矢量设计软件替代方案,Inkscape矢量编辑器替代工具,Vectornator矢量设计软件替代方案"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "Gravit Designer",
       "originName": "Gravit Designer",
       "url": "https://www.gravit.io/",
-      "desc": "Free vector graphic design software for Windows, macOS, and Linux",
+      "desc": "矢量图形设计免费软件，兼容Windows、macOS和Linux系统",
       "category": "Design",
       "tags": [
         "svg editor",
@@ -308,8 +420,24 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "Gravit Designer is a free vector graphic design software that is available for Windows, macOS, and Linux. It offers a comprehensive set of tools for creating and editing vector graphics, illustrations, and animations. The software is known for its intuitive interface and powerful features, making it suitable for both beginners and experienced designers. Key features include a vector workspace, a wide range of drawing tools, and support for multiple file formats. Gravit Designer is ideal for graphic designers, illustrators, and anyone who needs to create vector-based artwork. The software is free to use, which is a significant advantage. Pros include its affordability, versatility, and robust feature set. Limitations may include a lack of certain advanced features found in premium design software and occasional performance issues with complex designs.",
+<<<<<<< HEAD
       "img": "/icons/gravit.io.webp",
       "alt": "Gravit Designer - Design"
+=======
+      "longtail": [
+        "矢量图形设计软件在网页设计中的应用",
+        "Inkscape矢量编辑器在UI设计中的应用",
+        "Vectornator矢量设计软件在游戏设计中的应用",
+        "Affinity Designer矢量设计软件在插画设计中的应用",
+        "CorelDRAW矢量设计软件在平面设计中的应用",
+        "Sketch矢量设计工具在移动端设计中的应用",
+        "Figma界面设计工具在远程协作中的应用",
+        "Gravit Designer矢量设计软件在图标设计中的应用",
+        "Vector Magic矢量转换工具在印刷设计中的应用",
+        "Bohemian Tools SVG编辑器在动画制作中的应用"
+      ],
+      "keywords": "矢量图形设计软件在网页设计中的应用,Inkscape矢量编辑器在UI设计中的应用,Vectornator矢量设计软件在游戏设计中的应用"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "Vector Magic",
@@ -347,8 +475,24 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "Vector Magic is an automatic vector tracing and illustration software that converts bitmap images into high-quality vector graphics. It is designed to simplify the process of vectorizing images, making it accessible to users without extensive graphic design experience. The software uses advanced algorithms to analyze and trace images, resulting in precise and detailed vector paths. Key features include automatic tracing, a variety of output formats, and customization options. Vector Magic is suitable for graphic designers, illustrators, and anyone who needs to convert images into vectors. The software is available for Windows and macOS. Pros include its ease of use, high-quality output, and fast processing times. Limitations may include a higher price point compared to some other vector tracing tools and the potential need for manual adjustments to achieve the desired results.",
+<<<<<<< HEAD
       "img": "/icons/vectormagic.com.webp",
       "alt": "Vector Magic - Design"
+=======
+      "longtail": [
+        "矢量图形设计软件进阶技巧",
+        "Inkscape矢量编辑器高级教程",
+        "Vectornator矢量设计软件进阶教程",
+        "Affinity Designer矢量设计软件进阶教程",
+        "CorelDRAW矢量设计软件进阶教程",
+        "Sketch矢量设计工具进阶教程",
+        "Figma界面设计工具进阶教程",
+        "Gravit Designer矢量设计软件进阶教程",
+        "Vector Magic矢量转换工具进阶教程",
+        "Bohemian Tools SVG编辑器进阶教程"
+      ],
+      "keywords": "矢量图形设计软件进阶技巧,Inkscape矢量编辑器高级教程,Vectornator矢量设计软件进阶教程"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "Bohemian Tools",
@@ -386,8 +530,24 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "Bohemian Tools is a collection of design tools that includes SVG creation and manipulation capabilities. The suite is designed to provide a comprehensive set of tools for creating, editing, and optimizing SVG files. It is suitable for web designers, graphic designers, and anyone who works with SVG graphics. Key features include an SVG editor, a vector tracer, and a shape optimizer. Bohemian Tools offer a user-friendly interface and a range of features to enhance the design process. The suite is available for Windows and macOS. Pros include its versatility, ease of use, and the ability to handle various design tasks within a single platform. Limitations may include a lack of certain advanced features found in dedicated design software and the potential need for additional tools for more complex design work.",
+<<<<<<< HEAD
       "img": "/icons/bohemian-tools.com.webp",
       "alt": "Bohemian Tools - Design"
+=======
+      "longtail": [
+        "Illustrator矢量图形设计教程",
+        "Inkscape矢量编辑器教程",
+        "Vectornator矢量设计软件教程",
+        "Affinity Designer矢量设计软件教程",
+        "CorelDRAW矢量设计软件教程",
+        "Sketch矢量设计工具教程",
+        "Figma界面设计工具教程",
+        "Gravit Designer矢量设计软件教程",
+        "Vector Magic矢量转换工具教程",
+        "Bohemian Tools SVG编辑器教程"
+      ],
+      "keywords": "Illustrator矢量图形设计教程,Inkscape矢量编辑器教程,Vectornator矢量设计软件教程"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "SVG-edit",
@@ -425,8 +585,24 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "SVG-edit is an online SVG editing tool that provides a WYSIWYG (What You See Is What You Get) interface for creating and editing SVG files. It is a web-based application that can be accessed from any device with an internet connection, making it convenient for users who need to work on SVG files from different locations. The tool offers a variety of features for editing SVG graphics, including drawing tools, shape manipulation, and text editing. SVG-edit is suitable for web designers, graphic designers, and anyone who needs to create or modify SVG files. Key features include a simple and intuitive interface, support for a wide range of SVG elements, and the ability to export files in various formats. Pros include its accessibility, ease of use, and the ability to work on designs without installing additional software. Limitations may include limited advanced features compared to dedicated design software and potential performance issues with complex SVG files.",
+<<<<<<< HEAD
       "img": "/icons/svg-edit.org.webp",
       "alt": "SVG-edit - Design"
+=======
+      "longtail": [
+        "SVG-edit 批量处理怎么弄",
+        "SVG-edit 中文乱码解决",
+        "SVG-edit 免费版限制有哪些",
+        "SVG-edit 替代工具推荐",
+        "SVG-edit 新手上手要多久",
+        "SVG-edit Mac 上能用吗",
+        "SVG-edit 导出格式不支持怎么办",
+        "SVG-edit 和同类工具怎么选",
+        "SVG-edit 团队协作怎么用",
+        "SVG-edit 大型企业适用吗"
+      ],
+      "keywords": "SVG-edit 批量处理怎么弄,SVG-edit 中文乱码解决,SVG-edit 免费版限制有哪些"
+>>>>>>> origin/temp-crawl
     }
   ]
 }

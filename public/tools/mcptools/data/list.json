@@ -36,8 +36,24 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "TensorFlow is an open-source machine learning framework developed by Google Brain team. It is designed to be flexible and efficient for a wide range of tasks, from basic data analysis to complex deep learning models. Key features include support for both CPU and GPU acceleration, a flexible architecture for defining computational graphs, and a wide range of pre-trained models. TensorFlow is suitable for researchers, data scientists, and developers looking to build and deploy machine learning models. Pros include its scalability, robustness, and extensive community support. Limitations may include a steep learning curve and a more complex setup process for beginners.",
+<<<<<<< HEAD
       "img": "/icons/tensorflow.org.webp",
       "alt": "TensorFlow - AI Guide"
+=======
+      "longtail": [
+        "TensorFlow 批量处理怎么弄",
+        "TensorFlow 中文乱码解决",
+        "TensorFlow 免费版限制有哪些",
+        "TensorFlow 替代工具推荐",
+        "TensorFlow 新手上手要多久",
+        "TensorFlow Mac 上能用吗",
+        "TensorFlow 导出格式不支持怎么办",
+        "TensorFlow 和同类工具怎么选",
+        "TensorFlow 团队协作怎么用",
+        "TensorFlow 大型企业适用吗"
+      ],
+      "keywords": "TensorFlow 批量处理怎么弄,TensorFlow 中文乱码解决,TensorFlow 免费版限制有哪些"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "PyTorch",
@@ -74,8 +90,24 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "PyTorch is an open-source machine learning library based on the Torch library, developed by Facebook's AI Research lab. It is known for its ease of use and dynamic computation graph, making it a popular choice for AI research and development. Key features include automatic differentiation, support for both CPU and GPU, and a wide range of pre-trained models. PyTorch is ideal for researchers and developers who want to prototype and experiment with machine learning models quickly. Pros include its intuitive interface and flexibility. Limitations may include less extensive community support compared to TensorFlow and potential performance issues for large-scale models.",
+<<<<<<< HEAD
       "img": "/icons/pytorch.org.webp",
       "alt": "PyTorch - AI Guide"
+=======
+      "longtail": [
+        "PyTorch 批量处理怎么弄",
+        "PyTorch 中文乱码解决",
+        "PyTorch 免费版限制有哪些",
+        "PyTorch 替代工具推荐",
+        "PyTorch 新手上手要多久",
+        "PyTorch Mac 上能用吗",
+        "PyTorch 导出格式不支持怎么办",
+        "PyTorch 和同类工具怎么选",
+        "PyTorch 团队协作怎么用",
+        "PyTorch 大型企业适用吗"
+      ],
+      "keywords": "PyTorch 批量处理怎么弄,PyTorch 中文乱码解决,PyTorch 免费版限制有哪些"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "Hugging Face Transformers",
@@ -113,8 +145,24 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "Hugging Face Transformers is a library of state-of-the-art pre-trained models for natural language processing (NLP), developed by Hugging Face. It provides a wide range of models for tasks such as text classification, language modeling, and translation. Key features include ease of use, compatibility with popular machine learning frameworks like PyTorch and TensorFlow, and a vast repository of pre-trained models. The tool is suitable for NLP researchers, developers, and data scientists. Pros include its user-friendly interface and extensive model coverage. Limitations may include the need for a strong understanding of NLP to fully leverage its capabilities and potential performance bottlenecks for very large models.",
+<<<<<<< HEAD
       "img": "/icons/huggingface.co.webp",
       "alt": "Hugging Face Transformers - AI Guide"
+=======
+      "longtail": [
+        "Hugging Face Transformers 批量处理怎么弄",
+        "Hugging Face Transformers 中文乱码解决",
+        "Hugging Face Transformers 免费版限制有哪些",
+        "Hugging Face Transformers 替代工具推荐",
+        "Hugging Face Transformers 新手上手要多久",
+        "Hugging Face Transformers Mac 上能用吗",
+        "Hugging Face Transformers 导出格式不支持怎么办",
+        "Hugging Face Transformers 和同类工具怎么选",
+        "Hugging Face Transformers 团队协作怎么用",
+        "Hugging Face Transformers 大型企业适用吗"
+      ],
+      "keywords": "Hugging Face Transformers 批量处理怎么弄,Hugging Face Transformers 中文乱码解决,Hugging Face Transformers 免费版限制有哪些"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "spaCy",
@@ -152,8 +200,24 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "spaCy is an industrial-strength natural language processing (NLP) library for Python. It is designed for speed, accuracy, and ease of use, making it suitable for a wide range of NLP tasks, from tokenization to named entity recognition. Key features include a powerful pipeline for text processing, pre-trained models for various languages, and an easy-to-use API. spaCy is ideal for developers and data scientists who need to integrate NLP capabilities into their applications. Pros include its speed and ease of use. Limitations may include a steeper learning curve compared to other NLP libraries and a less extensive range of pre-trained models compared to some competitors.",
+<<<<<<< HEAD
       "img": "/icons/spacy.io.webp",
       "alt": "spaCy - AI Guide"
+=======
+      "longtail": [
+        "spaCy 批量处理怎么弄",
+        "spaCy 中文乱码解决",
+        "spaCy 免费版限制有哪些",
+        "spaCy 替代工具推荐",
+        "spaCy 新手上手要多久",
+        "spaCy Mac 上能用吗",
+        "spaCy 导出格式不支持怎么办",
+        "spaCy 和同类工具怎么选",
+        "spaCy 团队协作怎么用",
+        "spaCy 大型企业适用吗"
+      ],
+      "keywords": "spaCy 批量处理怎么弄,spaCy 中文乱码解决,spaCy 免费版限制有哪些"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "OpenAI GPT-3",
@@ -191,8 +255,24 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "OpenAI GPT-3 is the third generation of OpenAI's GPT language models, known for its ability to generate human-like text. It is a massive neural network with 175 billion parameters, capable of performing a wide range of natural language tasks, from translation to summarization. Key features include its vast knowledge base, ability to generate coherent and contextually appropriate text, and support for various programming languages. OpenAI GPT-3 is suitable for developers, researchers, and businesses looking to leverage advanced language generation capabilities. Pros include its impressive performance and wide range of applications. Limitations may include its complexity, high computational requirements, and potential ethical concerns related to its use.",
+<<<<<<< HEAD
       "img": "/icons/openai.com.webp",
       "alt": "OpenAI GPT-3 - AI Guide"
+=======
+      "longtail": [
+        "OpenAI GPT-3 批量处理怎么弄",
+        "OpenAI GPT-3 中文乱码解决",
+        "OpenAI GPT-3 免费版限制有哪些",
+        "OpenAI GPT-3 替代工具推荐",
+        "OpenAI GPT-3 新手上手要多久",
+        "OpenAI GPT-3 Mac 上能用吗",
+        "OpenAI GPT-3 导出格式不支持怎么办",
+        "OpenAI GPT-3 和同类工具怎么选",
+        "OpenAI GPT-3 团队协作怎么用",
+        "OpenAI GPT-3 大型企业适用吗"
+      ],
+      "keywords": "OpenAI GPT-3 批量处理怎么弄,OpenAI GPT-3 中文乱码解决,OpenAI GPT-3 免费版限制有哪些"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "BERT",
@@ -231,8 +311,24 @@
         "Step: Troubleshooting\nFailing the first local deploy is normal. Common issues:\n1. Dependency version mismatch → use the Python/Node version the repo recommends;\n2. Key not working → check your environment variables;\n3. Cannot reach the model API → switch mirror or provider.\nTip:\nSee more examples in \"Related tutorials\" below, or click \"Visit official site\"."
       ],
       "detail": "BERT (Bidirectional Encoder Representations from Transformers) is a pre-trained language representation model developed by Google. It is designed to understand the context of words in a sentence, making it highly effective for various NLP tasks. Key features include its ability to pre-train on a large corpus of text and fine-tune on specific tasks, and its support for both token-level and sentence-level representations. BERT is suitable for researchers, developers, and data scientists working on NLP tasks. Pros include its strong performance on a wide range of NLP tasks and its ease of integration into existing systems. Limitations may include the need for significant computational resources for training and the complexity of fine-tuning for specific tasks.",
+<<<<<<< HEAD
       "img": "/icons/github.com.webp",
       "alt": "BERT - AI Guide"
+=======
+      "longtail": [
+        "BERT 批量处理怎么弄",
+        "BERT 中文乱码解决",
+        "BERT 免费版限制有哪些",
+        "BERT 替代工具推荐",
+        "BERT 新手上手要多久",
+        "BERT Mac 上能用吗",
+        "BERT 导出格式不支持怎么办",
+        "BERT 和同类工具怎么选",
+        "BERT 团队协作怎么用",
+        "BERT 大型企业适用吗"
+      ],
+      "keywords": "BERT 批量处理怎么弄,BERT 中文乱码解决,BERT 免费版限制有哪些"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "Prophet",
@@ -270,8 +366,24 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "Prophet is an open-source tool designed to forecast time series data. It is particularly effective for data that has strong seasonal effects and several cycles per year. Key features of Prophet include automatic handling of daily, weekly, and yearly seasonality, as well as the ability to model multiple yearly seasonality patterns. It is designed to be easy to use and extend, with a Python interface and a wide range of customization options. Prophet is suitable for a variety of applications, such as demand forecasting, inventory planning, and financial analysis. It is widely used in data science and business intelligence teams. Pros of Prophet include its robustness in handling complex time series data and its user-friendly interface. Limitations include the need for a significant amount of historical data to accurately forecast future trends and the complexity of setting up and tuning the model for optimal performance.",
+<<<<<<< HEAD
       "img": "/icons/facebook.github.io.webp",
       "alt": "Prophet - AI Guide"
+=======
+      "longtail": [
+        "Prophet 批量处理怎么弄",
+        "Prophet 中文乱码解决",
+        "Prophet 免费版限制有哪些",
+        "Prophet 替代工具推荐",
+        "Prophet 新手上手要多久",
+        "Prophet Mac 上能用吗",
+        "Prophet 导出格式不支持怎么办",
+        "Prophet 和同类工具怎么选",
+        "Prophet 团队协作怎么用",
+        "Prophet 大型企业适用吗"
+      ],
+      "keywords": "Prophet 批量处理怎么弄,Prophet 中文乱码解决,Prophet 免费版限制有哪些"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "Kubeflow",
@@ -308,8 +420,24 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "Kubeflow is an open-source machine learning platform designed for Kubernetes. It simplifies the deployment and management of machine learning workloads on Kubernetes, making it easier for data scientists and engineers to build, train, and deploy machine learning models at scale. Key features of Kubeflow include a user-friendly web interface, integration with popular machine learning frameworks like TensorFlow and PyTorch, and seamless scaling of workloads. It is particularly well-suited for organizations that already use Kubernetes for their containerized applications. Kubeflow is ideal for data science teams looking to leverage the power of Kubernetes to manage their machine learning workflows. Pros of Kubeflow include its scalability and ease of integration with existing Kubernetes infrastructure. Limitations include the steep learning curve for those unfamiliar with Kubernetes and the complexity of setting up and configuring the platform.",
+<<<<<<< HEAD
       "img": "/icons/kubeflow.org.webp",
       "alt": "Kubeflow - AI Guide"
+=======
+      "longtail": [
+        "Kubeflow 批量处理怎么弄",
+        "Kubeflow 中文乱码解决",
+        "Kubeflow 免费版限制有哪些",
+        "Kubeflow 替代工具推荐",
+        "Kubeflow 新手上手要多久",
+        "Kubeflow Mac 上能用吗",
+        "Kubeflow 导出格式不支持怎么办",
+        "Kubeflow 和同类工具怎么选",
+        "Kubeflow 团队协作怎么用",
+        "Kubeflow 大型企业适用吗"
+      ],
+      "keywords": "Kubeflow 批量处理怎么弄,Kubeflow 中文乱码解决,Kubeflow 免费版限制有哪些"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "Databricks",
@@ -347,8 +475,24 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "Databricks is a unified data analytics platform designed for data science teams. It combines data engineering, data science, and machine learning capabilities in a single, collaborative environment. Key features of Databricks include a powerful data processing engine, support for popular data science tools and languages, and advanced analytics capabilities. It is designed to facilitate collaboration between data scientists, data engineers, and business analysts. Databricks is suitable for organizations of all sizes, from small startups to large enterprises. Pros of Databricks include its robust data processing capabilities and its focus on collaboration. Limitations include the potential for high costs, especially for large-scale deployments, and the complexity of managing a platform with many features and tools.",
+<<<<<<< HEAD
       "img": "/icons/databricks.com.webp",
       "alt": "Databricks - AI Guide"
+=======
+      "longtail": [
+        "Databricks 批量处理怎么弄",
+        "Databricks 中文乱码解决",
+        "Databricks 免费版限制有哪些",
+        "Databricks 替代工具推荐",
+        "Databricks 新手上手要多久",
+        "Databricks Mac 上能用吗",
+        "Databricks 导出格式不支持怎么办",
+        "Databricks 和同类工具怎么选",
+        "Databricks 团队协作怎么用",
+        "Databricks 大型企业适用吗"
+      ],
+      "keywords": "Databricks 批量处理怎么弄,Databricks 中文乱码解决,Databricks 免费版限制有哪些"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "Google Cloud AI",
@@ -387,8 +531,24 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "Google Cloud AI provides a suite of AI and machine learning services on the Google Cloud Platform. It offers a wide range of tools and services for building, training, and deploying machine learning models at scale. Key features of Google Cloud AI include pre-trained machine learning models, custom machine learning model training, and AI-powered data analytics. It is designed to be easy to use and integrate with other Google Cloud services. Google Cloud AI is suitable for organizations of all sizes, from startups to large enterprises, that want to leverage AI and machine learning to improve their products and services. Pros of Google Cloud AI include its extensive range of AI services and its seamless integration with other Google Cloud services. Limitations include the potential for high costs, especially for large-scale deployments, and the complexity of managing a platform with many features and services.",
+<<<<<<< HEAD
       "img": "/icons/cloud.google.com.webp",
       "alt": "Google Cloud AI - AI Guide"
+=======
+      "longtail": [
+        "Google Cloud AI 批量处理怎么弄",
+        "Google Cloud AI 中文乱码解决",
+        "Google Cloud AI 免费版限制有哪些",
+        "Google Cloud AI 替代工具推荐",
+        "Google Cloud AI 新手上手要多久",
+        "Google Cloud AI Mac 上能用吗",
+        "Google Cloud AI 导出格式不支持怎么办",
+        "Google Cloud AI 和同类工具怎么选",
+        "Google Cloud AI 团队协作怎么用",
+        "Google Cloud AI 大型企业适用吗"
+      ],
+      "keywords": "Google Cloud AI 批量处理怎么弄,Google Cloud AI 中文乱码解决,Google Cloud AI 免费版限制有哪些"
+>>>>>>> origin/temp-crawl
     }
   ]
 }

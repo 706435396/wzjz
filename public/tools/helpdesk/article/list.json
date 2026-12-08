@@ -12,14 +12,24 @@
         "ticketing system"
       ],
       "category": "Guide",
-      "keywords": "helpdesk implementation, customer support strategy, helpdesk tool selection",
+      "keywords": "helpdesk implementation,customer support strategy,helpdesk tool selection,企业内部客服系统实施步骤,客服系统实施最佳实践,客服系统实施团队组建建议",
       "relatedTools": [
         "Zendesk",
         "Freshdesk"
       ],
       "updated": "2026-08-16",
+<<<<<<< HEAD
       "img": "/icons/cat-Guide.webp",
       "alt": "Implementing a Helpdesk System in Your Organization - Guide"
+=======
+      "longtail": [
+        "企业内部客服系统实施步骤",
+        "客服系统实施最佳实践",
+        "客服系统实施团队组建建议",
+        "客服系统实施成本预算",
+        "客服系统实施效果评估"
+      ]
+>>>>>>> origin/temp-crawl
     },
     {
       "slug": "best-practices-for-helpdesk-tickets-management",
@@ -32,14 +42,24 @@
         "helpdesk automation"
       ],
       "category": "Guide",
-      "keywords": "helpdesk ticket management, ticketing system best practices, customer communication",
+      "keywords": "helpdesk ticket management,ticketing system best practices,customer communication,客服工单管理系统优化策略,客服工单管理最佳实践,客服工单管理软件选型指南",
       "relatedTools": [
         "Jira Service Desk",
         "Freshservice"
       ],
       "updated": "2026-08-16",
+<<<<<<< HEAD
       "img": "/icons/cat-Guide.webp",
       "alt": "Best Practices for Helpdesk Ticket Management - Guide"
+=======
+      "longtail": [
+        "客服工单管理系统优化策略",
+        "客服工单管理最佳实践",
+        "客服工单管理软件选型指南",
+        "客服工单管理培训教程",
+        "客服工单管理常见问题解答"
+      ]
+>>>>>>> origin/temp-crawl
     },
     {
       "slug": "comparing-helpdesk-tools-zendesk-vs-intercom",
@@ -52,14 +72,24 @@
         "Zendesk vs Intercom"
       ],
       "category": "Comparison",
-      "keywords": "Zendesk vs Intercom, helpdesk tool comparison, customer support platform",
+      "keywords": "Zendesk vs Intercom,helpdesk tool comparison,customer support platform,Zendesk 与 Intercom 功能对比,客服工具选型决策指南,跨平台客服工具对比分析",
       "relatedTools": [
         "Zendesk",
         "Intercom"
       ],
       "updated": "2026-08-16",
+<<<<<<< HEAD
       "img": "/icons/cat-Comparison.webp",
       "alt": "Comparing Helpdesk Tools: Zendesk vs Intercom - Comparison"
+=======
+      "longtail": [
+        "Zendesk 与 Intercom 功能对比",
+        "客服工具选型决策指南",
+        "跨平台客服工具对比分析",
+        "客服工具行业应用案例",
+        "客服工具效果评估标准"
+      ]
+>>>>>>> origin/temp-crawl
     },
     {
       "slug": "maximizing-your-helpdesk-efficiency-with-smartsupp",
@@ -72,15 +102,25 @@
         "helpdesk efficiency"
       ],
       "category": "Guide",
-      "keywords": "Smartsupp tutorial, live chat helpdesk, customer support training",
+      "keywords": "Smartsupp tutorial,live chat helpdesk,customer support training,如何提升 Smartsupp 客服效率,客服软件数据可视化应用,Smartsupp 客服软件操作技巧",
       "relatedTools": [
         "Smartsupp",
         "Help Scout",
         "Freshdesk"
       ],
       "updated": "2026-08-16",
+<<<<<<< HEAD
       "img": "/icons/cat-Guide.webp",
       "alt": "Maximizing Your Helpdesk Efficiency with Smartsupp - Guide"
+=======
+      "longtail": [
+        "如何提升 Smartsupp 客服效率",
+        "客服软件数据可视化应用",
+        "Smartsupp 客服软件操作技巧",
+        "客服软件数据分析报告解读",
+        "Smartsupp 客服软件定制化开发"
+      ]
+>>>>>>> origin/temp-crawl
     }
   ]
 }

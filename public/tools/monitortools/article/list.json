@@ -12,13 +12,28 @@
         "website monitoring"
       ],
       "category": "Guide",
-      "keywords": "uptime monitoring, Uptime Robot, website uptime",
+      "keywords": "uptime monitoring,Uptime Robot,website uptime,How to Set Up Uptime Monitoring with Uptime Robot 批量处理怎么弄,How to Set Up Uptime Monitoring with Uptime Robot 中文乱码解决,How to Set Up Uptime Monitoring with Uptime Robot 免费版限制有哪些",
       "relatedTools": [
         "Uptime Robot"
       ],
       "updated": "2026-08-16",
+<<<<<<< HEAD
       "img": "/icons/cat-Guide.webp",
       "alt": "How to Set Up Uptime Monitoring with Uptime Robot - Guide"
+=======
+      "longtail": [
+        "How to Set Up Uptime Monitoring with Uptime Robot 批量处理怎么弄",
+        "How to Set Up Uptime Monitoring with Uptime Robot 中文乱码解决",
+        "How to Set Up Uptime Monitoring with Uptime Robot 免费版限制有哪些",
+        "How to Set Up Uptime Monitoring with Uptime Robot 替代工具推荐",
+        "How to Set Up Uptime Monitoring with Uptime Robot 新手上手要多久",
+        "How to Set Up Uptime Monitoring with Uptime Robot Mac 上能用吗",
+        "How to Set Up Uptime Monitoring with Uptime Robot 导出格式不支持怎么办",
+        "How to Set Up Uptime Monitoring with Uptime Robot 和同类工具怎么选",
+        "How to Set Up Uptime Monitoring with Uptime Robot 团队协作怎么用",
+        "How to Set Up Uptime Monitoring with Uptime Robot 大型企业适用吗"
+      ]
+>>>>>>> origin/temp-crawl
     },
     {
       "slug": "comparing-pingdom-vs-statuspage-for-status-monitoring",
@@ -31,14 +46,29 @@
         "StatusPage.io"
       ],
       "category": "Comparison",
-      "keywords": "status monitoring, Pingdom, StatusPage.io",
+      "keywords": "status monitoring,Pingdom,StatusPage.io,Comparing Pingdom vs StatusPage for Status Monitoring 批量处理怎么弄,Comparing Pingdom vs StatusPage for Status Monitoring 中文乱码解决,Comparing Pingdom vs StatusPage for Status Monitoring 免费版限制有哪些",
       "relatedTools": [
         "Pingdom",
         "StatusPage.io"
       ],
       "updated": "2026-08-16",
+<<<<<<< HEAD
       "img": "/icons/cat-Comparison.webp",
       "alt": "Comparing Pingdom vs StatusPage for Status Monitoring - Comparison"
+=======
+      "longtail": [
+        "Comparing Pingdom vs StatusPage for Status Monitoring 批量处理怎么弄",
+        "Comparing Pingdom vs StatusPage for Status Monitoring 中文乱码解决",
+        "Comparing Pingdom vs StatusPage for Status Monitoring 免费版限制有哪些",
+        "Comparing Pingdom vs StatusPage for Status Monitoring 替代工具推荐",
+        "Comparing Pingdom vs StatusPage for Status Monitoring 新手上手要多久",
+        "Comparing Pingdom vs StatusPage for Status Monitoring Mac 上能用吗",
+        "Comparing Pingdom vs StatusPage for Status Monitoring 导出格式不支持怎么办",
+        "Comparing Pingdom vs StatusPage for Status Monitoring 和同类工具怎么选",
+        "Comparing Pingdom vs StatusPage for Status Monitoring 团队协作怎么用",
+        "Comparing Pingdom vs StatusPage for Status Monitoring 大型企业适用吗"
+      ]
+>>>>>>> origin/temp-crawl
     },
     {
       "slug": "monitor-your-infrastructure-with-monitis-and-nagios",
@@ -51,14 +81,29 @@
         "Nagios"
       ],
       "category": "Guide",
-      "keywords": "infrastructure monitoring, Monitis, Nagios",
+      "keywords": "infrastructure monitoring,Monitis,Nagios,Monitor Your Infrastructure with Monitis and Nagios 批量处理怎么弄,Monitor Your Infrastructure with Monitis and Nagios 中文乱码解决,Monitor Your Infrastructure with Monitis and Nagios 免费版限制有哪些",
       "relatedTools": [
         "Monitis",
         "Nagios"
       ],
       "updated": "2026-08-16",
+<<<<<<< HEAD
       "img": "/icons/cat-Guide.webp",
       "alt": "Monitor Your Infrastructure with Monitis and Nagios - Guide"
+=======
+      "longtail": [
+        "Monitor Your Infrastructure with Monitis and Nagios 批量处理怎么弄",
+        "Monitor Your Infrastructure with Monitis and Nagios 中文乱码解决",
+        "Monitor Your Infrastructure with Monitis and Nagios 免费版限制有哪些",
+        "Monitor Your Infrastructure with Monitis and Nagios 替代工具推荐",
+        "Monitor Your Infrastructure with Monitis and Nagios 新手上手要多久",
+        "Monitor Your Infrastructure with Monitis and Nagios Mac 上能用吗",
+        "Monitor Your Infrastructure with Monitis and Nagios 导出格式不支持怎么办",
+        "Monitor Your Infrastructure with Monitis and Nagios 和同类工具怎么选",
+        "Monitor Your Infrastructure with Monitis and Nagios 团队协作怎么用",
+        "Monitor Your Infrastructure with Monitis and Nagios 大型企业适用吗"
+      ]
+>>>>>>> origin/temp-crawl
     },
     {
       "slug": "using-zabbix-for-comprehensive-server-and-network-monitoring",
@@ -71,13 +116,28 @@
         "Zabbix"
       ],
       "category": "Guide",
-      "keywords": "server monitoring, network monitoring, Zabbix",
+      "keywords": "server monitoring,network monitoring,Zabbix,Using Zabbix for Comprehensive Server and Network Monitoring 批量处理怎么弄,Using Zabbix for Comprehensive Server and Network Monitoring 中文乱码解决,Using Zabbix for Comprehensive Server and Network Monitoring 免费版限制有哪些",
       "relatedTools": [
         "Zabbix"
       ],
       "updated": "2026-08-16",
+<<<<<<< HEAD
       "img": "/icons/cat-Guide.webp",
       "alt": "Using Zabbix for Comprehensive Server and Network Monitoring - Guide"
+=======
+      "longtail": [
+        "Using Zabbix for Comprehensive Server and Network Monitoring 批量处理怎么弄",
+        "Using Zabbix for Comprehensive Server and Network Monitoring 中文乱码解决",
+        "Using Zabbix for Comprehensive Server and Network Monitoring 免费版限制有哪些",
+        "Using Zabbix for Comprehensive Server and Network Monitoring 替代工具推荐",
+        "Using Zabbix for Comprehensive Server and Network Monitoring 新手上手要多久",
+        "Using Zabbix for Comprehensive Server and Network Monitoring Mac 上能用吗",
+        "Using Zabbix for Comprehensive Server and Network Monitoring 导出格式不支持怎么办",
+        "Using Zabbix for Comprehensive Server and Network Monitoring 和同类工具怎么选",
+        "Using Zabbix for Comprehensive Server and Network Monitoring 团队协作怎么用",
+        "Using Zabbix for Comprehensive Server and Network Monitoring 大型企业适用吗"
+      ]
+>>>>>>> origin/temp-crawl
     }
   ]
 }

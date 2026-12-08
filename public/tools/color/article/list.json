@@ -12,14 +12,29 @@
         "color palette"
       ],
       "category": "Guide",
-      "keywords": "Adobe Color, web design, color palette, design tool",
+      "keywords": "Adobe Color,web design,color palette,design tool,How to Use Adobe Color for Web Design 批量处理怎么弄,How to Use Adobe Color for Web Design 中文乱码解决,How to Use Adobe Color for Web Design 免费版限制有哪些",
       "relatedTools": [
         "Adobe Color",
         "Coolors"
       ],
       "updated": "2026-08-16",
+<<<<<<< HEAD
       "img": "/icons/cat-Guide.webp",
       "alt": "How to Use Adobe Color for Web Design - Guide"
+=======
+      "longtail": [
+        "How to Use Adobe Color for Web Design 批量处理怎么弄",
+        "How to Use Adobe Color for Web Design 中文乱码解决",
+        "How to Use Adobe Color for Web Design 免费版限制有哪些",
+        "How to Use Adobe Color for Web Design 替代工具推荐",
+        "How to Use Adobe Color for Web Design 新手上手要多久",
+        "How to Use Adobe Color for Web Design Mac 上能用吗",
+        "How to Use Adobe Color for Web Design 导出格式不支持怎么办",
+        "How to Use Adobe Color for Web Design 和同类工具怎么选",
+        "How to Use Adobe Color for Web Design 团队协作怎么用",
+        "How to Use Adobe Color for Web Design 大型企业适用吗"
+      ]
+>>>>>>> origin/temp-crawl
     },
     {
       "slug": "comparing-color-picker-tools-colorschemer-vs-colorsnapper",
@@ -33,14 +48,29 @@
         "color picker"
       ],
       "category": "Comparison",
-      "keywords": "ColorSchemer, ColorSnapper, color picker tools, comparison",
+      "keywords": "ColorSchemer,ColorSnapper,color picker tools,comparison,Comparing Color Picker Tools: ColorSchemer vs ColorSnapper 批量处理怎么弄,Comparing Color Picker Tools: ColorSchemer vs ColorSnapper 中文乱码解决,Comparing Color Picker Tools: ColorSchemer vs ColorSnapper 免费版限制有哪些",
       "relatedTools": [
         "ColorSchemer",
         "ColorSnapper"
       ],
       "updated": "2026-08-16",
+<<<<<<< HEAD
       "img": "/icons/cat-Comparison.webp",
       "alt": "Comparing Color Picker Tools: ColorSchemer vs ColorSnapper - Comparison"
+=======
+      "longtail": [
+        "Comparing Color Picker Tools: ColorSchemer vs ColorSnapper 批量处理怎么弄",
+        "Comparing Color Picker Tools: ColorSchemer vs ColorSnapper 中文乱码解决",
+        "Comparing Color Picker Tools: ColorSchemer vs ColorSnapper 免费版限制有哪些",
+        "Comparing Color Picker Tools: ColorSchemer vs ColorSnapper 替代工具推荐",
+        "Comparing Color Picker Tools: ColorSchemer vs ColorSnapper 新手上手要多久",
+        "Comparing Color Picker Tools: ColorSchemer vs ColorSnapper Mac 上能用吗",
+        "Comparing Color Picker Tools: ColorSchemer vs ColorSnapper 导出格式不支持怎么办",
+        "Comparing Color Picker Tools: ColorSchemer vs ColorSnapper 和同类工具怎么选",
+        "Comparing Color Picker Tools: ColorSchemer vs ColorSnapper 团队协作怎么用",
+        "Comparing Color Picker Tools: ColorSchemer vs ColorSnapper 大型企业适用吗"
+      ]
+>>>>>>> origin/temp-crawl
     },
     {
       "slug": "mastering-color-harmony-with-paletton",
@@ -54,14 +84,29 @@
         "design tool"
       ],
       "category": "Guide",
-      "keywords": "Paletton, color harmony, palette creation, design tool",
+      "keywords": "Paletton,color harmony,palette creation,design tool,Mastering Color Harmony with Paletton 批量处理怎么弄,Mastering Color Harmony with Paletton 中文乱码解决,Mastering Color Harmony with Paletton 免费版限制有哪些",
       "relatedTools": [
         "Paletton",
         "Adobe Color"
       ],
       "updated": "2026-08-16",
+<<<<<<< HEAD
       "img": "/icons/cat-Guide.webp",
       "alt": "Mastering Color Harmony with Paletton - Guide"
+=======
+      "longtail": [
+        "Mastering Color Harmony with Paletton 批量处理怎么弄",
+        "Mastering Color Harmony with Paletton 中文乱码解决",
+        "Mastering Color Harmony with Paletton 免费版限制有哪些",
+        "Mastering Color Harmony with Paletton 替代工具推荐",
+        "Mastering Color Harmony with Paletton 新手上手要多久",
+        "Mastering Color Harmony with Paletton Mac 上能用吗",
+        "Mastering Color Harmony with Paletton 导出格式不支持怎么办",
+        "Mastering Color Harmony with Paletton 和同类工具怎么选",
+        "Mastering Color Harmony with Paletton 团队协作怎么用",
+        "Mastering Color Harmony with Paletton 大型企业适用吗"
+      ]
+>>>>>>> origin/temp-crawl
     },
     {
       "slug": "best-color-picker-tools-for-chrome-users",
@@ -75,13 +120,28 @@
         "design tool"
       ],
       "category": "Guide",
-      "keywords": "Chrome, color picker, browser extension, design tool",
+      "keywords": "Chrome,color picker,browser extension,design tool,Best Color Picker Tools for Chrome Users 批量处理怎么弄,Best Color Picker Tools for Chrome Users 中文乱码解决,Best Color Picker Tools for Chrome Users 免费版限制有哪些",
       "relatedTools": [
         "ColorZilla for Chrome"
       ],
       "updated": "2026-08-16",
+<<<<<<< HEAD
       "img": "/icons/cat-Guide.webp",
       "alt": "Best Color Picker Tools for Chrome Users - Guide"
+=======
+      "longtail": [
+        "Best Color Picker Tools for Chrome Users 批量处理怎么弄",
+        "Best Color Picker Tools for Chrome Users 中文乱码解决",
+        "Best Color Picker Tools for Chrome Users 免费版限制有哪些",
+        "Best Color Picker Tools for Chrome Users 替代工具推荐",
+        "Best Color Picker Tools for Chrome Users 新手上手要多久",
+        "Best Color Picker Tools for Chrome Users Mac 上能用吗",
+        "Best Color Picker Tools for Chrome Users 导出格式不支持怎么办",
+        "Best Color Picker Tools for Chrome Users 和同类工具怎么选",
+        "Best Color Picker Tools for Chrome Users 团队协作怎么用",
+        "Best Color Picker Tools for Chrome Users 大型企业适用吗"
+      ]
+>>>>>>> origin/temp-crawl
     }
   ]
 }

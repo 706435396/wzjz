@@ -13,14 +13,29 @@
         "amazon polly"
       ],
       "category": "comparison",
-      "keywords": "text to speech, google cloud text to speech, amazon polly, comparison",
+      "keywords": "text to speech,google cloud text to speech,amazon polly,comparison,Comparing Google Cloud Text-to-Speech and Amazon Polly 批量处理怎么弄,Comparing Google Cloud Text-to-Speech and Amazon Polly 中文乱码解决,Comparing Google Cloud Text-to-Speech and Amazon Polly 免费版限制有哪些",
       "relatedTools": [
         "Google Cloud Text-to-Speech",
         "Amazon Polly"
       ],
       "updated": "2026-08-16",
+<<<<<<< HEAD
       "img": "/icons/cat-comparison.webp",
       "alt": "Comparing Google Cloud Text-to-Speech and Amazon Polly - comparison"
+=======
+      "longtail": [
+        "Comparing Google Cloud Text-to-Speech and Amazon Polly 批量处理怎么弄",
+        "Comparing Google Cloud Text-to-Speech and Amazon Polly 中文乱码解决",
+        "Comparing Google Cloud Text-to-Speech and Amazon Polly 免费版限制有哪些",
+        "Comparing Google Cloud Text-to-Speech and Amazon Polly 替代工具推荐",
+        "Comparing Google Cloud Text-to-Speech and Amazon Polly 新手上手要多久",
+        "Comparing Google Cloud Text-to-Speech and Amazon Polly Mac 上能用吗",
+        "Comparing Google Cloud Text-to-Speech and Amazon Polly 导出格式不支持怎么办",
+        "Comparing Google Cloud Text-to-Speech and Amazon Polly 和同类工具怎么选",
+        "Comparing Google Cloud Text-to-Speech and Amazon Polly 团队协作怎么用",
+        "Comparing Google Cloud Text-to-Speech and Amazon Polly 大型企业适用吗"
+      ]
+>>>>>>> origin/temp-crawl
     },
     {
       "slug": "how-to-improve-the-quality-of-your-text-to-speech-output",
@@ -35,14 +50,29 @@
         "amazon polly"
       ],
       "category": "guide",
-      "keywords": "text to speech, quality improvement, google cloud text to speech, amazon polly",
+      "keywords": "text to speech,quality improvement,google cloud text to speech,amazon polly,How to Improve the Quality of Your Text-to-Speech Output 批量处理怎么弄,How to Improve the Quality of Your Text-to-Speech Output 中文乱码解决,How to Improve the Quality of Your Text-to-Speech Output 免费版限制有哪些",
       "relatedTools": [
         "Google Cloud Text-to-Speech",
         "Amazon Polly"
       ],
       "updated": "2026-08-16",
+<<<<<<< HEAD
       "img": "/icons/cat-guide.webp",
       "alt": "How to Improve the Quality of Your Text-to-Speech Output - guide"
+=======
+      "longtail": [
+        "How to Improve the Quality of Your Text-to-Speech Output 批量处理怎么弄",
+        "How to Improve the Quality of Your Text-to-Speech Output 中文乱码解决",
+        "How to Improve the Quality of Your Text-to-Speech Output 免费版限制有哪些",
+        "How to Improve the Quality of Your Text-to-Speech Output 替代工具推荐",
+        "How to Improve the Quality of Your Text-to-Speech Output 新手上手要多久",
+        "How to Improve the Quality of Your Text-to-Speech Output Mac 上能用吗",
+        "How to Improve the Quality of Your Text-to-Speech Output 导出格式不支持怎么办",
+        "How to Improve the Quality of Your Text-to-Speech Output 和同类工具怎么选",
+        "How to Improve the Quality of Your Text-to-Speech Output 团队协作怎么用",
+        "How to Improve the Quality of Your Text-to-Speech Output 大型企业适用吗"
+      ]
+>>>>>>> origin/temp-crawl
     },
     {
       "slug": "integrate-text-to-speech-into-your-website-with-voximplant",
@@ -56,13 +86,28 @@
         "website integration"
       ],
       "category": "guide",
-      "keywords": "text to speech, website integration, voximplant, text-to-speech api",
+      "keywords": "text to speech,website integration,voximplant,text-to-speech api,Integrate Text-to-Speech into Your Website with Voximplant 批量处理怎么弄,Integrate Text-to-Speech into Your Website with Voximplant 中文乱码解决,Integrate Text-to-Speech into Your Website with Voximplant 免费版限制有哪些",
       "relatedTools": [
         "Voximplant"
       ],
       "updated": "2026-08-16",
+<<<<<<< HEAD
       "img": "/icons/cat-guide.webp",
       "alt": "Integrate Text-to-Speech into Your Website with Voximplant - guide"
+=======
+      "longtail": [
+        "Integrate Text-to-Speech into Your Website with Voximplant 批量处理怎么弄",
+        "Integrate Text-to-Speech into Your Website with Voximplant 中文乱码解决",
+        "Integrate Text-to-Speech into Your Website with Voximplant 免费版限制有哪些",
+        "Integrate Text-to-Speech into Your Website with Voximplant 替代工具推荐",
+        "Integrate Text-to-Speech into Your Website with Voximplant 新手上手要多久",
+        "Integrate Text-to-Speech into Your Website with Voximplant Mac 上能用吗",
+        "Integrate Text-to-Speech into Your Website with Voximplant 导出格式不支持怎么办",
+        "Integrate Text-to-Speech into Your Website with Voximplant 和同类工具怎么选",
+        "Integrate Text-to-Speech into Your Website with Voximplant 团队协作怎么用",
+        "Integrate Text-to-Speech into Your Website with Voximplant 大型企业适用吗"
+      ]
+>>>>>>> origin/temp-crawl
     },
     {
       "slug": "using-ibm-watson-text-to-speech-for-voice-automation",
@@ -76,13 +121,28 @@
         "ibm watson"
       ],
       "category": "guide",
-      "keywords": "text to speech, voice automation, ibm watson text to speech, text-to-speech",
+      "keywords": "text to speech,voice automation,ibm watson text to speech,text-to-speech,Using IBM Watson Text-to-Speech for Voice Automation 批量处理怎么弄,Using IBM Watson Text-to-Speech for Voice Automation 中文乱码解决,Using IBM Watson Text-to-Speech for Voice Automation 免费版限制有哪些",
       "relatedTools": [
         "Google Cloud Text-to-Speech"
       ],
       "updated": "2026-08-16",
+<<<<<<< HEAD
       "img": "/icons/cat-guide.webp",
       "alt": "Using IBM Watson Text-to-Speech for Voice Automation - guide"
+=======
+      "longtail": [
+        "Using IBM Watson Text-to-Speech for Voice Automation 批量处理怎么弄",
+        "Using IBM Watson Text-to-Speech for Voice Automation 中文乱码解决",
+        "Using IBM Watson Text-to-Speech for Voice Automation 免费版限制有哪些",
+        "Using IBM Watson Text-to-Speech for Voice Automation 替代工具推荐",
+        "Using IBM Watson Text-to-Speech for Voice Automation 新手上手要多久",
+        "Using IBM Watson Text-to-Speech for Voice Automation Mac 上能用吗",
+        "Using IBM Watson Text-to-Speech for Voice Automation 导出格式不支持怎么办",
+        "Using IBM Watson Text-to-Speech for Voice Automation 和同类工具怎么选",
+        "Using IBM Watson Text-to-Speech for Voice Automation 团队协作怎么用",
+        "Using IBM Watson Text-to-Speech for Voice Automation 大型企业适用吗"
+      ]
+>>>>>>> origin/temp-crawl
     }
   ]
 }

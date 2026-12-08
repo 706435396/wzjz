@@ -36,8 +36,19 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "Let's Encrypt is an automated, free, and open certificate authority that provides an easy way to obtain and install SSL/TLS certificates for use with web servers. It is designed to enable secure communication over the internet by making it simpler and less expensive to obtain certificates. The tool operates on the ACME protocol, which automates the process of certificate issuance. Key features of Let's Encrypt include automatic certificate renewal, a simple installation process, and compatibility with a wide range of web servers and operating systems. It is ideal for web developers, system administrators, and website owners who want to secure their sites with SSL/TLS without the complexity and cost associated with traditional certificate authorities. While Let's Encrypt significantly reduces the barriers to secure web communication, it may not be suitable for organizations with high security requirements or those that require a more customized certificate issuance process.",
+<<<<<<< HEAD
       "img": "/icons/letsencrypt.org.webp",
       "alt": "Let's Encrypt - Dev"
+=======
+      "longtail": [
+        "Let's Encrypt 免费证书申请步骤",
+        "自动化证书管理工具推荐",
+        "开源证书颁发机构使用技巧",
+        "免费SSL证书配置教程",
+        "Let's Encrypt 与其他CA对比分析"
+      ],
+      "keywords": "Let's Encrypt 免费证书申请步骤,自动化证书管理工具推荐,开源证书颁发机构使用技巧"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "Certbot",
@@ -76,8 +87,19 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "Certbot is a client that automates the process of obtaining and installing TLS/SSL certificates from Let's Encrypt or other certificate authorities. It is designed to be easy to use and integrate into existing workflows, making it an ideal tool for web developers and system administrators. Certbot supports a variety of web servers, including Apache, Nginx, and Microsoft IIS, as well as various operating systems. Key features of Certbot include automated certificate renewal, support for both webroot and standalone challenges, and detailed logging. It is well-suited for organizations of all sizes, from small websites to large enterprise environments, that require automated certificate management. However, Certbot may not be the best choice for those who require extensive customization or who need to manage certificates across multiple domains or services.",
+<<<<<<< HEAD
       "img": "/icons/certbot.eff.org.webp",
       "alt": "Certbot - Dev"
+=======
+      "longtail": [
+        "Certbot 自动化部署指南",
+        "TLS证书自动化申请流程",
+        "Certbot 与 ACME Server 配合使用方法",
+        "Certbot 免费证书申请教程",
+        "Certbot 在企业级应用中的优势"
+      ],
+      "keywords": "Certbot 自动化部署指南,TLS证书自动化申请流程,Certbot 与 ACME Server 配合使用方法"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "OpenSSL",
@@ -115,8 +137,19 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "OpenSSL is a robust, commercial-grade toolset for the Secure Sockets Layer (SSL) and Transport Layer Security (TLS) protocols. It provides a wide range of cryptographic functions, including encryption, decryption, digital signing, and certificate management. OpenSSL is widely used in the industry for securing internet communications and protecting sensitive data. Key features of OpenSSL include support for various cryptographic algorithms, strong security features, and a modular design that allows for easy integration into applications. It is suitable for developers, system administrators, and security professionals who require a versatile tool for implementing SSL/TLS in their systems. However, OpenSSL can be complex to configure and may require significant expertise to use effectively, which can be a limitation for less experienced users.",
+<<<<<<< HEAD
       "img": "/icons/openssl.org.webp",
       "alt": "OpenSSL - Dev"
+=======
+      "longtail": [
+        "OpenSSL 生成自签名证书教程",
+        "SSL协议配置优化技巧",
+        "OpenSSL 在开发环境中的应用案例",
+        "OpenSSL 与其他加密工具对比",
+        "OpenSSL 高级功能使用指南"
+      ],
+      "keywords": "OpenSSL 生成自签名证书教程,SSL协议配置优化技巧,OpenSSL 在开发环境中的应用案例"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "ACME Server",
@@ -156,8 +189,19 @@
         "Step: Troubleshooting\nFailing the first local deploy is normal. Common issues:\n1. Dependency version mismatch → use the Python/Node version the repo recommends;\n2. Key not working → check your environment variables;\n3. Cannot reach the model API → switch mirror or provider.\nTip:\nSee more examples in \"Related tutorials\" below, or click \"Visit official site\"."
       ],
       "detail": "The ACME (Automated Certificate Management Environment) Server is an implementation of the ACME protocol, which is used for automated issuance of TLS certificates. It is designed to work with ACME clients, such as Certbot, to streamline the process of obtaining certificates. The ACME Server is an essential component for organizations that want to automate certificate management and reduce the administrative overhead associated with traditional certificate issuance. Key features of the ACME Server include support for the ACME protocol, integration with various certificate authorities, and a web-based user interface for managing certificates. It is suitable for use in both small and large organizations, from individual web developers to large-scale enterprises. However, the ACME Server may require some configuration and technical expertise to set up and maintain effectively.",
+<<<<<<< HEAD
       "img": "/icons/github.com.webp",
       "alt": "ACME Server - Dev"
+=======
+      "longtail": [
+        "ACME协议服务器搭建教程",
+        "ACME协议证书申请流程",
+        "ACME服务器配置优化方法",
+        "ACME协议在Let's Encrypt中的应用",
+        "ACME服务器与ACME客户端配合使用"
+      ],
+      "keywords": "ACME协议服务器搭建教程,ACME协议证书申请流程,ACME服务器配置优化方法"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "SSL Labs",
@@ -196,8 +240,19 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "SSL Labs is a comprehensive tool for testing the configuration of SSL/TLS enabled web servers. It provides detailed reports on the security and performance of a server's SSL/TLS setup, including information on supported protocols, cipher suites, and security vulnerabilities. SSL Labs is an invaluable resource for web administrators, security professionals, and developers who need to ensure that their web servers are secure and up to date. Key features of SSL Labs include automated testing, comprehensive reports, and integration with other security tools. It is suitable for organizations of all sizes, from small businesses to large enterprises, that need to ensure the security of their web applications. However, SSL Labs primarily focuses on testing SSL/TLS configurations and may not provide deep insights into other aspects of web security.",
+<<<<<<< HEAD
       "img": "/icons/ssllabs.com.webp",
       "alt": "SSL Labs - Dev"
+=======
+      "longtail": [
+        "SSL/TLS配置测试工具推荐",
+        "SSL Labs 测试结果分析",
+        "SSL漏洞检测与修复方法",
+        "SSL Labs 在安全评估中的应用场景",
+        "SSL Labs 与其他测试工具对比"
+      ],
+      "keywords": "SSL/TLS配置测试工具推荐,SSL Labs 测试结果分析,SSL漏洞检测与修复方法"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "Qualys SSL Labs",
@@ -236,8 +291,19 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "Qualys SSL Labs is a specialized tool for assessing the security and performance of SSL/TLS configurations on web servers. It offers detailed vulnerability reports, performance metrics, and recommendations for improvement. Qualys SSL Labs is a valuable resource for organizations that require a thorough analysis of their SSL/TLS infrastructure to identify and mitigate potential risks. Key features of Qualys SSL Labs include automated scanning, in-depth reports, and integration with Qualys' other security products. It is well-suited for both small and large organizations, from individual web developers to large enterprises, that need to ensure the security and performance of their web applications. However, the tool may be overkill for organizations with basic SSL/TLS needs and could be seen as expensive or complex for those with limited security budgets or technical resources.",
+<<<<<<< HEAD
       "img": "/icons/qualys.com.webp",
       "alt": "Qualys SSL Labs - Dev"
+=======
+      "longtail": [
+        "Qualys SSL Labs 漏洞扫描教程",
+        "SSL/TLS安全评估报告解读",
+        "Qualys SSL Labs 在企业安全中的应用",
+        "Qualys SSL Labs 与其他安全工具对比",
+        "Qualys SSL Labs 高级功能使用"
+      ],
+      "keywords": "Qualys SSL Labs 漏洞扫描教程,SSL/TLS安全评估报告解读,Qualys SSL Labs 在企业安全中的应用"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "Comodo CA",
@@ -276,8 +342,19 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "Comodo CA is a leading provider of SSL certificates for secure websites, ensuring that online transactions and data exchanges are protected from cyber threats. Key features include a wide range of certificate types, including domain validated (DV), organization validated (OV), and extended validation (EV) certificates. These certificates are designed to meet the highest standards of security and trust. Comodo CA is suitable for businesses of all sizes, from small startups to large enterprises. It offers a user-friendly interface and robust support services. Pros include its extensive certificate options, competitive pricing, and strong reputation in the industry. Limitations may include a more complex setup process for some certificate types and potential delays in issuance for certain high-assurance certificates.",
+<<<<<<< HEAD
       "img": "/icons/comodo.com.webp",
       "alt": "Comodo CA - Dev"
+=======
+      "longtail": [
+        "Comodo CA 证书申请流程",
+        "Comodo CA 证书类型对比",
+        "Comodo CA 证书价格查询",
+        "Comodo CA 证书在电子商务中的应用",
+        "Comodo CA 证书与其他CA对比"
+      ],
+      "keywords": "Comodo CA 证书申请流程,Comodo CA 证书类型对比,Comodo CA 证书价格查询"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "GeoTrust",
@@ -316,8 +393,19 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "GeoTrust is an SSL certificate authority that offers a comprehensive range of security solutions for websites. The platform provides various types of certificates, including DV, OV, and EV, catering to different security needs. GeoTrust's certificates are trusted by millions of users worldwide, ensuring a high level of trust and credibility for businesses. It is ideal for small to medium-sized businesses, as well as large enterprises. Key features include a straightforward certificate issuance process, reliable customer support, and competitive pricing. Pros include its broad certificate selection, strong brand recognition, and ease of use. Limitations may include a less intuitive user interface for some users and potential longer processing times for certain certificate types.",
+<<<<<<< HEAD
       "img": "/icons/geotrust.com.webp",
       "alt": "GeoTrust - Dev"
+=======
+      "longtail": [
+        "GeoTrust 证书申请指南",
+        "GeoTrust 证书类型介绍",
+        "GeoTrust 证书价格优惠信息",
+        "GeoTrust 证书在在线支付中的应用",
+        "GeoTrust 证书与其他CA对比"
+      ],
+      "keywords": "GeoTrust 证书申请指南,GeoTrust 证书类型介绍,GeoTrust 证书价格优惠信息"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "Symantec",
@@ -356,14 +444,25 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "Symantec, a well-established SSL certificate authority, offers a diverse array of security solutions for websites. The company provides a range of certificate types, from basic domain validation to advanced extended validation, ensuring robust security for online transactions. Symantec's certificates are widely recognized and trusted by users globally, making it a suitable choice for businesses of all sizes. Key features include a user-friendly interface, comprehensive support services, and competitive pricing. Pros include its extensive certificate options, strong brand reputation, and reliable performance. Limitations may include a higher cost compared to some competitors, a more complex setup process for certain certificate types, and potential delays in issuance for high-assurance certificates.",
+<<<<<<< HEAD
       "img": "/icons/symantec.com.webp",
       "alt": "Symantec - Dev"
+=======
+      "longtail": [
+        "Symantec 证书申请流程",
+        "Symantec 证书类型选择",
+        "Symantec 证书价格查询",
+        "Symantec 证书在大型网站中的应用",
+        "Symantec 证书与其他CA对比"
+      ],
+      "keywords": "Symantec 证书申请流程,Symantec 证书类型选择,Symantec 证书价格查询"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "DigiCert",
       "originName": "DigiCert",
       "url": "https://www.digicert.com/ssl-certificates/",
-      "desc": "SSL certificate authority with advanced security solutions",
+      "desc": "提供高级安全方案的SSL证书授权机构",
       "category": "Dev",
       "tags": [
         "ssl",
@@ -396,8 +495,19 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "DigiCert is an SSL certificate authority known for its advanced security solutions. The platform offers a variety of certificate types, including DV, OV, and EV, designed to meet the highest security standards. DigiCert's certificates are trusted by millions of users worldwide, making it a reliable choice for businesses seeking to establish trust with their customers. It is suitable for businesses of all sizes, from small startups to large enterprises. Key features include a streamlined certificate issuance process, robust support services, and competitive pricing. Pros include its advanced security features, strong brand reputation, and extensive certificate options. Limitations may include a higher cost for certain certificate types, a more complex setup process for some users, and potential delays in issuance for high-assurance certificates.",
+<<<<<<< HEAD
       "img": "/icons/digicert.com.webp",
       "alt": "DigiCert - Dev"
+=======
+      "longtail": [
+        "DigiCert 证书申请教程",
+        "DigiCert 证书类型介绍",
+        "DigiCert 证书价格优惠信息",
+        "DigiCert 证书在电子商务中的应用",
+        "DigiCert 证书与其他CA对比"
+      ],
+      "keywords": "DigiCert 证书申请教程,DigiCert 证书类型介绍,DigiCert 证书价格优惠信息"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "GlobalSign",
@@ -436,8 +546,19 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "GlobalSign is an SSL certificate authority specializing in secure online transactions. The platform offers a range of certificate types, including DV, OV, and EV, ensuring that businesses can protect their online interactions with customers. GlobalSign's certificates are trusted by millions of users globally, making it a reliable choice for businesses looking to establish trust. It is suitable for small to medium-sized businesses, as well as large enterprises. Key features include a straightforward certificate issuance process, reliable customer support, and competitive pricing. Pros include its broad certificate selection, strong brand recognition, and ease of use. Limitations may include a less intuitive user interface for some users, potential longer processing times for certain certificate types, and a higher cost for certain advanced certificate features.",
+<<<<<<< HEAD
       "img": "/icons/globalsign.com.webp",
       "alt": "GlobalSign - Dev"
+=======
+      "longtail": [
+        "GlobalSign 证书申请流程",
+        "GlobalSign 证书类型介绍",
+        "GlobalSign 证书价格查询",
+        "GlobalSign 证书在在线支付中的应用",
+        "GlobalSign 证书与其他CA对比"
+      ],
+      "keywords": "GlobalSign 证书申请流程,GlobalSign 证书类型介绍,GlobalSign 证书价格查询"
+>>>>>>> origin/temp-crawl
     }
   ]
 }

@@ -39,8 +39,24 @@
         "Step: 进阶与省钱小技巧\n1. 先看官方 Quick Start / 文档，避免误用高消耗的模型；\n2. 关注免费额度用量，避免超额扣费；\n3. 本页「相关教程」里有国内访问与使用技巧，可继续参考。"
       ],
       "detail": "The SitemapGen tool is a core feature designed to automatically crawl an entire website by inputting the root URL. It generates a standard sitemap.xml file, supporting pagination and the aggregation of indexes from multiple sub-sites. This tool is ideal for website owners and SEO professionals who need an efficient way to create and manage sitemaps, ensuring that search engines can index all relevant pages. Key features include automatic crawling, sitemap.xml generation, pagination support, and multi-sub-site index aggregation. It is suitable for users of all skill levels, from beginners to advanced webmasters. While the tool is highly efficient and user-friendly, it may lack advanced customization options compared to some premium sitemap generators.",
+<<<<<<< HEAD
       "img": "/icons/72tool.com.webp",
       "alt": "站点地图生成器 (SitemapGen) - 站点地图"
+=======
+      "longtail": [
+        "站点地图生成器 (SitemapGen) 批量处理怎么弄",
+        "站点地图生成器 (SitemapGen) 中文乱码解决",
+        "站点地图生成器 (SitemapGen) 免费版限制有哪些",
+        "站点地图生成器 (SitemapGen) 替代工具推荐",
+        "站点地图生成器 (SitemapGen) 新手上手要多久",
+        "站点地图生成器 (SitemapGen) Mac 上能用吗",
+        "站点地图生成器 (SitemapGen) 导出格式不支持怎么办",
+        "站点地图生成器 (SitemapGen) 和同类工具怎么选",
+        "站点地图生成器 (SitemapGen) 团队协作怎么用",
+        "站点地图生成器 (SitemapGen) 大型企业适用吗"
+      ],
+      "keywords": "站点地图生成器 (SitemapGen) 批量处理怎么弄,站点地图生成器 (SitemapGen) 中文乱码解决,站点地图生成器 (SitemapGen) 免费版限制有哪些"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "尖叫青蛙 SEO 爬虫 (Screaming Frog)",
@@ -80,8 +96,24 @@
         "Step: 进阶与省钱小技巧\n1. 先看官方 Quick Start / 文档，避免误用高消耗的模型；\n2. 关注免费额度用量，避免超额扣费；\n3. 本页「相关教程」里有国内访问与使用技巧，可继续参考。"
       ],
       "detail": "Screaming Frog is a desktop SEO spider tool that allows users to crawl websites and analyze their SEO performance. The free version of the tool is capable of crawling up to 500 URLs, exporting a complete sitemap, and providing a detailed SEO issues report. This tool is perfect for SEO professionals, web developers, and digital marketers who need to quickly identify and fix SEO issues. Key features include URL crawling, sitemap generation, SEO issue reporting, and a user-friendly interface. It is suitable for users with varying levels of SEO expertise. However, the free version has limitations in terms of the number of URLs it can crawl, and the full version may be expensive for small businesses.",
+<<<<<<< HEAD
       "img": "/icons/screamingfrog.co.uk.webp",
       "alt": "Screaming Frog SEO Spider - 站点地图"
+=======
+      "longtail": [
+        "尖叫青蛙 SEO 爬虫 (Screaming Frog) 批量处理怎么弄",
+        "尖叫青蛙 SEO 爬虫 (Screaming Frog) 中文乱码解决",
+        "尖叫青蛙 SEO 爬虫 (Screaming Frog) 免费版限制有哪些",
+        "尖叫青蛙 SEO 爬虫 (Screaming Frog) 替代工具推荐",
+        "尖叫青蛙 SEO 爬虫 (Screaming Frog) 新手上手要多久",
+        "尖叫青蛙 SEO 爬虫 (Screaming Frog) Mac 上能用吗",
+        "尖叫青蛙 SEO 爬虫 (Screaming Frog) 导出格式不支持怎么办",
+        "尖叫青蛙 SEO 爬虫 (Screaming Frog) 和同类工具怎么选",
+        "尖叫青蛙 SEO 爬虫 (Screaming Frog) 团队协作怎么用",
+        "尖叫青蛙 SEO 爬虫 (Screaming Frog) 大型企业适用吗"
+      ],
+      "keywords": "尖叫青蛙 SEO 爬虫 (Screaming Frog) 批量处理怎么弄,尖叫青蛙 SEO 爬虫 (Screaming Frog) 中文乱码解决,尖叫青蛙 SEO 爬虫 (Screaming Frog) 免费版限制有哪些"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "Sitemap 生成库 (xml-sitemap)",
@@ -122,8 +154,24 @@
         "Step: 遇到困难看这里\n第一次本地部署失败很正常，常见问题：\n1. 依赖版本不对 → 用仓库推荐的 Python/Node 版本；\n2. Key 没生效 → 检查环境变量是否设置成功；\n3. 网络连不上模型 API → 换国内镜像或换模型商。\nTip:\n本页下方「相关教程」里有更多具体示例，也可点击「访问官网」查看官方文档。"
       ],
       "detail": "The xml-sitemap tool is a Node.js library designed for generating sitemaps. It supports streaming large site maps and extends the protocol to include image and news sitemap formats. This tool is ideal for developers who need to integrate sitemap generation into their web applications. Key features include support for large site maps, streaming capabilities, and image/news sitemap extensions. It is suitable for developers with Node.js experience. While the tool is powerful and flexible, it may require a certain level of technical expertise to set up and use effectively. Additionally, it may not offer the same level of user interface and ease of use as some other sitemap generation tools.",
+<<<<<<< HEAD
       "img": "/icons/github.com.webp",
       "alt": "Sitemap 生成库 (xml-sitemap) - 开发库"
+=======
+      "longtail": [
+        "Sitemap 生成库 (xml-sitemap) 批量处理怎么弄",
+        "Sitemap 生成库 (xml-sitemap) 中文乱码解决",
+        "Sitemap 生成库 (xml-sitemap) 免费版限制有哪些",
+        "Sitemap 生成库 (xml-sitemap) 替代工具推荐",
+        "Sitemap 生成库 (xml-sitemap) 新手上手要多久",
+        "Sitemap 生成库 (xml-sitemap) Mac 上能用吗",
+        "Sitemap 生成库 (xml-sitemap) 导出格式不支持怎么办",
+        "Sitemap 生成库 (xml-sitemap) 和同类工具怎么选",
+        "Sitemap 生成库 (xml-sitemap) 团队协作怎么用",
+        "Sitemap 生成库 (xml-sitemap) 大型企业适用吗"
+      ],
+      "keywords": "Sitemap 生成库 (xml-sitemap) 批量处理怎么弄,Sitemap 生成库 (xml-sitemap) 中文乱码解决,Sitemap 生成库 (xml-sitemap) 免费版限制有哪些"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "谷歌搜索控制台 (Google Search Console)",
@@ -164,8 +212,24 @@
         "Step: 进阶与省钱小技巧\n1. 先看官方 Quick Start / 文档，避免误用高消耗的模型；\n2. 关注免费额度用量，避免超额扣费；\n3. 本页「相关教程」里有国内访问与使用技巧，可继续参考。"
       ],
       "detail": "Google Search Console is an official platform provided by Google for website owners and SEO professionals to submit sitemaps, monitor their website's performance in search results, and diagnose issues. The platform allows users to submit sitemaps, view the number of indexed pages, check the coverage of their site, and receive notifications about potential issues. This tool is essential for anyone looking to improve their website's visibility in Google search results. Key features include sitemap submission, performance tracking, coverage checking, and issue notifications. It is suitable for users of all skill levels, from beginners to advanced SEO experts. However, the tool may not offer as many advanced features as some other SEO tools, and it is limited to Google search results.",
+<<<<<<< HEAD
       "img": "/icons/search.google.com.webp",
       "alt": "Google Search Console - 提交平台"
+=======
+      "longtail": [
+        "谷歌搜索控制台 (Google Search Console) 批量处理怎么弄",
+        "谷歌搜索控制台 (Google Search Console) 中文乱码解决",
+        "谷歌搜索控制台 (Google Search Console) 免费版限制有哪些",
+        "谷歌搜索控制台 (Google Search Console) 替代工具推荐",
+        "谷歌搜索控制台 (Google Search Console) 新手上手要多久",
+        "谷歌搜索控制台 (Google Search Console) Mac 上能用吗",
+        "谷歌搜索控制台 (Google Search Console) 导出格式不支持怎么办",
+        "谷歌搜索控制台 (Google Search Console) 和同类工具怎么选",
+        "谷歌搜索控制台 (Google Search Console) 团队协作怎么用",
+        "谷歌搜索控制台 (Google Search Console) 大型企业适用吗"
+      ],
+      "keywords": "谷歌搜索控制台 (Google Search Console) 批量处理怎么弄,谷歌搜索控制台 (Google Search Console) 中文乱码解决,谷歌搜索控制台 (Google Search Console) 免费版限制有哪些"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "数据索引框架 (Needle)",
@@ -210,13 +274,29 @@
         "Step: 遇到困难看这里\n第一次本地部署失败很正常，常见问题：\n1. 依赖版本不对 → 用仓库推荐的 Python/Node 版本；\n2. Key 没生效 → 检查环境变量是否设置成功；\n3. 网络连不上模型 API → 换国内镜像或换模型商。\nTip:\n本页下方「相关教程」里有更多具体示例，也可点击「访问官网」查看官方文档。"
       ],
       "detail": "Needle is an SEO tool designed to help users quickly improve their website's search engine rankings. It supports both browser and local usage, making it accessible to users with varying levels of SEO expertise. The tool provides a range of features to help users analyze their website's SEO performance, including keyword research, backlink analysis, and on-page optimization suggestions. This tool is ideal for SEO professionals, digital marketers, and website owners who want to optimize their sites for search engines. Key features include keyword research, backlink analysis, on-page optimization, and a user-friendly interface. It is suitable for users who prefer a straightforward and easy-to-use tool. However, Needle may lack some advanced features offered by premium SEO tools, and it may not be as comprehensive as some of its competitors.",
+<<<<<<< HEAD
       "img": "/icons/github.com.webp",
       "alt": "Needle - SEO工具"
+=======
+      "longtail": [
+        "数据索引框架 (Needle) 批量处理怎么弄",
+        "数据索引框架 (Needle) 中文乱码解决",
+        "数据索引框架 (Needle) 免费版限制有哪些",
+        "数据索引框架 (Needle) 替代工具推荐",
+        "数据索引框架 (Needle) 新手上手要多久",
+        "数据索引框架 (Needle) Mac 上能用吗",
+        "数据索引框架 (Needle) 导出格式不支持怎么办",
+        "数据索引框架 (Needle) 和同类工具怎么选",
+        "数据索引框架 (Needle) 团队协作怎么用",
+        "数据索引框架 (Needle) 大型企业适用吗"
+      ],
+      "keywords": "数据索引框架 (Needle) 批量处理怎么弄,数据索引框架 (Needle) 中文乱码解决,数据索引框架 (Needle) 免费版限制有哪些"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "Obsidian 技能插件 (Obsidian Skills)",
       "url": "https://github.com/kepano/obsidian-skills",
-      "desc": "Obsidian Skills 是一款 SEO工具工具，支持在浏览器或本地直接使用，适合想快速上手的用户。",
+      "desc": "Obsidian Skills 是一款便于SEO操作的工具，用户可在浏览器或本地轻松应用，特别适合急于掌握SEO技能的新手。",
       "tags": [
         "SEO工具"
       ],
@@ -256,13 +336,29 @@
         "Step: 遇到困难看这里\n第一次本地部署失败很正常，常见问题：\n1. 依赖版本不对 → 用仓库推荐的 Python/Node 版本；\n2. Key 没生效 → 检查环境变量是否设置成功；\n3. 网络连不上模型 API → 换国内镜像或换模型商。\nTip:\n本页下方「相关教程」里有更多具体示例，也可点击「访问官网」查看官方文档。"
       ],
       "detail": "Obsidian Skills is an SEO tool designed to be used within the Obsidian note-taking app. It provides users with a range of SEO features, including keyword research, backlink analysis, and on-page optimization suggestions. The tool is ideal for users who prefer to manage their SEO tasks within the Obsidian ecosystem. Key features include keyword research, backlink analysis, on-page optimization, and integration with the Obsidian note-taking app. It is suitable for users who are already using Obsidian and want to incorporate SEO into their workflow. While Obsidian Skills offers a unique integration, it may not be as powerful or comprehensive as standalone SEO tools. Additionally, the tool's effectiveness may depend on the user's familiarity with the Obsidian platform.",
+<<<<<<< HEAD
       "img": "/icons/github.com.webp",
       "alt": "Obsidian Skills - SEO工具"
+=======
+      "longtail": [
+        "Obsidian 技能插件 (Obsidian Skills) 批量处理怎么弄",
+        "Obsidian 技能插件 (Obsidian Skills) 中文乱码解决",
+        "Obsidian 技能插件 (Obsidian Skills) 免费版限制有哪些",
+        "Obsidian 技能插件 (Obsidian Skills) 替代工具推荐",
+        "Obsidian 技能插件 (Obsidian Skills) 新手上手要多久",
+        "Obsidian 技能插件 (Obsidian Skills) Mac 上能用吗",
+        "Obsidian 技能插件 (Obsidian Skills) 导出格式不支持怎么办",
+        "Obsidian 技能插件 (Obsidian Skills) 和同类工具怎么选",
+        "Obsidian 技能插件 (Obsidian Skills) 团队协作怎么用",
+        "Obsidian 技能插件 (Obsidian Skills) 大型企业适用吗"
+      ],
+      "keywords": "Obsidian 技能插件 (Obsidian Skills) 批量处理怎么弄,Obsidian 技能插件 (Obsidian Skills) 中文乱码解决,Obsidian 技能插件 (Obsidian Skills) 免费版限制有哪些"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "智能体技能库 (Skills)",
       "url": "https://github.com/anthropics/skills",
-      "desc": "Skills 是一款 SEO工具工具，支持在浏览器或本地直接使用，适合想快速上手的用户。",
+      "desc": "Skills是一款便于快速使用的SEO工具，可在浏览器或本地直接操作，适合寻求便捷体验的用户。",
       "tags": [
         "SEO工具"
       ],
@@ -302,13 +398,29 @@
         "Step: 遇到困难看这里\n第一次本地部署失败很正常，常见问题：\n1. 依赖版本不对 → 用仓库推荐的 Python/Node 版本；\n2. Key 没生效 → 检查环境变量是否设置成功；\n3. 网络连不上模型 API → 换国内镜像或换模型商。\nTip:\n本页下方「相关教程」里有更多具体示例，也可点击「访问官网」查看官方文档。"
       ],
       "detail": "Skills is a versatile SEO tool designed to streamline the optimization process for both beginners and seasoned professionals. This tool allows users to access a comprehensive library of SEO skills directly within their browser or on their local machine. With Skills, users can quickly implement essential SEO strategies such as keyword research, on-page optimization, and backlink analysis. The user-friendly interface ensures that even those without extensive technical knowledge can easily navigate and utilize the tool's features. Key features include a real-time keyword tracker, a backlink monitor, and a content optimization assistant. Skills is particularly beneficial for small to medium-sized businesses, freelance SEO consultants, and digital marketing agencies looking to enhance their SEO capabilities. However, it may lack some advanced features that power users or large-scale operations might require. Its main limitation is that it primarily focuses on basic to intermediate SEO tasks and may not cater to highly complex SEO campaigns.",
+<<<<<<< HEAD
       "img": "/icons/github.com.webp",
       "alt": "Skills - SEO工具"
+=======
+      "longtail": [
+        "智能体技能库 (Skills) 批量处理怎么弄",
+        "智能体技能库 (Skills) 中文乱码解决",
+        "智能体技能库 (Skills) 免费版限制有哪些",
+        "智能体技能库 (Skills) 替代工具推荐",
+        "智能体技能库 (Skills) 新手上手要多久",
+        "智能体技能库 (Skills) Mac 上能用吗",
+        "智能体技能库 (Skills) 导出格式不支持怎么办",
+        "智能体技能库 (Skills) 和同类工具怎么选",
+        "智能体技能库 (Skills) 团队协作怎么用",
+        "智能体技能库 (Skills) 大型企业适用吗"
+      ],
+      "keywords": "智能体技能库 (Skills) 批量处理怎么弄,智能体技能库 (Skills) 中文乱码解决,智能体技能库 (Skills) 免费版限制有哪些"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "短视频自动化 (Holaos)",
       "url": "https://github.com/holaboss-ai/holaOS",
-      "desc": "Holaos 是一款 SEO工具工具，支持在浏览器或本地直接使用，适合想快速上手的用户。",
+      "desc": "Holaos 是一款便于用户在浏览器或本地环境中使用的SEO工具，特别适合寻求快速学习与操作的SEO新手。",
       "tags": [
         "SEO工具"
       ],
@@ -348,13 +460,29 @@
         "Step: 遇到困难看这里\n第一次本地部署失败很正常，常见问题：\n1. 依赖版本不对 → 用仓库推荐的 Python/Node 版本；\n2. Key 没生效 → 检查环境变量是否设置成功；\n3. 网络连不上模型 API → 换国内镜像或换模型商。\nTip:\n本页下方「相关教程」里有更多具体示例，也可点击「访问官网」查看官方文档。"
       ],
       "detail": "Holaos is a powerful SEO tool designed to streamline the process of optimizing video content for search engines. It allows users to easily analyze and enhance their video content to improve visibility and rankings on platforms like YouTube and Vimeo. Key features include video keyword research, SEO score analysis, and automated suggestions for title, description, and tags. Holaos is suitable for content creators, digital marketers, and SEO professionals looking to optimize their video content efficiently. The tool is user-friendly, supporting both browser and local installations, making it accessible for users of all skill levels. While Holaos offers a comprehensive set of features, it may lack advanced customization options for more experienced users.",
+<<<<<<< HEAD
       "img": "/icons/github.com.webp",
       "alt": "Holaos - SEO工具"
+=======
+      "longtail": [
+        "短视频自动化 (Holaos) 批量处理怎么弄",
+        "短视频自动化 (Holaos) 中文乱码解决",
+        "短视频自动化 (Holaos) 免费版限制有哪些",
+        "短视频自动化 (Holaos) 替代工具推荐",
+        "短视频自动化 (Holaos) 新手上手要多久",
+        "短视频自动化 (Holaos) Mac 上能用吗",
+        "短视频自动化 (Holaos) 导出格式不支持怎么办",
+        "短视频自动化 (Holaos) 和同类工具怎么选",
+        "短视频自动化 (Holaos) 团队协作怎么用",
+        "短视频自动化 (Holaos) 大型企业适用吗"
+      ],
+      "keywords": "短视频自动化 (Holaos) 批量处理怎么弄,短视频自动化 (Holaos) 中文乱码解决,短视频自动化 (Holaos) 免费版限制有哪些"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "智能体技能库 (Skills)",
       "url": "https://github.com/google/skills",
-      "desc": "Skills 是一款 SEO工具工具，支持在浏览器或本地直接使用，适合想快速上手的用户。",
+      "desc": "Skills 是一款便于操作的SEO工具，可在浏览器或本地环境直接应用，特别适合寻求快速学习的用户。",
       "tags": [
         "SEO工具"
       ],
@@ -394,13 +522,29 @@
         "Step: 遇到困难看这里\n第一次本地部署失败很正常，常见问题：\n1. 依赖版本不对 → 用仓库推荐的 Python/Node 版本；\n2. Key 没生效 → 检查环境变量是否设置成功；\n3. 网络连不上模型 API → 换国内镜像或换模型商。\nTip:\n本页下方「相关教程」里有更多具体示例，也可点击「访问官网」查看官方文档。"
       ],
       "detail": "Skills is a versatile SEO tool designed to streamline the optimization process for both beginners and seasoned professionals. This tool allows users to access a comprehensive library of SEO skills directly within their browser or on their local machine. With Skills, users can quickly implement essential SEO strategies such as keyword research, on-page optimization, and backlink analysis. The user-friendly interface ensures that even those without extensive technical knowledge can easily navigate and utilize the tool's features. Key features include a real-time keyword tracker, a backlink monitor, and a content optimization assistant. Skills is particularly beneficial for small to medium-sized businesses, freelance SEO consultants, and digital marketing agencies looking to enhance their SEO capabilities. However, it may lack some advanced features that power users or large-scale operations might require. Its main limitation is that it primarily focuses on basic to intermediate SEO tasks and may not cater to highly complex SEO campaigns.",
+<<<<<<< HEAD
       "img": "/icons/github.com.webp",
       "alt": "Skills - SEO工具"
+=======
+      "longtail": [
+        "智能体技能库 (Skills) 批量处理怎么弄",
+        "智能体技能库 (Skills) 中文乱码解决",
+        "智能体技能库 (Skills) 免费版限制有哪些",
+        "智能体技能库 (Skills) 替代工具推荐",
+        "智能体技能库 (Skills) 新手上手要多久",
+        "智能体技能库 (Skills) Mac 上能用吗",
+        "智能体技能库 (Skills) 导出格式不支持怎么办",
+        "智能体技能库 (Skills) 和同类工具怎么选",
+        "智能体技能库 (Skills) 团队协作怎么用",
+        "智能体技能库 (Skills) 大型企业适用吗"
+      ],
+      "keywords": "智能体技能库 (Skills) 批量处理怎么弄,智能体技能库 (Skills) 中文乱码解决,智能体技能库 (Skills) 免费版限制有哪些"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "Ladybird 浏览器 (Ladybird)",
       "url": "https://github.com/LadybirdBrowser/ladybird",
-      "desc": "Ladybird 是一款 SEO工具工具，支持在浏览器或本地直接使用，适合想快速上手的用户。",
+      "desc": "Ladybird 是一款便于使用的SEO工具，可在浏览器或本地直接操作，特别适合急于掌握SEO技能的用户。",
       "tags": [
         "SEO工具"
       ],
@@ -440,13 +584,29 @@
         "Step: 遇到困难看这里\n第一次本地部署失败很正常，常见问题：\n1. 依赖版本不对 → 用仓库推荐的 Python/Node 版本；\n2. Key 没生效 → 检查环境变量是否设置成功；\n3. 网络连不上模型 API → 换国内镜像或换模型商。\nTip:\n本页下方「相关教程」里有更多具体示例，也可点击「访问官网」查看官方文档。"
       ],
       "detail": "Ladybird is a versatile SEO tool that integrates seamlessly with popular web browsers, providing users with a range of features to enhance their SEO efforts. The browser extension allows for quick keyword research, backlink analysis, and site audits directly from the browser. Ladybird is ideal for digital marketers, SEO specialists, and content creators who need a tool that can be used on the go. Its user-friendly interface and real-time insights make it easy to identify SEO opportunities and track progress. The tool supports both local and browser installations, catering to users who prefer a lightweight solution. However, Ladybird may not offer the same depth of analysis as some standalone SEO software.",
+<<<<<<< HEAD
       "img": "/icons/github.com.webp",
       "alt": "Ladybird - SEO工具"
+=======
+      "longtail": [
+        "Ladybird 浏览器 (Ladybird) 批量处理怎么弄",
+        "Ladybird 浏览器 (Ladybird) 中文乱码解决",
+        "Ladybird 浏览器 (Ladybird) 免费版限制有哪些",
+        "Ladybird 浏览器 (Ladybird) 替代工具推荐",
+        "Ladybird 浏览器 (Ladybird) 新手上手要多久",
+        "Ladybird 浏览器 (Ladybird) Mac 上能用吗",
+        "Ladybird 浏览器 (Ladybird) 导出格式不支持怎么办",
+        "Ladybird 浏览器 (Ladybird) 和同类工具怎么选",
+        "Ladybird 浏览器 (Ladybird) 团队协作怎么用",
+        "Ladybird 浏览器 (Ladybird) 大型企业适用吗"
+      ],
+      "keywords": "Ladybird 浏览器 (Ladybird) 批量处理怎么弄,Ladybird 浏览器 (Ladybird) 中文乱码解决,Ladybird 浏览器 (Ladybird) 免费版限制有哪些"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "邮箱账号探测 (Holehe)",
       "url": "https://github.com/megadose/holehe",
-      "desc": "Holehe 是一款 SEO工具工具，支持在浏览器或本地直接使用，适合想快速上手的用户。",
+      "desc": "Holehe 是一款SEO辅助工具，用户可便捷地在浏览器或本地环境中操作，特别适合急于掌握SEO技能的新手。",
       "tags": [
         "SEO工具"
       ],
@@ -486,13 +646,29 @@
         "Step: 遇到困难看这里\n第一次本地部署失败很正常，常见问题：\n1. 依赖版本不对 → 用仓库推荐的 Python/Node 版本；\n2. Key 没生效 → 检查环境变量是否设置成功；\n3. 网络连不上模型 API → 换国内镜像或换模型商。\nTip:\n本页下方「相关教程」里有更多具体示例，也可点击「访问官网」查看官方文档。"
       ],
       "detail": "Holehe is a specialized SEO tool designed to help users discover and verify email addresses associated with websites. This tool is particularly useful for outreach campaigns, lead generation, and networking efforts. Holehe provides accurate email address detection and verification, ensuring that users can reach out to the right contacts. The tool is suitable for sales professionals, marketers, and business developers who need to expand their contact lists and build relationships. Holehe can be used in both browser and local environments, making it convenient for users to integrate into their workflow. While Holehe is effective for email address discovery, it may not offer additional SEO features beyond email verification.",
+<<<<<<< HEAD
       "img": "/icons/github.com.webp",
       "alt": "Holehe - SEO工具"
+=======
+      "longtail": [
+        "邮箱账号探测 (Holehe) 批量处理怎么弄",
+        "邮箱账号探测 (Holehe) 中文乱码解决",
+        "邮箱账号探测 (Holehe) 免费版限制有哪些",
+        "邮箱账号探测 (Holehe) 替代工具推荐",
+        "邮箱账号探测 (Holehe) 新手上手要多久",
+        "邮箱账号探测 (Holehe) Mac 上能用吗",
+        "邮箱账号探测 (Holehe) 导出格式不支持怎么办",
+        "邮箱账号探测 (Holehe) 和同类工具怎么选",
+        "邮箱账号探测 (Holehe) 团队协作怎么用",
+        "邮箱账号探测 (Holehe) 大型企业适用吗"
+      ],
+      "keywords": "邮箱账号探测 (Holehe) 批量处理怎么弄,邮箱账号探测 (Holehe) 中文乱码解决,邮箱账号探测 (Holehe) 免费版限制有哪些"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "自主 AI 智能体 (Prime Agent)",
       "url": "https://github.com/PrimeIntellect-ai/prime-agent",
-      "desc": "Prime Agent 是一款 SEO工具工具，支持在浏览器或本地直接使用，适合想快速上手的用户。",
+      "desc": "Prime Agent 是一款易于操作的SEO工具，可在浏览器或本地环境直接应用，特别适合寻求快速学习使用的用户。",
       "tags": [
         "SEO工具"
       ],
@@ -532,13 +708,29 @@
         "Step: 遇到困难看这里\n第一次本地部署失败很正常，常见问题：\n1. 依赖版本不对 → 用仓库推荐的 Python/Node 版本；\n2. Key 没生效 → 检查环境变量是否设置成功；\n3. 网络连不上模型 API → 换国内镜像或换模型商。\nTip:\n本页下方「相关教程」里有更多具体示例，也可点击「访问官网」查看官方文档。"
       ],
       "detail": "Prime Agent is an innovative AI-powered SEO tool designed to assist users in optimizing their online presence. The tool leverages advanced algorithms to provide personalized SEO recommendations, content suggestions, and keyword insights. Prime Agent is suitable for businesses and individuals looking to automate their SEO processes and stay ahead of the competition. Its AI-driven approach offers a high level of accuracy and efficiency, saving users time and resources. The tool is compatible with both browser and local environments, making it accessible to a wide range of users. However, Prime Agent may require some initial setup and training to fully utilize its capabilities, and it may not be as intuitive for users who are not familiar with AI-driven tools.",
+<<<<<<< HEAD
       "img": "/icons/github.com.webp",
       "alt": "Prime Agent - SEO工具"
+=======
+      "longtail": [
+        "自主 AI 智能体 (Prime Agent) 批量处理怎么弄",
+        "自主 AI 智能体 (Prime Agent) 中文乱码解决",
+        "自主 AI 智能体 (Prime Agent) 免费版限制有哪些",
+        "自主 AI 智能体 (Prime Agent) 替代工具推荐",
+        "自主 AI 智能体 (Prime Agent) 新手上手要多久",
+        "自主 AI 智能体 (Prime Agent) Mac 上能用吗",
+        "自主 AI 智能体 (Prime Agent) 导出格式不支持怎么办",
+        "自主 AI 智能体 (Prime Agent) 和同类工具怎么选",
+        "自主 AI 智能体 (Prime Agent) 团队协作怎么用",
+        "自主 AI 智能体 (Prime Agent) 大型企业适用吗"
+      ],
+      "keywords": "自主 AI 智能体 (Prime Agent) 批量处理怎么弄,自主 AI 智能体 (Prime Agent) 中文乱码解决,自主 AI 智能体 (Prime Agent) 免费版限制有哪些"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "DeepSeek 推理模型 (Deepseek Reasonix)",
       "url": "https://github.com/esengine/DeepSeek-Reasonix",
-      "desc": "Deepseek Reasonix 是一款 SEO工具工具，支持在浏览器或本地直接使用，适合想快速上手的用户。",
+      "desc": "Deepseek Reasonix，作为一款SEO工具，可直接在浏览器或本地运行，便于快速学习的用户使用。",
       "tags": [
         "SEO工具"
       ],
@@ -578,8 +770,24 @@
         "Step: 遇到困难看这里\n第一次本地部署失败很正常，常见问题：\n1. 依赖版本不对 → 用仓库推荐的 Python/Node 版本；\n2. Key 没生效 → 检查环境变量是否设置成功；\n3. 网络连不上模型 API → 换国内镜像或换模型商。\nTip:\n本页下方「相关教程」里有更多具体示例，也可点击「访问官网」查看官方文档。"
       ],
       "detail": "DeepSeek Reasonix is an SEO tool designed to streamline the process of optimizing websites for search engines. It offers a user-friendly interface that allows users to access its features directly through their browser or by downloading the tool to their local device. This tool is particularly suitable for individuals who are looking to quickly improve their website's search engine rankings without the need for extensive technical knowledge. Key features of DeepSeek Reasonix include an automated keyword research tool, which helps users identify the most relevant and high-traffic keywords for their content. It also includes a backlink analysis feature that evaluates the quality and quantity of a website's backlinks, providing insights into potential areas for improvement. The tool is also equipped with a site audit function that scans a website for SEO issues, such as broken links, missing meta tags, and duplicate content. DeepSeek Reasonix is ideal for small to medium-sized businesses, content creators, and SEO professionals who need a comprehensive yet easy-to-use tool to enhance their SEO efforts. While the tool is highly effective and user-friendly, it may lack some advanced features that power users or large-scale businesses might require. Additionally, the depth of analysis provided by DeepSeek Reasonix might not match that of more sophisticated SEO platforms.",
+<<<<<<< HEAD
       "img": "/icons/github.com.webp",
       "alt": "Deepseek Reasonix - SEO工具"
+=======
+      "longtail": [
+        "DeepSeek 推理模型 (Deepseek Reasonix) 批量处理怎么弄",
+        "DeepSeek 推理模型 (Deepseek Reasonix) 中文乱码解决",
+        "DeepSeek 推理模型 (Deepseek Reasonix) 免费版限制有哪些",
+        "DeepSeek 推理模型 (Deepseek Reasonix) 替代工具推荐",
+        "DeepSeek 推理模型 (Deepseek Reasonix) 新手上手要多久",
+        "DeepSeek 推理模型 (Deepseek Reasonix) Mac 上能用吗",
+        "DeepSeek 推理模型 (Deepseek Reasonix) 导出格式不支持怎么办",
+        "DeepSeek 推理模型 (Deepseek Reasonix) 和同类工具怎么选",
+        "DeepSeek 推理模型 (Deepseek Reasonix) 团队协作怎么用",
+        "DeepSeek 推理模型 (Deepseek Reasonix) 大型企业适用吗"
+      ],
+      "keywords": "DeepSeek 推理模型 (Deepseek Reasonix) 批量处理怎么弄,DeepSeek 推理模型 (Deepseek Reasonix) 中文乱码解决,DeepSeek 推理模型 (Deepseek Reasonix) 免费版限制有哪些"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "andrewyng/openworker",
@@ -591,8 +799,24 @@
       "aff": "",
       "affNetwork": "",
       "affCommission": 0,
+<<<<<<< HEAD
       "img": "/icons/github.com.webp",
       "alt": "andrewyng/openworker - SEO工具"
+=======
+      "longtail": [
+        "andrewyng/openworker 批量处理怎么弄",
+        "andrewyng/openworker 中文乱码解决",
+        "andrewyng/openworker 免费版限制有哪些",
+        "andrewyng/openworker 替代工具推荐",
+        "andrewyng/openworker 新手上手要多久",
+        "andrewyng/openworker Mac 上能用吗",
+        "andrewyng/openworker 导出格式不支持怎么办",
+        "andrewyng/openworker 和同类工具怎么选",
+        "andrewyng/openworker 团队协作怎么用",
+        "andrewyng/openworker 大型企业适用吗"
+      ],
+      "keywords": "andrewyng/openworker 批量处理怎么弄,andrewyng/openworker 中文乱码解决,andrewyng/openworker 免费版限制有哪些"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "TauricResearch/TradingAgents",
@@ -604,8 +828,24 @@
       "aff": "",
       "affNetwork": "",
       "affCommission": 0,
+<<<<<<< HEAD
       "img": "/icons/github.com.webp",
       "alt": "TauricResearch/TradingAgents - SEO工具"
+=======
+      "longtail": [
+        "TauricResearch/TradingAgents 批量处理怎么弄",
+        "TauricResearch/TradingAgents 中文乱码解决",
+        "TauricResearch/TradingAgents 免费版限制有哪些",
+        "TauricResearch/TradingAgents 替代工具推荐",
+        "TauricResearch/TradingAgents 新手上手要多久",
+        "TauricResearch/TradingAgents Mac 上能用吗",
+        "TauricResearch/TradingAgents 导出格式不支持怎么办",
+        "TauricResearch/TradingAgents 和同类工具怎么选",
+        "TauricResearch/TradingAgents 团队协作怎么用",
+        "TauricResearch/TradingAgents 大型企业适用吗"
+      ],
+      "keywords": "TauricResearch/TradingAgents 批量处理怎么弄,TauricResearch/TradingAgents 中文乱码解决,TauricResearch/TradingAgents 免费版限制有哪些"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "obra/superpowers",
@@ -617,8 +857,48 @@
       "aff": "",
       "affNetwork": "",
       "affCommission": 0,
+<<<<<<< HEAD
       "img": "/icons/github.com.webp",
       "alt": "obra/superpowers - SEO工具"
+=======
+      "longtail": [
+        "obra/superpowers 批量处理怎么弄",
+        "obra/superpowers 中文乱码解决",
+        "obra/superpowers 免费版限制有哪些",
+        "obra/superpowers 替代工具推荐",
+        "obra/superpowers 新手上手要多久",
+        "obra/superpowers Mac 上能用吗",
+        "obra/superpowers 导出格式不支持怎么办",
+        "obra/superpowers 和同类工具怎么选",
+        "obra/superpowers 团队协作怎么用",
+        "obra/superpowers 大型企业适用吗"
+      ],
+      "keywords": "obra/superpowers 批量处理怎么弄,obra/superpowers 中文乱码解决,obra/superpowers 免费版限制有哪些"
+    },
+    {
+      "name": "toeverything/AFFiNE",
+      "url": "https://github.com/toeverything/AFFiNE",
+      "desc": "There can be more than Notion and Miro. AFFiNE(pronounced [ə",
+      "tags": [],
+      "category": "SEO工具",
+      "updated": "2026-12-05",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0,
+      "longtail": [
+        "toeverything/AFFiNE 批量处理怎么弄",
+        "toeverything/AFFiNE 中文乱码解决",
+        "toeverything/AFFiNE 免费版限制有哪些",
+        "toeverything/AFFiNE 替代工具推荐",
+        "toeverything/AFFiNE 新手上手要多久",
+        "toeverything/AFFiNE Mac 上能用吗",
+        "toeverything/AFFiNE 导出格式不支持怎么办",
+        "toeverything/AFFiNE 和同类工具怎么选",
+        "toeverything/AFFiNE 团队协作怎么用",
+        "toeverything/AFFiNE 大型企业适用吗"
+      ],
+      "keywords": "toeverything/AFFiNE 批量处理怎么弄,toeverything/AFFiNE 中文乱码解决,toeverything/AFFiNE 免费版限制有哪些"
+>>>>>>> origin/temp-crawl
     }
   ]
 }

@@ -37,8 +37,24 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "Puppeteer is a Node library that provides a high-level API to control headless Chrome or Chromium over the DevTools Protocol. It is primarily used for automating web pages for tasks such as web scraping, automated testing, and generating screenshots. Key features include the ability to execute JavaScript in a headless browser, capture screenshots, and interact with web elements. Puppeteer is suitable for developers who need to automate browser actions. It is open-source and has a growing community. Pros include its ease of use, powerful features, and seamless integration with other Node.js tools. Limitations include its dependency on a headless browser, which can be resource-intensive, and the need for additional libraries for parsing and storing data.",
+<<<<<<< HEAD
       "img": "/icons/pptr.dev.webp",
       "alt": "Puppeteer - Dev Guide"
+=======
+      "longtail": [
+        "Puppeteer 批量处理怎么弄",
+        "Puppeteer 中文乱码解决",
+        "Puppeteer 免费版限制有哪些",
+        "Puppeteer 替代工具推荐",
+        "Puppeteer 新手上手要多久",
+        "Puppeteer Mac 上能用吗",
+        "Puppeteer 导出格式不支持怎么办",
+        "Puppeteer 和同类工具怎么选",
+        "Puppeteer 团队协作怎么用",
+        "Puppeteer 大型企业适用吗"
+      ],
+      "keywords": "Puppeteer 批量处理怎么弄,Puppeteer 中文乱码解决,Puppeteer 免费版限制有哪些"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "Octoparse",
@@ -78,8 +94,24 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "Octoparse is a web scraping tool designed for non-programmers to extract data from websites. It provides a user-friendly interface that allows users to define scraping tasks without writing code. Key features include support for various data formats, such as CSV, Excel, and JSON, and the ability to handle dynamic content and JavaScript-rendered pages. Octoparse is suitable for individuals and businesses that need to collect data from the web without technical expertise. It is a cloud-based tool, making it accessible from anywhere. Pros include its ease of use, robust data extraction capabilities, and support for a wide range of websites. Limitations include its subscription-based pricing model and the potential limitations in handling very complex websites.",
+<<<<<<< HEAD
       "img": "/icons/octoparse.com.webp",
       "alt": "Octoparse - Dev Guide"
+=======
+      "longtail": [
+        "Octoparse 批量处理怎么弄",
+        "Octoparse 中文乱码解决",
+        "Octoparse 免费版限制有哪些",
+        "Octoparse 替代工具推荐",
+        "Octoparse 新手上手要多久",
+        "Octoparse Mac 上能用吗",
+        "Octoparse 导出格式不支持怎么办",
+        "Octoparse 和同类工具怎么选",
+        "Octoparse 团队协作怎么用",
+        "Octoparse 大型企业适用吗"
+      ],
+      "keywords": "Octoparse 批量处理怎么弄,Octoparse 中文乱码解决,Octoparse 免费版限制有哪些"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "ParseHub",
@@ -119,8 +151,24 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "ParseHub is an automated web data extraction tool designed for non-programmers. It allows users to create custom scraping tasks by visually selecting elements on a web page. Key features include support for various data formats, such as CSV, Excel, and JSON, and the ability to handle dynamic content and AJAX requests. ParseHub is suitable for individuals and businesses that need to extract data from websites without coding skills. It offers both a desktop application and a cloud-based version. Pros include its ease of use, accurate data extraction, and support for a wide range of websites. Limitations include its learning curve for new users, the potential need for manual adjustments for complex websites, and the subscription-based pricing model.",
+<<<<<<< HEAD
       "img": "/icons/parsehub.com.webp",
       "alt": "ParseHub - Dev Guide"
+=======
+      "longtail": [
+        "ParseHub 批量处理怎么弄",
+        "ParseHub 中文乱码解决",
+        "ParseHub 免费版限制有哪些",
+        "ParseHub 替代工具推荐",
+        "ParseHub 新手上手要多久",
+        "ParseHub Mac 上能用吗",
+        "ParseHub 导出格式不支持怎么办",
+        "ParseHub 和同类工具怎么选",
+        "ParseHub 团队协作怎么用",
+        "ParseHub 大型企业适用吗"
+      ],
+      "keywords": "ParseHub 批量处理怎么弄,ParseHub 中文乱码解决,ParseHub 免费版限制有哪些"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "WebHarvy",
@@ -160,8 +208,24 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "WebHarvy is a robust web scraping software designed to help users effortlessly extract data from websites. It offers a user-friendly interface that simplifies the process of data extraction, making it accessible to both beginners and experienced users. Key features of WebHarvy include support for multiple data formats, such as CSV and Excel, and the ability to handle complex website structures. It also provides advanced filtering options to refine the extracted data. WebHarvy is ideal for businesses and individuals who need to gather large amounts of data from the web for market research, competitive analysis, or data-driven decision-making. While WebHarvy is highly efficient and versatile, it may require some initial setup and configuration to tailor it to specific scraping needs. Additionally, it may face limitations when dealing with websites that employ advanced anti-scraping measures.",
+<<<<<<< HEAD
       "img": "/icons/webharvy.com.webp",
       "alt": "WebHarvy - Dev Guide"
+=======
+      "longtail": [
+        "WebHarvy 批量处理怎么弄",
+        "WebHarvy 中文乱码解决",
+        "WebHarvy 免费版限制有哪些",
+        "WebHarvy 替代工具推荐",
+        "WebHarvy 新手上手要多久",
+        "WebHarvy Mac 上能用吗",
+        "WebHarvy 导出格式不支持怎么办",
+        "WebHarvy 和同类工具怎么选",
+        "WebHarvy 团队协作怎么用",
+        "WebHarvy 大型企业适用吗"
+      ],
+      "keywords": "WebHarvy 批量处理怎么弄,WebHarvy 中文乱码解决,WebHarvy 免费版限制有哪些"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "Apache Nutch",
@@ -199,8 +263,24 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "Apache Nutch is a high-performance, highly scalable open-source web crawler software that enables organizations to build custom search engines. It is designed to handle large-scale web crawling operations, making it suitable for enterprise-level applications. Key features of Apache Nutch include support for distributed crawling, which allows it to scale across multiple machines, and the ability to integrate with Apache Hadoop for efficient data processing. Nutch also offers a variety of plugins for customizing the crawling process, such as handling JavaScript-rendered content and filtering out unwanted pages. It is ideal for developers and IT professionals who require a powerful and customizable web crawling solution. However, Apache Nutch can be complex to set up and maintain, requiring a good understanding of Apache Hadoop and Java. Additionally, its learning curve may be steep for those unfamiliar with the technology stack.",
+<<<<<<< HEAD
       "img": "/icons/nutch.apache.org.webp",
       "alt": "Apache Nutch - Dev Guide"
+=======
+      "longtail": [
+        "Apache Nutch 批量处理怎么弄",
+        "Apache Nutch 中文乱码解决",
+        "Apache Nutch 免费版限制有哪些",
+        "Apache Nutch 替代工具推荐",
+        "Apache Nutch 新手上手要多久",
+        "Apache Nutch Mac 上能用吗",
+        "Apache Nutch 导出格式不支持怎么办",
+        "Apache Nutch 和同类工具怎么选",
+        "Apache Nutch 团队协作怎么用",
+        "Apache Nutch 大型企业适用吗"
+      ],
+      "keywords": "Apache Nutch 批量处理怎么弄,Apache Nutch 中文乱码解决,Apache Nutch 免费版限制有哪些"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "Celery",
@@ -238,8 +318,24 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "Celery is an asynchronous task queue/job queue based on distributed message passing. It is designed to handle large volumes of tasks and is particularly useful for applications that require real-time processing or background task execution. Celery supports various message brokers, including RabbitMQ and Redis, and can be integrated with a wide range of web frameworks. Key features of Celery include its support for task scheduling, retries, and prioritization, as well as its ability to distribute tasks across multiple workers. It is suitable for developers who need to offload time-consuming tasks from the main application flow. Celery is known for its stability and reliability, making it a popular choice for high-performance applications. Pros include its scalability, flexibility, and the ability to handle complex task dependencies. Limitations may include a complex configuration process for large-scale deployments and the need for a good understanding of asynchronous programming concepts.",
+<<<<<<< HEAD
       "img": "/icons/docs.celeryproject.org.webp",
       "alt": "Celery - Dev Guide"
+=======
+      "longtail": [
+        "Celery 批量处理怎么弄",
+        "Celery 中文乱码解决",
+        "Celery 免费版限制有哪些",
+        "Celery 替代工具推荐",
+        "Celery 新手上手要多久",
+        "Celery Mac 上能用吗",
+        "Celery 导出格式不支持怎么办",
+        "Celery 和同类工具怎么选",
+        "Celery 团队协作怎么用",
+        "Celery 大型企业适用吗"
+      ],
+      "keywords": "Celery 批量处理怎么弄,Celery 中文乱码解决,Celery 免费版限制有哪些"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "Django REST framework",
@@ -281,8 +377,24 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "Django REST framework is a flexible and powerful toolkit for building Web APIs using the Django web framework. It provides a wide range of features for building RESTful APIs, including serialization, authentication, viewsets, and routers. The framework is designed to work seamlessly with Django and is widely used in the Python community for creating APIs for web applications. Key features of Django REST framework include support for various authentication methods, serialization of complex data types, and the ability to create custom views and serializers. It is particularly useful for building APIs that are consumed by web and mobile applications. Django REST framework is suitable for both small and large projects and is widely used in the web development industry. Pros include its ease of use, extensive documentation, and strong community support. Limitations may include a learning curve for those unfamiliar with Django and the complexity of configuring authentication and permissions.",
+<<<<<<< HEAD
       "img": "/icons/django-rest-framework.org.webp",
       "alt": "Django REST framework - Dev Guide"
+=======
+      "longtail": [
+        "Django REST framework 批量处理怎么弄",
+        "Django REST framework 中文乱码解决",
+        "Django REST framework 免费版限制有哪些",
+        "Django REST framework 替代工具推荐",
+        "Django REST framework 新手上手要多久",
+        "Django REST framework Mac 上能用吗",
+        "Django REST framework 导出格式不支持怎么办",
+        "Django REST framework 和同类工具怎么选",
+        "Django REST framework 团队协作怎么用",
+        "Django REST framework 大型企业适用吗"
+      ],
+      "keywords": "Django REST framework 批量处理怎么弄,Django REST framework 中文乱码解决,Django REST framework 免费版限制有哪些"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "Fabric",
@@ -320,8 +432,24 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "Fabric is a Pythonic tool that simplifies the deployment of applications. It is designed to streamline the process of deploying applications to various environments, including cloud platforms. Fabric uses SSH to connect to remote servers and execute commands, allowing developers to automate tasks such as deploying code, configuring servers, and managing databases. Key features of Fabric include a powerful scripting language, support for parallel execution, and a wide range of plugins that extend its capabilities. It is particularly useful for web developers and DevOps engineers who need to manage multiple servers and automate repetitive tasks. Fabric is highly customizable, making it adaptable to various deployment scenarios. Pros include its ease of use, flexibility, and the ability to automate complex deployment workflows. Limitations may include a learning curve for those unfamiliar with Python and the need for proper security measures when dealing with SSH keys and remote servers.",
+<<<<<<< HEAD
       "img": "/icons/fabfile.org.webp",
       "alt": "Fabric - Dev Guide"
+=======
+      "longtail": [
+        "Fabric 批量处理怎么弄",
+        "Fabric 中文乱码解决",
+        "Fabric 免费版限制有哪些",
+        "Fabric 替代工具推荐",
+        "Fabric 新手上手要多久",
+        "Fabric Mac 上能用吗",
+        "Fabric 导出格式不支持怎么办",
+        "Fabric 和同类工具怎么选",
+        "Fabric 团队协作怎么用",
+        "Fabric 大型企业适用吗"
+      ],
+      "keywords": "Fabric 批量处理怎么弄,Fabric 中文乱码解决,Fabric 免费版限制有哪些"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "Pandas",
@@ -359,8 +487,24 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "Pandas is a flexible and powerful data analysis tool for Python, providing high-performance, easy-to-use data structures and data analysis tools. It is built on top of NumPy and provides data structures such as DataFrames and Series, which are similar to tables and columns in relational databases. Pandas allows users to manipulate, analyze, and visualize data efficiently. Key features of Pandas include data manipulation capabilities, such as sorting, filtering, and grouping, as well as advanced statistical functions, time series analysis, and integration with other Python libraries. It is suitable for data analysts, data scientists, and researchers who need to work with large datasets and perform complex data analysis tasks. While Pandas is highly efficient and versatile, it can be challenging to learn for beginners, and its extensive feature set can sometimes make it difficult to find the right tool for a specific task. Additionally, Pandas may not be the best choice for tasks that require real-time data processing or low-level data manipulation.",
+<<<<<<< HEAD
       "img": "/icons/pandas.pydata.org.webp",
       "alt": "Pandas - Dev Guide"
+=======
+      "longtail": [
+        "Pandas 批量处理怎么弄",
+        "Pandas 中文乱码解决",
+        "Pandas 免费版限制有哪些",
+        "Pandas 替代工具推荐",
+        "Pandas 新手上手要多久",
+        "Pandas Mac 上能用吗",
+        "Pandas 导出格式不支持怎么办",
+        "Pandas 和同类工具怎么选",
+        "Pandas 团队协作怎么用",
+        "Pandas 大型企业适用吗"
+      ],
+      "keywords": "Pandas 批量处理怎么弄,Pandas 中文乱码解决,Pandas 免费版限制有哪些"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "PyAutoGUI",
@@ -398,8 +542,24 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "PyAutoGUI is a Python library that allows users to automate the mouse and keyboard via Python scripts. It is particularly useful for automating tasks that involve graphical user interfaces, such as automating web browser actions, filling out forms, and interacting with desktop applications. PyAutoGUI supports various operating systems, including Windows, macOS, and Linux, and can control the mouse cursor, simulate keyboard presses, and capture screenshots. Key features of PyAutoGUI include support for multiple input devices, the ability to simulate complex user interactions, and integration with other Python libraries. It is suitable for developers, testers, and automation enthusiasts who need to automate repetitive tasks or create automated test scripts. However, PyAutoGUI may not be the best choice for complex automation tasks that require advanced scripting or integration with other tools. Additionally, its performance can vary depending on the complexity of the task and the capabilities of the system it is running on.",
+<<<<<<< HEAD
       "img": "/icons/pyautogui.readthedocs.io.webp",
       "alt": "PyAutoGUI - Dev Guide"
+=======
+      "longtail": [
+        "PyAutoGUI 批量处理怎么弄",
+        "PyAutoGUI 中文乱码解决",
+        "PyAutoGUI 免费版限制有哪些",
+        "PyAutoGUI 替代工具推荐",
+        "PyAutoGUI 新手上手要多久",
+        "PyAutoGUI Mac 上能用吗",
+        "PyAutoGUI 导出格式不支持怎么办",
+        "PyAutoGUI 和同类工具怎么选",
+        "PyAutoGUI 团队协作怎么用",
+        "PyAutoGUI 大型企业适用吗"
+      ],
+      "keywords": "PyAutoGUI 批量处理怎么弄,PyAutoGUI 中文乱码解决,PyAutoGUI 免费版限制有哪些"
+>>>>>>> origin/temp-crawl
     }
   ]
 }

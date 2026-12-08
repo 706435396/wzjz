@@ -12,14 +12,22 @@
         "content creation"
       ],
       "category": "Guide",
-      "keywords": "AI writing assistants, writing improvement, content creation",
+      "keywords": "AI writing assistants,writing improvement,content creation,AI 写作助手提升写作速度技巧,如何利用 AI 工具提高写作效率,AI 写作助手适合哪些写作场景",
       "relatedTools": [
         "Grammarly",
         "ProWritingAid"
       ],
       "updated": "2026-08-16",
+<<<<<<< HEAD
       "img": "/icons/cat-Guide.webp",
       "alt": "How to Improve Your Writing with AI Assistants - Guide"
+=======
+      "longtail": [
+        "AI 写作助手提升写作速度技巧",
+        "如何利用 AI 工具提高写作效率",
+        "AI 写作助手适合哪些写作场景"
+      ]
+>>>>>>> origin/temp-crawl
     },
     {
       "slug": "comparison-grammarly-vs-prowritingaid",
@@ -32,14 +40,22 @@
         "comparison"
       ],
       "category": "Comparison",
-      "keywords": "Grammarly vs ProWritingAid, AI writing assistants, comparison",
+      "keywords": "Grammarly vs ProWritingAid,AI writing assistants,comparison,Grammarly 和 ProWritingAid 工具功能对比分析,选择合适的写作辅助工具标准,不同写作场景下工具使用对比",
       "relatedTools": [
         "Grammarly",
         "ProWritingAid"
       ],
       "updated": "2026-08-16",
+<<<<<<< HEAD
       "img": "/icons/cat-Comparison.webp",
       "alt": "Comparison: Grammarly vs ProWritingAid - Comparison"
+=======
+      "longtail": [
+        "Grammarly 和 ProWritingAid 工具功能对比分析",
+        "选择合适的写作辅助工具标准",
+        "不同写作场景下工具使用对比"
+      ]
+>>>>>>> origin/temp-crawl
     },
     {
       "slug": "using-hemingway-editor-for-better-readability",
@@ -52,13 +68,21 @@
         "writing clarity"
       ],
       "category": "Guide",
-      "keywords": "Hemingway Editor, readability, writing clarity",
+      "keywords": "Hemingway Editor,readability,writing clarity,Hemingway Editor 优化文章可读性技巧,提升英文写作水平的编辑工具推荐,如何用 Hemingway Editor 简化长句",
       "relatedTools": [
         "Hemingway Editor"
       ],
       "updated": "2026-08-16",
+<<<<<<< HEAD
       "img": "/icons/cat-Guide.webp",
       "alt": "Using Hemingway Editor for Better Readability - Guide"
+=======
+      "longtail": [
+        "Hemingway Editor 优化文章可读性技巧",
+        "提升英文写作水平的编辑工具推荐",
+        "如何用 Hemingway Editor 简化长句"
+      ]
+>>>>>>> origin/temp-crawl
     },
     {
       "slug": "choosing-the-right-ai-writer-for-your-needs",
@@ -71,14 +95,22 @@
         "tool selection"
       ],
       "category": "Guide",
-      "keywords": "AI writer, content creation, tool selection",
+      "keywords": "AI writer,content creation,tool selection,根据个人需求选择 AI 写作工具的方法,不同类型写作场景的 AI 写作工具推荐,如何挑选适合自己需求的 AI 写作助手",
       "relatedTools": [
         "Jasper",
         "Copysmith"
       ],
       "updated": "2026-08-16",
+<<<<<<< HEAD
       "img": "/icons/cat-Guide.webp",
       "alt": "Choosing the Right AI Writer for Your Needs - Guide"
+=======
+      "longtail": [
+        "根据个人需求选择 AI 写作工具的方法",
+        "不同类型写作场景的 AI 写作工具推荐",
+        "如何挑选适合自己需求的 AI 写作助手"
+      ]
+>>>>>>> origin/temp-crawl
     }
   ]
 }

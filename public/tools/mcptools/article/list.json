@@ -13,14 +13,29 @@
         "AI interoperability"
       ],
       "category": "Guide",
-      "keywords": "model context protocol, TensorFlow, PyTorch, AI interoperability",
+      "keywords": "model context protocol,TensorFlow,PyTorch,AI interoperability,Implementing Model Context Protocol with TensorFlow and PyTorch 批量处理怎么弄,Implementing Model Context Protocol with TensorFlow and PyTorch 中文乱码解决,Implementing Model Context Protocol with TensorFlow and PyTorch 免费版限制有哪些",
       "relatedTools": [
         "TensorFlow",
         "PyTorch"
       ],
       "updated": "2026-08-16",
+<<<<<<< HEAD
       "img": "/icons/cat-Guide.webp",
       "alt": "Implementing Model Context Protocol with TensorFlow and PyTorch - Guide"
+=======
+      "longtail": [
+        "Implementing Model Context Protocol with TensorFlow and PyTorch 批量处理怎么弄",
+        "Implementing Model Context Protocol with TensorFlow and PyTorch 中文乱码解决",
+        "Implementing Model Context Protocol with TensorFlow and PyTorch 免费版限制有哪些",
+        "Implementing Model Context Protocol with TensorFlow and PyTorch 替代工具推荐",
+        "Implementing Model Context Protocol with TensorFlow and PyTorch 新手上手要多久",
+        "Implementing Model Context Protocol with TensorFlow and PyTorch Mac 上能用吗",
+        "Implementing Model Context Protocol with TensorFlow and PyTorch 导出格式不支持怎么办",
+        "Implementing Model Context Protocol with TensorFlow and PyTorch 和同类工具怎么选",
+        "Implementing Model Context Protocol with TensorFlow and PyTorch 团队协作怎么用",
+        "Implementing Model Context Protocol with TensorFlow and PyTorch 大型企业适用吗"
+      ]
+>>>>>>> origin/temp-crawl
     },
     {
       "slug": "comparing-hugging-face-transformers-with-spacy",
@@ -34,14 +49,29 @@
         "comparison"
       ],
       "category": "Comparison",
-      "keywords": "Hugging Face Transformers, spaCy, NLP, comparison",
+      "keywords": "Hugging Face Transformers,spaCy,NLP,comparison,Comparing Hugging Face Transformers with spaCy 批量处理怎么弄,Comparing Hugging Face Transformers with spaCy 中文乱码解决,Comparing Hugging Face Transformers with spaCy 免费版限制有哪些",
       "relatedTools": [
         "Hugging Face Transformers",
         "spaCy"
       ],
       "updated": "2026-08-16",
+<<<<<<< HEAD
       "img": "/icons/cat-Comparison.webp",
       "alt": "Comparing Hugging Face Transformers with spaCy - Comparison"
+=======
+      "longtail": [
+        "Comparing Hugging Face Transformers with spaCy 批量处理怎么弄",
+        "Comparing Hugging Face Transformers with spaCy 中文乱码解决",
+        "Comparing Hugging Face Transformers with spaCy 免费版限制有哪些",
+        "Comparing Hugging Face Transformers with spaCy 替代工具推荐",
+        "Comparing Hugging Face Transformers with spaCy 新手上手要多久",
+        "Comparing Hugging Face Transformers with spaCy Mac 上能用吗",
+        "Comparing Hugging Face Transformers with spaCy 导出格式不支持怎么办",
+        "Comparing Hugging Face Transformers with spaCy 和同类工具怎么选",
+        "Comparing Hugging Face Transformers with spaCy 团队协作怎么用",
+        "Comparing Hugging Face Transformers with spaCy 大型企业适用吗"
+      ]
+>>>>>>> origin/temp-crawl
     },
     {
       "slug": "openai-gpt-3-usage-with-bert-for-enhanced-nlp",
@@ -55,14 +85,29 @@
         "integration"
       ],
       "category": "Guide",
-      "keywords": "OpenAI GPT-3, BERT, NLP, integration",
+      "keywords": "OpenAI GPT-3,BERT,NLP,integration,Using OpenAI GPT-3 with BERT for Enhanced NLP 批量处理怎么弄,Using OpenAI GPT-3 with BERT for Enhanced NLP 中文乱码解决,Using OpenAI GPT-3 with BERT for Enhanced NLP 免费版限制有哪些",
       "relatedTools": [
         "OpenAI GPT-3",
         "BERT"
       ],
       "updated": "2026-08-16",
+<<<<<<< HEAD
       "img": "/icons/cat-Guide.webp",
       "alt": "Using OpenAI GPT-3 with BERT for Enhanced NLP - Guide"
+=======
+      "longtail": [
+        "Using OpenAI GPT-3 with BERT for Enhanced NLP 批量处理怎么弄",
+        "Using OpenAI GPT-3 with BERT for Enhanced NLP 中文乱码解决",
+        "Using OpenAI GPT-3 with BERT for Enhanced NLP 免费版限制有哪些",
+        "Using OpenAI GPT-3 with BERT for Enhanced NLP 替代工具推荐",
+        "Using OpenAI GPT-3 with BERT for Enhanced NLP 新手上手要多久",
+        "Using OpenAI GPT-3 with BERT for Enhanced NLP Mac 上能用吗",
+        "Using OpenAI GPT-3 with BERT for Enhanced NLP 导出格式不支持怎么办",
+        "Using OpenAI GPT-3 with BERT for Enhanced NLP 和同类工具怎么选",
+        "Using OpenAI GPT-3 with BERT for Enhanced NLP 团队协作怎么用",
+        "Using OpenAI GPT-3 with BERT for Enhanced NLP 大型企业适用吗"
+      ]
+>>>>>>> origin/temp-crawl
     },
     {
       "slug": "implementing-ai-workflows-with-kubeflow-and-databricks",
@@ -76,14 +121,29 @@
         "machine learning"
       ],
       "category": "Guide",
-      "keywords": "Kubeflow, Databricks, AI workflows, machine learning",
+      "keywords": "Kubeflow,Databricks,AI workflows,machine learning,Implementing AI Workflows with Kubeflow and Databricks 批量处理怎么弄,Implementing AI Workflows with Kubeflow and Databricks 中文乱码解决,Implementing AI Workflows with Kubeflow and Databricks 免费版限制有哪些",
       "relatedTools": [
         "Kubeflow",
         "Databricks"
       ],
       "updated": "2026-08-16",
+<<<<<<< HEAD
       "img": "/icons/cat-Guide.webp",
       "alt": "Implementing AI Workflows with Kubeflow and Databricks - Guide"
+=======
+      "longtail": [
+        "Implementing AI Workflows with Kubeflow and Databricks 批量处理怎么弄",
+        "Implementing AI Workflows with Kubeflow and Databricks 中文乱码解决",
+        "Implementing AI Workflows with Kubeflow and Databricks 免费版限制有哪些",
+        "Implementing AI Workflows with Kubeflow and Databricks 替代工具推荐",
+        "Implementing AI Workflows with Kubeflow and Databricks 新手上手要多久",
+        "Implementing AI Workflows with Kubeflow and Databricks Mac 上能用吗",
+        "Implementing AI Workflows with Kubeflow and Databricks 导出格式不支持怎么办",
+        "Implementing AI Workflows with Kubeflow and Databricks 和同类工具怎么选",
+        "Implementing AI Workflows with Kubeflow and Databricks 团队协作怎么用",
+        "Implementing AI Workflows with Kubeflow and Databricks 大型企业适用吗"
+      ]
+>>>>>>> origin/temp-crawl
     }
   ]
 }

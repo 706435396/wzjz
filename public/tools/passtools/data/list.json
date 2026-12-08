@@ -37,8 +37,24 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "LastPass is a comprehensive password manager designed to securely store and manage passwords across all your devices. It offers a digital vault that can store an unlimited number of passwords, credit card details, and other sensitive information. Key features include automatic password capture and generation, secure sharing of passwords with trusted individuals, and two-factor authentication for an added layer of security. LastPass is ideal for individuals and small to medium-sized businesses looking for a reliable and user-friendly solution to manage their digital identities. Pros include its robust security features, seamless integration with various browsers and devices, and a free version available. Limitations may include occasional performance issues and a less intuitive interface for some users.",
+<<<<<<< HEAD
       "img": "/icons/lastpass.com.webp",
       "alt": "LastPass - Security"
+=======
+      "longtail": [
+        "LastPass 批量处理怎么弄",
+        "LastPass 中文乱码解决",
+        "LastPass 免费版限制有哪些",
+        "LastPass 替代工具推荐",
+        "LastPass 新手上手要多久",
+        "LastPass Mac 上能用吗",
+        "LastPass 导出格式不支持怎么办",
+        "LastPass 和同类工具怎么选",
+        "LastPass 团队协作怎么用",
+        "LastPass 大型企业适用吗"
+      ],
+      "keywords": "LastPass 批量处理怎么弄,LastPass 中文乱码解决,LastPass 免费版限制有哪些"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "1Password",
@@ -76,8 +92,24 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "1Password is a digital vault that centralizes and encrypts your passwords, providing a secure way to manage all your login credentials. It offers features such as password generation, auto-fill, and auto-login, making it easy to access your accounts across devices. The tool also includes a travel mode for securely storing sensitive information while traveling, and a shared vault feature for family and team members. 1Password is suitable for individuals, families, and businesses of all sizes. Its pros include strong security measures, a user-friendly interface, and cross-platform compatibility. However, some users may find the pricing model to be expensive, and the free version is quite limited in functionality.",
+<<<<<<< HEAD
       "img": "/icons/1password.com.webp",
       "alt": "1Password - Security"
+=======
+      "longtail": [
+        "1Password 批量处理怎么弄",
+        "1Password 中文乱码解决",
+        "1Password 免费版限制有哪些",
+        "1Password 替代工具推荐",
+        "1Password 新手上手要多久",
+        "1Password Mac 上能用吗",
+        "1Password 导出格式不支持怎么办",
+        "1Password 和同类工具怎么选",
+        "1Password 团队协作怎么用",
+        "1Password 大型企业适用吗"
+      ],
+      "keywords": "1Password 批量处理怎么弄,1Password 中文乱码解决,1Password 免费版限制有哪些"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "Dashlane",
@@ -115,8 +147,24 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "Dashlane is a password manager that automatically fills and saves passwords, keeping your digital life secure. It offers a secure password vault to store all your login credentials, credit card information, and personal data. Key features include dark web monitoring to alert you of any compromised data, a password generator, and a digital wallet for storing payment information. Dashlane is ideal for individuals and small businesses looking for a straightforward and efficient way to manage their passwords. Its pros include ease of use, strong security, and a variety of additional features like VPN and identity theft protection. Limitations may include a less robust sharing feature compared to some competitors and a free version with limited functionality.",
+<<<<<<< HEAD
       "img": "/icons/dashlane.com.webp",
       "alt": "Dashlane - Security"
+=======
+      "longtail": [
+        "Dashlane 批量处理怎么弄",
+        "Dashlane 中文乱码解决",
+        "Dashlane 免费版限制有哪些",
+        "Dashlane 替代工具推荐",
+        "Dashlane 新手上手要多久",
+        "Dashlane Mac 上能用吗",
+        "Dashlane 导出格式不支持怎么办",
+        "Dashlane 和同类工具怎么选",
+        "Dashlane 团队协作怎么用",
+        "Dashlane 大型企业适用吗"
+      ],
+      "keywords": "Dashlane 批量处理怎么弄,Dashlane 中文乱码解决,Dashlane 免费版限制有哪些"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "Keeper",
@@ -154,8 +202,24 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "Keeper is a secure password manager that protects your passwords and sensitive data with end-to-end encryption. It offers a password vault to store an unlimited number of passwords, credit card details, and personal information. The tool also includes a password generator, secure sharing, and dark web monitoring. Keeper is suitable for individuals, families, and businesses of all sizes. Its pros include strong security features, a user-friendly interface, and a variety of plans to fit different needs. However, some users may find the mobile app less intuitive, and the free version is quite limited in terms of features.",
+<<<<<<< HEAD
       "img": "/icons/keepersecurity.com.webp",
       "alt": "Keeper - Security"
+=======
+      "longtail": [
+        "Keeper 批量处理怎么弄",
+        "Keeper 中文乱码解决",
+        "Keeper 免费版限制有哪些",
+        "Keeper 替代工具推荐",
+        "Keeper 新手上手要多久",
+        "Keeper Mac 上能用吗",
+        "Keeper 导出格式不支持怎么办",
+        "Keeper 和同类工具怎么选",
+        "Keeper 团队协作怎么用",
+        "Keeper 大型企业适用吗"
+      ],
+      "keywords": "Keeper 批量处理怎么弄,Keeper 中文乱码解决,Keeper 免费版限制有哪些"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "Bitwarden",
@@ -192,8 +256,24 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "Bitwarden is a free and open-source password manager that provides end-to-end encryption to protect your passwords and sensitive data. It offers a simple and secure way to store, generate, and manage passwords across all your devices. Key features include a password vault, two-factor authentication, and secure sharing. Bitwarden is suitable for individuals, small businesses, and open-source enthusiasts. Its pros include its open-source nature, strong security, and affordability. However, the free version may lack some advanced features, and the mobile app could be improved for a more seamless user experience.",
+<<<<<<< HEAD
       "img": "/icons/bitwarden.com.webp",
       "alt": "Bitwarden - Security"
+=======
+      "longtail": [
+        "Bitwarden 批量处理怎么弄",
+        "Bitwarden 中文乱码解决",
+        "Bitwarden 免费版限制有哪些",
+        "Bitwarden 替代工具推荐",
+        "Bitwarden 新手上手要多久",
+        "Bitwarden Mac 上能用吗",
+        "Bitwarden 导出格式不支持怎么办",
+        "Bitwarden 和同类工具怎么选",
+        "Bitwarden 团队协作怎么用",
+        "Bitwarden 大型企业适用吗"
+      ],
+      "keywords": "Bitwarden 批量处理怎么弄,Bitwarden 中文乱码解决,Bitwarden 免费版限制有哪些"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "NordPass",
@@ -231,8 +311,24 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "NordPass is a password manager from NordVPN, designed to secure your passwords and personal information. It offers a secure vault to store an unlimited number of passwords, credit card details, and other sensitive data. Key features include a password generator, dark web monitoring, and two-factor authentication. NordPass is suitable for individuals, families, and businesses looking for a reliable password management solution. Its pros include strong security, seamless integration with NordVPN, and a user-friendly interface. However, some users may find the pricing model to be expensive, and the free version is quite limited in functionality.",
+<<<<<<< HEAD
       "img": "/icons/nordpass.com.webp",
       "alt": "NordPass - Security"
+=======
+      "longtail": [
+        "NordPass 批量处理怎么弄",
+        "NordPass 中文乱码解决",
+        "NordPass 免费版限制有哪些",
+        "NordPass 替代工具推荐",
+        "NordPass 新手上手要多久",
+        "NordPass Mac 上能用吗",
+        "NordPass 导出格式不支持怎么办",
+        "NordPass 和同类工具怎么选",
+        "NordPass 团队协作怎么用",
+        "NordPass 大型企业适用吗"
+      ],
+      "keywords": "NordPass 批量处理怎么弄,NordPass 中文乱码解决,NordPass 免费版限制有哪些"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "RoboForm",
@@ -270,8 +366,24 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "RoboForm is a comprehensive password management tool designed to automate your online life with secure password management. It allows users to securely store and manage their passwords across various devices and platforms. Key features include a password generator, auto-fill capabilities, and a secure vault to store sensitive information. RoboForm is ideal for individuals and businesses looking for a reliable and efficient way to manage their passwords. It supports multiple browsers and integrates with various applications. Pros include its ease of use, robust security features, and cross-platform compatibility. Limitations may include a somewhat steep learning curve for new users and the need for a subscription for certain advanced features.",
+<<<<<<< HEAD
       "img": "/icons/roboform.com.webp",
       "alt": "RoboForm - Security"
+=======
+      "longtail": [
+        "RoboForm 批量处理怎么弄",
+        "RoboForm 中文乱码解决",
+        "RoboForm 免费版限制有哪些",
+        "RoboForm 替代工具推荐",
+        "RoboForm 新手上手要多久",
+        "RoboForm Mac 上能用吗",
+        "RoboForm 导出格式不支持怎么办",
+        "RoboForm 和同类工具怎么选",
+        "RoboForm 团队协作怎么用",
+        "RoboForm 大型企业适用吗"
+      ],
+      "keywords": "RoboForm 批量处理怎么弄,RoboForm 中文乱码解决,RoboForm 免费版限制有哪些"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "KeePassXC",
@@ -308,8 +420,24 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "KeePassXC is a free, open-source, and lightweight password manager that offers strong security features. It is designed for users who prioritize privacy and security over advanced features. The tool uses a master password to encrypt and store all other passwords, ensuring that they are only accessible to the user. Key features include a password generator, auto-type functionality, and a portable version for on-the-go access. KeePassXC is suitable for individuals who are comfortable with managing their own security and do not require advanced features. Pros include its open-source nature, strong security, and ease of use. Limitations may include a less intuitive interface and limited cloud synchronization options.",
+<<<<<<< HEAD
       "img": "/icons/keepassxc.org.webp",
       "alt": "KeePassXC - Security"
+=======
+      "longtail": [
+        "KeePassXC 批量处理怎么弄",
+        "KeePassXC 中文乱码解决",
+        "KeePassXC 免费版限制有哪些",
+        "KeePassXC 替代工具推荐",
+        "KeePassXC 新手上手要多久",
+        "KeePassXC Mac 上能用吗",
+        "KeePassXC 导出格式不支持怎么办",
+        "KeePassXC 和同类工具怎么选",
+        "KeePassXC 团队协作怎么用",
+        "KeePassXC 大型企业适用吗"
+      ],
+      "keywords": "KeePassXC 批量处理怎么弄,KeePassXC 中文乱码解决,KeePassXC 免费版限制有哪些"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "Enpass",
@@ -348,8 +476,24 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "Enpass is a versatile password manager that works across Windows, macOS, Linux, Android, and iOS platforms. It offers a seamless experience for users who need to manage their passwords across multiple devices. Key features include a secure vault, password generator, and auto-fill capabilities. Enpass also supports biometric authentication for added security. It is suitable for both individual users and businesses, providing robust security and flexibility. Pros include its cross-platform compatibility, strong security features, and user-friendly interface. Limitations may include a more complex setup process and the need for a subscription for certain advanced features.",
+<<<<<<< HEAD
       "img": "/icons/enpass.io.webp",
       "alt": "Enpass - Security"
+=======
+      "longtail": [
+        "Enpass 批量处理怎么弄",
+        "Enpass 中文乱码解决",
+        "Enpass 免费版限制有哪些",
+        "Enpass 替代工具推荐",
+        "Enpass 新手上手要多久",
+        "Enpass Mac 上能用吗",
+        "Enpass 导出格式不支持怎么办",
+        "Enpass 和同类工具怎么选",
+        "Enpass 团队协作怎么用",
+        "Enpass 大型企业适用吗"
+      ],
+      "keywords": "Enpass 批量处理怎么弄,Enpass 中文乱码解决,Enpass 免费版限制有哪些"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "Zoho Vault",
@@ -387,8 +531,24 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "Zoho Vault is a secure password management solution that offers multi-factor authentication to protect sensitive information. It is designed for businesses and organizations that require a robust and scalable password management system. Key features include secure password storage, password sharing with controlled access, and audit logs for compliance. Zoho Vault integrates with various other Zoho products and supports cloud-based storage. It is suitable for businesses looking for a comprehensive password management solution. Pros include its strong security features, integration capabilities, and scalability. Limitations may include a higher price point compared to some other password managers and a steeper learning curve for users unfamiliar with Zoho products.",
+<<<<<<< HEAD
       "img": "/icons/zoho.com.webp",
       "alt": "Zoho Vault - Security"
+=======
+      "longtail": [
+        "Zoho Vault 批量处理怎么弄",
+        "Zoho Vault 中文乱码解决",
+        "Zoho Vault 免费版限制有哪些",
+        "Zoho Vault 替代工具推荐",
+        "Zoho Vault 新手上手要多久",
+        "Zoho Vault Mac 上能用吗",
+        "Zoho Vault 导出格式不支持怎么办",
+        "Zoho Vault 和同类工具怎么选",
+        "Zoho Vault 团队协作怎么用",
+        "Zoho Vault 大型企业适用吗"
+      ],
+      "keywords": "Zoho Vault 批量处理怎么弄,Zoho Vault 中文乱码解决,Zoho Vault 免费版限制有哪些"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "RememBear",
@@ -426,8 +586,24 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "RememBear is a simple and secure password manager that is designed to make managing passwords easy and straightforward. It offers a user-friendly interface and strong security features, making it suitable for individuals who want a no-frills password management solution. Key features include a secure vault, password generator, and auto-fill capabilities. RememBear also offers dark mode for a more comfortable viewing experience. It is ideal for users who are looking for a reliable password manager without the complexity of more advanced tools. Pros include its simplicity, strong security, and ease of use. Limitations may include a lack of advanced features and the need for a subscription for certain functionalities.",
+<<<<<<< HEAD
       "img": "/icons/remembear.com.webp",
       "alt": "RememBear - Security"
+=======
+      "longtail": [
+        "RememBear 批量处理怎么弄",
+        "RememBear 中文乱码解决",
+        "RememBear 免费版限制有哪些",
+        "RememBear 替代工具推荐",
+        "RememBear 新手上手要多久",
+        "RememBear Mac 上能用吗",
+        "RememBear 导出格式不支持怎么办",
+        "RememBear 和同类工具怎么选",
+        "RememBear 团队协作怎么用",
+        "RememBear 大型企业适用吗"
+      ],
+      "keywords": "RememBear 批量处理怎么弄,RememBear 中文乱码解决,RememBear 免费版限制有哪些"
+>>>>>>> origin/temp-crawl
     }
   ]
 }

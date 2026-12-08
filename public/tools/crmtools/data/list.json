@@ -37,8 +37,24 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "Salesforce is an industry-leading CRM platform known for its robust features and scalability. It offers a comprehensive suite of tools for sales, service, marketing, and more. Key features include a customizable interface, advanced analytics, and seamless integration with third-party applications. Salesforce is suitable for businesses of all sizes, from small startups to large enterprises. It is particularly beneficial for companies looking to enhance customer relationships and streamline sales processes. Pros include its extensive customization options, powerful reporting capabilities, and a strong ecosystem of apps. Limitations may include a steep learning curve and the need for ongoing maintenance.",
+<<<<<<< HEAD
       "img": "/icons/salesforce.com.webp",
       "alt": "Salesforce - SaaS"
+=======
+      "longtail": [
+        "Salesforce 批量处理怎么弄",
+        "Salesforce 中文乱码解决",
+        "Salesforce 免费版限制有哪些",
+        "Salesforce 替代工具推荐",
+        "Salesforce 新手上手要多久",
+        "Salesforce Mac 上能用吗",
+        "Salesforce 导出格式不支持怎么办",
+        "Salesforce 和同类工具怎么选",
+        "Salesforce 团队协作怎么用",
+        "Salesforce 大型企业适用吗"
+      ],
+      "keywords": "Salesforce 批量处理怎么弄,Salesforce 中文乱码解决,Salesforce 免费版限制有哪些"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "HubSpot",
@@ -76,8 +92,24 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "HubSpot is an all-in-one CRM platform that combines marketing, sales, and service tools into a single, integrated system. It is designed to help businesses of all sizes grow and scale effectively. Key features include email marketing, social media management, lead tracking, and customer service tools. HubSpot is particularly well-suited for small to medium-sized businesses looking to automate their marketing and sales processes. Pros include its user-friendly interface, extensive training resources, and a strong community support network. Limitations may include a lack of advanced analytics and the need for additional paid tools to fully leverage its capabilities.",
+<<<<<<< HEAD
       "img": "/icons/hubspot.com.webp",
       "alt": "HubSpot - SaaS"
+=======
+      "longtail": [
+        "HubSpot 批量处理怎么弄",
+        "HubSpot 中文乱码解决",
+        "HubSpot 免费版限制有哪些",
+        "HubSpot 替代工具推荐",
+        "HubSpot 新手上手要多久",
+        "HubSpot Mac 上能用吗",
+        "HubSpot 导出格式不支持怎么办",
+        "HubSpot 和同类工具怎么选",
+        "HubSpot 团队协作怎么用",
+        "HubSpot 大型企业适用吗"
+      ],
+      "keywords": "HubSpot 批量处理怎么弄,HubSpot 中文乱码解决,HubSpot 免费版限制有哪些"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "Zoho CRM",
@@ -115,8 +147,24 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "Zoho CRM is a user-friendly CRM solution that offers a comprehensive suite of tools for sales and marketing. It is designed to help businesses of all sizes manage their customer relationships efficiently. Key features include lead management, sales automation, email integration, and mobile access. Zoho CRM is particularly suitable for small to medium-sized businesses looking for an affordable and easy-to-use CRM system. Pros include its affordability, ease of use, and strong integration with other Zoho products. Limitations may include limited customization options and a less robust feature set compared to some of its competitors.",
+<<<<<<< HEAD
       "img": "/icons/zoho.com.webp",
       "alt": "Zoho CRM - SaaS"
+=======
+      "longtail": [
+        "Zoho CRM 批量处理怎么弄",
+        "Zoho CRM 中文乱码解决",
+        "Zoho CRM 免费版限制有哪些",
+        "Zoho CRM 替代工具推荐",
+        "Zoho CRM 新手上手要多久",
+        "Zoho CRM Mac 上能用吗",
+        "Zoho CRM 导出格式不支持怎么办",
+        "Zoho CRM 和同类工具怎么选",
+        "Zoho CRM 团队协作怎么用",
+        "Zoho CRM 大型企业适用吗"
+      ],
+      "keywords": "Zoho CRM 批量处理怎么弄,Zoho CRM 中文乱码解决,Zoho CRM 免费版限制有哪些"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "Microsoft Dynamics 365",
@@ -154,8 +202,24 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "Microsoft Dynamics 365 is a powerful CRM solution that integrates deeply with Microsoft's productivity suite, including Office 365 and Excel. It is designed to help businesses of all sizes manage their sales, marketing, and customer service operations. Key features include sales automation, customer insights, and business intelligence. Dynamics 365 is particularly well-suited for businesses already using Microsoft products, as it offers seamless integration and a familiar user interface. Pros include its strong integration capabilities, robust analytics, and extensive customization options. Limitations may include a higher price point and a more complex setup process compared to some other CRM systems.",
+<<<<<<< HEAD
       "img": "/icons/microsoft.com.webp",
       "alt": "Microsoft Dynamics 365 - SaaS"
+=======
+      "longtail": [
+        "Microsoft Dynamics 365 批量处理怎么弄",
+        "Microsoft Dynamics 365 中文乱码解决",
+        "Microsoft Dynamics 365 免费版限制有哪些",
+        "Microsoft Dynamics 365 替代工具推荐",
+        "Microsoft Dynamics 365 新手上手要多久",
+        "Microsoft Dynamics 365 Mac 上能用吗",
+        "Microsoft Dynamics 365 导出格式不支持怎么办",
+        "Microsoft Dynamics 365 和同类工具怎么选",
+        "Microsoft Dynamics 365 团队协作怎么用",
+        "Microsoft Dynamics 365 大型企业适用吗"
+      ],
+      "keywords": "Microsoft Dynamics 365 批量处理怎么弄,Microsoft Dynamics 365 中文乱码解决,Microsoft Dynamics 365 免费版限制有哪些"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "Freshsales",
@@ -193,8 +257,24 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "Freshsales is a CRM software designed to help businesses streamline sales processes and improve customer relationships. It offers a range of features including lead management, sales automation, and customer support tools. Freshsales is suitable for small to medium-sized businesses looking for an affordable and easy-to-use CRM solution. Key features include email tracking, call logging, and a mobile app for on-the-go access. Pros include its affordability, ease of use, and strong integration with other Freshworks products. Limitations may include a less extensive feature set compared to some of its competitors and a less robust analytics engine.",
+<<<<<<< HEAD
       "img": "/icons/freshworks.com.webp",
       "alt": "Freshsales - SaaS"
+=======
+      "longtail": [
+        "Freshsales 批量处理怎么弄",
+        "Freshsales 中文乱码解决",
+        "Freshsales 免费版限制有哪些",
+        "Freshsales 替代工具推荐",
+        "Freshsales 新手上手要多久",
+        "Freshsales Mac 上能用吗",
+        "Freshsales 导出格式不支持怎么办",
+        "Freshsales 和同类工具怎么选",
+        "Freshsales 团队协作怎么用",
+        "Freshsales 大型企业适用吗"
+      ],
+      "keywords": "Freshsales 批量处理怎么弄,Freshsales 中文乱码解决,Freshsales 免费版限制有哪些"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "Pipedrive",
@@ -232,8 +312,24 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "Pipedrive is a sales CRM that focuses on helping businesses prioritize and manage their leads effectively. It is designed to streamline the sales process and improve sales performance. Key features include lead tracking, sales automation, and email integration. Pipedrive is particularly well-suited for small to medium-sized businesses looking for a simple and intuitive CRM solution. Pros include its ease of use, strong mobile app, and focus on sales efficiency. Limitations may include a less comprehensive feature set compared to some other CRM systems and a higher price point for larger teams.",
+<<<<<<< HEAD
       "img": "/icons/pipedrive.com.webp",
       "alt": "Pipedrive - SaaS"
+=======
+      "longtail": [
+        "Pipedrive 批量处理怎么弄",
+        "Pipedrive 中文乱码解决",
+        "Pipedrive 免费版限制有哪些",
+        "Pipedrive 替代工具推荐",
+        "Pipedrive 新手上手要多久",
+        "Pipedrive Mac 上能用吗",
+        "Pipedrive 导出格式不支持怎么办",
+        "Pipedrive 和同类工具怎么选",
+        "Pipedrive 团队协作怎么用",
+        "Pipedrive 大型企业适用吗"
+      ],
+      "keywords": "Pipedrive 批量处理怎么弄,Pipedrive 中文乱码解决,Pipedrive 免费版限制有哪些"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "SugarCRM",
@@ -271,8 +367,24 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "SugarCRM is an open-source customer relationship management (CRM) platform designed to help businesses manage their sales, marketing, and customer support activities efficiently. With its focus on customization and flexibility, SugarCRM allows organizations to tailor the CRM system to their specific needs. Key features include a user-friendly interface, comprehensive sales and customer support modules, and robust reporting capabilities. It supports a wide range of integrations with third-party applications, such as email clients, social media platforms, and productivity tools. SugarCRM is suitable for businesses of all sizes, from small startups to large enterprises. It is particularly beneficial for organizations that require a highly customizable CRM solution. Pros include its open-source nature, which means it is free to use and can be modified to suit specific requirements. However, limitations include the need for technical expertise to set up and maintain, and the potential for higher costs due to the need for additional support and customization services.",
+<<<<<<< HEAD
       "img": "/icons/sugarcrm.com.webp",
       "alt": "SugarCRM - SaaS"
+=======
+      "longtail": [
+        "SugarCRM 批量处理怎么弄",
+        "SugarCRM 中文乱码解决",
+        "SugarCRM 免费版限制有哪些",
+        "SugarCRM 替代工具推荐",
+        "SugarCRM 新手上手要多久",
+        "SugarCRM Mac 上能用吗",
+        "SugarCRM 导出格式不支持怎么办",
+        "SugarCRM 和同类工具怎么选",
+        "SugarCRM 团队协作怎么用",
+        "SugarCRM 大型企业适用吗"
+      ],
+      "keywords": "SugarCRM 批量处理怎么弄,SugarCRM 中文乱码解决,SugarCRM 免费版限制有哪些"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "Gong",
@@ -311,8 +423,24 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "Gong is an AI-powered customer service platform that leverages advanced machine learning algorithms to enhance customer satisfaction and streamline support operations. It offers features such as automated ticketing, intelligent routing, and real-time sentiment analysis. Gong is designed for businesses that want to leverage AI to improve their customer service and reduce response times. Key features include AI-driven insights, predictive analytics, and a user-friendly interface. It is suitable for companies of all sizes, from small startups to large enterprises. Pros of Gong include its ability to handle high volumes of inquiries efficiently, its insights-driven approach to customer service, and its scalability. Limitations may include the need for a significant investment in AI technology and the potential for initial resistance to change among some staff members.",
+<<<<<<< HEAD
       "img": "/icons/gong.io.webp",
       "alt": "Gong - SaaS"
+=======
+      "longtail": [
+        "Gong 批量处理怎么弄",
+        "Gong 中文乱码解决",
+        "Gong 免费版限制有哪些",
+        "Gong 替代工具推荐",
+        "Gong 新手上手要多久",
+        "Gong Mac 上能用吗",
+        "Gong 导出格式不支持怎么办",
+        "Gong 和同类工具怎么选",
+        "Gong 团队协作怎么用",
+        "Gong 大型企业适用吗"
+      ],
+      "keywords": "Gong 批量处理怎么弄,Gong 中文乱码解决,Gong 免费版限制有哪些"
+>>>>>>> origin/temp-crawl
     }
   ]
 }

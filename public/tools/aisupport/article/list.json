@@ -13,15 +13,30 @@
         "Intercom"
       ],
       "category": "Guide",
-      "keywords": "chatbot implementation, customer support, Drift, Intercom, Zendesk",
+      "keywords": "chatbot implementation,customer support,Drift,Intercom,Zendesk,How to Implement Chatbots in Your Customer Support 批量处理怎么弄,How to Implement Chatbots in Your Customer Support 中文乱码解决,How to Implement Chatbots in Your Customer Support 免费版限制有哪些",
       "relatedTools": [
         "Drift",
         "Intercom",
         "Zendesk"
       ],
       "updated": "2026-08-16",
+<<<<<<< HEAD
       "img": "/icons/cat-Guide.webp",
       "alt": "How to Implement Chatbots in Your Customer Support - Guide"
+=======
+      "longtail": [
+        "How to Implement Chatbots in Your Customer Support 批量处理怎么弄",
+        "How to Implement Chatbots in Your Customer Support 中文乱码解决",
+        "How to Implement Chatbots in Your Customer Support 免费版限制有哪些",
+        "How to Implement Chatbots in Your Customer Support 替代工具推荐",
+        "How to Implement Chatbots in Your Customer Support 新手上手要多久",
+        "How to Implement Chatbots in Your Customer Support Mac 上能用吗",
+        "How to Implement Chatbots in Your Customer Support 导出格式不支持怎么办",
+        "How to Implement Chatbots in Your Customer Support 和同类工具怎么选",
+        "How to Implement Chatbots in Your Customer Support 团队协作怎么用",
+        "How to Implement Chatbots in Your Customer Support 大型企业适用吗"
+      ]
+>>>>>>> origin/temp-crawl
     },
     {
       "slug": "comparing-ada-vs-dialogflow-for-ai-customer-support",
@@ -35,14 +50,29 @@
         "comparison"
       ],
       "category": "Comparison",
-      "keywords": "Ada vs Dialogflow, AI customer support, comparison, chatbot",
+      "keywords": "Ada vs Dialogflow,AI customer support,comparison,chatbot,Comparing Ada vs Dialogflow for AI Customer Support 批量处理怎么弄,Comparing Ada vs Dialogflow for AI Customer Support 中文乱码解决,Comparing Ada vs Dialogflow for AI Customer Support 免费版限制有哪些",
       "relatedTools": [
         "Ada",
         "Dialogflow"
       ],
       "updated": "2026-08-16",
+<<<<<<< HEAD
       "img": "/icons/cat-Comparison.webp",
       "alt": "Comparing Ada vs Dialogflow for AI Customer Support - Comparison"
+=======
+      "longtail": [
+        "Comparing Ada vs Dialogflow for AI Customer Support 批量处理怎么弄",
+        "Comparing Ada vs Dialogflow for AI Customer Support 中文乱码解决",
+        "Comparing Ada vs Dialogflow for AI Customer Support 免费版限制有哪些",
+        "Comparing Ada vs Dialogflow for AI Customer Support 替代工具推荐",
+        "Comparing Ada vs Dialogflow for AI Customer Support 新手上手要多久",
+        "Comparing Ada vs Dialogflow for AI Customer Support Mac 上能用吗",
+        "Comparing Ada vs Dialogflow for AI Customer Support 导出格式不支持怎么办",
+        "Comparing Ada vs Dialogflow for AI Customer Support 和同类工具怎么选",
+        "Comparing Ada vs Dialogflow for AI Customer Support 团队协作怎么用",
+        "Comparing Ada vs Dialogflow for AI Customer Support 大型企业适用吗"
+      ]
+>>>>>>> origin/temp-crawl
     },
     {
       "slug": "best-practices-for-training-your-ai-chatbot",
@@ -55,15 +85,30 @@
         "best practices"
       ],
       "category": "Guide",
-      "keywords": "chatbot training, AI customer support, best practices, AI chatbot",
+      "keywords": "chatbot training,AI customer support,best practices,AI chatbot,Best Practices for Training Your AI Chatbot 批量处理怎么弄,Best Practices for Training Your AI Chatbot 中文乱码解决,Best Practices for Training Your AI Chatbot 免费版限制有哪些",
       "relatedTools": [
         "Ada",
         "Dialogflow",
         "IBM Watson Assistant"
       ],
       "updated": "2026-08-16",
+<<<<<<< HEAD
       "img": "/icons/cat-Guide.webp",
       "alt": "Best Practices for Training Your AI Chatbot - Guide"
+=======
+      "longtail": [
+        "Best Practices for Training Your AI Chatbot 批量处理怎么弄",
+        "Best Practices for Training Your AI Chatbot 中文乱码解决",
+        "Best Practices for Training Your AI Chatbot 免费版限制有哪些",
+        "Best Practices for Training Your AI Chatbot 替代工具推荐",
+        "Best Practices for Training Your AI Chatbot 新手上手要多久",
+        "Best Practices for Training Your AI Chatbot Mac 上能用吗",
+        "Best Practices for Training Your AI Chatbot 导出格式不支持怎么办",
+        "Best Practices for Training Your AI Chatbot 和同类工具怎么选",
+        "Best Practices for Training Your AI Chatbot 团队协作怎么用",
+        "Best Practices for Training Your AI Chatbot 大型企业适用吗"
+      ]
+>>>>>>> origin/temp-crawl
     },
     {
       "slug": "maximizing-the-effectiveness-of-your-helpdesk-ai",
@@ -77,15 +122,30 @@
         "Zendesk"
       ],
       "category": "Guide",
-      "keywords": "helpdesk AI, customer support, Freshdesk, Zendesk, AI tools",
+      "keywords": "helpdesk AI,customer support,Freshdesk,Zendesk,AI tools,Maximizing the Effectiveness of Your Helpdesk AI 批量处理怎么弄,Maximizing the Effectiveness of Your Helpdesk AI 中文乱码解决,Maximizing the Effectiveness of Your Helpdesk AI 免费版限制有哪些",
       "relatedTools": [
         "Freshdesk",
         "Zendesk",
         "Gong.io"
       ],
       "updated": "2026-08-16",
+<<<<<<< HEAD
       "img": "/icons/cat-Guide.webp",
       "alt": "Maximizing the Effectiveness of Your Helpdesk AI - Guide"
+=======
+      "longtail": [
+        "Maximizing the Effectiveness of Your Helpdesk AI 批量处理怎么弄",
+        "Maximizing the Effectiveness of Your Helpdesk AI 中文乱码解决",
+        "Maximizing the Effectiveness of Your Helpdesk AI 免费版限制有哪些",
+        "Maximizing the Effectiveness of Your Helpdesk AI 替代工具推荐",
+        "Maximizing the Effectiveness of Your Helpdesk AI 新手上手要多久",
+        "Maximizing the Effectiveness of Your Helpdesk AI Mac 上能用吗",
+        "Maximizing the Effectiveness of Your Helpdesk AI 导出格式不支持怎么办",
+        "Maximizing the Effectiveness of Your Helpdesk AI 和同类工具怎么选",
+        "Maximizing the Effectiveness of Your Helpdesk AI 团队协作怎么用",
+        "Maximizing the Effectiveness of Your Helpdesk AI 大型企业适用吗"
+      ]
+>>>>>>> origin/temp-crawl
     }
   ]
 }

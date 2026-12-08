@@ -37,8 +37,24 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "Hugging Face Transformers is a repository of models for natural language processing (NLP) that enables developers to easily build and deploy state-of-the-art NLP applications. It provides a wide range of pre-trained models for tasks such as text classification, sentiment analysis, machine translation, and more. Key features include a vast collection of models, easy-to-use APIs, and seamless integration with popular frameworks like TensorFlow and PyTorch. It is ideal for developers, researchers, and data scientists who need to leverage the power of NLP in their projects. Pros include its extensive model library, user-friendly interface, and active community support. Limitations may include the need for technical expertise to fine-tune models and the potential for high computational requirements for certain tasks.",
+<<<<<<< HEAD
       "img": "/icons/huggingface.co.webp",
       "alt": "Hugging Face Transformers - AI Guide"
+=======
+      "longtail": [
+        "Hugging Face Transformers 批量处理怎么弄",
+        "Hugging Face Transformers 中文乱码解决",
+        "Hugging Face Transformers 免费版限制有哪些",
+        "Hugging Face Transformers 替代工具推荐",
+        "Hugging Face Transformers 新手上手要多久",
+        "Hugging Face Transformers Mac 上能用吗",
+        "Hugging Face Transformers 导出格式不支持怎么办",
+        "Hugging Face Transformers 和同类工具怎么选",
+        "Hugging Face Transformers 团队协作怎么用",
+        "Hugging Face Transformers 大型企业适用吗"
+      ],
+      "keywords": "Hugging Face Transformers 批量处理怎么弄,Hugging Face Transformers 中文乱码解决,Hugging Face Transformers 免费版限制有哪些"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "TorchHub",
@@ -76,8 +92,24 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "TorchHub is a repository of PyTorch models that provides a convenient way for developers to access and use pre-trained models for various tasks. It includes models for computer vision, natural language processing, and reinforcement learning. Key features of TorchHub include a simple and intuitive interface, easy model downloading, and support for both CPU and GPU training. It is suitable for researchers and developers who are working with PyTorch and need access to a wide range of pre-trained models. Pros include its vast model library, ease of use, and integration with PyTorch. Limitations may include the need for a good understanding of PyTorch to effectively use the models and the potential for high computational costs for some models.",
+<<<<<<< HEAD
       "img": "/icons/pytorch.org.webp",
       "alt": "TorchHub - AI Guide"
+=======
+      "longtail": [
+        "TorchHub 批量处理怎么弄",
+        "TorchHub 中文乱码解决",
+        "TorchHub 免费版限制有哪些",
+        "TorchHub 替代工具推荐",
+        "TorchHub 新手上手要多久",
+        "TorchHub Mac 上能用吗",
+        "TorchHub 导出格式不支持怎么办",
+        "TorchHub 和同类工具怎么选",
+        "TorchHub 团队协作怎么用",
+        "TorchHub 大型企业适用吗"
+      ],
+      "keywords": "TorchHub 批量处理怎么弄,TorchHub 中文乱码解决,TorchHub 免费版限制有哪些"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "Model Hub",
@@ -115,8 +147,24 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "Model Hub is an open-source repository of AI models that aims to provide a centralized location for developers to access and share AI models. It includes models for various domains such as computer vision, natural language processing, and speech recognition. Key features of Model Hub include a user-friendly interface, easy model browsing, and support for multiple programming languages. It is designed for developers, researchers, and data scientists who are looking for a diverse set of AI models to use in their projects. Pros include its open-source nature, extensive model library, and community-driven updates. Limitations may include the need for technical expertise to understand and implement some models and the potential for varying quality and performance among the models.",
+<<<<<<< HEAD
       "img": "/icons/modelhub.ai.webp",
       "alt": "Model Hub - AI Guide"
+=======
+      "longtail": [
+        "Model Hub 批量处理怎么弄",
+        "Model Hub 中文乱码解决",
+        "Model Hub 免费版限制有哪些",
+        "Model Hub 替代工具推荐",
+        "Model Hub 新手上手要多久",
+        "Model Hub Mac 上能用吗",
+        "Model Hub 导出格式不支持怎么办",
+        "Model Hub 和同类工具怎么选",
+        "Model Hub 团队协作怎么用",
+        "Model Hub 大型企业适用吗"
+      ],
+      "keywords": "Model Hub 批量处理怎么弄,Model Hub 中文乱码解决,Model Hub 免费版限制有哪些"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "TensorFlow Hub",
@@ -154,8 +202,24 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "TensorFlow Hub is a repository of TensorFlow models that allows developers to easily find and use pre-trained models for their projects. It includes models for a wide range of tasks, such as image classification, object detection, and language modeling. Key features of TensorFlow Hub include a comprehensive model library, easy-to-use APIs, and seamless integration with TensorFlow. It is suitable for developers and researchers who are working with TensorFlow and need access to a variety of pre-trained models. Pros include its extensive model library, ease of use, and strong integration with TensorFlow. Limitations may include the need for technical expertise to fine-tune models and the potential for high computational requirements for certain tasks.",
+<<<<<<< HEAD
       "img": "/icons/tensorflow.org.webp",
       "alt": "TensorFlow Hub - AI Guide"
+=======
+      "longtail": [
+        "TensorFlow Hub 批量处理怎么弄",
+        "TensorFlow Hub 中文乱码解决",
+        "TensorFlow Hub 免费版限制有哪些",
+        "TensorFlow Hub 替代工具推荐",
+        "TensorFlow Hub 新手上手要多久",
+        "TensorFlow Hub Mac 上能用吗",
+        "TensorFlow Hub 导出格式不支持怎么办",
+        "TensorFlow Hub 和同类工具怎么选",
+        "TensorFlow Hub 团队协作怎么用",
+        "TensorFlow Hub 大型企业适用吗"
+      ],
+      "keywords": "TensorFlow Hub 批量处理怎么弄,TensorFlow Hub 中文乱码解决,TensorFlow Hub 免费版限制有哪些"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "FastAI",
@@ -192,8 +256,24 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "FastAI is an open-source machine learning library that simplifies the process of building and training machine learning models. It is designed to be user-friendly and efficient, making it accessible to both beginners and experienced practitioners. Key features of FastAI include a high-level API for model building, pre-trained models, and easy-to-use data loading and augmentation tools. It is ideal for developers, researchers, and students who are looking to quickly prototype and deploy machine learning models. Pros include its simplicity, speed, and ease of use. Limitations may include a smaller model library compared to some other frameworks and the need for a good understanding of machine learning concepts to effectively use the library.",
+<<<<<<< HEAD
       "img": "/icons/fast.ai.webp",
       "alt": "FastAI - AI Guide"
+=======
+      "longtail": [
+        "FastAI 批量处理怎么弄",
+        "FastAI 中文乱码解决",
+        "FastAI 免费版限制有哪些",
+        "FastAI 替代工具推荐",
+        "FastAI 新手上手要多久",
+        "FastAI Mac 上能用吗",
+        "FastAI 导出格式不支持怎么办",
+        "FastAI 和同类工具怎么选",
+        "FastAI 团队协作怎么用",
+        "FastAI 大型企业适用吗"
+      ],
+      "keywords": "FastAI 批量处理怎么弄,FastAI 中文乱码解决,FastAI 免费版限制有哪些"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "Transformers.js",
@@ -232,8 +312,24 @@
         "Step: Troubleshooting\nFailing the first local deploy is normal. Common issues:\n1. Dependency version mismatch → use the Python/Node version the repo recommends;\n2. Key not working → check your environment variables;\n3. Cannot reach the model API → switch mirror or provider.\nTip:\nSee more examples in \"Related tutorials\" below, or click \"Visit official site\"."
       ],
       "detail": "Transformers.js is a library that allows developers to use Hugging Face models in JavaScript. It enables the creation of NLP applications that can run in the browser or on Node.js. Key features of Transformers.js include support for a wide range of Hugging Face models, easy integration with popular JavaScript frameworks, and efficient performance. It is suitable for developers who are building web applications or server-side applications with JavaScript and need to incorporate NLP capabilities. Pros include its seamless integration with JavaScript, extensive model support, and ease of use. Limitations may include the need for a good understanding of JavaScript and NLP to effectively use the library and the potential for high computational requirements for certain tasks.",
+<<<<<<< HEAD
       "img": "/icons/github.com.webp",
       "alt": "Transformers.js - AI Guide"
+=======
+      "longtail": [
+        "Transformers.js 批量处理怎么弄",
+        "Transformers.js 中文乱码解决",
+        "Transformers.js 免费版限制有哪些",
+        "Transformers.js 替代工具推荐",
+        "Transformers.js 新手上手要多久",
+        "Transformers.js Mac 上能用吗",
+        "Transformers.js 导出格式不支持怎么办",
+        "Transformers.js 和同类工具怎么选",
+        "Transformers.js 团队协作怎么用",
+        "Transformers.js 大型企业适用吗"
+      ],
+      "keywords": "Transformers.js 批量处理怎么弄,Transformers.js 中文乱码解决,Transformers.js 免费版限制有哪些"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "AI21 Labs",
@@ -271,8 +367,24 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "AI21 Labs is a cutting-edge AI research and development company that specializes in creating advanced language models. Their flagship product, AI21g, is a general-purpose language model designed to understand and generate human-like text. AI21g is capable of a wide range of tasks, from language translation to creative writing and even code generation. Key features of AI21g include its ability to understand context, generate coherent narratives, and adapt to new information. It is particularly useful for businesses looking to automate content creation, improve customer service, or enhance their product descriptions. AI21g is suitable for a diverse range of users, from individual content creators to large-scale enterprises. While AI21g offers a high degree of flexibility and capability, it can be resource-intensive and requires a significant amount of computational power to run effectively. Additionally, the complexity of the model means that it may require specialized knowledge to utilize to its full potential.",
+<<<<<<< HEAD
       "img": "/icons/ai21labs.com.webp",
       "alt": "AI21 Labs - AI Guide"
+=======
+      "longtail": [
+        "AI21 Labs 批量处理怎么弄",
+        "AI21 Labs 中文乱码解决",
+        "AI21 Labs 免费版限制有哪些",
+        "AI21 Labs 替代工具推荐",
+        "AI21 Labs 新手上手要多久",
+        "AI21 Labs Mac 上能用吗",
+        "AI21 Labs 导出格式不支持怎么办",
+        "AI21 Labs 和同类工具怎么选",
+        "AI21 Labs 团队协作怎么用",
+        "AI21 Labs 大型企业适用吗"
+      ],
+      "keywords": "AI21 Labs 批量处理怎么弄,AI21 Labs 中文乱码解决,AI21 Labs 免费版限制有哪些"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "OpenAI GPT-3",
@@ -310,8 +422,24 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "OpenAI's GPT-3 is an open-source AI language model that has gained significant attention for its ability to generate human-like text. GPT-3 is based on a deep learning architecture and has been trained on a vast corpus of text data. It is capable of tasks such as language translation, summarization, and even creating poetry. Key features of GPT-3 include its massive scale, with over 175 billion parameters, and its ability to learn from context. It is suitable for a wide range of applications, from chatbots to content generation tools. GPT-3 is accessible to developers and researchers, but it requires a strong understanding of machine learning and AI. While GPT-3 is powerful, it can be computationally intensive and may not always produce perfect results. It also relies on a large amount of data to function effectively.",
+<<<<<<< HEAD
       "img": "/icons/openai.com.webp",
       "alt": "OpenAI GPT-3 - AI Guide"
+=======
+      "longtail": [
+        "OpenAI GPT-3 批量处理怎么弄",
+        "OpenAI GPT-3 中文乱码解决",
+        "OpenAI GPT-3 免费版限制有哪些",
+        "OpenAI GPT-3 替代工具推荐",
+        "OpenAI GPT-3 新手上手要多久",
+        "OpenAI GPT-3 Mac 上能用吗",
+        "OpenAI GPT-3 导出格式不支持怎么办",
+        "OpenAI GPT-3 和同类工具怎么选",
+        "OpenAI GPT-3 团队协作怎么用",
+        "OpenAI GPT-3 大型企业适用吗"
+      ],
+      "keywords": "OpenAI GPT-3 批量处理怎么弄,OpenAI GPT-3 中文乱码解决,OpenAI GPT-3 免费版限制有哪些"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "Stanford NLP Group",
@@ -349,8 +477,24 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "The Stanford NLP Group is a renowned research group at Stanford University that focuses on the development and application of natural language processing (NLP) technologies. The group conducts cutting-edge research in areas such as machine translation, sentiment analysis, and text classification. They have developed several influential NLP tools and resources, including the Stanford CoreNLP suite. Key features of the Stanford NLP Group's work include a strong emphasis on open-source tools and a commitment to advancing the field of NLP. The group is suitable for researchers, developers, and educators interested in NLP. While the Stanford NLP Group's work is highly respected, it can be complex and requires a deep understanding of NLP concepts. The group's focus on research means that some tools may not be as user-friendly as commercial solutions.",
+<<<<<<< HEAD
       "img": "/icons/nlp.stanford.edu.webp",
       "alt": "Stanford NLP Group - AI Guide"
+=======
+      "longtail": [
+        "Stanford NLP Group 批量处理怎么弄",
+        "Stanford NLP Group 中文乱码解决",
+        "Stanford NLP Group 免费版限制有哪些",
+        "Stanford NLP Group 替代工具推荐",
+        "Stanford NLP Group 新手上手要多久",
+        "Stanford NLP Group Mac 上能用吗",
+        "Stanford NLP Group 导出格式不支持怎么办",
+        "Stanford NLP Group 和同类工具怎么选",
+        "Stanford NLP Group 团队协作怎么用",
+        "Stanford NLP Group 大型企业适用吗"
+      ],
+      "keywords": "Stanford NLP Group 批量处理怎么弄,Stanford NLP Group 中文乱码解决,Stanford NLP Group 免费版限制有哪些"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "AllenNLP",
@@ -388,8 +532,24 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "AllenNLP is an open-source natural language processing (NLP) library developed by the Allen Institute for Artificial Intelligence. It is designed to be easy to use while still providing access to state-of-the-art NLP techniques. AllenNLP includes pre-trained models and a wide range of tools for tasks such as text classification, named entity recognition, and sentiment analysis. Key features of AllenNLP include its modular design, which allows users to easily customize and extend their models, and its focus on ease of use. It is suitable for researchers, developers, and data scientists who need a robust NLP toolset. While AllenNLP is powerful and flexible, it can be complex to set up and requires a good understanding of NLP concepts. The library may not be as user-friendly for beginners compared to some other NLP tools.",
+<<<<<<< HEAD
       "img": "/icons/allennlp.org.webp",
       "alt": "AllenNLP - AI Guide"
+=======
+      "longtail": [
+        "AllenNLP 批量处理怎么弄",
+        "AllenNLP 中文乱码解决",
+        "AllenNLP 免费版限制有哪些",
+        "AllenNLP 替代工具推荐",
+        "AllenNLP 新手上手要多久",
+        "AllenNLP Mac 上能用吗",
+        "AllenNLP 导出格式不支持怎么办",
+        "AllenNLP 和同类工具怎么选",
+        "AllenNLP 团队协作怎么用",
+        "AllenNLP 大型企业适用吗"
+      ],
+      "keywords": "AllenNLP 批量处理怎么弄,AllenNLP 中文乱码解决,AllenNLP 免费版限制有哪些"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "SpaCy",
@@ -427,8 +587,24 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "SpaCy is an industrial-strength natural language processing (NLP) library that is designed for speed and accuracy. It provides a wide range of NLP features, including tokenization, lemmatization, named entity recognition, and dependency parsing. SpaCy is known for its ease of use and its ability to handle large volumes of text data efficiently. Key features of SpaCy include its comprehensive set of NLP functionalities, its fast performance, and its extensive documentation. It is suitable for a wide range of users, from individual developers to large organizations. While SpaCy is powerful and user-friendly, it may not offer the same level of flexibility as some other NLP libraries. It is also primarily focused on NLP tasks and may not be as versatile for other AI applications.",
+<<<<<<< HEAD
       "img": "/icons/spacy.io.webp",
       "alt": "SpaCy - AI Guide"
+=======
+      "longtail": [
+        "SpaCy 批量处理怎么弄",
+        "SpaCy 中文乱码解决",
+        "SpaCy 免费版限制有哪些",
+        "SpaCy 替代工具推荐",
+        "SpaCy 新手上手要多久",
+        "SpaCy Mac 上能用吗",
+        "SpaCy 导出格式不支持怎么办",
+        "SpaCy 和同类工具怎么选",
+        "SpaCy 团队协作怎么用",
+        "SpaCy 大型企业适用吗"
+      ],
+      "keywords": "SpaCy 批量处理怎么弄,SpaCy 中文乱码解决,SpaCy 免费版限制有哪些"
+>>>>>>> origin/temp-crawl
     }
   ]
 }

@@ -12,14 +12,20 @@
         "productivity"
       ],
       "category": "Comparison",
-      "keywords": "Evernote, Microsoft OneNote, note-taking app, comparison",
+      "keywords": "Evernote,Microsoft OneNote,note-taking app,comparison,Evernote 与 OneNote 对比”，“笔记软件功能对比”，“笔记软件价格对比”，“笔记软件免费版推荐”，“笔记软件付费版推荐”，“笔记软件用户评价”，“笔记软件适用场景”，“笔记软件更新日志”，“笔记软件功能扩展”，“笔记软件数据迁移",
       "relatedTools": [
         "Evernote",
         "Microsoft OneNote"
       ],
       "updated": "2026-08-16",
+<<<<<<< HEAD
       "img": "/icons/cat-Comparison.webp",
       "alt": "Evernote vs Microsoft OneNote: A Comprehensive Comparison - Comparison"
+=======
+      "longtail": [
+        "Evernote 与 OneNote 对比”，“笔记软件功能对比”，“笔记软件价格对比”，“笔记软件免费版推荐”，“笔记软件付费版推荐”，“笔记软件用户评价”，“笔记软件适用场景”，“笔记软件更新日志”，“笔记软件功能扩展”，“笔记软件数据迁移"
+      ]
+>>>>>>> origin/temp-crawl
     },
     {
       "slug": "how-to-use-google-keep-for-organizing-your-life",
@@ -33,13 +39,19 @@
         "organization"
       ],
       "category": "Guide",
-      "keywords": "Google Keep, note-taking, organization, productivity",
+      "keywords": "Google Keep,note-taking,organization,productivity,Google Keep 生活管理”，“生活笔记整理应用”，“笔记提醒功能使用”，“笔记内容同步”，“笔记内容搜索”，“笔记内容分类”，“笔记内容备份”，“笔记内容加密”，“笔记内容分享”，“笔记内容模板",
       "relatedTools": [
         "Google Keep"
       ],
       "updated": "2026-08-16",
+<<<<<<< HEAD
       "img": "/icons/cat-Guide.webp",
       "alt": "How to Use Google Keep for Organizing Your Life - Guide"
+=======
+      "longtail": [
+        "Google Keep 生活管理”，“生活笔记整理应用”，“笔记提醒功能使用”，“笔记内容同步”，“笔记内容搜索”，“笔记内容分类”，“笔记内容备份”，“笔记内容加密”，“笔记内容分享”，“笔记内容模板"
+      ]
+>>>>>>> origin/temp-crawl
     },
     {
       "slug": "notion-vs-trello-which-is-right-for-you",
@@ -53,14 +65,20 @@
         "note-taking"
       ],
       "category": "Comparison",
-      "keywords": "Notion, Trello, project management, note-taking, comparison",
+      "keywords": "Notion,Trello,project management,note-taking,comparison,Notion 与 Trello 对比”，“笔记软件功能对比”，“笔记软件适用场景”，“笔记软件团队协作”，“笔记软件个人使用”，“笔记软件免费版”，“笔记软件付费版”，“笔记软件界面设计”，“笔记软件操作教程”，“笔记软件功能扩展",
       "relatedTools": [
         "Notion",
         "Trello"
       ],
       "updated": "2026-08-16",
+<<<<<<< HEAD
       "img": "/icons/cat-Comparison.webp",
       "alt": "Notion vs Trello: Which Is Right for You? - Comparison"
+=======
+      "longtail": [
+        "Notion 与 Trello 对比”，“笔记软件功能对比”，“笔记软件适用场景”，“笔记软件团队协作”，“笔记软件个人使用”，“笔记软件免费版”，“笔记软件付费版”，“笔记软件界面设计”，“笔记软件操作教程”，“笔记软件功能扩展"
+      ]
+>>>>>>> origin/temp-crawl
     },
     {
       "slug": "maximizing-productivity-with-apple-notes",
@@ -74,13 +92,19 @@
         "organization"
       ],
       "category": "Guide",
-      "keywords": "Apple Notes, note-taking, productivity, organization",
+      "keywords": "Apple Notes,note-taking,productivity,organization,Apple Notes 提高效率”，“笔记应用效率提升技巧”，“笔记内容整理方法”，“笔记应用个性化设置”，“笔记应用使用技巧”，“笔记应用资源下载”，“笔记应用扩展插件”，“笔记应用用户评价”，“笔记应用适用场景”，“笔记应用数据迁移",
       "relatedTools": [
         "Apple Notes"
       ],
       "updated": "2026-08-16",
+<<<<<<< HEAD
       "img": "/icons/cat-Guide.webp",
       "alt": "Maximizing Productivity with Apple Notes - Guide"
+=======
+      "longtail": [
+        "Apple Notes 提高效率”，“笔记应用效率提升技巧”，“笔记内容整理方法”，“笔记应用个性化设置”，“笔记应用使用技巧”，“笔记应用资源下载”，“笔记应用扩展插件”，“笔记应用用户评价”，“笔记应用适用场景”，“笔记应用数据迁移"
+      ]
+>>>>>>> origin/temp-crawl
     }
   ]
 }

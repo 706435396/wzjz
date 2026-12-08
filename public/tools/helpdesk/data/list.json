@@ -38,8 +38,19 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "Zendesk is an all-in-one customer service platform designed for businesses of all sizes. It offers a comprehensive suite of tools to streamline customer support operations, including ticketing, live chat, and self-service portals. Key features include a customizable interface, advanced reporting capabilities, and seamless integration with other business applications. It is suitable for companies looking to improve customer satisfaction and enhance their support team's efficiency. Zendesk is known for its scalability, allowing businesses to grow and adapt to changing customer needs. However, some users may find the pricing structure to be complex, and the platform can be overwhelming for small businesses with limited resources.",
+<<<<<<< HEAD
       "img": "/icons/zendesk.com.webp",
       "alt": "Zendesk - SaaS"
+=======
+      "longtail": [
+        "企业级客户服务解决方案比较",
+        "跨渠道客服系统选型指南",
+        "小团队客服软件推荐",
+        "云客服系统部署步骤",
+        "智能客服功能对比分析"
+      ],
+      "keywords": "企业级客户服务解决方案比较,跨渠道客服系统选型指南,小团队客服软件推荐"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "Freshdesk",
@@ -78,8 +89,19 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "Freshdesk is a customer support software that caters to businesses of all sizes, providing a robust set of tools to deliver exceptional service. The platform includes ticketing, live chat, community forums, and a self-service portal. Its key features include a user-friendly interface, automation capabilities, and integration with popular business tools. Freshdesk is particularly well-suited for companies seeking a cost-effective solution with a strong emphasis on customer engagement. While it offers a wide range of functionalities, some users may find the customization options limited and the reporting features not as advanced as other competitors.",
+<<<<<<< HEAD
       "img": "/icons/freshdesk.com.webp",
       "alt": "Freshdesk - SaaS"
+=======
+      "longtail": [
+        "中小型企业客服软件性价比分析",
+        "多语言客服平台如何设置",
+        "自助服务模块在 Freshdesk 中的应用",
+        "客服工单处理效率提升技巧",
+        "移动端客服软件体验对比"
+      ],
+      "keywords": "中小型企业客服软件性价比分析,多语言客服平台如何设置,自助服务模块在 Freshdesk 中的应用"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "Intercom",
@@ -118,8 +140,19 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "Intercom is a versatile SaaS tool that enables businesses to engage with customers across their website, app, and email. It offers a suite of communication channels, including live chat, messaging, and email automation. Key features include a customizable chatbot, powerful analytics, and seamless integration with CRM systems. Intercom is ideal for businesses looking to build stronger relationships with their customers and streamline their communication processes. However, the platform may be overkill for small businesses with limited customer interaction, and some users have reported challenges with the chatbot's effectiveness.",
+<<<<<<< HEAD
       "img": "/icons/intercom.io.webp",
       "alt": "Intercom - SaaS"
+=======
+      "longtail": [
+        "网站客服插件效果评估",
+        "社交平台客服功能集成方案",
+        "客服机器人与人工客服配合策略",
+        "客服数据分析报告模板",
+        "多终端客服系统兼容性测试"
+      ],
+      "keywords": "网站客服插件效果评估,社交平台客服功能集成方案,客服机器人与人工客服配合策略"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "Help Scout",
@@ -158,8 +191,19 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "Help Scout is a simple and intuitive help desk software designed to be easy to use for both support teams and customers. It provides a comprehensive set of tools for managing customer inquiries, including email ticketing, live chat, and a self-service knowledge base. Key features include a clean and straightforward interface, automation rules, and strong integration capabilities. Help Scout is well-suited for small to medium-sized businesses that prioritize customer satisfaction and efficient support. However, the platform may lack some advanced features found in larger, more complex customer service solutions.",
+<<<<<<< HEAD
       "img": "/icons/helpscout.net.webp",
       "alt": "Help Scout - SaaS"
+=======
+      "longtail": [
+        "简洁易用客服软件推荐",
+        "客服系统个性化设置技巧",
+        "客服团队协作工具使用心得",
+        "常见客服问题快速响应指南",
+        "客服流程优化案例分享"
+      ],
+      "keywords": "简洁易用客服软件推荐,客服系统个性化设置技巧,客服团队协作工具使用心得"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "Jira Service Desk",
@@ -198,8 +242,19 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "Jira Service Desk is a service desk software that integrates seamlessly with the Jira issue tracking system, making it an ideal choice for organizations already using Atlassian products. It offers a range of features, including ticketing, incident management, and service catalog. Key features include a customizable interface, advanced reporting, and integration with other Jira tools. Jira Service Desk is particularly beneficial for IT and development teams that require a robust ticketing system and issue tracking. However, the platform may be less suitable for businesses outside the IT sector, and the learning curve can be steep for new users.",
+<<<<<<< HEAD
       "img": "/icons/atlassian.com.webp",
       "alt": "Jira Service Desk - SaaS"
+=======
+      "longtail": [
+        "集成 ITSM 的服务台软件对比",
+        "IT 帮助台系统配置教程",
+        "远程桌面支持软件选择指南",
+        "变更管理在 Jira Service Desk 的应用",
+        "服务台软件与 CRM 集成方法"
+      ],
+      "keywords": "集成 ITSM 的服务台软件对比,IT 帮助台系统配置教程,远程桌面支持软件选择指南"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "Zoho Desk",
@@ -238,8 +293,19 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "Zoho Desk is an all-in-one help desk software that empowers businesses to deliver great customer service. It includes ticketing, live chat, community forums, and a self-service portal. Key features of Zoho Desk include a user-friendly interface, automation capabilities, and strong integration with other Zoho applications. It is suitable for businesses of all sizes looking for a comprehensive customer support solution. While Zoho Desk offers a wide range of functionalities, some users may find the platform's reporting tools to be limited and the pricing structure to be less transparent than competitors.",
+<<<<<<< HEAD
       "img": "/icons/zoho.com.webp",
       "alt": "Zoho Desk - SaaS"
+=======
+      "longtail": [
+        "企业级帮助台软件选型标准",
+        "多语言支持帮助台软件推荐",
+        "Zoho Desk 与其他客服系统对比",
+        "帮助台软件定制化开发方案",
+        "帮助台软件移动端使用教程"
+      ],
+      "keywords": "企业级帮助台软件选型标准,多语言支持帮助台软件推荐,Zoho Desk 与其他客服系统对比"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "HappyFox",
@@ -278,8 +344,19 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "HappyFox is a customer support software designed to streamline and simplify the process of handling customer inquiries and issues. It is known for its ease of use and quick deployment, making it an ideal choice for businesses of all sizes. Key features of HappyFox include a customizable ticketing system, a knowledge base for self-service support, and integration capabilities with various third-party applications. It is suitable for companies looking to improve their customer service efficiency and provide a seamless support experience. HappyFox is for businesses that require a robust and user-friendly platform to manage their customer support operations. Pros include its intuitive interface, strong integration options, and comprehensive reporting features. Limitations may include a steeper learning curve for some users and the need for additional add-ons for certain advanced features.",
+<<<<<<< HEAD
       "img": "/icons/happyfox.com.webp",
       "alt": "HappyFox - SaaS"
+=======
+      "longtail": [
+        "HappyFox 客服软件上手教程",
+        "快速响应客户咨询技巧",
+        "客服知识库建设方案",
+        "客服满意度调查工具推荐",
+        "HappyFox 客服软件常见问题解答"
+      ],
+      "keywords": "HappyFox 客服软件上手教程,快速响应客户咨询技巧,客服知识库建设方案"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "Gong",
@@ -318,8 +395,19 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "Gong is an AI-powered customer service platform that leverages advanced machine learning algorithms to enhance customer satisfaction and streamline support operations. It offers features such as automated ticketing, intelligent routing, and real-time sentiment analysis. Gong is designed for businesses that want to leverage AI to improve their customer service and reduce response times. Key features include AI-driven insights, predictive analytics, and a user-friendly interface. It is suitable for companies of all sizes, from small startups to large enterprises. Pros of Gong include its ability to handle high volumes of inquiries efficiently, its insights-driven approach to customer service, and its scalability. Limitations may include the need for a significant investment in AI technology and the potential for initial resistance to change among some staff members.",
+<<<<<<< HEAD
       "img": "/icons/gong.io.webp",
       "alt": "Gong - SaaS"
+=======
+      "longtail": [
+        "AI 客服平台功能演示",
+        "自动语音识别在 Gong 中的应用",
+        "智能客服与人工客服协作流程",
+        "客服数据分析报告解读",
+        "Gong 客服平台部署指南"
+      ],
+      "keywords": "AI 客服平台功能演示,自动语音识别在 Gong 中的应用,智能客服与人工客服协作流程"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "Front",
@@ -358,8 +446,19 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "Front is a collaborative help desk software that brings together customer support, sales, and marketing teams in one platform. It allows for seamless communication and efficient ticket management, ensuring that customer inquiries are addressed promptly and effectively. Key features of Front include shared inboxes, team collaboration tools, and integration with popular business applications. It is designed for teams that need a unified support system to improve their customer service and internal communication. Front is suitable for businesses of all sizes, from small startups to large enterprises. Pros include its ease of use, strong collaboration features, and flexibility. Limitations may include a higher price point compared to some competitors and the need for a significant investment in training for new users.",
+<<<<<<< HEAD
       "img": "/icons/front.com.webp",
       "alt": "Front - SaaS"
+=======
+      "longtail": [
+        "团队协作型客服软件使用体验",
+        "客服软件多语言支持设置",
+        "客服系统与邮件系统集成方案",
+        "客服软件操作培训教程",
+        "团队协作客服软件优化建议"
+      ],
+      "keywords": "团队协作型客服软件使用体验,客服软件多语言支持设置,客服系统与邮件系统集成方案"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "Freshservice",
@@ -398,8 +497,19 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "Freshservice is an IT service management (ITSM) software that helps organizations manage their IT services effectively. It is designed to automate IT processes, improve service delivery, and enhance customer satisfaction. Key features of Freshservice include a service catalog, incident management, change management, and asset management. It is suitable for businesses looking to streamline their IT operations and provide a better service experience to their customers. Freshservice is for companies of all sizes, from small businesses to large enterprises. Pros include its user-friendly interface, comprehensive feature set, and strong integration capabilities. Limitations may include a steep learning curve for some users and the potential need for additional customization to meet specific business requirements.",
+<<<<<<< HEAD
       "img": "/icons/freshservice.com.webp",
       "alt": "Freshservice - SaaS"
+=======
+      "longtail": [
+        "IT 服务管理软件选型指南",
+        "Freshservice 与其他 ITSM 工具对比",
+        "IT 帮助台软件操作教程",
+        "ITSM 工具配置与维护技巧",
+        "ITSM 工具在大型企业中的应用案例"
+      ],
+      "keywords": "IT 服务管理软件选型指南,Freshservice 与其他 ITSM 工具对比,IT 帮助台软件操作教程"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "Smartsupp",
@@ -438,8 +548,19 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "Smartsupp is a live chat and help desk software designed for online businesses looking to enhance their customer support and engagement. It offers real-time chat support, automated chatbots, and a comprehensive ticketing system. Smartsupp is suitable for businesses of all sizes, from small e-commerce stores to large enterprises. Key features include multilingual support, detailed analytics, and easy integration with popular e-commerce platforms. It is for companies that want to provide immediate and personalized customer support. Pros of Smartsupp include its ease of use, affordability, and the ability to handle high volumes of customer inquiries. Limitations may include limited customization options for the chat interface and the need for additional features for more complex support operations.",
+<<<<<<< HEAD
       "img": "/icons/smartsupp.com.webp",
       "alt": "Smartsupp - SaaS"
+=======
+      "longtail": [
+        "在线客服软件与离线客服软件对比",
+        "多语言在线客服软件推荐",
+        "网站在线客服系统搭建教程",
+        "在线客服系统数据分析报告",
+        "在线客服软件常见故障排除"
+      ],
+      "keywords": "在线客服软件与离线客服软件对比,多语言在线客服软件推荐,网站在线客服系统搭建教程"
+>>>>>>> origin/temp-crawl
     }
   ]
 }

@@ -37,8 +37,24 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "Google Cloud Speech-to-Text is a powerful tool designed to convert audio to text with high accuracy. It leverages Google's cutting-edge speech recognition engine to transcribe a wide range of audio formats, including MP3, WAV, and FLAC. Key features include real-time streaming, automatic language detection, and support for over 120 languages and accents. This tool is ideal for developers and businesses that require fast and accurate transcription services for applications such as voice search, automated transcription, and speech analytics. Pros include its high accuracy, extensive language support, and seamless integration with other Google Cloud services. Limitations include potential cost implications for large-scale deployments and the need for a stable internet connection for real-time streaming.",
+<<<<<<< HEAD
       "img": "/icons/cloud.google.com.webp",
       "alt": "Google Cloud Speech-to-Text - Dev"
+=======
+      "longtail": [
+        "Google Cloud Speech-to-Text 批量处理怎么弄",
+        "Google Cloud Speech-to-Text 中文乱码解决",
+        "Google Cloud Speech-to-Text 免费版限制有哪些",
+        "Google Cloud Speech-to-Text 替代工具推荐",
+        "Google Cloud Speech-to-Text 新手上手要多久",
+        "Google Cloud Speech-to-Text Mac 上能用吗",
+        "Google Cloud Speech-to-Text 导出格式不支持怎么办",
+        "Google Cloud Speech-to-Text 和同类工具怎么选",
+        "Google Cloud Speech-to-Text 团队协作怎么用",
+        "Google Cloud Speech-to-Text 大型企业适用吗"
+      ],
+      "keywords": "Google Cloud Speech-to-Text 批量处理怎么弄,Google Cloud Speech-to-Text 中文乱码解决,Google Cloud Speech-to-Text 免费版限制有哪些"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "IBM Watson Speech to Text",
@@ -76,8 +92,24 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "IBM Watson Speech to Text is a robust solution for transcribing and analyzing audio and video content. It offers advanced speech recognition technology that can accurately transcribe spoken words into text. The tool supports a wide range of languages and dialects, making it suitable for global applications. Key features include customizable speech models, speaker diarization, and the ability to integrate with other IBM Watson services. It is ideal for developers and enterprises looking to enhance their speech-to-text capabilities for applications such as automated transcription, voice search, and speech analytics. Pros include its high accuracy, extensive language support, and powerful analytics features. Limitations may include a steeper learning curve and potential costs associated with custom models and analytics services.",
+<<<<<<< HEAD
       "img": "/icons/ibm.com.webp",
       "alt": "IBM Watson Speech to Text - Dev"
+=======
+      "longtail": [
+        "IBM Watson Speech to Text 批量处理怎么弄",
+        "IBM Watson Speech to Text 中文乱码解决",
+        "IBM Watson Speech to Text 免费版限制有哪些",
+        "IBM Watson Speech to Text 替代工具推荐",
+        "IBM Watson Speech to Text 新手上手要多久",
+        "IBM Watson Speech to Text Mac 上能用吗",
+        "IBM Watson Speech to Text 导出格式不支持怎么办",
+        "IBM Watson Speech to Text 和同类工具怎么选",
+        "IBM Watson Speech to Text 团队协作怎么用",
+        "IBM Watson Speech to Text 大型企业适用吗"
+      ],
+      "keywords": "IBM Watson Speech to Text 批量处理怎么弄,IBM Watson Speech to Text 中文乱码解决,IBM Watson Speech to Text 免费版限制有哪些"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "Microsoft Azure Speech Services",
@@ -115,8 +147,24 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "Microsoft Azure Speech Services is a versatile tool that converts speech to text with high accuracy. It offers a wide range of languages and dialects, making it suitable for global applications. Key features include real-time speech recognition, automatic language detection, and support for various audio formats. This tool is ideal for developers and businesses that require reliable transcription services for applications such as voice search, automated transcription, and speech analytics. Pros include its high accuracy, seamless integration with Azure services, and flexible pricing options. Limitations may include the need for a stable internet connection for real-time streaming and potential costs associated with large-scale deployments.",
+<<<<<<< HEAD
       "img": "/icons/azure.microsoft.com.webp",
       "alt": "Microsoft Azure Speech Services - Dev"
+=======
+      "longtail": [
+        "Microsoft Azure Speech Services 批量处理怎么弄",
+        "Microsoft Azure Speech Services 中文乱码解决",
+        "Microsoft Azure Speech Services 免费版限制有哪些",
+        "Microsoft Azure Speech Services 替代工具推荐",
+        "Microsoft Azure Speech Services 新手上手要多久",
+        "Microsoft Azure Speech Services Mac 上能用吗",
+        "Microsoft Azure Speech Services 导出格式不支持怎么办",
+        "Microsoft Azure Speech Services 和同类工具怎么选",
+        "Microsoft Azure Speech Services 团队协作怎么用",
+        "Microsoft Azure Speech Services 大型企业适用吗"
+      ],
+      "keywords": "Microsoft Azure Speech Services 批量处理怎么弄,Microsoft Azure Speech Services 中文乱码解决,Microsoft Azure Speech Services 免费版限制有哪些"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "Nuance Dragon NaturallySpeaking",
@@ -154,8 +202,24 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "Nuance Dragon NaturallySpeaking is a powerful speech recognition software that converts spoken words into text. It offers high accuracy and is compatible with a wide range of applications, including word processing, email, and web browsing. Key features include customizable voice commands, support for multiple users, and the ability to integrate with popular productivity tools. This tool is ideal for individuals and professionals who require hands-free productivity solutions. Pros include its high accuracy, ease of use, and extensive customization options. Limitations may include the need for a high-quality microphone and the potential learning curve for new users.",
+<<<<<<< HEAD
       "img": "/icons/nuance.com.webp",
       "alt": "Nuance Dragon NaturallySpeaking - Dev"
+=======
+      "longtail": [
+        "Nuance Dragon NaturallySpeaking 批量处理怎么弄",
+        "Nuance Dragon NaturallySpeaking 中文乱码解决",
+        "Nuance Dragon NaturallySpeaking 免费版限制有哪些",
+        "Nuance Dragon NaturallySpeaking 替代工具推荐",
+        "Nuance Dragon NaturallySpeaking 新手上手要多久",
+        "Nuance Dragon NaturallySpeaking Mac 上能用吗",
+        "Nuance Dragon NaturallySpeaking 导出格式不支持怎么办",
+        "Nuance Dragon NaturallySpeaking 和同类工具怎么选",
+        "Nuance Dragon NaturallySpeaking 团队协作怎么用",
+        "Nuance Dragon NaturallySpeaking 大型企业适用吗"
+      ],
+      "keywords": "Nuance Dragon NaturallySpeaking 批量处理怎么弄,Nuance Dragon NaturallySpeaking 中文乱码解决,Nuance Dragon NaturallySpeaking 免费版限制有哪些"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "Rev Transcription Services",
@@ -193,8 +257,24 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "Rev Transcription Services provides accurate and affordable transcription services for all types of audio and video content. The platform offers a wide range of turnaround times, from same-day to several days, and supports multiple languages. Key features include a user-friendly interface, secure file storage, and the ability to request revisions. It is ideal for individuals, businesses, and organizations that need professional transcription services for applications such as legal, medical, and educational content. Pros include its high accuracy, fast turnaround times, and competitive pricing. Limitations may include the potential for delays in rush orders and the need to upload files through the platform.",
+<<<<<<< HEAD
       "img": "/icons/rev.com.webp",
       "alt": "Rev Transcription Services - Dev"
+=======
+      "longtail": [
+        "Rev Transcription Services 批量处理怎么弄",
+        "Rev Transcription Services 中文乱码解决",
+        "Rev Transcription Services 免费版限制有哪些",
+        "Rev Transcription Services 替代工具推荐",
+        "Rev Transcription Services 新手上手要多久",
+        "Rev Transcription Services Mac 上能用吗",
+        "Rev Transcription Services 导出格式不支持怎么办",
+        "Rev Transcription Services 和同类工具怎么选",
+        "Rev Transcription Services 团队协作怎么用",
+        "Rev Transcription Services 大型企业适用吗"
+      ],
+      "keywords": "Rev Transcription Services 批量处理怎么弄,Rev Transcription Services 中文乱码解决,Rev Transcription Services 免费版限制有哪些"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "Otter.ai",
@@ -232,8 +312,24 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "Otter.ai is an innovative tool that automatically transcribes and organizes meetings and conversations. It offers real-time transcription, speaker identification, and the ability to search and share transcripts. Key features include offline transcription, integration with popular note-taking apps, and the ability to export transcripts in various formats. This tool is ideal for professionals, students, and anyone who needs to capture and organize conversations efficiently. Pros include its high accuracy, ease of use, and powerful organization features. Limitations may include the need for a stable internet connection for real-time transcription and the potential for errors with heavily accented speech.",
+<<<<<<< HEAD
       "img": "/icons/otter.ai.webp",
       "alt": "Otter.ai - Dev"
+=======
+      "longtail": [
+        "Otter.ai 批量处理怎么弄",
+        "Otter.ai 中文乱码解决",
+        "Otter.ai 免费版限制有哪些",
+        "Otter.ai 替代工具推荐",
+        "Otter.ai 新手上手要多久",
+        "Otter.ai Mac 上能用吗",
+        "Otter.ai 导出格式不支持怎么办",
+        "Otter.ai 和同类工具怎么选",
+        "Otter.ai 团队协作怎么用",
+        "Otter.ai 大型企业适用吗"
+      ],
+      "keywords": "Otter.ai 批量处理怎么弄,Otter.ai 中文乱码解决,Otter.ai 免费版限制有哪些"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "Trint",
@@ -271,8 +367,24 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "Trint is an AI-powered transcription tool designed to streamline the process of transcribing and editing audio and video content. It automatically transcribes audio and video files, allowing users to easily convert spoken words into written text. Key features include automatic punctuation, speaker identification, and the ability to search and edit transcripts with ease. Trint is particularly useful for content creators, researchers, and anyone who needs to quickly and accurately transcribe audio and video content. The tool is compatible with a wide range of file formats and integrates seamlessly with popular platforms like YouTube and Google Drive. Pros: Trint's AI-driven transcription is highly accurate and efficient, significantly reducing the time and effort required for manual transcription. Its user-friendly interface and robust features make it an ideal choice for both beginners and experienced users. Limitations: While Trint offers a high level of accuracy, it may not always capture nuances in speech, such as slang or regional accents, which could require additional editing.",
+<<<<<<< HEAD
       "img": "/icons/trint.com.webp",
       "alt": "Trint - Dev"
+=======
+      "longtail": [
+        "Trint 批量处理怎么弄",
+        "Trint 中文乱码解决",
+        "Trint 免费版限制有哪些",
+        "Trint 替代工具推荐",
+        "Trint 新手上手要多久",
+        "Trint Mac 上能用吗",
+        "Trint 导出格式不支持怎么办",
+        "Trint 和同类工具怎么选",
+        "Trint 团队协作怎么用",
+        "Trint 大型企业适用吗"
+      ],
+      "keywords": "Trint 批量处理怎么弄,Trint 中文乱码解决,Trint 免费版限制有哪些"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "Descript",
@@ -310,8 +422,24 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "Descript is a comprehensive tool for creating, editing, and sharing audio and video content. It combines AI transcription and editing capabilities, allowing users to easily transcribe and edit their media files. Key features include automatic transcription, real-time editing, and the ability to collaborate with others on shared projects. Descript is perfect for podcasters, video producers, and anyone who needs to manage and edit audio and video content efficiently. The tool offers a range of integrations with popular platforms like Dropbox and Google Drive, making it easy to import and export files. Pros: Descript's AI transcription is fast and accurate, and its editing features are intuitive and powerful. The tool's collaborative capabilities make it an excellent choice for team projects. Limitations: Descript may not be as efficient for large-scale transcription projects as some other tools, and its pricing structure can be complex for individual users.",
+<<<<<<< HEAD
       "img": "/icons/descript.com.webp",
       "alt": "Descript - Dev"
+=======
+      "longtail": [
+        "Descript 批量处理怎么弄",
+        "Descript 中文乱码解决",
+        "Descript 免费版限制有哪些",
+        "Descript 替代工具推荐",
+        "Descript 新手上手要多久",
+        "Descript Mac 上能用吗",
+        "Descript 导出格式不支持怎么办",
+        "Descript 和同类工具怎么选",
+        "Descript 团队协作怎么用",
+        "Descript 大型企业适用吗"
+      ],
+      "keywords": "Descript 批量处理怎么弄,Descript 中文乱码解决,Descript 免费版限制有哪些"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "Rymedi",
@@ -349,8 +477,24 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "Rymedi is a reliable speech-to-text transcription service that provides accurate and fast transcription for businesses and individuals. It uses advanced AI technology to convert spoken words into written text, ensuring high-quality transcripts. Key features include multi-language support, automatic punctuation, and speaker identification. Rymedi is suitable for a wide range of applications, from legal transcription to academic research. The tool offers flexible pricing plans and integrates with popular platforms like Dropbox and Google Drive. Pros: Rymedi's transcription services are highly accurate and fast, making it an excellent choice for time-sensitive projects. Its user-friendly interface and flexible pricing plans make it accessible to a wide range of users. Limitations: While Rymedi offers a high level of accuracy, it may not always capture complex speech patterns or accents, which could require additional editing.",
+<<<<<<< HEAD
       "img": "/icons/rymedi.com.webp",
       "alt": "Rymedi - Dev"
+=======
+      "longtail": [
+        "Rymedi 批量处理怎么弄",
+        "Rymedi 中文乱码解决",
+        "Rymedi 免费版限制有哪些",
+        "Rymedi 替代工具推荐",
+        "Rymedi 新手上手要多久",
+        "Rymedi Mac 上能用吗",
+        "Rymedi 导出格式不支持怎么办",
+        "Rymedi 和同类工具怎么选",
+        "Rymedi 团队协作怎么用",
+        "Rymedi 大型企业适用吗"
+      ],
+      "keywords": "Rymedi 批量处理怎么弄,Rymedi 中文乱码解决,Rymedi 免费版限制有哪些"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "Speechmatics",
@@ -388,8 +532,24 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "Speechmatics provides high-quality speech-to-text solutions using AI-powered technology. The tool is designed to deliver accurate and efficient transcription services for a variety of applications, including live streaming, call recording, and media content creation. Key features include real-time transcription, speaker diarization, and the ability to transcribe in multiple languages. Speechmatics is suitable for businesses and organizations that require accurate and reliable transcription services. The tool offers a range of APIs and integrations, making it easy to integrate with existing systems. Pros: Speechmatics' AI-driven transcription is highly accurate and fast, making it an excellent choice for time-sensitive projects. Its robust features and flexible pricing plans make it a versatile solution for a wide range of applications. Limitations: While Speechmatics offers a high level of accuracy, it may not always capture nuances in speech, such as slang or regional accents, which could require additional editing.",
+<<<<<<< HEAD
       "img": "/icons/speechmatics.com.webp",
       "alt": "Speechmatics - Dev"
+=======
+      "longtail": [
+        "Speechmatics 批量处理怎么弄",
+        "Speechmatics 中文乱码解决",
+        "Speechmatics 免费版限制有哪些",
+        "Speechmatics 替代工具推荐",
+        "Speechmatics 新手上手要多久",
+        "Speechmatics Mac 上能用吗",
+        "Speechmatics 导出格式不支持怎么办",
+        "Speechmatics 和同类工具怎么选",
+        "Speechmatics 团队协作怎么用",
+        "Speechmatics 大型企业适用吗"
+      ],
+      "keywords": "Speechmatics 批量处理怎么弄,Speechmatics 中文乱码解决,Speechmatics 免费版限制有哪些"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "Verbit",
@@ -427,8 +587,24 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "Verbit offers accurate and fast transcription services with AI-powered technology, catering to all types of content. The tool uses advanced speech recognition algorithms to convert spoken words into written text, ensuring high-quality transcripts. Key features include multi-language support, automatic punctuation, and speaker identification. Verbit is suitable for a wide range of industries, including legal, healthcare, and education. The tool offers flexible pricing plans and integrates with popular platforms like Dropbox and Google Drive. Pros: Verbit's transcription services are highly accurate and fast, making it an excellent choice for time-sensitive projects. Its user-friendly interface and flexible pricing plans make it accessible to a wide range of users. Limitations: While Verbit offers a high level of accuracy, it may not always capture complex speech patterns or accents, which could require additional editing. Additionally, its pricing structure can be complex for individual users.",
+<<<<<<< HEAD
       "img": "/icons/verbit.ai.webp",
       "alt": "Verbit - Dev"
+=======
+      "longtail": [
+        "Verbit 批量处理怎么弄",
+        "Verbit 中文乱码解决",
+        "Verbit 免费版限制有哪些",
+        "Verbit 替代工具推荐",
+        "Verbit 新手上手要多久",
+        "Verbit Mac 上能用吗",
+        "Verbit 导出格式不支持怎么办",
+        "Verbit 和同类工具怎么选",
+        "Verbit 团队协作怎么用",
+        "Verbit 大型企业适用吗"
+      ],
+      "keywords": "Verbit 批量处理怎么弄,Verbit 中文乱码解决,Verbit 免费版限制有哪些"
+>>>>>>> origin/temp-crawl
     }
   ]
 }

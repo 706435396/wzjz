@@ -37,8 +37,24 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "Visual Studio Code is a feature-rich code editor developed by Microsoft, designed to be a versatile tool for developers of all kinds. It supports a wide range of programming languages and offers a vast array of extensions to enhance its functionality. Key features include syntax highlighting, code completion, and debugging tools. It is particularly well-suited for Markdown editing, with built-in support for Markdown preview and live preview options. Visual Studio Code is ideal for developers who require a robust and customizable code editor with a strong focus on Markdown. Pros include its extensive library of extensions, seamless integration with Git, and a highly customizable interface. Limitations may include a steeper learning curve for new users and the potential for resource-intensive performance on less powerful machines.",
+<<<<<<< HEAD
       "img": "/icons/code.visualstudio.com.webp",
       "alt": "Visual Studio Code - Dev"
+=======
+      "longtail": [
+        "Visual Studio Code 批量处理怎么弄",
+        "Visual Studio Code 中文乱码解决",
+        "Visual Studio Code 免费版限制有哪些",
+        "Visual Studio Code 替代工具推荐",
+        "Visual Studio Code 新手上手要多久",
+        "Visual Studio Code Mac 上能用吗",
+        "Visual Studio Code 导出格式不支持怎么办",
+        "Visual Studio Code 和同类工具怎么选",
+        "Visual Studio Code 团队协作怎么用",
+        "Visual Studio Code 大型企业适用吗"
+      ],
+      "keywords": "Visual Studio Code 批量处理怎么弄,Visual Studio Code 中文乱码解决,Visual Studio Code 免费版限制有哪些"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "Typora",
@@ -75,8 +91,24 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "Typora is a minimalist and distraction-free Markdown editor that emphasizes simplicity and readability. It offers a live preview feature, allowing users to see their Markdown content as they type. The editor's interface is designed to be intuitive, with a focus on the text rather than the formatting. Key features include syntax highlighting, footnotes, and support for tables and images. Typora is perfect for writers and bloggers who want a straightforward tool for creating and editing Markdown content. Pros include its clean and uncluttered interface, fast performance, and seamless integration with other Markdown tools. Limitations may include a lack of advanced features compared to some other Markdown editors and limited support for custom extensions.",
+<<<<<<< HEAD
       "img": "/icons/typora.io.webp",
       "alt": "Typora - Dev"
+=======
+      "longtail": [
+        "Typora 批量处理怎么弄",
+        "Typora 中文乱码解决",
+        "Typora 免费版限制有哪些",
+        "Typora 替代工具推荐",
+        "Typora 新手上手要多久",
+        "Typora Mac 上能用吗",
+        "Typora 导出格式不支持怎么办",
+        "Typora 和同类工具怎么选",
+        "Typora 团队协作怎么用",
+        "Typora 大型企业适用吗"
+      ],
+      "keywords": "Typora 批量处理怎么弄,Typora 中文乱码解决,Typora 免费版限制有哪些"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "MarkdownPad",
@@ -113,8 +145,24 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "MarkdownPad is a powerful and easy-to-use Markdown editor specifically designed for Windows users. It provides a comprehensive set of features for writing and formatting Markdown content, including syntax highlighting, live preview, and a built-in image uploader. The editor also supports themes and customizations, allowing users to tailor the interface to their preferences. Key features include a distraction-free mode, footnotes, and support for tables and math equations. MarkdownPad is ideal for users who need a robust Markdown editor without the complexity of a full-fledged IDE. Pros include its user-friendly interface, extensive documentation, and strong support for Markdown features. Limitations may include a lack of support for some advanced Markdown extensions and the fact that it is only available for Windows users.",
+<<<<<<< HEAD
       "img": "/icons/markdownpad.com.webp",
       "alt": "MarkdownPad - Dev"
+=======
+      "longtail": [
+        "MarkdownPad 批量处理怎么弄",
+        "MarkdownPad 中文乱码解决",
+        "MarkdownPad 免费版限制有哪些",
+        "MarkdownPad 替代工具推荐",
+        "MarkdownPad 新手上手要多久",
+        "MarkdownPad Mac 上能用吗",
+        "MarkdownPad 导出格式不支持怎么办",
+        "MarkdownPad 和同类工具怎么选",
+        "MarkdownPad 团队协作怎么用",
+        "MarkdownPad 大型企业适用吗"
+      ],
+      "keywords": "MarkdownPad 批量处理怎么弄,MarkdownPad 中文乱码解决,MarkdownPad 免费版限制有哪些"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "Dillinger",
@@ -152,8 +200,24 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "Dillinger is an online Markdown editor that provides a live preview feature, allowing users to see their Markdown content as they type. It is a web-based tool that can be accessed from any device with an internet connection. Key features include syntax highlighting, support for footnotes, and a built-in image uploader. Dillinger also offers cloud storage integration with services like Dropbox and Google Drive, making it easy to sync and share Markdown files. It is perfect for users who need a Markdown editor that is accessible from anywhere and offers cloud-based storage options. Pros include its ease of use, cross-platform compatibility, and cloud storage integration. Limitations may include a lack of advanced features compared to some desktop editors and potential performance issues with very large Markdown files.",
+<<<<<<< HEAD
       "img": "/icons/dillinger.io.webp",
       "alt": "Dillinger - Dev"
+=======
+      "longtail": [
+        "Dillinger 批量处理怎么弄",
+        "Dillinger 中文乱码解决",
+        "Dillinger 免费版限制有哪些",
+        "Dillinger 替代工具推荐",
+        "Dillinger 新手上手要多久",
+        "Dillinger Mac 上能用吗",
+        "Dillinger 导出格式不支持怎么办",
+        "Dillinger 和同类工具怎么选",
+        "Dillinger 团队协作怎么用",
+        "Dillinger 大型企业适用吗"
+      ],
+      "keywords": "Dillinger 批量处理怎么弄,Dillinger 中文乱码解决,Dillinger 免费版限制有哪些"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "StackEdit",
@@ -191,8 +255,24 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "StackEdit is a Markdown editor with cloud sync and collaboration features, making it an excellent choice for writers and bloggers who work on multiple devices. It is a web-based tool that offers a live preview feature, syntax highlighting, and support for footnotes, tables, and math equations. StackEdit allows users to save their documents to cloud storage services like Dropbox, Google Drive, and OneDrive, ensuring that their work is always backed up and accessible. It also supports real-time collaboration, allowing multiple users to edit the same document simultaneously. StackEdit is ideal for teams and individuals who need a Markdown editor with robust cloud-based features. Pros include its cloud sync capabilities, real-time collaboration, and seamless integration with popular cloud storage services. Limitations may include a lack of advanced formatting options compared to some other Markdown editors and potential performance issues with very large documents.",
+<<<<<<< HEAD
       "img": "/icons/stackedit.io.webp",
       "alt": "StackEdit - Dev"
+=======
+      "longtail": [
+        "StackEdit 批量处理怎么弄",
+        "StackEdit 中文乱码解决",
+        "StackEdit 免费版限制有哪些",
+        "StackEdit 替代工具推荐",
+        "StackEdit 新手上手要多久",
+        "StackEdit Mac 上能用吗",
+        "StackEdit 导出格式不支持怎么办",
+        "StackEdit 和同类工具怎么选",
+        "StackEdit 团队协作怎么用",
+        "StackEdit 大型企业适用吗"
+      ],
+      "keywords": "StackEdit 批量处理怎么弄,StackEdit 中文乱码解决,StackEdit 免费版限制有哪些"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "Marp",
@@ -230,8 +310,24 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "Marp is a Markdown editor specifically designed for creating presentations. It allows users to write Markdown content and see a live preview of their slides as they type. Key features include syntax highlighting, support for tables, images, and math equations, and a range of themes and templates. Marp is perfect for users who want to create professional-looking presentations using Markdown. Pros include its ease of use, live preview feature, and the ability to create visually appealing presentations without the need for complex design software. Limitations may include a steeper learning curve for users unfamiliar with Markdown formatting for presentations and the potential for limited support for some advanced presentation features.",
+<<<<<<< HEAD
       "img": "/icons/marp.app.webp",
       "alt": "Marp - Dev"
+=======
+      "longtail": [
+        "Marp 批量处理怎么弄",
+        "Marp 中文乱码解决",
+        "Marp 免费版限制有哪些",
+        "Marp 替代工具推荐",
+        "Marp 新手上手要多久",
+        "Marp Mac 上能用吗",
+        "Marp 导出格式不支持怎么办",
+        "Marp 和同类工具怎么选",
+        "Marp 团队协作怎么用",
+        "Marp 大型企业适用吗"
+      ],
+      "keywords": "Marp 批量处理怎么弄,Marp 中文乱码解决,Marp 免费版限制有哪些"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "Typewriter",
@@ -268,8 +364,24 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "The Typewriter is a Markdown editor designed for developers who need a live preview and a distraction-free writing environment. It provides a clean and straightforward interface that allows users to focus on their writing without any unnecessary distractions. Key features include syntax highlighting, live preview, and a customizable hotkey system. The Typewriter is ideal for developers, writers, and anyone who needs a focused writing experience. While it offers a simple and efficient workflow, some users may find the lack of advanced features like version control or integration with other tools to be a limitation.",
+<<<<<<< HEAD
       "img": "/icons/typewriter.io.webp",
       "alt": "Typewriter - Dev"
+=======
+      "longtail": [
+        "Typewriter 批量处理怎么弄",
+        "Typewriter 中文乱码解决",
+        "Typewriter 免费版限制有哪些",
+        "Typewriter 替代工具推荐",
+        "Typewriter 新手上手要多久",
+        "Typewriter Mac 上能用吗",
+        "Typewriter 导出格式不支持怎么办",
+        "Typewriter 和同类工具怎么选",
+        "Typewriter 团队协作怎么用",
+        "Typewriter 大型企业适用吗"
+      ],
+      "keywords": "Typewriter 批量处理怎么弄,Typewriter 中文乱码解决,Typewriter 免费版限制有哪些"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "MarkText",
@@ -307,14 +419,30 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "MarkText is an open-source Markdown editor that offers a wide range of features for both beginners and advanced users. It provides a user-friendly interface with support for syntax highlighting, live preview, and a wide range of plugins. Key features include a distraction-free mode, customizable themes, and support for footnotes and tables. MarkText is suitable for developers, writers, and researchers who need a versatile tool for their Markdown editing needs. However, the open-source nature of the tool means that some features may be less polished compared to commercial alternatives, and the plugin ecosystem may not be as robust.",
+<<<<<<< HEAD
       "img": "/icons/marktext.app.webp",
       "alt": "MarkText - Dev"
+=======
+      "longtail": [
+        "MarkText 批量处理怎么弄",
+        "MarkText 中文乱码解决",
+        "MarkText 免费版限制有哪些",
+        "MarkText 替代工具推荐",
+        "MarkText 新手上手要多久",
+        "MarkText Mac 上能用吗",
+        "MarkText 导出格式不支持怎么办",
+        "MarkText 和同类工具怎么选",
+        "MarkText 团队协作怎么用",
+        "MarkText 大型企业适用吗"
+      ],
+      "keywords": "MarkText 批量处理怎么弄,MarkText 中文乱码解决,MarkText 免费版限制有哪些"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "Mou",
       "originName": "Mou",
       "url": "https://mouapp.com/",
-      "desc": "Markdown editor for Mac with live preview",
+      "desc": "Mac系统Markdown编辑器，实时预览功能",
       "category": "Dev",
       "tags": [
         "markdown",
@@ -345,8 +473,24 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "Mou is a Markdown editor specifically designed for Mac users who require a live preview feature. It offers a simple and intuitive interface that allows users to focus on their writing. Key features include syntax highlighting, live preview, and a customizable hotkey system. Mou is perfect for writers, bloggers, and developers who need a quick and easy way to create Markdown content. However, it lacks some advanced features found in other Markdown editors, such as support for plugins or integration with version control systems.",
+<<<<<<< HEAD
       "img": "/icons/mouapp.com.webp",
       "alt": "Mou - Dev"
+=======
+      "longtail": [
+        "Mou 批量处理怎么弄",
+        "Mou 中文乱码解决",
+        "Mou 免费版限制有哪些",
+        "Mou 替代工具推荐",
+        "Mou 新手上手要多久",
+        "Mou Mac 上能用吗",
+        "Mou 导出格式不支持怎么办",
+        "Mou 和同类工具怎么选",
+        "Mou 团队协作怎么用",
+        "Mou 大型企业适用吗"
+      ],
+      "keywords": "Mou 批量处理怎么弄,Mou 中文乱码解决,Mou 免费版限制有哪些"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "Zettlr",
@@ -384,8 +528,24 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "Zettlr is a Markdown editor that places a strong emphasis on research and writing. It offers a comprehensive set of features that cater to the needs of academic writers and researchers. Key features include a built-in reference manager, support for bibliographies, and integration with various research tools. Zettlr also provides a distraction-free writing mode and a powerful plugin system. It is ideal for students, researchers, and academics who need a robust tool for their writing and research workflows. However, the learning curve for some of its advanced features may be steep, and the editor may not be as fast as other Markdown editors.",
+<<<<<<< HEAD
       "img": "/icons/zettlr.de.webp",
       "alt": "Zettlr - Dev"
+=======
+      "longtail": [
+        "Zettlr 批量处理怎么弄",
+        "Zettlr 中文乱码解决",
+        "Zettlr 免费版限制有哪些",
+        "Zettlr 替代工具推荐",
+        "Zettlr 新手上手要多久",
+        "Zettlr Mac 上能用吗",
+        "Zettlr 导出格式不支持怎么办",
+        "Zettlr 和同类工具怎么选",
+        "Zettlr 团队协作怎么用",
+        "Zettlr 大型企业适用吗"
+      ],
+      "keywords": "Zettlr 批量处理怎么弄,Zettlr 中文乱码解决,Zettlr 免费版限制有哪些"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "TextMate",
@@ -422,8 +582,24 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "TextMate is a powerful and customizable text editor that excels in Markdown editing, among other text-based tasks. It offers a wide range of features, including syntax highlighting, code snippets, and a powerful macro system. Key features include a customizable interface, support for multiple programming languages, and integration with version control systems. TextMate is suitable for developers, writers, and anyone who needs a versatile text editor. However, the steep learning curve and the lack of a live preview feature may be drawbacks for some users.",
+<<<<<<< HEAD
       "img": "/icons/macromates.com.webp",
       "alt": "TextMate - Dev"
+=======
+      "longtail": [
+        "TextMate 批量处理怎么弄",
+        "TextMate 中文乱码解决",
+        "TextMate 免费版限制有哪些",
+        "TextMate 替代工具推荐",
+        "TextMate 新手上手要多久",
+        "TextMate Mac 上能用吗",
+        "TextMate 导出格式不支持怎么办",
+        "TextMate 和同类工具怎么选",
+        "TextMate 团队协作怎么用",
+        "TextMate 大型企业适用吗"
+      ],
+      "keywords": "TextMate 批量处理怎么弄,TextMate 中文乱码解决,TextMate 免费版限制有哪些"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "ReMarkable",
@@ -461,8 +637,24 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "ReMarkable is a Markdown editor designed specifically for iPad users who value simplicity and focus. It offers a clean and distraction-free writing environment with a focus on Markdown editing. Key features include syntax highlighting, live preview, and a customizable interface. ReMarkable is perfect for writers, bloggers, and anyone who needs a Markdown editor on their iPad. However, it may lack some advanced features found in other Markdown editors, and the lack of a desktop version may be a limitation for users who need to work on multiple devices.",
+<<<<<<< HEAD
       "img": "/icons/remarkable.com.webp",
       "alt": "ReMarkable - Dev"
+=======
+      "longtail": [
+        "ReMarkable 批量处理怎么弄",
+        "ReMarkable 中文乱码解决",
+        "ReMarkable 免费版限制有哪些",
+        "ReMarkable 替代工具推荐",
+        "ReMarkable 新手上手要多久",
+        "ReMarkable Mac 上能用吗",
+        "ReMarkable 导出格式不支持怎么办",
+        "ReMarkable 和同类工具怎么选",
+        "ReMarkable 团队协作怎么用",
+        "ReMarkable 大型企业适用吗"
+      ],
+      "keywords": "ReMarkable 批量处理怎么弄,ReMarkable 中文乱码解决,ReMarkable 免费版限制有哪些"
+>>>>>>> origin/temp-crawl
     }
   ]
 }

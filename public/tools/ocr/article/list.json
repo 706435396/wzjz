@@ -13,14 +13,29 @@
         "comparison"
       ],
       "category": "Guide",
-      "keywords": "ocr tool selection, text recognition, comparison, ABBYY FineReader, Tesseract OCR",
+      "keywords": "ocr tool selection,text recognition,comparison,ABBYY FineReader,Tesseract OCR,How to Choose the Right OCR Tool for Your Needs 批量处理怎么弄,How to Choose the Right OCR Tool for Your Needs 中文乱码解决,How to Choose the Right OCR Tool for Your Needs 免费版限制有哪些",
       "relatedTools": [
         "ABBYY FineReader",
         "Tesseract OCR"
       ],
       "updated": "2026-08-16",
+<<<<<<< HEAD
       "img": "/icons/cat-Guide.webp",
       "alt": "How to Choose the Right OCR Tool for Your Needs - Guide"
+=======
+      "longtail": [
+        "How to Choose the Right OCR Tool for Your Needs 批量处理怎么弄",
+        "How to Choose the Right OCR Tool for Your Needs 中文乱码解决",
+        "How to Choose the Right OCR Tool for Your Needs 免费版限制有哪些",
+        "How to Choose the Right OCR Tool for Your Needs 替代工具推荐",
+        "How to Choose the Right OCR Tool for Your Needs 新手上手要多久",
+        "How to Choose the Right OCR Tool for Your Needs Mac 上能用吗",
+        "How to Choose the Right OCR Tool for Your Needs 导出格式不支持怎么办",
+        "How to Choose the Right OCR Tool for Your Needs 和同类工具怎么选",
+        "How to Choose the Right OCR Tool for Your Needs 团队协作怎么用",
+        "How to Choose the Right OCR Tool for Your Needs 大型企业适用吗"
+      ]
+>>>>>>> origin/temp-crawl
     },
     {
       "slug": "integrate-ocr-into-your-existing-workflow",
@@ -34,14 +49,29 @@
         "Adobe Acrobat Pro DC"
       ],
       "category": "Guide",
-      "keywords": "ocr integration, workflow, ABBYY FineReader, Adobe Acrobat Pro DC",
+      "keywords": "ocr integration,workflow,ABBYY FineReader,Adobe Acrobat Pro DC,Integrate OCR into Your Existing Workflow 批量处理怎么弄,Integrate OCR into Your Existing Workflow 中文乱码解决,Integrate OCR into Your Existing Workflow 免费版限制有哪些",
       "relatedTools": [
         "ABBYY FineReader",
         "Adobe Acrobat Pro DC"
       ],
       "updated": "2026-08-16",
+<<<<<<< HEAD
       "img": "/icons/cat-Guide.webp",
       "alt": "Integrate OCR into Your Existing Workflow - Guide"
+=======
+      "longtail": [
+        "Integrate OCR into Your Existing Workflow 批量处理怎么弄",
+        "Integrate OCR into Your Existing Workflow 中文乱码解决",
+        "Integrate OCR into Your Existing Workflow 免费版限制有哪些",
+        "Integrate OCR into Your Existing Workflow 替代工具推荐",
+        "Integrate OCR into Your Existing Workflow 新手上手要多久",
+        "Integrate OCR into Your Existing Workflow Mac 上能用吗",
+        "Integrate OCR into Your Existing Workflow 导出格式不支持怎么办",
+        "Integrate OCR into Your Existing Workflow 和同类工具怎么选",
+        "Integrate OCR into Your Existing Workflow 团队协作怎么用",
+        "Integrate OCR into Your Existing Workflow 大型企业适用吗"
+      ]
+>>>>>>> origin/temp-crawl
     },
     {
       "slug": "comparing-ocr-accuracy-between-popular-tools",
@@ -56,15 +86,30 @@
         "Tesseract OCR"
       ],
       "category": "Comparison",
-      "keywords": "ocr accuracy, comparison, ABBYY FineReader, Adobe Acrobat Pro DC, Tesseract OCR",
+      "keywords": "ocr accuracy,comparison,ABBYY FineReader,Adobe Acrobat Pro DC,Tesseract OCR,Comparing OCR Accuracy Between Popular Tools 批量处理怎么弄,Comparing OCR Accuracy Between Popular Tools 中文乱码解决,Comparing OCR Accuracy Between Popular Tools 免费版限制有哪些",
       "relatedTools": [
         "ABBYY FineReader",
         "Adobe Acrobat Pro DC",
         "Tesseract OCR"
       ],
       "updated": "2026-08-16",
+<<<<<<< HEAD
       "img": "/icons/cat-Comparison.webp",
       "alt": "Comparing OCR Accuracy Between Popular Tools - Comparison"
+=======
+      "longtail": [
+        "Comparing OCR Accuracy Between Popular Tools 批量处理怎么弄",
+        "Comparing OCR Accuracy Between Popular Tools 中文乱码解决",
+        "Comparing OCR Accuracy Between Popular Tools 免费版限制有哪些",
+        "Comparing OCR Accuracy Between Popular Tools 替代工具推荐",
+        "Comparing OCR Accuracy Between Popular Tools 新手上手要多久",
+        "Comparing OCR Accuracy Between Popular Tools Mac 上能用吗",
+        "Comparing OCR Accuracy Between Popular Tools 导出格式不支持怎么办",
+        "Comparing OCR Accuracy Between Popular Tools 和同类工具怎么选",
+        "Comparing OCR Accuracy Between Popular Tools 团队协作怎么用",
+        "Comparing OCR Accuracy Between Popular Tools 大型企业适用吗"
+      ]
+>>>>>>> origin/temp-crawl
     },
     {
       "slug": "best-ocr-tools-for-scanning-and-digitizing-documents",
@@ -78,14 +123,29 @@
         "Readiris"
       ],
       "category": "Guide",
-      "keywords": "ocr scanning, document digitization, Kofax OmniPage, Readiris",
+      "keywords": "ocr scanning,document digitization,Kofax OmniPage,Readiris,Best OCR Tools for Scanning and Digitizing Documents 批量处理怎么弄,Best OCR Tools for Scanning and Digitizing Documents 中文乱码解决,Best OCR Tools for Scanning and Digitizing Documents 免费版限制有哪些",
       "relatedTools": [
         "Kofax OmniPage",
         "Readiris"
       ],
       "updated": "2026-08-16",
+<<<<<<< HEAD
       "img": "/icons/cat-Guide.webp",
       "alt": "Best OCR Tools for Scanning and Digitizing Documents - Guide"
+=======
+      "longtail": [
+        "Best OCR Tools for Scanning and Digitizing Documents 批量处理怎么弄",
+        "Best OCR Tools for Scanning and Digitizing Documents 中文乱码解决",
+        "Best OCR Tools for Scanning and Digitizing Documents 免费版限制有哪些",
+        "Best OCR Tools for Scanning and Digitizing Documents 替代工具推荐",
+        "Best OCR Tools for Scanning and Digitizing Documents 新手上手要多久",
+        "Best OCR Tools for Scanning and Digitizing Documents Mac 上能用吗",
+        "Best OCR Tools for Scanning and Digitizing Documents 导出格式不支持怎么办",
+        "Best OCR Tools for Scanning and Digitizing Documents 和同类工具怎么选",
+        "Best OCR Tools for Scanning and Digitizing Documents 团队协作怎么用",
+        "Best OCR Tools for Scanning and Digitizing Documents 大型企业适用吗"
+      ]
+>>>>>>> origin/temp-crawl
     }
   ]
 }

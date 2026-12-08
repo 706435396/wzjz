@@ -12,13 +12,23 @@
         "AI resume"
       ],
       "category": "Guide",
-      "keywords": "resume writing, resume builder, AI resume, Resume Genius",
+      "keywords": "resume writing,resume builder,AI resume,Resume Genius,如何用 Resume Genius 制作优秀简历,Resume Genius 求职简历模板下载攻略,Resume Genius 简历优化技巧分享",
       "relatedTools": [
         "Resume Genius"
       ],
       "updated": "2026-08-16",
+<<<<<<< HEAD
       "img": "/icons/cat-Guide.webp",
       "alt": "How to Write a Resume Using Resume Genius - Guide"
+=======
+      "longtail": [
+        "如何用 Resume Genius 制作优秀简历",
+        "Resume Genius 求职简历模板下载攻略",
+        "Resume Genius 简历优化技巧分享",
+        "Resume Genius 求职简历排版教程",
+        "Resume Genius 简历模板免费使用方法"
+      ]
+>>>>>>> origin/temp-crawl
     },
     {
       "slug": "comparing-resumego-vs-resumenow",
@@ -32,14 +42,24 @@
         "ResumeNow"
       ],
       "category": "Comparison",
-      "keywords": "resume builder comparison, AI resume, ResumeGo, ResumeNow",
+      "keywords": "resume builder comparison,AI resume,ResumeGo,ResumeNow,ResumeGo 和 ResumeNow 简历制作对比分析,ResumeGo 和 ResumeNow 适用人群对比,ResumeGo 和 ResumeNow 简历模板差异对比",
       "relatedTools": [
         "ResumeGo",
         "ResumeNow"
       ],
       "updated": "2026-08-16",
+<<<<<<< HEAD
       "img": "/icons/cat-Comparison.webp",
       "alt": "Comparing ResumeGo vs ResumeNow - Comparison"
+=======
+      "longtail": [
+        "ResumeGo 和 ResumeNow 简历制作对比分析",
+        "ResumeGo 和 ResumeNow 适用人群对比",
+        "ResumeGo 和 ResumeNow 简历模板差异对比",
+        "ResumeGo 和 ResumeNow 功能对比评测",
+        "ResumeGo 和 ResumeNow 简历制作效果对比"
+      ]
+>>>>>>> origin/temp-crawl
     },
     {
       "slug": "best-practices-for-creating-a-resume-with-zety",
@@ -53,13 +73,23 @@
         "best practices"
       ],
       "category": "Guide",
-      "keywords": "resume creation, Zety, AI resume, best practices",
+      "keywords": "resume creation,Zety,AI resume,best practices,Zety 简历制作最佳实践技巧,Zety 简历模板设计灵感分享,Zety 简历排版技巧总结",
       "relatedTools": [
         "Zety"
       ],
       "updated": "2026-08-16",
+<<<<<<< HEAD
       "img": "/icons/cat-Guide.webp",
       "alt": "Best Practices for Creating a Resume with Zety - Guide"
+=======
+      "longtail": [
+        "Zety 简历制作最佳实践技巧",
+        "Zety 简历模板设计灵感分享",
+        "Zety 简历排版技巧总结",
+        "Zety 简历优化方法推荐",
+        "Zety 简历制作最佳实践心得"
+      ]
+>>>>>>> origin/temp-crawl
     },
     {
       "slug": "using-jobscan-to-optimize-your-resume",
@@ -73,13 +103,23 @@
         "job application"
       ],
       "category": "Guide",
-      "keywords": "resume optimization, Jobscan, AI resume, job application",
+      "keywords": "resume optimization,Jobscan,AI resume,job application,Jobscan 简历优化工具使用方法详解,Jobscan 简历分析功能操作步骤,Jobscan 简历优化技巧分享",
       "relatedTools": [
         "Jobscan"
       ],
       "updated": "2026-08-16",
+<<<<<<< HEAD
       "img": "/icons/cat-Guide.webp",
       "alt": "Using Jobscan to Optimize Your Resume - Guide"
+=======
+      "longtail": [
+        "Jobscan 简历优化工具使用方法详解",
+        "Jobscan 简历分析功能操作步骤",
+        "Jobscan 简历优化技巧分享",
+        "Jobscan 简历修改建议工具推荐",
+        "Jobscan 简历分析结果解读"
+      ]
+>>>>>>> origin/temp-crawl
     }
   ]
 }

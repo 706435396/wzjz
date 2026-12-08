@@ -13,14 +13,29 @@
         "docker-desktop"
       ],
       "category": "Comparison",
-      "keywords": "docker, docker-compose, docker-desktop, comparison",
+      "keywords": "docker,docker-compose,docker-desktop,comparison,Comparing Docker Compose and Docker Desktop 批量处理怎么弄,Comparing Docker Compose and Docker Desktop 中文乱码解决,Comparing Docker Compose and Docker Desktop 免费版限制有哪些",
       "relatedTools": [
         "Docker Compose",
         "Docker Desktop"
       ],
       "updated": "2026-08-16",
+<<<<<<< HEAD
       "img": "/icons/cat-Comparison.webp",
       "alt": "Comparing Docker Compose and Docker Desktop - Comparison"
+=======
+      "longtail": [
+        "Comparing Docker Compose and Docker Desktop 批量处理怎么弄",
+        "Comparing Docker Compose and Docker Desktop 中文乱码解决",
+        "Comparing Docker Compose and Docker Desktop 免费版限制有哪些",
+        "Comparing Docker Compose and Docker Desktop 替代工具推荐",
+        "Comparing Docker Compose and Docker Desktop 新手上手要多久",
+        "Comparing Docker Compose and Docker Desktop Mac 上能用吗",
+        "Comparing Docker Compose and Docker Desktop 导出格式不支持怎么办",
+        "Comparing Docker Compose and Docker Desktop 和同类工具怎么选",
+        "Comparing Docker Compose and Docker Desktop 团队协作怎么用",
+        "Comparing Docker Compose and Docker Desktop 大型企业适用吗"
+      ]
+>>>>>>> origin/temp-crawl
     },
     {
       "slug": "setting-up-docker-hub-accounts-for-container-sharing",
@@ -34,13 +49,28 @@
         "how-to"
       ],
       "category": "Guide",
-      "keywords": "docker, docker-hub, container-sharing, how-to",
+      "keywords": "docker,docker-hub,container-sharing,how-to,How to Set Up Docker Hub Accounts for Container Sharing 批量处理怎么弄,How to Set Up Docker Hub Accounts for Container Sharing 中文乱码解决,How to Set Up Docker Hub Accounts for Container Sharing 免费版限制有哪些",
       "relatedTools": [
         "Docker Hub"
       ],
       "updated": "2026-08-16",
+<<<<<<< HEAD
       "img": "/icons/cat-Guide.webp",
       "alt": "How to Set Up Docker Hub Accounts for Container Sharing - Guide"
+=======
+      "longtail": [
+        "How to Set Up Docker Hub Accounts for Container Sharing 批量处理怎么弄",
+        "How to Set Up Docker Hub Accounts for Container Sharing 中文乱码解决",
+        "How to Set Up Docker Hub Accounts for Container Sharing 免费版限制有哪些",
+        "How to Set Up Docker Hub Accounts for Container Sharing 替代工具推荐",
+        "How to Set Up Docker Hub Accounts for Container Sharing 新手上手要多久",
+        "How to Set Up Docker Hub Accounts for Container Sharing Mac 上能用吗",
+        "How to Set Up Docker Hub Accounts for Container Sharing 导出格式不支持怎么办",
+        "How to Set Up Docker Hub Accounts for Container Sharing 和同类工具怎么选",
+        "How to Set Up Docker Hub Accounts for Container Sharing 团队协作怎么用",
+        "How to Set Up Docker Hub Accounts for Container Sharing 大型企业适用吗"
+      ]
+>>>>>>> origin/temp-crawl
     },
     {
       "slug": "using-portainer-to-manage-docker-containers",
@@ -54,13 +84,28 @@
         "how-to"
       ],
       "category": "Guide",
-      "keywords": "docker, portainer, container-management, how-to",
+      "keywords": "docker,portainer,container-management,how-to,Using Portainer to Manage Docker Containers 批量处理怎么弄,Using Portainer to Manage Docker Containers 中文乱码解决,Using Portainer to Manage Docker Containers 免费版限制有哪些",
       "relatedTools": [
         "Portainer"
       ],
       "updated": "2026-08-16",
+<<<<<<< HEAD
       "img": "/icons/cat-Guide.webp",
       "alt": "Using Portainer to Manage Docker Containers - Guide"
+=======
+      "longtail": [
+        "Using Portainer to Manage Docker Containers 批量处理怎么弄",
+        "Using Portainer to Manage Docker Containers 中文乱码解决",
+        "Using Portainer to Manage Docker Containers 免费版限制有哪些",
+        "Using Portainer to Manage Docker Containers 替代工具推荐",
+        "Using Portainer to Manage Docker Containers 新手上手要多久",
+        "Using Portainer to Manage Docker Containers Mac 上能用吗",
+        "Using Portainer to Manage Docker Containers 导出格式不支持怎么办",
+        "Using Portainer to Manage Docker Containers 和同类工具怎么选",
+        "Using Portainer to Manage Docker Containers 团队协作怎么用",
+        "Using Portainer to Manage Docker Containers 大型企业适用吗"
+      ]
+>>>>>>> origin/temp-crawl
     },
     {
       "slug": "securing-your-docker-containers-with-docker-bench-for-security",
@@ -74,13 +119,28 @@
         "how-to"
       ],
       "category": "Guide",
-      "keywords": "docker, security, docker-bench-for-security, how-to",
+      "keywords": "docker,security,docker-bench-for-security,how-to,Securing Your Docker Containers with Docker Bench for Security 批量处理怎么弄,Securing Your Docker Containers with Docker Bench for Security 中文乱码解决,Securing Your Docker Containers with Docker Bench for Security 免费版限制有哪些",
       "relatedTools": [
         "Docker Bench for Security"
       ],
       "updated": "2026-08-16",
+<<<<<<< HEAD
       "img": "/icons/cat-Guide.webp",
       "alt": "Securing Your Docker Containers with Docker Bench for Security - Guide"
+=======
+      "longtail": [
+        "Securing Your Docker Containers with Docker Bench for Security 批量处理怎么弄",
+        "Securing Your Docker Containers with Docker Bench for Security 中文乱码解决",
+        "Securing Your Docker Containers with Docker Bench for Security 免费版限制有哪些",
+        "Securing Your Docker Containers with Docker Bench for Security 替代工具推荐",
+        "Securing Your Docker Containers with Docker Bench for Security 新手上手要多久",
+        "Securing Your Docker Containers with Docker Bench for Security Mac 上能用吗",
+        "Securing Your Docker Containers with Docker Bench for Security 导出格式不支持怎么办",
+        "Securing Your Docker Containers with Docker Bench for Security 和同类工具怎么选",
+        "Securing Your Docker Containers with Docker Bench for Security 团队协作怎么用",
+        "Securing Your Docker Containers with Docker Bench for Security 大型企业适用吗"
+      ]
+>>>>>>> origin/temp-crawl
     }
   ]
 }

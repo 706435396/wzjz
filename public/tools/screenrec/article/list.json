@@ -12,14 +12,29 @@
         "screen capture"
       ],
       "category": "Guide",
-      "keywords": "screen recording, OBS Studio, video capture",
+      "keywords": "screen recording,OBS Studio,video capture,How to Record Screen with OBS Studio 批量处理怎么弄,How to Record Screen with OBS Studio 中文乱码解决,How to Record Screen with OBS Studio 免费版限制有哪些",
       "relatedTools": [
         "OBS Studio",
         "Camtasia"
       ],
       "updated": "2026-08-16",
+<<<<<<< HEAD
       "img": "/icons/cat-Guide.webp",
       "alt": "How to Record Screen with OBS Studio - Guide"
+=======
+      "longtail": [
+        "How to Record Screen with OBS Studio 批量处理怎么弄",
+        "How to Record Screen with OBS Studio 中文乱码解决",
+        "How to Record Screen with OBS Studio 免费版限制有哪些",
+        "How to Record Screen with OBS Studio 替代工具推荐",
+        "How to Record Screen with OBS Studio 新手上手要多久",
+        "How to Record Screen with OBS Studio Mac 上能用吗",
+        "How to Record Screen with OBS Studio 导出格式不支持怎么办",
+        "How to Record Screen with OBS Studio 和同类工具怎么选",
+        "How to Record Screen with OBS Studio 团队协作怎么用",
+        "How to Record Screen with OBS Studio 大型企业适用吗"
+      ]
+>>>>>>> origin/temp-crawl
     },
     {
       "slug": "compare-camtasia-vs-bandicam",
@@ -33,14 +48,29 @@
         "Bandicam"
       ],
       "category": "Comparison",
-      "keywords": "Camtasia, Bandicam, screen recording, comparison",
+      "keywords": "Camtasia,Bandicam,screen recording,comparison,Compare Camtasia vs Bandicam 批量处理怎么弄,Compare Camtasia vs Bandicam 中文乱码解决,Compare Camtasia vs Bandicam 免费版限制有哪些",
       "relatedTools": [
         "Camtasia",
         "Bandicam"
       ],
       "updated": "2026-08-16",
+<<<<<<< HEAD
       "img": "/icons/cat-Comparison.webp",
       "alt": "Compare Camtasia vs Bandicam - Comparison"
+=======
+      "longtail": [
+        "Compare Camtasia vs Bandicam 批量处理怎么弄",
+        "Compare Camtasia vs Bandicam 中文乱码解决",
+        "Compare Camtasia vs Bandicam 免费版限制有哪些",
+        "Compare Camtasia vs Bandicam 替代工具推荐",
+        "Compare Camtasia vs Bandicam 新手上手要多久",
+        "Compare Camtasia vs Bandicam Mac 上能用吗",
+        "Compare Camtasia vs Bandicam 导出格式不支持怎么办",
+        "Compare Camtasia vs Bandicam 和同类工具怎么选",
+        "Compare Camtasia vs Bandicam 团队协作怎么用",
+        "Compare Camtasia vs Bandicam 大型企业适用吗"
+      ]
+>>>>>>> origin/temp-crawl
     },
     {
       "slug": "best-free-screen-recorders-for-windows",
@@ -54,15 +84,30 @@
         "screen capture"
       ],
       "category": "Guide",
-      "keywords": "free screen recorder, Windows, screen recording, tools",
+      "keywords": "free screen recorder,Windows,screen recording,tools,Best Free Screen Recorders for Windows 批量处理怎么弄,Best Free Screen Recorders for Windows 中文乱码解决,Best Free Screen Recorders for Windows 免费版限制有哪些",
       "relatedTools": [
         "ShareX",
         "Apowersoft Screen Recorder",
         "Debut Video Capture Software"
       ],
       "updated": "2026-08-16",
+<<<<<<< HEAD
       "img": "/icons/cat-Guide.webp",
       "alt": "Best Free Screen Recorders for Windows - Guide"
+=======
+      "longtail": [
+        "Best Free Screen Recorders for Windows 批量处理怎么弄",
+        "Best Free Screen Recorders for Windows 中文乱码解决",
+        "Best Free Screen Recorders for Windows 免费版限制有哪些",
+        "Best Free Screen Recorders for Windows 替代工具推荐",
+        "Best Free Screen Recorders for Windows 新手上手要多久",
+        "Best Free Screen Recorders for Windows Mac 上能用吗",
+        "Best Free Screen Recorders for Windows 导出格式不支持怎么办",
+        "Best Free Screen Recorders for Windows 和同类工具怎么选",
+        "Best Free Screen Recorders for Windows 团队协作怎么用",
+        "Best Free Screen Recorders for Windows 大型企业适用吗"
+      ]
+>>>>>>> origin/temp-crawl
     },
     {
       "slug": "tips-for-improving-screen-recording-quality",
@@ -76,15 +121,30 @@
         "improvement"
       ],
       "category": "Guide",
-      "keywords": "screen recording quality, tips, improvement, screen capture",
+      "keywords": "screen recording quality,tips,improvement,screen capture,Tips for Improving Screen Recording Quality 批量处理怎么弄,Tips for Improving Screen Recording Quality 中文乱码解决,Tips for Improving Screen Recording Quality 免费版限制有哪些",
       "relatedTools": [
         "OBS Studio",
         "Camtasia",
         "Bandicam"
       ],
       "updated": "2026-08-16",
+<<<<<<< HEAD
       "img": "/icons/cat-Guide.webp",
       "alt": "Tips for Improving Screen Recording Quality - Guide"
+=======
+      "longtail": [
+        "Tips for Improving Screen Recording Quality 批量处理怎么弄",
+        "Tips for Improving Screen Recording Quality 中文乱码解决",
+        "Tips for Improving Screen Recording Quality 免费版限制有哪些",
+        "Tips for Improving Screen Recording Quality 替代工具推荐",
+        "Tips for Improving Screen Recording Quality 新手上手要多久",
+        "Tips for Improving Screen Recording Quality Mac 上能用吗",
+        "Tips for Improving Screen Recording Quality 导出格式不支持怎么办",
+        "Tips for Improving Screen Recording Quality 和同类工具怎么选",
+        "Tips for Improving Screen Recording Quality 团队协作怎么用",
+        "Tips for Improving Screen Recording Quality 大型企业适用吗"
+      ]
+>>>>>>> origin/temp-crawl
     }
   ]
 }

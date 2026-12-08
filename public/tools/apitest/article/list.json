@@ -12,13 +12,28 @@
         "api testing tool"
       ],
       "category": "Guide",
-      "keywords": "api test, postman, api testing",
+      "keywords": "api test,postman,api testing,How to Use Postman for API Testing 批量处理怎么弄,How to Use Postman for API Testing 中文乱码解决,How to Use Postman for API Testing 免费版限制有哪些",
       "relatedTools": [
         "Postman"
       ],
       "updated": "2026-08-16",
+<<<<<<< HEAD
       "img": "/icons/cat-Guide.webp",
       "alt": "How to Use Postman for API Testing - Guide"
+=======
+      "longtail": [
+        "How to Use Postman for API Testing 批量处理怎么弄",
+        "How to Use Postman for API Testing 中文乱码解决",
+        "How to Use Postman for API Testing 免费版限制有哪些",
+        "How to Use Postman for API Testing 替代工具推荐",
+        "How to Use Postman for API Testing 新手上手要多久",
+        "How to Use Postman for API Testing Mac 上能用吗",
+        "How to Use Postman for API Testing 导出格式不支持怎么办",
+        "How to Use Postman for API Testing 和同类工具怎么选",
+        "How to Use Postman for API Testing 团队协作怎么用",
+        "How to Use Postman for API Testing 大型企业适用吗"
+      ]
+>>>>>>> origin/temp-crawl
     },
     {
       "slug": "comparison-of-rest-client-vs-postman",
@@ -31,13 +46,28 @@
         "api testing tools"
       ],
       "category": "Comparison",
-      "keywords": "rest client, postman, api testing tools",
+      "keywords": "rest client,postman,api testing tools,Comparison of REST Client vs Postman 批量处理怎么弄,Comparison of REST Client vs Postman 中文乱码解决,Comparison of REST Client vs Postman 免费版限制有哪些",
       "relatedTools": [
         "Postman"
       ],
       "updated": "2026-08-16",
+<<<<<<< HEAD
       "img": "/icons/cat-Comparison.webp",
       "alt": "Comparison of REST Client vs Postman - Comparison"
+=======
+      "longtail": [
+        "Comparison of REST Client vs Postman 批量处理怎么弄",
+        "Comparison of REST Client vs Postman 中文乱码解决",
+        "Comparison of REST Client vs Postman 免费版限制有哪些",
+        "Comparison of REST Client vs Postman 替代工具推荐",
+        "Comparison of REST Client vs Postman 新手上手要多久",
+        "Comparison of REST Client vs Postman Mac 上能用吗",
+        "Comparison of REST Client vs Postman 导出格式不支持怎么办",
+        "Comparison of REST Client vs Postman 和同类工具怎么选",
+        "Comparison of REST Client vs Postman 团队协作怎么用",
+        "Comparison of REST Client vs Postman 大型企业适用吗"
+      ]
+>>>>>>> origin/temp-crawl
     },
     {
       "slug": "best-practices-for-api-performance-testing",
@@ -50,15 +80,30 @@
         "loadrunner"
       ],
       "category": "Guide",
-      "keywords": "api performance testing, jmeter, loadrunner",
+      "keywords": "api performance testing,jmeter,loadrunner,Best Practices for API Performance Testing 批量处理怎么弄,Best Practices for API Performance Testing 中文乱码解决,Best Practices for API Performance Testing 免费版限制有哪些",
       "relatedTools": [
         "JMeter",
         "LoadRunner",
         "SoapUI"
       ],
       "updated": "2026-08-16",
+<<<<<<< HEAD
       "img": "/icons/cat-Guide.webp",
       "alt": "Best Practices for API Performance Testing - Guide"
+=======
+      "longtail": [
+        "Best Practices for API Performance Testing 批量处理怎么弄",
+        "Best Practices for API Performance Testing 中文乱码解决",
+        "Best Practices for API Performance Testing 免费版限制有哪些",
+        "Best Practices for API Performance Testing 替代工具推荐",
+        "Best Practices for API Performance Testing 新手上手要多久",
+        "Best Practices for API Performance Testing Mac 上能用吗",
+        "Best Practices for API Performance Testing 导出格式不支持怎么办",
+        "Best Practices for API Performance Testing 和同类工具怎么选",
+        "Best Practices for API Performance Testing 团队协作怎么用",
+        "Best Practices for API Performance Testing 大型企业适用吗"
+      ]
+>>>>>>> origin/temp-crawl
     },
     {
       "slug": "using-apigee-for-api-security-testing",
@@ -71,14 +116,29 @@
         "api fortress"
       ],
       "category": "Guide",
-      "keywords": "apigee, api security testing, api fortress",
+      "keywords": "apigee,api security testing,api fortress,Using Apigee for API Security Testing 批量处理怎么弄,Using Apigee for API Security Testing 中文乱码解决,Using Apigee for API Security Testing 免费版限制有哪些",
       "relatedTools": [
         "Apigee",
         "API Fortress"
       ],
       "updated": "2026-08-16",
+<<<<<<< HEAD
       "img": "/icons/cat-Guide.webp",
       "alt": "Using Apigee for API Security Testing - Guide"
+=======
+      "longtail": [
+        "Using Apigee for API Security Testing 批量处理怎么弄",
+        "Using Apigee for API Security Testing 中文乱码解决",
+        "Using Apigee for API Security Testing 免费版限制有哪些",
+        "Using Apigee for API Security Testing 替代工具推荐",
+        "Using Apigee for API Security Testing 新手上手要多久",
+        "Using Apigee for API Security Testing Mac 上能用吗",
+        "Using Apigee for API Security Testing 导出格式不支持怎么办",
+        "Using Apigee for API Security Testing 和同类工具怎么选",
+        "Using Apigee for API Security Testing 团队协作怎么用",
+        "Using Apigee for API Security Testing 大型企业适用吗"
+      ]
+>>>>>>> origin/temp-crawl
     }
   ]
 }

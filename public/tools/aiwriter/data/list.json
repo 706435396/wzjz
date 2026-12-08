@@ -37,8 +37,17 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "Grammarly is an AI-powered writing assistant designed to enhance the quality of your written content. It offers comprehensive grammar and spell-checking, ensuring that your text is free from errors. Key features include sentence structure checks, punctuation accuracy, and style suggestions. Grammarly is ideal for writers, students, and professionals who want to improve their written communication. It is compatible with various platforms and devices, making it convenient for use across different writing environments. Pros: Grammarly's intuitive interface makes it easy to use, and its wide range of features helps to improve the overall quality of your writing. It also offers personalized feedback based on your writing style. Limitations: Some users may find the premium features too limited compared to other advanced writing tools, and the tool can sometimes flag common phrases as incorrect.",
+<<<<<<< HEAD
       "img": "/icons/grammarly.com.webp",
       "alt": "Grammarly - AI Tools"
+=======
+      "longtail": [
+        "AI 辅助语法检查英文邮件技巧",
+        "论文写作提升语法准确性的工具推荐",
+        "商务邮件优化语法错误工具比较"
+      ],
+      "keywords": "AI 辅助语法检查英文邮件技巧,论文写作提升语法准确性的工具推荐,商务邮件优化语法错误工具比较"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "ProWritingAid",
@@ -76,8 +85,17 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "ProWritingAid is a comprehensive writing enhancement tool that provides in-depth analysis and feedback to help you become a better writer. It offers a wide range of features, including grammar and style checks, readability analysis, and sentence structure suggestions. ProWritingAid is suitable for writers, bloggers, and anyone looking to improve their writing skills. The tool provides detailed reports that highlight areas for improvement, making it an excellent resource for both beginners and experienced writers. Pros: ProWritingAid's detailed feedback and comprehensive analysis make it a powerful tool for improving writing quality. It also offers a variety of writing styles and genres to cater to different needs. Limitations: The tool can be somewhat overwhelming for new users due to its extensive features, and it may not be as user-friendly as some other writing tools.",
+<<<<<<< HEAD
       "img": "/icons/prowritingaid.com.webp",
       "alt": "ProWritingAid - AI Tools"
+=======
+      "longtail": [
+        "深度分析报告撰写工具推荐",
+        "论文写作风格提升软件推荐",
+        "小说创作风格优化工具选择"
+      ],
+      "keywords": "深度分析报告撰写工具推荐,论文写作风格提升软件推荐,小说创作风格优化工具选择"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "Hemingway Editor",
@@ -115,8 +133,17 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "Hemingway Editor is a straightforward tool designed to improve the readability and clarity of your writing. It highlights complex sentences, passive voice, and common errors that can make your text difficult to understand. By using Hemingway Editor, writers can make their content more accessible to a wider audience. The tool is particularly useful for bloggers, journalists, and anyone looking to simplify their writing style. Hemingway Editor is free to use and offers a simple, distraction-free interface. Pros: Hemingway Editor is easy to use and provides immediate feedback, helping you to make quick improvements to your writing. It is also available as a browser extension, making it convenient for use on different platforms. Limitations: The tool may not be as comprehensive as other writing tools, and it does not offer grammar or style checks beyond readability.",
+<<<<<<< HEAD
       "img": "/icons/hemingwayapp.com.webp",
       "alt": "Hemingway Editor - AI Tools"
+=======
+      "longtail": [
+        "提升博客文章可读性的编辑工具使用方法",
+        "简化长句提高文章流畅度的编辑技巧",
+        "英文写作中减少复杂句式的方法"
+      ],
+      "keywords": "提升博客文章可读性的编辑工具使用方法,简化长句提高文章流畅度的编辑技巧,英文写作中减少复杂句式的方法"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "Jasper",
@@ -154,8 +181,17 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "Jasper is an AI-powered writing assistant that helps you create better content faster. It offers a variety of writing styles, from creative storytelling to professional business writing. Jasper's key features include AI-generated content, content optimization, and collaboration tools. The tool is suitable for content marketers, bloggers, and businesses looking to streamline their content creation process. Jasper's AI engine can generate articles, product descriptions, and social media posts, saving you time and effort. Pros: Jasper is highly efficient, allowing you to produce high-quality content quickly. It also offers a variety of templates and suggestions to help you get started. Limitations: Some users may find the AI-generated content to be less personalized than human-written content, and the tool may not be suitable for all types of writing.",
+<<<<<<< HEAD
       "img": "/icons/jasper.ai.webp",
       "alt": "Jasper - AI Tools"
+=======
+      "longtail": [
+        "AI 写作助手提升工作效率案例",
+        "自动生成营销文案的 AI 工具应用场景",
+        "日常写作中快速生成文章的 AI 工具推荐"
+      ],
+      "keywords": "AI 写作助手提升工作效率案例,自动生成营销文案的 AI 工具应用场景,日常写作中快速生成文章的 AI 工具推荐"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "Copysmith",
@@ -193,8 +229,17 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "Copysmith is an AI copywriting tool designed to help you create engaging and effective content. It offers a variety of templates and prompts to guide you through the content creation process. Copysmith is suitable for businesses, marketers, and anyone looking to produce high-quality written content efficiently. The tool's AI engine can generate various types of content, including product descriptions, ad copy, and blog posts. Copysmith also allows for customization and collaboration, making it a versatile tool for content teams. Pros: Copysmith is easy to use and offers a wide range of templates to suit different content needs. It also integrates with popular platforms, making it convenient for content management. Limitations: The AI-generated content may not always be as unique or personalized as human-written content, and the tool may require some manual editing to ensure accuracy.",
+<<<<<<< HEAD
       "img": "/icons/copysmith.com.webp",
       "alt": "Copysmith - AI Tools"
+=======
+      "longtail": [
+        "AI 生成创意广告文案工具使用教程",
+        "提高广告文案吸引力的 AI 工具推荐",
+        "如何用 AI 工具优化产品描述"
+      ],
+      "keywords": "AI 生成创意广告文案工具使用教程,提高广告文案吸引力的 AI 工具推荐,如何用 AI 工具优化产品描述"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "Articoolo",
@@ -232,8 +277,17 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "Articoolo is an AI-powered article generator that can create unique articles in seconds. It is suitable for bloggers, content marketers, and anyone looking to quickly produce high-quality content. Articoolo uses advanced algorithms to analyze and generate content based on your input, ensuring that the articles are relevant and engaging. The tool offers a variety of customization options, allowing you to tailor the content to your specific needs. Pros: Articoolo is extremely fast and efficient, allowing you to create multiple articles in a short amount of time. It also offers a wide range of topics and styles to choose from. Limitations: The AI-generated content may not always be as high-quality or unique as human-written articles, and it may require additional editing to ensure accuracy and relevance.",
+<<<<<<< HEAD
       "img": "/icons/articoolo.com.webp",
       "alt": "Articoolo - AI Tools"
+=======
+      "longtail": [
+        "快速生成原创文章的 AI 工具介绍",
+        "SEO 优化文章生成工具使用心得",
+        "避免抄袭的 AI 文章生成器推荐"
+      ],
+      "keywords": "快速生成原创文章的 AI 工具介绍,SEO 优化文章生成工具使用心得,避免抄袭的 AI 文章生成器推荐"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "Wordtune",
@@ -271,8 +325,17 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "Wordtune is an AI-driven writing enhancement tool designed to help users improve their writing style. By analyzing the context and intent of the text, Wordtune provides suggestions for better word choices, sentence structure, and overall readability. Key features include real-time grammar and style checks, personalized feedback, and the ability to adjust the tone of the writing. It is suitable for writers, bloggers, students, and professionals looking to enhance their written communication. Pros include its ease of use, ability to quickly improve the quality of writing, and its adaptability to different writing styles. Limitations may include a learning curve for some users and the potential for over-reliance on AI suggestions.",
+<<<<<<< HEAD
       "img": "/icons/wordtune.com.webp",
       "alt": "Wordtune - AI Tools"
+=======
+      "longtail": [
+        "AI 辅助调整写作风格的在线工具推荐",
+        "提升写作风格的 AI 工具使用技巧",
+        "如何通过 AI 工具改善文章语气"
+      ],
+      "keywords": "AI 辅助调整写作风格的在线工具推荐,提升写作风格的 AI 工具使用技巧,如何通过 AI 工具改善文章语气"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "MarketMuse",
@@ -310,8 +373,17 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "MarketMuse is an AI-driven content optimization tool designed to help content creators and SEO professionals craft high-quality, search-optimized content. It analyzes competitors' content, identifies the best-performing keywords, and suggests topics and content gaps. Key features include keyword research, content briefs, and topic clustering. It is ideal for SEO specialists, content marketers, and businesses looking to improve their search engine rankings. Pros include its comprehensive keyword research capabilities, ability to generate detailed content briefs, and its integration with popular content management systems. Limitations may include a steep learning curve and the potential for high costs for larger organizations.",
+<<<<<<< HEAD
       "img": "/icons/marketmuse.com.webp",
       "alt": "MarketMuse - AI Tools"
+=======
+      "longtail": [
+        "AI 驱动的内容优化工具如何选择",
+        "提高网站内容质量的人工智能工具推荐",
+        "SEO 优化文章的 AI 工具使用指南"
+      ],
+      "keywords": "AI 驱动的内容优化工具如何选择,提高网站内容质量的人工智能工具推荐,SEO 优化文章的 AI 工具使用指南"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "Surfer SEO",
@@ -349,8 +421,17 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "Surfer SEO is an AI-powered SEO tool that helps users optimize their content for search engines. It analyzes top-performing pages for a given keyword and provides insights on on-page SEO elements, such as headings, meta tags, and content structure. Key features include keyword research, content optimization, and competitor analysis. It is suitable for SEO professionals, content creators, and website owners looking to improve their search engine visibility. Pros include its user-friendly interface, comprehensive analysis capabilities, and integration with other SEO tools. Limitations may include a higher price point compared to some competitors and the need for a subscription to access all features.",
+<<<<<<< HEAD
       "img": "/icons/surferseo.com.webp",
       "alt": "Surfer SEO - AI Tools"
+=======
+      "longtail": [
+        "AI 优化文章关键词的技巧",
+        "提升搜索引擎排名的 AI SEO 工具推荐",
+        "如何用 AI 工具分析竞争对手内容"
+      ],
+      "keywords": "AI 优化文章关键词的技巧,提升搜索引擎排名的 AI SEO 工具推荐,如何用 AI 工具分析竞争对手内容"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "GPT-3 by OpenAI",
@@ -388,8 +469,17 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "GPT-3 is an advanced AI language model developed by OpenAI, capable of generating human-like text across a wide range of topics and styles. It can be used for tasks such as copywriting, translation, summarization, and creative writing. Key features include natural language processing, context understanding, and the ability to generate text in various formats. It is suitable for developers, content creators, and businesses looking to leverage AI for text generation and analysis. Pros include its high-quality output, versatility, and the ability to handle complex language tasks. Limitations may include the need for technical expertise to integrate and use effectively, and the potential for misuse or generation of biased content.",
+<<<<<<< HEAD
       "img": "/icons/openai.com.webp",
       "alt": "GPT-3 by OpenAI - AI Tools"
+=======
+      "longtail": [
+        "GPT-3 模型在生成创意文案中的应用案例",
+        "AI 语言模型提升写作效率的方法",
+        "如何利用 GPT-3 自动生成报告"
+      ],
+      "keywords": "GPT-3 模型在生成创意文案中的应用案例,AI 语言模型提升写作效率的方法,如何利用 GPT-3 自动生成报告"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "Jungle AI",
@@ -427,8 +517,17 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "Jungle AI is an AI-powered content creation tool designed to help online marketers generate high-quality content for their campaigns. It offers features such as AI-generated articles, product descriptions, and social media content. Key features include AI-driven content creation, customization options, and integration with popular marketing platforms. It is ideal for online marketers, e-commerce businesses, and content creators looking to streamline their content production process. Pros include its ability to quickly generate content, customization options to match brand voice, and the potential to save time and resources. Limitations may include the need for some manual editing to ensure the content aligns with specific marketing goals and the potential for repetitive or formulaic writing.",
+<<<<<<< HEAD
       "img": "/icons/jungle.ai.webp",
       "alt": "Jungle AI - AI Tools"
+=======
+      "longtail": [
+        "在线内容创作工具提升网站流量案例",
+        "AI 工具辅助电商产品描述优化",
+        "如何用 AI 工具制作营销内容"
+      ],
+      "keywords": "在线内容创作工具提升网站流量案例,AI 工具辅助电商产品描述优化,如何用 AI 工具制作营销内容"
+>>>>>>> origin/temp-crawl
     }
   ]
 }

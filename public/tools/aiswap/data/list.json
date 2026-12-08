@@ -38,8 +38,24 @@
         "Step: Troubleshooting\nFailing the first local deploy is normal. Common issues:\n1. Dependency version mismatch → use the Python/Node version the repo recommends;\n2. Key not working → check your environment variables;\n3. Cannot reach the model API → switch mirror or provider.\nTip:\nSee more examples in \"Related tutorials\" below, or click \"Visit official site\"."
       ],
       "detail": "FaceSwap is an advanced AI tool designed for real-time face swapping. It utilizes deep learning algorithms to seamlessly swap faces between images or videos. Key features include automatic face detection and alignment, real-time processing, and the ability to swap faces from different angles. This tool is ideal for content creators, animators, and anyone looking to add a unique touch to their media. Pros include its high accuracy and ease of use, making it accessible to users with varying levels of technical expertise. Limitations may include a learning curve for new users and potential performance issues with high-resolution videos.",
+<<<<<<< HEAD
       "img": "/icons/github.com.webp",
       "alt": "FaceSwap - AI Tools"
+=======
+      "longtail": [
+        "直播互动时 Face Swap Live Studio 出问题怎么办",
+        "制作短视频 Face Swap 3D 效果如何实现",
+        "VR 游戏中 Face Swap VR 的操作技巧",
+        "专业级软件 Face Swap Pro 如何处理复杂场景",
+        "在线平台 FaceSwap.io 对新手友好吗",
+        "Face Swap AI 与其他软件的克隆效果对比",
+        "Face Swap Live 和手机直播软件对比哪个更适合",
+        "Face Swap Studio 提供哪些免费功能",
+        "Face Swap Pro 在视频剪辑中的进阶用法",
+        "婚礼摄影 Face Swap 应用案例"
+      ],
+      "keywords": "直播互动时 Face Swap Live Studio 出问题怎么办,制作短视频 Face Swap 3D 效果如何实现,VR 游戏中 Face Swap VR 的操作技巧"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "FaceRig",
@@ -77,8 +93,24 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "FaceRig is a real-time face tracking and swapping software that offers a comprehensive solution for creating unique content. It features advanced face tracking technology that can follow facial movements with precision. Users can swap faces in real-time, making it perfect for live streaming or interactive applications. The software supports a wide range of input devices, including webcams and game consoles. FaceRig is suitable for content creators, educators, and anyone interested in interactive media. Pros include its robust feature set and ease of integration with various platforms. Limitations may include the need for a high-quality webcam and some technical setup required for optimal performance.",
+<<<<<<< HEAD
       "img": "/icons/facerg.com.webp",
       "alt": "FaceRig - AI Tools"
+=======
+      "longtail": [
+        "FaceRig 批量处理怎么弄",
+        "FaceRig 中文乱码解决",
+        "FaceRig 免费版限制有哪些",
+        "FaceRig 替代工具推荐",
+        "FaceRig 新手上手要多久",
+        "FaceRig Mac 上能用吗",
+        "FaceRig 导出格式不支持怎么办",
+        "FaceRig 和同类工具怎么选",
+        "FaceRig 团队协作怎么用",
+        "FaceRig 大型企业适用吗"
+      ],
+      "keywords": "FaceRig 批量处理怎么弄,FaceRig 中文乱码解决,FaceRig 免费版限制有哪些"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "FaceSwap.io",
@@ -116,8 +148,24 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "FaceSwap.io is an online face swapping tool that offers a user-friendly interface and advanced features for face swapping. The tool allows users to upload images or videos and swap faces in real-time. It supports a variety of face swapping styles, from subtle changes to dramatic transformations. FaceSwap.io is accessible to anyone with an internet connection and a modern web browser. It's ideal for social media enthusiasts, event planners, and anyone looking to add a touch of fun to their media. Pros include its ease of use and the ability to share swapped content directly online. Limitations may include limited customization options and potential privacy concerns with sharing personal content online.",
+<<<<<<< HEAD
       "img": "/icons/faceswap.io.webp",
       "alt": "FaceSwap.io - AI Tools"
+=======
+      "longtail": [
+        "FaceSwap.io 批量处理怎么弄",
+        "FaceSwap.io 中文乱码解决",
+        "FaceSwap.io 免费版限制有哪些",
+        "FaceSwap.io 替代工具推荐",
+        "FaceSwap.io 新手上手要多久",
+        "FaceSwap.io Mac 上能用吗",
+        "FaceSwap.io 导出格式不支持怎么办",
+        "FaceSwap.io 和同类工具怎么选",
+        "FaceSwap.io 团队协作怎么用",
+        "FaceSwap.io 大型企业适用吗"
+      ],
+      "keywords": "FaceSwap.io 批量处理怎么弄,FaceSwap.io 中文乱码解决,FaceSwap.io 免费版限制有哪些"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "FaceSwap AI",
@@ -155,8 +203,24 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "FaceSwap AI is an AI-powered face swapping and cloning tool that leverages the latest deep learning technology. It offers users the ability to swap faces between images or videos with high accuracy and minimal effort. The tool includes features like face cloning, where a user's face can be applied to another person's face in real-time. FaceSwap AI is suitable for professionals in the entertainment industry, such as filmmakers and animators, as well as anyone looking to create unique content. Pros include its high level of accuracy and the ability to create professional-quality results. Limitations may include a steep learning curve and potential legal issues related to the use of copyrighted images.",
+<<<<<<< HEAD
       "img": "/icons/faceswapai.com.webp",
       "alt": "FaceSwap AI - AI Tools"
+=======
+      "longtail": [
+        "FaceSwap AI 批量处理怎么弄",
+        "FaceSwap AI 中文乱码解决",
+        "FaceSwap AI 免费版限制有哪些",
+        "FaceSwap AI 替代工具推荐",
+        "FaceSwap AI 新手上手要多久",
+        "FaceSwap AI Mac 上能用吗",
+        "FaceSwap AI 导出格式不支持怎么办",
+        "FaceSwap AI 和同类工具怎么选",
+        "FaceSwap AI 团队协作怎么用",
+        "FaceSwap AI 大型企业适用吗"
+      ],
+      "keywords": "FaceSwap AI 批量处理怎么弄,FaceSwap AI 中文乱码解决,FaceSwap AI 免费版限制有哪些"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "Face Swap Live",
@@ -194,8 +258,24 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "Face Swap Live is a live face swapping app designed for social media platforms. It allows users to swap faces in real-time during live streams or video calls. The app supports a range of face swapping styles, from fun transformations to subtle changes. Face Swap Live is perfect for social media influencers, entertainers, and anyone looking to add a unique element to their online presence. It's easy to use and compatible with popular social media platforms. Pros include its real-time functionality and the ability to engage with audiences in a fun and interactive way. Limitations may include performance issues with low-quality webcams and potential privacy concerns with sharing personal content online.",
+<<<<<<< HEAD
       "img": "/icons/faceswaplive.com.webp",
       "alt": "Face Swap Live - AI Tools"
+=======
+      "longtail": [
+        "Face Swap Live 批量处理怎么弄",
+        "Face Swap Live 中文乱码解决",
+        "Face Swap Live 免费版限制有哪些",
+        "Face Swap Live 替代工具推荐",
+        "Face Swap Live 新手上手要多久",
+        "Face Swap Live Mac 上能用吗",
+        "Face Swap Live 导出格式不支持怎么办",
+        "Face Swap Live 和同类工具怎么选",
+        "Face Swap Live 团队协作怎么用",
+        "Face Swap Live 大型企业适用吗"
+      ],
+      "keywords": "Face Swap Live 批量处理怎么弄,Face Swap Live 中文乱码解决,Face Swap Live 免费版限制有哪些"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "Face Swap Pro",
@@ -233,8 +313,24 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "Face Swap Pro is a professional-grade face swapping software designed for video editing. It offers a range of advanced features for face swapping, including real-time processing and high-resolution support. The tool is ideal for video producers, filmmakers, and anyone involved in professional video editing. Face Swap Pro allows users to swap faces between videos, create custom face swapping effects, and export high-quality results. It's compatible with popular video editing software and offers a user-friendly interface. Pros include its professional-grade results and extensive feature set. Limitations may include a higher price point compared to consumer-grade tools and a steeper learning curve for new users.",
+<<<<<<< HEAD
       "img": "/icons/faceswappro.com.webp",
       "alt": "Face Swap Pro - AI Tools"
+=======
+      "longtail": [
+        "Face Swap Pro 批量处理怎么弄",
+        "Face Swap Pro 中文乱码解决",
+        "Face Swap Pro 免费版限制有哪些",
+        "Face Swap Pro 替代工具推荐",
+        "Face Swap Pro 新手上手要多久",
+        "Face Swap Pro Mac 上能用吗",
+        "Face Swap Pro 导出格式不支持怎么办",
+        "Face Swap Pro 和同类工具怎么选",
+        "Face Swap Pro 团队协作怎么用",
+        "Face Swap Pro 大型企业适用吗"
+      ],
+      "keywords": "Face Swap Pro 批量处理怎么弄,Face Swap Pro 中文乱码解决,Face Swap Pro 免费版限制有哪些"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "Face Swap 3D",
@@ -272,8 +368,24 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "Face Swap 3D is an advanced AI-powered tool designed for professionals and enthusiasts in the field of 3D animation and video editing. This tool allows users to seamlessly swap faces in 3D models and animations, offering a high level of control and precision. Key features include real-time face tracking, customizable face swapping algorithms, and support for various 3D formats. It is ideal for use in film production, gaming, and virtual reality experiences. Who it is for includes 3D artists, animators, and VR developers. Pros include its ability to maintain realistic facial expressions and seamless transitions between swapped faces. Limitations include a steep learning curve and the need for advanced technical knowledge to fully utilize its features.",
+<<<<<<< HEAD
       "img": "/icons/faceswap3d.com.webp",
       "alt": "Face Swap 3D - AI Tools"
+=======
+      "longtail": [
+        "Face Swap 3D 批量处理怎么弄",
+        "Face Swap 3D 中文乱码解决",
+        "Face Swap 3D 免费版限制有哪些",
+        "Face Swap 3D 替代工具推荐",
+        "Face Swap 3D 新手上手要多久",
+        "Face Swap 3D Mac 上能用吗",
+        "Face Swap 3D 导出格式不支持怎么办",
+        "Face Swap 3D 和同类工具怎么选",
+        "Face Swap 3D 团队协作怎么用",
+        "Face Swap 3D 大型企业适用吗"
+      ],
+      "keywords": "Face Swap 3D 批量处理怎么弄,Face Swap 3D 中文乱码解决,Face Swap 3D 免费版限制有哪些"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "Face Swap VR",
@@ -311,8 +423,24 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "Face Swap VR is a cutting-edge virtual reality application that enables users to experience face swapping in a fully immersive environment. It is designed for both casual users and VR enthusiasts who want to explore the limits of virtual reality technology. The tool features an easy-to-use interface and supports a variety of VR headsets. Key features include real-time face swapping, customizable avatars, and a library of virtual backgrounds. It is suitable for social interactions, virtual gaming, and educational purposes. Who it is for includes VR enthusiasts, gamers, and educators. Pros include its immersive experience and social engagement. Limitations include potential motion sickness in some users and the need for a VR headset.",
+<<<<<<< HEAD
       "img": "/icons/faceswapvr.com.webp",
       "alt": "Face Swap VR - AI Tools"
+=======
+      "longtail": [
+        "Face Swap VR 批量处理怎么弄",
+        "Face Swap VR 中文乱码解决",
+        "Face Swap VR 免费版限制有哪些",
+        "Face Swap VR 替代工具推荐",
+        "Face Swap VR 新手上手要多久",
+        "Face Swap VR Mac 上能用吗",
+        "Face Swap VR 导出格式不支持怎么办",
+        "Face Swap VR 和同类工具怎么选",
+        "Face Swap VR 团队协作怎么用",
+        "Face Swap VR 大型企业适用吗"
+      ],
+      "keywords": "Face Swap VR 批量处理怎么弄,Face Swap VR 中文乱码解决,Face Swap VR 免费版限制有哪些"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "Face Swap Studio",
@@ -350,8 +478,24 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "Face Swap Studio is a comprehensive software suite that combines face swapping with advanced editing capabilities. It caters to a wide range of users, from amateur video editors to professional content creators. The tool offers a range of features, including real-time face tracking, automatic face swapping, and detailed editing options. Users can enhance their videos, create memes, and produce engaging content with ease. Key features include a user-friendly interface, support for multiple video formats, and integration with popular video editing tools. It is suitable for content creators, social media influencers, and video editors. Pros include its versatility and ease of use. Limitations may include a learning curve for new users and the potential for less control over the swapping process compared to more advanced tools.",
+<<<<<<< HEAD
       "img": "/icons/faceswapstudio.com.webp",
       "alt": "Face Swap Studio - AI Tools"
+=======
+      "longtail": [
+        "Face Swap Studio 批量处理怎么弄",
+        "Face Swap Studio 中文乱码解决",
+        "Face Swap Studio 免费版限制有哪些",
+        "Face Swap Studio 替代工具推荐",
+        "Face Swap Studio 新手上手要多久",
+        "Face Swap Studio Mac 上能用吗",
+        "Face Swap Studio 导出格式不支持怎么办",
+        "Face Swap Studio 和同类工具怎么选",
+        "Face Swap Studio 团队协作怎么用",
+        "Face Swap Studio 大型企业适用吗"
+      ],
+      "keywords": "Face Swap Studio 批量处理怎么弄,Face Swap Studio 中文乱码解决,Face Swap Studio 免费版限制有哪些"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "Face Swap Live Studio",
@@ -389,8 +533,24 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "Face Swap Live Studio is a live streaming software that allows users to swap faces in real-time during live broadcasts. It is designed for content creators and social media influencers who want to add a unique and interactive element to their live streams. The tool features real-time face tracking, automatic face swapping, and the ability to overlay text and graphics. Key features include a stable connection for live streaming, compatibility with popular streaming platforms, and customizable effects. It is suitable for live streaming events, social media engagement, and interactive content creation. Pros include its ability to create engaging live content and its ease of integration with existing streaming setups. Limitations may include technical issues during live broadcasts and the potential for less control over the swapping process compared to pre-recorded content.",
+<<<<<<< HEAD
       "img": "/icons/faceswaplivestudio.com.webp",
       "alt": "Face Swap Live Studio - AI Tools"
+=======
+      "longtail": [
+        "Face Swap Live Studio 批量处理怎么弄",
+        "Face Swap Live Studio 中文乱码解决",
+        "Face Swap Live Studio 免费版限制有哪些",
+        "Face Swap Live Studio 替代工具推荐",
+        "Face Swap Live Studio 新手上手要多久",
+        "Face Swap Live Studio Mac 上能用吗",
+        "Face Swap Live Studio 导出格式不支持怎么办",
+        "Face Swap Live Studio 和同类工具怎么选",
+        "Face Swap Live Studio 团队协作怎么用",
+        "Face Swap Live Studio 大型企业适用吗"
+      ],
+      "keywords": "Face Swap Live Studio 批量处理怎么弄,Face Swap Live Studio 中文乱码解决,Face Swap Live Studio 免费版限制有哪些"
+>>>>>>> origin/temp-crawl
     }
   ]
 }

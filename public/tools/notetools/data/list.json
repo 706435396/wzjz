@@ -37,8 +37,15 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "Evernote is a versatile productivity tool designed to help users organize notes, photos, and documents in one place. It allows users to create and store text notes, images, audio recordings, and even scanned documents. Key features include a powerful search function that can recognize text within images, the ability to sync notes across multiple devices, and a vast library of templates for different types of projects. Evernote is ideal for individuals, students, and professionals who need to manage a large volume of information and collaborate with others. Pros include its robust note-taking capabilities, seamless integration with other apps, and a user-friendly interface. Limitations may include a learning curve for some users and the need for a premium subscription for certain advanced features.",
+<<<<<<< HEAD
       "img": "/icons/evernote.com.webp",
       "alt": "Evernote - Productivity"
+=======
+      "longtail": [
+        "笔记整理软件推荐 Mac”，“图片和文档同步管理”，“跨平台笔记应用推荐”，“工作笔记高效整理”，“学习资料分类管理”，“会议记录整理”，“团队协作笔记应用”，“PDF笔记整理”，“笔记云存储推荐”，“个人知识库搭建"
+      ],
+      "keywords": "笔记整理软件推荐 Mac”，“图片和文档同步管理”，“跨平台笔记应用推荐”，“工作笔记高效整理”，“学习资料分类管理”，“会议记录整理”，“团队协作笔记应用”，“PDF笔记整理”，“笔记云存储推荐”，“个人知识库搭建"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "Microsoft OneNote",
@@ -76,8 +83,15 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "Microsoft OneNote is a digital note-taking application that enables users to capture, organize, and share their notes efficiently. It offers a wide range of tools for creating and formatting notes, including text, images, and tables. OneNote is particularly well-suited for students and professionals who need to manage complex projects and ideas. Key features include the ability to create notebooks with multiple sections, search for text within handwritten notes, and access notes from any device. OneNote is deeply integrated with the Microsoft ecosystem, allowing for easy sharing and collaboration with other Office 365 users. Pros include its robust note-taking features, strong integration with Microsoft products, and the ability to work offline. Limitations may include a less intuitive interface for some users and a reliance on the Microsoft ecosystem.",
+<<<<<<< HEAD
       "img": "/icons/onenote.com.webp",
       "alt": "Microsoft OneNote - Productivity"
+=======
+      "longtail": [
+        "OneNote 文件共享功能”，“笔记同步到手机步骤”，“笔记加密方法”，“笔记模板下载”，“笔记搜索功能使用”，“笔记标签管理”，“笔记导出为PDF”，“笔记云服务使用”，“笔记批量导入”，“OneNote 与 Outlook 集成"
+      ],
+      "keywords": "OneNote 文件共享功能”，“笔记同步到手机步骤”，“笔记加密方法”，“笔记模板下载”，“笔记搜索功能使用”，“笔记标签管理”，“笔记导出为PDF”，“笔记云服务使用”，“笔记批量导入”，“OneNote 与 Outlook 集成"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "Google Keep",
@@ -115,8 +129,15 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "Google Keep is a simple and straightforward note-taking app that allows users to quickly capture and organize notes. It is designed for quick note-taking and is particularly useful for those who need to jot down ideas or reminders on the go. The app offers a variety of note types, including text, voice, and photo notes, and supports color coding and tags for organization. Google Keep is well-suited for students, teachers, and anyone who needs a quick and easy way to store and access their notes. Pros include its simplicity, integration with other Google services, and offline access. Limitations may include a lack of advanced formatting options and limited collaboration features compared to other note-taking apps.",
+<<<<<<< HEAD
       "img": "/icons/keep.google.com.webp",
       "alt": "Google Keep - Productivity"
+=======
+      "longtail": [
+        "快速笔记应用推荐”，“语音笔记转文字”，“笔记提醒功能使用”，“笔记分享给他人”，“笔记云存储免费空间”，“笔记备份方法”，“笔记搜索优化”，“笔记导入导出问题”，“笔记模板设计”，“笔记内容加密"
+      ],
+      "keywords": "快速笔记应用推荐”，“语音笔记转文字”，“笔记提醒功能使用”，“笔记分享给他人”，“笔记云存储免费空间”，“笔记备份方法”，“笔记搜索优化”，“笔记导入导出问题”，“笔记模板设计”，“笔记内容加密"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "Notion",
@@ -154,8 +175,15 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "Notion is an all-in-one workspace that combines the functionality of notes, tasks, and databases into a single platform. It is designed for individuals and teams who need a comprehensive solution for organizing their work and personal projects. Notion allows users to create pages, which can contain text, images, tables, and even embedded files from other services. Key features include a powerful search function, the ability to create databases and tables for organizing information, and seamless collaboration tools. Notion is well-suited for professionals, educators, and anyone who needs a flexible and customizable workspace. Pros include its versatility, strong collaboration features, and ease of use. Limitations may include a steeper learning curve for users unfamiliar with similar tools and the potential for complexity when managing large projects.",
+<<<<<<< HEAD
       "img": "/icons/notion.so.webp",
       "alt": "Notion - Productivity"
+=======
+      "longtail": [
+        "笔记软件 Mac 版”，“笔记软件 Windows 版”，“笔记软件云端同步”，“笔记软件团队协作”，“笔记软件个人使用”，“笔记软件免费版”，“笔记软件付费版”，“笔记软件界面设计”，“笔记软件操作教程”，“笔记软件功能对比"
+      ],
+      "keywords": "笔记软件 Mac 版”，“笔记软件 Windows 版”，“笔记软件云端同步”，“笔记软件团队协作”，“笔记软件个人使用”，“笔记软件免费版”，“笔记软件付费版”，“笔记软件界面设计”，“笔记软件操作教程”，“笔记软件功能对比"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "Trello",
@@ -193,8 +221,15 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "Trello is a visual collaboration tool that helps users organize tasks and projects in a visually appealing and intuitive way. It uses a card-based system to manage tasks, allowing users to create boards, lists, and cards to represent different stages of a project. Trello is particularly well-suited for teams working on projects with multiple steps and deadlines. Key features include the ability to assign tasks to team members, set due dates, and add comments and attachments to cards. Trello integrates with a wide range of other apps and services, making it a versatile tool for project management. Pros include its ease of use, visual approach to project management, and strong collaboration features. Limitations may include a lack of advanced project management features for complex projects and the potential for the interface to become cluttered with many cards and lists.",
+<<<<<<< HEAD
       "img": "/icons/trello.com.webp",
       "alt": "Trello - Productivity"
+=======
+      "longtail": [
+        "Trello 项目管理使用”，“看板式协作工具推荐”，“任务进度跟踪工具”，“团队协作看板应用”，“项目进度可视化”，“任务分配管理”，“任务截止日期提醒”，“任务协作流程”，“团队协作效率提升”，“项目协作软件对比"
+      ],
+      "keywords": "Trello 项目管理使用”，“看板式协作工具推荐”，“任务进度跟踪工具”，“团队协作看板应用”，“项目进度可视化”，“任务分配管理”，“任务截止日期提醒”，“任务协作流程”，“团队协作效率提升”，“项目协作软件对比"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "Roam Research",
@@ -232,8 +267,15 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "Roam Research is a graph-based note-taking tool that encourages deep thinking and knowledge organization. It allows users to create and connect notes in a non-linear manner, forming a network of ideas. Roam is particularly well-suited for researchers, writers, and anyone who needs to explore and connect concepts in a flexible and dynamic way. Key features include the ability to create links between notes, the use of blocks for different types of content, and the option to view notes in a graph view to see connections. Roam is known for its powerful search capabilities and the ability to export notes in various formats. Pros include its innovative approach to note-taking, strong search and organization features, and the potential for deep and meaningful connections between ideas. Limitations may include a steep learning curve for new users and the need for a strong understanding of the graph-based structure to fully leverage its capabilities.",
+<<<<<<< HEAD
       "img": "/icons/roamresearch.com.webp",
       "alt": "Roam Research - Productivity"
+=======
+      "longtail": [
+        "Roam 研究笔记功能”，“知识图谱笔记应用”，“深度思考笔记工具”，“思维导图笔记软件”，“笔记知识结构化”，“笔记内容链接”，“笔记知识库构建”，“笔记内容搜索”，“笔记内容共享”，“Roam 研究笔记案例"
+      ],
+      "keywords": "Roam 研究笔记功能”，“知识图谱笔记应用”，“深度思考笔记工具”，“思维导图笔记软件”，“笔记知识结构化”，“笔记内容链接”，“笔记知识库构建”，“笔记内容搜索”，“笔记内容共享”，“Roam 研究笔记案例"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "Zoho Notebook",
@@ -271,8 +313,15 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "Zoho Notebook is a versatile digital notebook designed for users who need a reliable tool for capturing and organizing their ideas. This productivity tool allows users to jot down notes, create to-do lists, and manage their schedules all in one place. Key features of Zoho Notebook include a user-friendly interface, seamless integration with other Zoho products, and robust sharing capabilities. It supports various file formats, including PDFs, images, and videos, making it easy to attach and reference external content. Zoho Notebook is ideal for individuals, students, and professionals who require a comprehensive note-taking solution. It is particularly useful for those who need to access their notes on multiple devices. Pros include its robust feature set, cross-platform compatibility, and strong integration with the Zoho ecosystem. Limitations may include a learning curve for some users and the fact that it is not as feature-rich as some dedicated note-taking applications.",
+<<<<<<< HEAD
       "img": "/icons/zoho.com.webp",
       "alt": "Zoho Notebook - Productivity"
+=======
+      "longtail": [
+        "Zoho Notebook 云笔记”，“笔记云存储服务”，“笔记云端同步”，“笔记备份恢复”，“笔记内容编辑”，“笔记模板下载”，“笔记分享协作”，“笔记内容搜索”，“笔记内容导出”，“笔记内容加密"
+      ],
+      "keywords": "Zoho Notebook 云笔记”，“笔记云存储服务”，“笔记云端同步”，“笔记备份恢复”，“笔记内容编辑”，“笔记模板下载”，“笔记分享协作”，“笔记内容搜索”，“笔记内容导出”，“笔记内容加密"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "Apple Notes",
@@ -309,8 +358,15 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "Apple Notes is a simple yet powerful note-taking app designed exclusively for iOS and macOS users. This productivity tool provides a straightforward interface that makes it easy to capture and organize thoughts, ideas, and information. Key features of Apple Notes include rich text formatting, the ability to create and organize notes into notebooks and folders, and seamless integration with other Apple services. Users can easily insert images, links, and even sketches directly into their notes. Apple Notes is perfect for users who want a simple and reliable way to keep track of their thoughts and information. It is particularly popular among Apple device users who appreciate the seamless integration with their ecosystem. Pros include its simplicity, ease of use, and seamless synchronization across all Apple devices. Limitations may include a lack of advanced features found in some other note-taking applications and the fact that it is limited to Apple device users.",
+<<<<<<< HEAD
       "img": "/icons/apple.com.webp",
       "alt": "Apple Notes - Productivity"
+=======
+      "longtail": [
+        "苹果笔记 iOS 使用”，“苹果笔记 macOS 使用”，“简单笔记应用推荐”，“笔记内容同步”，“笔记内容搜索”，“笔记内容分类”，“笔记内容备份”，“笔记内容加密”，“笔记内容分享”，“苹果笔记模板"
+      ],
+      "keywords": "苹果笔记 iOS 使用”，“苹果笔记 macOS 使用”，“简单笔记应用推荐”，“笔记内容同步”，“笔记内容搜索”，“笔记内容分类”，“笔记内容备份”，“笔记内容加密”，“笔记内容分享”，“苹果笔记模板"
+>>>>>>> origin/temp-crawl
     },
     {
       "name": "Google Docs Notes",
@@ -348,8 +404,15 @@
         "Step: Advanced & money-saving tips\n1. Read the official Quick Start / docs to avoid costly models;\n2. Watch your free quota to avoid overcharges;\n3. See \"Related tutorials\" for more tips."
       ],
       "detail": "Google Docs Notes is a feature within the Google Docs platform that allows users to take notes directly within their documents. It is particularly useful for students, researchers, and professionals who need to annotate or add additional information to their Google Docs files. Users can create notes by clicking on the 'Add Note' button within the document, which opens a sidebar where they can type their notes. These notes are then visible to anyone with edit access to the document. Key features include the ability to format text within notes, add images, and link to other documents. Google Docs Notes is designed for users who are already familiar with the Google Docs interface and want a convenient way to add additional context or comments to their documents. Pros include its integration with the Google Drive ecosystem, real-time collaboration capabilities, and accessibility from any device with internet access. However, limitations include the fact that notes are not easily searchable within the document itself and the lack of a dedicated note-taking interface, which may be a drawback for users who prefer a more traditional note-taking experience.",
+<<<<<<< HEAD
       "img": "/icons/docs.google.com.webp",
       "alt": "Google Docs Notes - Productivity"
+=======
+      "longtail": [
+        "Google Docs 笔记同步”，“文档内笔记功能”，“笔记内容搜索”，“笔记内容编辑”，“笔记内容分享”，“笔记内容导出”，“笔记内容备份”，“笔记内容加密”，“笔记内容导入”，“笔记内容模板"
+      ],
+      "keywords": "Google Docs 笔记同步”，“文档内笔记功能”，“笔记内容搜索”，“笔记内容编辑”，“笔记内容分享”，“笔记内容导出”，“笔记内容备份”，“笔记内容加密”，“笔记内容导入”，“笔记内容模板"
+>>>>>>> origin/temp-crawl
     }
   ]
 }

@@ -13,14 +13,29 @@
         "adobe"
       ],
       "category": "Guide",
-      "keywords": "convert pdf to word, adobe acrobat pro dc, pdf to word conversion",
+      "keywords": "convert pdf to word,adobe acrobat pro dc,pdf to word conversion,How to Convert PDF to Word with Adobe Acrobat Pro DC 批量处理怎么弄,How to Convert PDF to Word with Adobe Acrobat Pro DC 中文乱码解决,How to Convert PDF to Word with Adobe Acrobat Pro DC 免费版限制有哪些",
       "relatedTools": [
         "Adobe Acrobat Pro DC",
         "Smallpdf"
       ],
       "updated": "2026-08-16",
+<<<<<<< HEAD
       "img": "/icons/cat-Guide.webp",
       "alt": "How to Convert PDF to Word with Adobe Acrobat Pro DC - Guide"
+=======
+      "longtail": [
+        "How to Convert PDF to Word with Adobe Acrobat Pro DC 批量处理怎么弄",
+        "How to Convert PDF to Word with Adobe Acrobat Pro DC 中文乱码解决",
+        "How to Convert PDF to Word with Adobe Acrobat Pro DC 免费版限制有哪些",
+        "How to Convert PDF to Word with Adobe Acrobat Pro DC 替代工具推荐",
+        "How to Convert PDF to Word with Adobe Acrobat Pro DC 新手上手要多久",
+        "How to Convert PDF to Word with Adobe Acrobat Pro DC Mac 上能用吗",
+        "How to Convert PDF to Word with Adobe Acrobat Pro DC 导出格式不支持怎么办",
+        "How to Convert PDF to Word with Adobe Acrobat Pro DC 和同类工具怎么选",
+        "How to Convert PDF to Word with Adobe Acrobat Pro DC 团队协作怎么用",
+        "How to Convert PDF to Word with Adobe Acrobat Pro DC 大型企业适用吗"
+      ]
+>>>>>>> origin/temp-crawl
     },
     {
       "slug": "comparison-of-free-file-converter-tools",
@@ -34,15 +49,30 @@
         "conversion"
       ],
       "category": "Comparison",
-      "keywords": "free file converter, comparison, smallpdf, ilovepdf, online-convert, convertio",
+      "keywords": "free file converter,comparison,smallpdf,ilovepdf,online-convert,convertio,Comparison of Free File Converter Tools 批量处理怎么弄,Comparison of Free File Converter Tools 中文乱码解决,Comparison of Free File Converter Tools 免费版限制有哪些",
       "relatedTools": [
         "Smallpdf",
         "iLovePDF",
         "Online-Convert"
       ],
       "updated": "2026-08-16",
+<<<<<<< HEAD
       "img": "/icons/cat-Comparison.webp",
       "alt": "Comparison of Free File Converter Tools - Comparison"
+=======
+      "longtail": [
+        "Comparison of Free File Converter Tools 批量处理怎么弄",
+        "Comparison of Free File Converter Tools 中文乱码解决",
+        "Comparison of Free File Converter Tools 免费版限制有哪些",
+        "Comparison of Free File Converter Tools 替代工具推荐",
+        "Comparison of Free File Converter Tools 新手上手要多久",
+        "Comparison of Free File Converter Tools Mac 上能用吗",
+        "Comparison of Free File Converter Tools 导出格式不支持怎么办",
+        "Comparison of Free File Converter Tools 和同类工具怎么选",
+        "Comparison of Free File Converter Tools 团队协作怎么用",
+        "Comparison of Free File Converter Tools 大型企业适用吗"
+      ]
+>>>>>>> origin/temp-crawl
     },
     {
       "slug": "how-to-compress-files-with-winrar",
@@ -56,14 +86,29 @@
         "how-to"
       ],
       "category": "Guide",
-      "keywords": "compress files, winrar, file compression tool, how to use winrar",
+      "keywords": "compress files,winrar,file compression tool,how to use winrar,How to Compress Files with WinRAR 批量处理怎么弄,How to Compress Files with WinRAR 中文乱码解决,How to Compress Files with WinRAR 免费版限制有哪些",
       "relatedTools": [
         "WinRAR",
         "7-Zip"
       ],
       "updated": "2026-08-16",
+<<<<<<< HEAD
       "img": "/icons/cat-Guide.webp",
       "alt": "How to Compress Files with WinRAR - Guide"
+=======
+      "longtail": [
+        "How to Compress Files with WinRAR 批量处理怎么弄",
+        "How to Compress Files with WinRAR 中文乱码解决",
+        "How to Compress Files with WinRAR 免费版限制有哪些",
+        "How to Compress Files with WinRAR 替代工具推荐",
+        "How to Compress Files with WinRAR 新手上手要多久",
+        "How to Compress Files with WinRAR Mac 上能用吗",
+        "How to Compress Files with WinRAR 导出格式不支持怎么办",
+        "How to Compress Files with WinRAR 和同类工具怎么选",
+        "How to Compress Files with WinRAR 团队协作怎么用",
+        "How to Compress Files with WinRAR 大型企业适用吗"
+      ]
+>>>>>>> origin/temp-crawl
     },
     {
       "slug": "best-file-converter-for-large-files",
@@ -77,15 +122,30 @@
         "comparison"
       ],
       "category": "Comparison",
-      "keywords": "large file converter, best file converter, convert large files, comparison",
+      "keywords": "large file converter,best file converter,convert large files,comparison,Best File Converter for Large Files 批量处理怎么弄,Best File Converter for Large Files 中文乱码解决,Best File Converter for Large Files 免费版限制有哪些",
       "relatedTools": [
         "Smallpdf",
         "Convertio",
         "Online-Convert"
       ],
       "updated": "2026-08-16",
+<<<<<<< HEAD
       "img": "/icons/cat-Comparison.webp",
       "alt": "Best File Converter for Large Files - Comparison"
+=======
+      "longtail": [
+        "Best File Converter for Large Files 批量处理怎么弄",
+        "Best File Converter for Large Files 中文乱码解决",
+        "Best File Converter for Large Files 免费版限制有哪些",
+        "Best File Converter for Large Files 替代工具推荐",
+        "Best File Converter for Large Files 新手上手要多久",
+        "Best File Converter for Large Files Mac 上能用吗",
+        "Best File Converter for Large Files 导出格式不支持怎么办",
+        "Best File Converter for Large Files 和同类工具怎么选",
+        "Best File Converter for Large Files 团队协作怎么用",
+        "Best File Converter for Large Files 大型企业适用吗"
+      ]
+>>>>>>> origin/temp-crawl
     }
   ]
 }

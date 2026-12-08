@@ -12,14 +12,29 @@
         "domain ownership"
       ],
       "category": "Guide",
-      "keywords": "whois, domain ownership, domain lookup",
+      "keywords": "whois,domain ownership,domain lookup,Whois查询域名所有者,Whois查询域名注册信息,Whois查询域名注册时间",
       "relatedTools": [
         "DomainTools",
         "WhoisXML API"
       ],
       "updated": "2026-08-16",
+<<<<<<< HEAD
       "img": "/icons/cat-Guide.webp",
       "alt": "How to Use Whois to Find Domain Ownership - Guide"
+=======
+      "longtail": [
+        "Whois查询域名所有者",
+        "Whois查询域名注册信息",
+        "Whois查询域名注册时间",
+        "Whois查询域名到期时间",
+        "Whois查询域名历史信息",
+        "Whois查询域名备案信息",
+        "Whois查询域名联系方式",
+        "Whois查询域名注册商",
+        "Whois查询域名安全风险",
+        "Whois查询域名真实所有者"
+      ]
+>>>>>>> origin/temp-crawl
     },
     {
       "slug": "comparing-dns-stuff-vs-dnscheckerorg",
@@ -32,13 +47,28 @@
         "dns tools"
       ],
       "category": "Comparison",
-      "keywords": "dns tools, dns checking, dns stuff, dnscheckerorg",
+      "keywords": "dns tools,dns checking,dns stuff,dnscheckerorg,DNS Stuff 与 DNSChecker.org 差异对比,DNS Stuff 和 DNSChecker.org 功能比较,DNS Stuff 和 DNSChecker.org 性能对比",
       "relatedTools": [
         "DNS Stuff"
       ],
       "updated": "2026-08-16",
+<<<<<<< HEAD
       "img": "/icons/cat-Comparison.webp",
       "alt": "Comparing DNS Stuff vs. DNSChecker.org - Comparison"
+=======
+      "longtail": [
+        "DNS Stuff 与 DNSChecker.org 差异对比",
+        "DNS Stuff 和 DNSChecker.org 功能比较",
+        "DNS Stuff 和 DNSChecker.org 性能对比",
+        "DNS Stuff 和 DNSChecker.org 价格比较",
+        "DNS Stuff 和 DNSChecker.org 使用对比",
+        "DNS Stuff 和 DNSChecker.org 优势分析",
+        "DNS Stuff 和 DNSChecker.org 缺点分析",
+        "DNS Stuff 和 DNSChecker.org 适用场景对比",
+        "DNS Stuff 和 DNSChecker.org 用户评价对比",
+        "DNS Stuff 和 DNSChecker.org 技术支持对比"
+      ]
+>>>>>>> origin/temp-crawl
     },
     {
       "slug": "best-practices-for-dns-configuration",
@@ -51,14 +81,29 @@
         "dns security"
       ],
       "category": "Guide",
-      "keywords": "dns configuration, dns security, best practices",
+      "keywords": "dns configuration,dns security,best practices,DNS配置最佳实践,DNS配置优化技巧,DNS配置安全策略",
       "relatedTools": [
         "DomainTools",
         "GoDaddy"
       ],
       "updated": "2026-08-16",
+<<<<<<< HEAD
       "img": "/icons/cat-Guide.webp",
       "alt": "Best Practices for DNS Configuration - Guide"
+=======
+      "longtail": [
+        "DNS配置最佳实践",
+        "DNS配置优化技巧",
+        "DNS配置安全策略",
+        "DNS配置故障排查",
+        "DNS配置性能优化",
+        "DNS配置备份策略",
+        "DNS配置变更管理",
+        "DNS配置自动化工具",
+        "DNS配置监控方法",
+        "DNS配置安全测试"
+      ]
+>>>>>>> origin/temp-crawl
     },
     {
       "slug": "choosing-the-right-domain-registrar",
@@ -71,15 +116,30 @@
         "web hosting"
       ],
       "category": "Guide",
-      "keywords": "domain registrar, domain registration, web hosting",
+      "keywords": "domain registrar,domain registration,web hosting,选择域名注册商的考量因素,域名注册商服务评价,域名注册商价格比较",
       "relatedTools": [
         "GoDaddy",
         "Namecheap",
         "NameSilo"
       ],
       "updated": "2026-08-16",
+<<<<<<< HEAD
       "img": "/icons/cat-Guide.webp",
       "alt": "Choosing the Right Domain Registrar - Guide"
+=======
+      "longtail": [
+        "选择域名注册商的考量因素",
+        "域名注册商服务评价",
+        "域名注册商价格比较",
+        "域名注册商客户支持",
+        "域名注册商服务特点",
+        "域名注册商信誉评估",
+        "域名注册商行业排名",
+        "域名注册商产品对比",
+        "域名注册商市场占有率",
+        "域名注册商发展前景"
+      ]
+>>>>>>> origin/temp-crawl
     }
   ]
 }
