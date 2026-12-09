@@ -10,7 +10,15 @@
       "updated": "2026-12-09",
       "aff": "",
       "affNetwork": "",
-      "affCommission": 0
+      "affCommission": 0,
+      "longtail": [
+        "Infisical 复制粘贴时出现乱码怎么办",
+        "Infisical 在团队协作中如何避免冲突",
+        "开源平台 Infisical 代码同步出错处理",
+        "Infisical 实现跨项目代码共享技巧",
+        "Infisical 与 Git 工作流结合的最佳实践"
+      ],
+      "keywords": "Infisical 复制粘贴时出现乱码怎么办,Infisical 在团队协作中如何避免冲突,开源平台 Infisical 代码同步出错处理"
     }
   ]
 }

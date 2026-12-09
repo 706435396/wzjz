@@ -12,7 +12,13 @@
       "updated": "2026-12-09",
       "aff": "",
       "affNetwork": "",
-      "affCommission": 0
+      "affCommission": 0,
+      "longtail": [
+        "mvanhorn/last30days-skill 定制搜索效果优化",
+        "30天内技能数据快速筛选技巧",
+        "社交搜索结果个性化调整方法"
+      ],
+      "keywords": "mvanhorn/last30days-skill 定制搜索效果优化,30天内技能数据快速筛选技巧,社交搜索结果个性化调整方法"
     },
     {
       "name": "zhouxiaoka/autoclip",
@@ -25,7 +31,13 @@
       "updated": "2026-12-09",
       "aff": "",
       "affNetwork": "",
-      "affCommission": 0
+      "affCommission": 0,
+      "longtail": [
+        "zhouxiaoka/autoclip 智能剪贴板使用场景举例",
+        "AutoClip 复制粘贴自动化解决案例",
+        "开源OpusClip替代方案效果对比"
+      ],
+      "keywords": "zhouxiaoka/autoclip 智能剪贴板使用场景举例,AutoClip 复制粘贴自动化解决案例,开源OpusClip替代方案效果对比"
     }
   ]
 }

@@ -8,9 +8,21 @@
       "body": "<p>Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.</p>",
       "tags": [],
       "category": "本地显卡",
-      "keywords": "",
+      "keywords": "开源推理引擎 magnitude 性能优化,magnitude 在实时视频处理中的应用,magnitude 与其他开源引擎的对比",
       "relatedTools": [],
-      "updated": "2026-12-09"
+      "updated": "2026-12-09",
+      "longtail": [
+        "开源推理引擎 magnitude 性能优化",
+        "magnitude 在实时视频处理中的应用",
+        "magnitude 与其他开源引擎的对比",
+        "magnitude 在自然语言处理中的应用案例",
+        "magnitude 在图像识别中的性能表现",
+        "magnitude 在物联网设备上的部署",
+        "magnitude 的分布式架构",
+        "magnitude 在大数据处理中的应用",
+        "magnitude 的社区支持情况",
+        "magnitude 的未来发展趋势"
+      ]
     },
     {
       "slug": "omlx",
@@ -19,9 +31,21 @@
       "body": "<p>LLM inference server with continuous batching &amp; SSD caching for Apple Silicon — managed from the macOS menu bar</p>",
       "tags": [],
       "category": "本地显卡",
-      "keywords": "",
+      "keywords": "omlx 推理服务器批量处理能力,omlx 在大规模模型推理中的应用,omlx 与其他推理服务器的批量处理对比",
       "relatedTools": [],
-      "updated": "2026-12-09"
+      "updated": "2026-12-09",
+      "longtail": [
+        "omlx 推理服务器批量处理能力",
+        "omlx 在大规模模型推理中的应用",
+        "omlx 与其他推理服务器的批量处理对比",
+        "omlx 在实时语音识别中的应用",
+        "omlx 在游戏引擎中的集成",
+        "omlx 的内存管理优化",
+        "omlx 在边缘计算中的批量推理",
+        "omlx 的扩展性分析",
+        "omlx 的成本效益",
+        "omlx 在工业自动化中的应用"
+      ]
     },
     {
       "slug": "如何使用-magnitudedev-magnitude-进行批量处理",
@@ -34,11 +58,23 @@
         "问答"
       ],
       "category": "本地显卡",
-      "keywords": "magnitudedev/magnitude,教程,问答",
+      "keywords": "magnitudedev/magnitude,教程,问答,magnitudedev/magnitude 批量处理 Excel 文件技巧,magnitudedev/magnitude 批量处理图片尺寸调整,magnitudedev/magnitude 批量处理视频剪辑方法",
       "relatedTools": [
         "magnitudedev/magnitude"
       ],
-      "updated": "2026-12-09"
+      "updated": "2026-12-09",
+      "longtail": [
+        "magnitudedev/magnitude 批量处理 Excel 文件技巧",
+        "magnitudedev/magnitude 批量处理图片尺寸调整",
+        "magnitudedev/magnitude 批量处理视频剪辑方法",
+        "magnitudedev/magnitude 批量处理数据清洗指南",
+        "magnitudedev/magnitude 批量处理文件格式转换",
+        "magnitudedev/magnitude 批量处理错误处理方法",
+        "magnitudedev/magnitude 批量处理效率提升",
+        "magnitudedev/magnitude 批量处理案例分享",
+        "magnitudedev/magnitude 批量处理安全性保障",
+        "magnitudedev/magnitude 批量处理在数据分析中的应用"
+      ]
     },
     {
       "slug": "unslothai-unsloth-支持哪些文件格式",
@@ -51,11 +87,23 @@
         "问答"
       ],
       "category": "本地显卡",
-      "keywords": "unslothai/unsloth,教程,问答",
+      "keywords": "unslothai/unsloth,教程,问答,unslothai/unsloth 支持的图片格式列表,unslothai/unsloth 支持的音频格式兼容性,unslothai/unsloth 支持的文档格式拓展",
       "relatedTools": [
         "unslothai/unsloth"
       ],
-      "updated": "2026-12-09"
+      "updated": "2026-12-09",
+      "longtail": [
+        "unslothai/unsloth 支持的图片格式列表",
+        "unslothai/unsloth 支持的音频格式兼容性",
+        "unslothai/unsloth 支持的文档格式拓展",
+        "unslothai/unsloth 支持的视频格式转换",
+        "unslothai/unsloth 支持的代码文件格式",
+        "unslothai/unsloth 支持的压缩文件格式",
+        "unslothai/unsloth 支持的脚本文件格式",
+        "unslothai/unsloth 支持的PDF格式处理",
+        "unslothai/unsloth 支持的源代码格式",
+        "unslothai/unsloth 支持的文件格式在特定场景下的使用"
+      ]
     }
   ]
 }

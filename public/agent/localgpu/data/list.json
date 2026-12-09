@@ -12,7 +12,20 @@
       "updated": "2026-12-09",
       "aff": "",
       "affNetwork": "",
-      "affCommission": 0
+      "affCommission": 0,
+      "longtail": [
+        "magnitudedev/magnitude Python 接口应用案例",
+        "magnitude API 在数据分析中的应用",
+        "开源 magnitudedev/magnitude 集成到 C++ 项目",
+        "magnitude 库在深度学习模型推理中的使用",
+        "magnitude 工具在图像处理中的具体实现",
+        "magnitude 模块在机器学习流程中的角色",
+        "magnitude 与 TensorFlow 的结合使用",
+        "magnitude 在实时数据处理中的应用场景",
+        "magnitude 性能优化技巧分享",
+        "magnitude 在跨平台开发中的优势"
+      ],
+      "keywords": "magnitudedev/magnitude Python 接口应用案例,magnitude API 在数据分析中的应用,开源 magnitudedev/magnitude 集成到 C++ 项目"
     },
     {
       "name": "unslothai/unsloth",
@@ -25,7 +38,20 @@
       "updated": "2026-12-09",
       "aff": "",
       "affNetwork": "",
-      "affCommission": 0
+      "affCommission": 0,
+      "longtail": [
+        "unslothai/unsloth Windows 版本下载",
+        "unslothai/unsloth Mac 下运行常见问题",
+        "unslothai/unsloth 跨平台兼容性测试",
+        "unslothai/unsloth 与其他本地 UI 工具对比",
+        "unslothai/unsloth 在移动设备上的表现",
+        "unslothai/unsloth 文件格式转换教程",
+        "unslothai/unsloth 性能瓶颈分析",
+        "unslothai/unsloth 资源占用情况",
+        "unslothai/unsloth 高级功能使用指南",
+        "unslothai/unsloth 在游戏开发中的应用"
+      ],
+      "keywords": "unslothai/unsloth Windows 版本下载,unslothai/unsloth Mac 下运行常见问题,unslothai/unsloth 跨平台兼容性测试"
     },
     {
       "name": "jundot/omlx",
@@ -38,7 +64,20 @@
       "updated": "2026-12-09",
       "aff": "",
       "affNetwork": "",
-      "affCommission": 0
+      "affCommission": 0,
+      "longtail": [
+        "jundot/omlx 在线推理服务部署",
+        "LLM 推理服务器 omlx 性能对比",
+        "omlx 与其他推理服务器的兼容性",
+        "omlx 在大规模数据集上的表现",
+        "omlx 在实时推荐系统中的应用",
+        "omlx 的内存优化策略",
+        "omlx 与深度学习框架的结合",
+        "omlx 在边缘计算中的应用场景",
+        "omlx 的安全性考虑",
+        "omlx 在金融风控领域的应用"
+      ],
+      "keywords": "jundot/omlx 在线推理服务部署,LLM 推理服务器 omlx 性能对比,omlx 与其他推理服务器的兼容性"
     }
   ]
 }

@@ -12,11 +12,18 @@
         "问答"
       ],
       "category": "文本清洗",
-      "keywords": "Infisical/infisical,教程,问答",
+      "keywords": "Infisical/infisical,教程,问答,Infisical 批量操作支持哪些文件格式,Infisical 在项目迁移中如何快速部署,开源 Infisical 集成到 Jenkins 流程优化",
       "relatedTools": [
         "Infisical/infisical"
       ],
-      "updated": "2026-12-09"
+      "updated": "2026-12-09",
+      "longtail": [
+        "Infisical 批量操作支持哪些文件格式",
+        "Infisical 在项目迁移中如何快速部署",
+        "开源 Infisical 集成到 Jenkins 流程优化",
+        "Infisical 在大型团队中的性能优化策略",
+        "Infisical 与其他版本控制工具的兼容性测试"
+      ]
     }
   ]
 }

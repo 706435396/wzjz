@@ -8,9 +8,14 @@
       "body": "<p>The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket &amp; 15+ sources.</p>",
       "tags": [],
       "category": "跨境短视频",
-      "keywords": "",
+      "keywords": "AI驱动的社会搜索引擎功能解读,基于AI的搜索结果排序技巧分享,智能搜索在特定行业应用案例分析",
       "relatedTools": [],
-      "updated": "2026-12-09"
+      "updated": "2026-12-09",
+      "longtail": [
+        "AI驱动的社会搜索引擎功能解读",
+        "基于AI的搜索结果排序技巧分享",
+        "智能搜索在特定行业应用案例分析"
+      ]
     },
     {
       "slug": "autoclip",
@@ -19,9 +24,14 @@
       "body": "<p>AutoClip｜The open-source OpusClip alternative — local-first AI clipping &amp; MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube</p>",
       "tags": [],
       "category": "跨境短视频",
-      "keywords": "",
+      "keywords": "开源OpusClip的代码兼容性测试方法,AutoClip与其他剪辑工具的界面对比分析,AutoClip在多平台使用体验比较",
       "relatedTools": [],
-      "updated": "2026-12-09"
+      "updated": "2026-12-09",
+      "longtail": [
+        "开源OpusClip的代码兼容性测试方法",
+        "AutoClip与其他剪辑工具的界面对比分析",
+        "AutoClip在多平台使用体验比较"
+      ]
     },
     {
       "slug": "如何使用-mvanhorn-last30days-skill-进行批量处理",
@@ -34,11 +44,16 @@
         "问答"
       ],
       "category": "跨境短视频",
-      "keywords": "mvanhorn/last30days-skill,教程,问答",
+      "keywords": "mvanhorn/last30days-skill,教程,问答,mvanhorn/last30days-skill 批量处理失败如何解决,没有信用卡时如何使用mvanhorn/last30days-skill,mvanhorn/last30days-skill 与其他工具的故障排查比较",
       "relatedTools": [
         "mvanhorn/last30days-skill"
       ],
-      "updated": "2026-12-09"
+      "updated": "2026-12-09",
+      "longtail": [
+        "mvanhorn/last30days-skill 批量处理失败如何解决",
+        "没有信用卡时如何使用mvanhorn/last30days-skill",
+        "mvanhorn/last30days-skill 与其他工具的故障排查比较"
+      ]
     }
   ]
 }
