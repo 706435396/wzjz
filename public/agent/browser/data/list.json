@@ -1,1275 +1,368 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-09",
   "tools": [
     {
-      "name": "浏览器使用 (Browser Use)",
-      "url": "https://github.com/browser-use/browser-use",
-      "desc": "开源的浏览器使用 AI 智能体，用自然语言驱动网页操作，支持表单填写、信息提取与多步任务编排。",
+      "name": "ChromeDevTools/chrome-devtools-mcp",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "desc": "Chrome DevTools for coding agents",
       "tags": [
-        "Python",
-        "AI Agent",
-        "网页操作"
-      ],
-      "category": "通用浏览器 Agent",
-      "updated": "2026-08-14",
-      "originName": "Browser Use",
-      "slug": "browser-use",
-      "meta": {
-        "openSource": true,
-        "pricing": "free",
-        "platforms": [
-          "本地部署",
-          "Python 包",
-          "Web 云端"
-        ],
-        "license": "开源协议（详见仓库 LICENSE）",
-        "updated": null
-      },
-      "pros": [
-        "开源免费，代码透明可审计，可自托管保障数据可控",
-        "支持本地 / Docker 部署，数据隐私更有保障",
-        "Python 生态完善，便于二次开发与集成",
-        "提供免费版本，个人与小规模使用零成本"
-      ],
-      "cons": [
-        "需要一定技术基础完成部署与运行环境配置",
-        "依赖网络连接，离线环境无法使用"
-      ],
-      "usageMode": "oss",
-      "usage": [
-        "Step: 检查你的电脑环境\n小白提示：这个工具需要在本地运行，先确认你的电脑满足基本条件。\nTip:\n需要安装 Python 3.10 或更高版本。\nCheck:\n打开终端输入 `code_env_py`，看到版本号说明环境 OK。",
-        "Step: 把代码下载到本地\n在桌面或你喜欢的文件夹里打开终端，复制下面的命令执行：\nCode:\ngit clone https://github.com/browser-use/browser-use.git\ncd browser-use\nTip:\n第一次用 git 的同学：如果提示找不到 git，先去 https://git-scm.com 下载安装。",
-        "Step: 安装依赖\n项目需要一些额外的“积木”才能跑起来。\nCode:\ncode_deps_py\nTip:\n如果命令报错，多半是网络问题。Python 用户可尝试 \"pip install -r requirements.txt -i https://pypi.tuna.tsinghua.edu.cn/simple\"。",
-        "Step: 填入必要的 API Key / 账号配置\n很多 AI 工具需要连接大模型，请按仓库 README 找到配置项并填入。\nCode:\n# 示例：把下面的 xxx 换成你的真实 Key\nexport OPENAI_API_KEY=\"sk-xxx\"\nTip:\n不要把 Key 截图发到公开群。建议先申请一个免费/低价 Key（如 GLM-4、DeepSeek）练手。",
-        "Step: 启动并运行你的第一个任务\n执行项目给出的示例命令，观察终端输出。\nCode:\ncode_run_py\nCheck:\n如果看到程序正常打印结果（没有红色 Error 字样），说明你已经跑通了。",
-        "Step: 遇到困难看这里\n第一次本地部署失败很正常，常见问题：\n1. 依赖版本不对 → 用仓库推荐的 Python/Node 版本；\n2. Key 没生效 → 检查环境变量是否设置成功；\n3. 网络连不上模型 API → 换国内镜像或换模型商。\nTip:\n本页下方「相关教程」里有更多具体示例，也可点击「访问官网」查看官方文档。"
-      ],
-<<<<<<< HEAD
-      "img": "/icons/github.com.webp",
-      "alt": "Browser Use - 通用浏览器 Agent"
-=======
-      "longtail": [
-        "AI 驱动的浏览器自动化，处理复杂网页操作步骤",
-        "自然语言驱动网页，表单填写自动化教程",
-        "信息提取自动化工具，替代传统 XPath 方法",
-        "自适应页面变化的视觉智能体应用案例",
-        "开源情报收集工具，如何进行网络资产识别",
-        "快速生成 AI 视频模型的浏览器自动化操作指南",
-        "邮箱账号探测工具，检测泄露风险操作流程",
-        "浏览器自动化框架，替代传统测试工具使用方法",
-        "技能学习转换器，如何将书籍知识快速转换为技能",
-        "Obsidian 技能插件，提升笔记应用效率"
-      ],
-      "keywords": "AI 驱动的浏览器自动化，处理复杂网页操作步骤,自然语言驱动网页，表单填写自动化教程,信息提取自动化工具，替代传统 XPath 方法"
->>>>>>> origin/temp-crawl
-    },
-    {
-      "name": "跨浏览器自动化框架 (Playwright)",
-      "url": "https://playwright.dev",
-      "desc": "微软出品的跨浏览器自动化框架，支持 Chromium/Firefox/WebKit，适合稳定可靠的网页抓取与端到端测试。",
-      "tags": [
-        "自动化",
-        "抓取",
-        "测试"
-      ],
-      "category": "自动化框架",
-      "updated": "2026-08-10",
-      "originName": "Playwright",
-      "slug": "playwright",
-      "meta": {
-        "openSource": false,
-        "pricing": "freemium",
-        "platforms": [
-          "Web 云端"
-        ],
-        "license": null,
-        "updated": null
-      },
-      "pros": [
-        "开箱即用，无需本地安装与运维",
-        "提供免费额度，可先试用再决定是否升级"
-      ],
-      "cons": [
-        "高级功能与更高额度通常需要付费订阅",
-        "依赖网络连接，离线环境无法使用"
-      ],
-      "usageMode": "saas",
-      "usage": [
-        "Step: 进入官网并注册账号\n点击下方红色「访问官网」按钮，进入 Playwright 主页。找到「Sign Up / 注册」按钮，用邮箱或 Google/GitHub 账号登录。\nTip:\n如果官网打不开，检查网络或稍后再试；也可尝试切换浏览器。",
-        "Step: 选择适合你的套餐\n新用户通常有免费试用或免费额度。建议先选 Free 档，熟悉后再决定是否升级。\nCheck:\n注册成功后，你应该能看到控制台/仪表板（Dashboard）首页。",
-        "Step: 创建第一个任务 / 项目\n按界面引导点击「新建」或「Create New」，填入你的需求。大部分 SaaS 工具会给出模板，新手直接选第一个模板即可。\nTip:\n不要一上来就填复杂需求，先用一句简单的话测试，例如「帮我把这份网页内容总结成 3 点」。",
-        "Step: 查看结果并保存\n工具处理完成后会显示结果。确认符合预期后可以导出、复制链接或保存到本地。\nCheck:\n如果结果不满意，可点击「重新生成」或调整提示词再试一次。",
-        "Step: 进阶与省钱小技巧\n1. 先看官方 Quick Start / 文档，避免误用高消耗的模型；\n2. 关注免费额度用量，避免超额扣费；\n3. 本页「相关教程」里有国内访问与使用技巧，可继续参考。"
-      ],
-<<<<<<< HEAD
-      "img": "/icons/playwright.dev.webp",
-      "alt": "Playwright - 自动化框架"
-=======
-      "longtail": [
-        "Code Graph Rag 在代码管理中的应用场景分析",
-        "mattpocock/skills 的技能转换效果如何评估",
-        "Infisical 平台安全性如何，如何使用其免费额度",
-        "Claude-BugHunter 调试技巧，提高代码质量",
-        "AFFiNE 工具，与 Notion 和 Miro 的差异比较",
-        "bitcoin 的开源技能如何帮助开发者学习",
-        "Open UI 标准，如何构建可生成 UI 的应用程序",
-        "openworker 平台，保护秘密如何操作",
-        "科学计算插件，如何实现软件与代理的交互",
-        "heretic 框架，如何构建智能体技能"
-      ],
-      "keywords": "Code Graph Rag 在代码管理中的应用场景分析,mattpocock/skills 的技能转换效果如何评估,Infisical 平台安全性如何，如何使用其免费额度"
->>>>>>> origin/temp-crawl
-    },
-    {
-      "name": "浏览器控制库 (Puppeteer)",
-      "url": "https://pptr.dev",
-      "desc": "基于 Chrome DevTools 协议的 Node 自动化库，轻量易用，常用于爬虫、截图与页面渲染监控。",
-      "tags": [
-        "Node",
-        "爬虫",
-        "截图"
-      ],
-      "category": "自动化框架",
-      "updated": "2026-08-08",
-      "originName": "Puppeteer",
-      "slug": "puppeteer",
-      "meta": {
-        "openSource": false,
-        "pricing": "freemium",
-        "platforms": [
-          "Web 云端"
-        ],
-        "license": null,
-        "updated": null
-      },
-      "pros": [
-        "开箱即用，无需本地安装与运维",
-        "提供免费额度，可先试用再决定是否升级"
-      ],
-      "cons": [
-        "高级功能与更高额度通常需要付费订阅",
-        "依赖网络连接，离线环境无法使用"
-      ],
-      "usageMode": "saas",
-      "usage": [
-        "Step: 进入官网并注册账号\n点击下方红色「访问官网」按钮，进入 Puppeteer 主页。找到「Sign Up / 注册」按钮，用邮箱或 Google/GitHub 账号登录。\nTip:\n如果官网打不开，检查网络或稍后再试；也可尝试切换浏览器。",
-        "Step: 选择适合你的套餐\n新用户通常有免费试用或免费额度。建议先选 Free 档，熟悉后再决定是否升级。\nCheck:\n注册成功后，你应该能看到控制台/仪表板（Dashboard）首页。",
-        "Step: 创建第一个任务 / 项目\n按界面引导点击「新建」或「Create New」，填入你的需求。大部分 SaaS 工具会给出模板，新手直接选第一个模板即可。\nTip:\n不要一上来就填复杂需求，先用一句简单的话测试，例如「帮我把这份网页内容总结成 3 点」。",
-        "Step: 查看结果并保存\n工具处理完成后会显示结果。确认符合预期后可以导出、复制链接或保存到本地。\nCheck:\n如果结果不满意，可点击「重新生成」或调整提示词再试一次。",
-        "Step: 进阶与省钱小技巧\n1. 先看官方 Quick Start / 文档，避免误用高消耗的模型；\n2. 关注免费额度用量，避免超额扣费；\n3. 本页「相关教程」里有国内访问与使用技巧，可继续参考。"
-      ],
-<<<<<<< HEAD
-      "img": "/icons/pptr.dev.webp",
-      "alt": "Puppeteer - 自动化框架"
-=======
-      "longtail": [
-        "如何使用 TauricResearch 的 TradingAgents 进行交易策略设计",
-        "formal-math 如何制作形式化数学软件代理",
-        "heretic 框架在构建智能体技能中的应用案例",
-        "VoltAgent 的 awesome-design-md 库如何使用",
-        "如何使用 cathrynlavery 的 diagram-design 设计智能体操作流程",
-        "CLI-Anything 知识库，如何实现知识自动化检索"
-      ],
-      "keywords": "如何使用 TauricResearch 的 TradingAgents 进行交易策略设计,formal-math 如何制作形式化数学软件代理,heretic 框架在构建智能体技能中的应用案例"
->>>>>>> origin/temp-crawl
-    },
-    {
-      "name": "语义化数据提取 (AgentQL)",
-      "url": "https://agentql.com",
-      "desc": "用类自然语言语义选择器定位页面元素，告别脆弱的 XPath，让数据提取更稳定。",
-      "tags": [
-        "语义选择",
-        "数据提取"
-      ],
-      "category": "数据提取",
-      "updated": "2026-08-12",
-      "originName": "AgentQL",
-      "slug": "agentql",
-      "meta": {
-        "openSource": false,
-        "pricing": "freemium",
-        "platforms": [
-          "Web 云端"
-        ],
-        "license": null,
-        "updated": null
-      },
-      "pros": [
-        "开箱即用，无需本地安装与运维",
-        "提供免费额度，可先试用再决定是否升级"
-      ],
-      "cons": [
-        "高级功能与更高额度通常需要付费订阅",
-        "依赖网络连接，离线环境无法使用"
-      ],
-      "usageMode": "saas",
-      "usage": [
-        "Step: 进入官网并注册账号\n点击下方红色「访问官网」按钮，进入 AgentQL 主页。找到「Sign Up / 注册」按钮，用邮箱或 Google/GitHub 账号登录。\nTip:\n如果官网打不开，检查网络或稍后再试；也可尝试切换浏览器。",
-        "Step: 选择适合你的套餐\n新用户通常有免费试用或免费额度。建议先选 Free 档，熟悉后再决定是否升级。\nCheck:\n注册成功后，你应该能看到控制台/仪表板（Dashboard）首页。",
-        "Step: 创建第一个任务 / 项目\n按界面引导点击「新建」或「Create New」，填入你的需求。大部分 SaaS 工具会给出模板，新手直接选第一个模板即可。\nTip:\n不要一上来就填复杂需求，先用一句简单的话测试，例如「帮我把这份网页内容总结成 3 点」。",
-        "Step: 查看结果并保存\n工具处理完成后会显示结果。确认符合预期后可以导出、复制链接或保存到本地。\nCheck:\n如果结果不满意，可点击「重新生成」或调整提示词再试一次。",
-        "Step: 进阶与省钱小技巧\n1. 先看官方 Quick Start / 文档，避免误用高消耗的模型；\n2. 关注免费额度用量，避免超额扣费；\n3. 本页「相关教程」里有国内访问与使用技巧，可继续参考。"
-      ],
-<<<<<<< HEAD
-      "img": "/icons/agentql.com.webp",
-      "alt": "AgentQL - 数据提取"
-=======
-      "longtail": [
-        "语义化数据提取 (AgentQL) 批量处理怎么弄",
-        "语义化数据提取 (AgentQL) 中文乱码解决",
-        "语义化数据提取 (AgentQL) 免费版限制有哪些",
-        "语义化数据提取 (AgentQL) 替代工具推荐",
-        "语义化数据提取 (AgentQL) 新手上手要多久",
-        "语义化数据提取 (AgentQL) Mac 上能用吗",
-        "语义化数据提取 (AgentQL) 导出格式不支持怎么办",
-        "语义化数据提取 (AgentQL) 和同类工具怎么选",
-        "语义化数据提取 (AgentQL) 团队协作怎么用",
-        "语义化数据提取 (AgentQL) 大型企业适用吗"
-      ],
-      "keywords": "语义化数据提取 (AgentQL) 批量处理怎么弄,语义化数据提取 (AgentQL) 中文乱码解决,语义化数据提取 (AgentQL) 免费版限制有哪些"
->>>>>>> origin/temp-crawl
-    },
-    {
-      "name": "视觉网页智能体 (Skyvern)",
-      "url": "https://github.com/Skyvern-AI/skyvern",
-      "desc": "结合 LLM 与计算机视觉的网页自动化智能体，能自适应页面结构变化完成复杂工作流。",
-      "tags": [
-        "LLM",
-        "CV",
-        "工作流"
-      ],
-      "category": "通用浏览器 Agent",
-      "updated": "2026-08-13",
-      "originName": "Skyvern",
-      "slug": "skyvern",
-      "meta": {
-        "openSource": true,
-        "pricing": "free",
-        "platforms": [
-          "本地部署",
-          "Web 云端"
-        ],
-        "license": "开源协议（详见仓库 LICENSE）",
-        "updated": null
-      },
-      "pros": [
-        "开源免费，代码透明可审计，可自托管保障数据可控",
-        "支持本地 / Docker 部署，数据隐私更有保障",
-        "提供免费版本，个人与小规模使用零成本"
-      ],
-      "cons": [
-        "需要一定技术基础完成部署与运行环境配置",
-        "依赖网络连接，离线环境无法使用"
-      ],
-      "usageMode": "oss",
-      "usage": [
-        "Step: 检查你的电脑环境\n小白提示：这个工具需要在本地运行，先确认你的电脑满足基本条件。\nTip:\n需要安装对应的运行环境（详见仓库 README）。\nCheck:\n打开终端输入 `code_env_default`，看到版本号说明环境 OK。",
-        "Step: 把代码下载到本地\n在桌面或你喜欢的文件夹里打开终端，复制下面的命令执行：\nCode:\ngit clone https://github.com/Skyvern-AI/skyvern.git\ncd skyvern\nTip:\n第一次用 git 的同学：如果提示找不到 git，先去 https://git-scm.com 下载安装。",
-        "Step: 安装依赖\n项目需要一些额外的“积木”才能跑起来。\nCode:\ncode_deps_default\nTip:\n如果命令报错，多半是网络问题。Python 用户可尝试 \"pip install -r requirements.txt -i https://pypi.tuna.tsinghua.edu.cn/simple\"。",
-        "Step: 填入必要的 API Key / 账号配置\n很多 AI 工具需要连接大模型，请按仓库 README 找到配置项并填入。\nCode:\n# 示例：把下面的 xxx 换成你的真实 Key\nexport OPENAI_API_KEY=\"sk-xxx\"\nTip:\n不要把 Key 截图发到公开群。建议先申请一个免费/低价 Key（如 GLM-4、DeepSeek）练手。",
-        "Step: 启动并运行你的第一个任务\n执行项目给出的示例命令，观察终端输出。\nCode:\ncode_run_default\nCheck:\n如果看到程序正常打印结果（没有红色 Error 字样），说明你已经跑通了。",
-        "Step: 遇到困难看这里\n第一次本地部署失败很正常，常见问题：\n1. 依赖版本不对 → 用仓库推荐的 Python/Node 版本；\n2. Key 没生效 → 检查环境变量是否设置成功；\n3. 网络连不上模型 API → 换国内镜像或换模型商。\nTip:\n本页下方「相关教程」里有更多具体示例，也可点击「访问官网」查看官方文档。"
-      ],
-<<<<<<< HEAD
-      "img": "/icons/github.com.webp",
-      "alt": "Skyvern - 通用浏览器 Agent"
-=======
-      "longtail": [
-        "视觉网页智能体 (Skyvern) 批量处理怎么弄",
-        "视觉网页智能体 (Skyvern) 中文乱码解决",
-        "视觉网页智能体 (Skyvern) 免费版限制有哪些",
-        "视觉网页智能体 (Skyvern) 替代工具推荐",
-        "视觉网页智能体 (Skyvern) 新手上手要多久",
-        "视觉网页智能体 (Skyvern) Mac 上能用吗",
-        "视觉网页智能体 (Skyvern) 导出格式不支持怎么办",
-        "视觉网页智能体 (Skyvern) 和同类工具怎么选",
-        "视觉网页智能体 (Skyvern) 团队协作怎么用",
-        "视觉网页智能体 (Skyvern) 大型企业适用吗"
-      ],
-      "keywords": "视觉网页智能体 (Skyvern) 批量处理怎么弄,视觉网页智能体 (Skyvern) 中文乱码解决,视觉网页智能体 (Skyvern) 免费版限制有哪些"
->>>>>>> origin/temp-crawl
-    },
-    {
-      "name": "开源情报收集 (Spiderfoot)",
-      "url": "https://github.com/smicallef/spiderfoot",
-      "desc": "Spiderfoot 是一款 浏览器自动化工具，支持在浏览器或本地直接使用，适合想快速上手的用户。",
-      "tags": [
-        "浏览器自动化"
+        "Chrome DevTools",
+        "coding"
       ],
       "category": "浏览器自动化",
-      "updated": "2026-08-14",
+      "updated": "2026-12-09",
       "aff": "",
       "affNetwork": "",
-      "affCommission": 0,
-      "originName": "Spiderfoot",
-      "slug": "spiderfoot",
-      "meta": {
-        "openSource": true,
-        "pricing": "free",
-        "platforms": [
-          "本地部署",
-          "Web 云端"
-        ],
-        "license": "开源协议（详见仓库 LICENSE）",
-        "updated": null
-      },
-      "pros": [
-        "开源免费，代码透明可审计，可自托管保障数据可控",
-        "支持本地 / Docker 部署，数据隐私更有保障",
-        "提供免费版本，个人与小规模使用零成本"
-      ],
-      "cons": [
-        "需要一定技术基础完成部署与运行环境配置",
-        "依赖网络连接，离线环境无法使用"
-      ],
-      "usageMode": "oss",
-      "usage": [
-        "Step: 检查你的电脑环境\n小白提示：这个工具需要在本地运行，先确认你的电脑满足基本条件。\nTip:\n需要安装对应的运行环境（详见仓库 README）。\nCheck:\n打开终端输入 `code_env_default`，看到版本号说明环境 OK。",
-        "Step: 把代码下载到本地\n在桌面或你喜欢的文件夹里打开终端，复制下面的命令执行：\nCode:\ngit clone https://github.com/smicallef/spiderfoot.git\ncd spiderfoot\nTip:\n第一次用 git 的同学：如果提示找不到 git，先去 https://git-scm.com 下载安装。",
-        "Step: 安装依赖\n项目需要一些额外的“积木”才能跑起来。\nCode:\ncode_deps_default\nTip:\n如果命令报错，多半是网络问题。Python 用户可尝试 \"pip install -r requirements.txt -i https://pypi.tuna.tsinghua.edu.cn/simple\"。",
-        "Step: 填入必要的 API Key / 账号配置\n很多 AI 工具需要连接大模型，请按仓库 README 找到配置项并填入。\nCode:\n# 示例：把下面的 xxx 换成你的真实 Key\nexport OPENAI_API_KEY=\"sk-xxx\"\nTip:\n不要把 Key 截图发到公开群。建议先申请一个免费/低价 Key（如 GLM-4、DeepSeek）练手。",
-        "Step: 启动并运行你的第一个任务\n执行项目给出的示例命令，观察终端输出。\nCode:\ncode_run_default\nCheck:\n如果看到程序正常打印结果（没有红色 Error 字样），说明你已经跑通了。",
-        "Step: 遇到困难看这里\n第一次本地部署失败很正常，常见问题：\n1. 依赖版本不对 → 用仓库推荐的 Python/Node 版本；\n2. Key 没生效 → 检查环境变量是否设置成功；\n3. 网络连不上模型 API → 换国内镜像或换模型商。\nTip:\n本页下方「相关教程」里有更多具体示例，也可点击「访问官网」查看官方文档。"
-      ],
-<<<<<<< HEAD
-      "img": "/icons/github.com.webp",
-      "alt": "Spiderfoot - 浏览器自动化"
-=======
-      "longtail": [
-        "开源情报收集 (Spiderfoot) 批量处理怎么弄",
-        "开源情报收集 (Spiderfoot) 中文乱码解决",
-        "开源情报收集 (Spiderfoot) 免费版限制有哪些",
-        "开源情报收集 (Spiderfoot) 替代工具推荐",
-        "开源情报收集 (Spiderfoot) 新手上手要多久",
-        "开源情报收集 (Spiderfoot) Mac 上能用吗",
-        "开源情报收集 (Spiderfoot) 导出格式不支持怎么办",
-        "开源情报收集 (Spiderfoot) 和同类工具怎么选",
-        "开源情报收集 (Spiderfoot) 团队协作怎么用",
-        "开源情报收集 (Spiderfoot) 大型企业适用吗"
-      ],
-      "keywords": "开源情报收集 (Spiderfoot) 批量处理怎么弄,开源情报收集 (Spiderfoot) 中文乱码解决,开源情报收集 (Spiderfoot) 免费版限制有哪些"
->>>>>>> origin/temp-crawl
+      "affCommission": 0
     },
     {
-      "name": "AI 视频生成模型 (LTX 2)",
-      "url": "https://github.com/Lightricks/LTX-2",
-      "desc": "LTX 2 是专为浏览器自动化设计的工具，可便捷地在线或离线操作，特别适合寻求高效操作体验的用户。",
+      "name": "helm/helm",
+      "url": "https://github.com/helm/helm",
+      "desc": "Kubernetes Package Manager",
       "tags": [
-        "浏览器自动化"
+        "Kubernetes",
+        "package manager"
       ],
       "category": "浏览器自动化",
-      "updated": "2026-08-14",
+      "updated": "2026-12-09",
       "aff": "",
       "affNetwork": "",
-      "affCommission": 0,
-      "originName": "LTX 2",
-      "slug": "ltx-2",
-      "meta": {
-        "openSource": true,
-        "pricing": "free",
-        "platforms": [
-          "本地部署",
-          "Web 云端"
-        ],
-        "license": "开源协议（详见仓库 LICENSE）",
-        "updated": null
-      },
-      "pros": [
-        "开源免费，代码透明可审计，可自托管保障数据可控",
-        "支持本地 / Docker 部署，数据隐私更有保障",
-        "提供免费版本，个人与小规模使用零成本"
-      ],
-      "cons": [
-        "需要一定技术基础完成部署与运行环境配置",
-        "依赖网络连接，离线环境无法使用"
-      ],
-      "usageMode": "oss",
-      "usage": [
-        "Step: 检查你的电脑环境\n小白提示：这个工具需要在本地运行，先确认你的电脑满足基本条件。\nTip:\n需要安装对应的运行环境（详见仓库 README）。\nCheck:\n打开终端输入 `code_env_default`，看到版本号说明环境 OK。",
-        "Step: 把代码下载到本地\n在桌面或你喜欢的文件夹里打开终端，复制下面的命令执行：\nCode:\ngit clone https://github.com/Lightricks/LTX-2.git\ncd LTX-2\nTip:\n第一次用 git 的同学：如果提示找不到 git，先去 https://git-scm.com 下载安装。",
-        "Step: 安装依赖\n项目需要一些额外的“积木”才能跑起来。\nCode:\ncode_deps_default\nTip:\n如果命令报错，多半是网络问题。Python 用户可尝试 \"pip install -r requirements.txt -i https://pypi.tuna.tsinghua.edu.cn/simple\"。",
-        "Step: 填入必要的 API Key / 账号配置\n很多 AI 工具需要连接大模型，请按仓库 README 找到配置项并填入。\nCode:\n# 示例：把下面的 xxx 换成你的真实 Key\nexport OPENAI_API_KEY=\"sk-xxx\"\nTip:\n不要把 Key 截图发到公开群。建议先申请一个免费/低价 Key（如 GLM-4、DeepSeek）练手。",
-        "Step: 启动并运行你的第一个任务\n执行项目给出的示例命令，观察终端输出。\nCode:\ncode_run_default\nCheck:\n如果看到程序正常打印结果（没有红色 Error 字样），说明你已经跑通了。",
-        "Step: 遇到困难看这里\n第一次本地部署失败很正常，常见问题：\n1. 依赖版本不对 → 用仓库推荐的 Python/Node 版本；\n2. Key 没生效 → 检查环境变量是否设置成功；\n3. 网络连不上模型 API → 换国内镜像或换模型商。\nTip:\n本页下方「相关教程」里有更多具体示例，也可点击「访问官网」查看官方文档。"
-      ],
-<<<<<<< HEAD
-      "img": "/icons/github.com.webp",
-      "alt": "LTX 2 - 浏览器自动化"
-=======
-      "longtail": [
-        "AI 视频生成模型 (LTX 2) 批量处理怎么弄",
-        "AI 视频生成模型 (LTX 2) 中文乱码解决",
-        "AI 视频生成模型 (LTX 2) 免费版限制有哪些",
-        "AI 视频生成模型 (LTX 2) 替代工具推荐",
-        "AI 视频生成模型 (LTX 2) 新手上手要多久",
-        "AI 视频生成模型 (LTX 2) Mac 上能用吗",
-        "AI 视频生成模型 (LTX 2) 导出格式不支持怎么办",
-        "AI 视频生成模型 (LTX 2) 和同类工具怎么选",
-        "AI 视频生成模型 (LTX 2) 团队协作怎么用",
-        "AI 视频生成模型 (LTX 2) 大型企业适用吗"
-      ],
-      "keywords": "AI 视频生成模型 (LTX 2) 批量处理怎么弄,AI 视频生成模型 (LTX 2) 中文乱码解决,AI 视频生成模型 (LTX 2) 免费版限制有哪些"
->>>>>>> origin/temp-crawl
+      "affCommission": 0
     },
     {
-      "name": "邮箱账号探测 (Holehe)",
-      "url": "https://github.com/megadose/holehe",
-      "desc": "Holehe，一款便捷的浏览器自动化解决方案，可直接在浏览器或本地操作，特别适合急于掌握新技能的用户使用。",
+      "name": "RinDig/icm-architect",
+      "url": "https://github.com/RinDig/icm-architect",
+      "desc": "Design process into ICM workspace",
       "tags": [
-        "浏览器自动化"
+        "ICM",
+        "workspace"
       ],
       "category": "浏览器自动化",
-      "updated": "2026-08-14",
+      "updated": "2026-12-09",
       "aff": "",
       "affNetwork": "",
-      "affCommission": 0,
-      "originName": "Holehe",
-      "slug": "holehe",
-      "meta": {
-        "openSource": true,
-        "pricing": "free",
-        "platforms": [
-          "本地部署",
-          "Web 云端"
-        ],
-        "license": "开源协议（详见仓库 LICENSE）",
-        "updated": null
-      },
-      "pros": [
-        "开源免费，代码透明可审计，可自托管保障数据可控",
-        "支持本地 / Docker 部署，数据隐私更有保障",
-        "提供免费版本，个人与小规模使用零成本"
-      ],
-      "cons": [
-        "需要一定技术基础完成部署与运行环境配置",
-        "依赖网络连接，离线环境无法使用"
-      ],
-      "usageMode": "oss",
-      "usage": [
-        "Step: 检查你的电脑环境\n小白提示：这个工具需要在本地运行，先确认你的电脑满足基本条件。\nTip:\n需要安装对应的运行环境（详见仓库 README）。\nCheck:\n打开终端输入 `code_env_default`，看到版本号说明环境 OK。",
-        "Step: 把代码下载到本地\n在桌面或你喜欢的文件夹里打开终端，复制下面的命令执行：\nCode:\ngit clone https://github.com/megadose/holehe.git\ncd holehe\nTip:\n第一次用 git 的同学：如果提示找不到 git，先去 https://git-scm.com 下载安装。",
-        "Step: 安装依赖\n项目需要一些额外的“积木”才能跑起来。\nCode:\ncode_deps_default\nTip:\n如果命令报错，多半是网络问题。Python 用户可尝试 \"pip install -r requirements.txt -i https://pypi.tuna.tsinghua.edu.cn/simple\"。",
-        "Step: 填入必要的 API Key / 账号配置\n很多 AI 工具需要连接大模型，请按仓库 README 找到配置项并填入。\nCode:\n# 示例：把下面的 xxx 换成你的真实 Key\nexport OPENAI_API_KEY=\"sk-xxx\"\nTip:\n不要把 Key 截图发到公开群。建议先申请一个免费/低价 Key（如 GLM-4、DeepSeek）练手。",
-        "Step: 启动并运行你的第一个任务\n执行项目给出的示例命令，观察终端输出。\nCode:\ncode_run_default\nCheck:\n如果看到程序正常打印结果（没有红色 Error 字样），说明你已经跑通了。",
-        "Step: 遇到困难看这里\n第一次本地部署失败很正常，常见问题：\n1. 依赖版本不对 → 用仓库推荐的 Python/Node 版本；\n2. Key 没生效 → 检查环境变量是否设置成功；\n3. 网络连不上模型 API → 换国内镜像或换模型商。\nTip:\n本页下方「相关教程」里有更多具体示例，也可点击「访问官网」查看官方文档。"
-      ],
-<<<<<<< HEAD
-      "img": "/icons/github.com.webp",
-      "alt": "Holehe - 浏览器自动化"
-=======
-      "longtail": [
-        "邮箱账号探测 (Holehe) 批量处理怎么弄",
-        "邮箱账号探测 (Holehe) 中文乱码解决",
-        "邮箱账号探测 (Holehe) 免费版限制有哪些",
-        "邮箱账号探测 (Holehe) 替代工具推荐",
-        "邮箱账号探测 (Holehe) 新手上手要多久",
-        "邮箱账号探测 (Holehe) Mac 上能用吗",
-        "邮箱账号探测 (Holehe) 导出格式不支持怎么办",
-        "邮箱账号探测 (Holehe) 和同类工具怎么选",
-        "邮箱账号探测 (Holehe) 团队协作怎么用",
-        "邮箱账号探测 (Holehe) 大型企业适用吗"
-      ],
-      "keywords": "邮箱账号探测 (Holehe) 批量处理怎么弄,邮箱账号探测 (Holehe) 中文乱码解决,邮箱账号探测 (Holehe) 免费版限制有哪些"
->>>>>>> origin/temp-crawl
+      "affCommission": 0
     },
     {
-      "name": "代理智能体框架 (Agency Agents)",
-      "url": "https://github.com/msitarzewski/agency-agents",
-      "desc": "browseragent.72tool.com的Agency Agents是一款便捷的浏览器自动化解决方案，可直接在浏览器或本地环境应用，特别适合追求快速学习的",
+      "name": "ruvnet/ruflo",
+      "url": "https://github.com/ruvnet/ruflo",
+      "desc": "Agent harness for intelligent multi-player swarms",
       "tags": [
-        "浏览器自动化"
+        "agent harness",
+        "swarm"
       ],
       "category": "浏览器自动化",
-      "updated": "2026-08-14",
+      "updated": "2026-12-09",
       "aff": "",
       "affNetwork": "",
-      "affCommission": 0,
-      "originName": "Agency Agents",
-      "slug": "agency-agents",
-      "meta": {
-        "openSource": true,
-        "pricing": "free",
-        "platforms": [
-          "本地部署",
-          "Web 云端"
-        ],
-        "license": "开源协议（详见仓库 LICENSE）",
-        "updated": null
-      },
-      "pros": [
-        "开源免费，代码透明可审计，可自托管保障数据可控",
-        "支持本地 / Docker 部署，数据隐私更有保障",
-        "提供免费版本，个人与小规模使用零成本"
-      ],
-      "cons": [
-        "需要一定技术基础完成部署与运行环境配置",
-        "依赖网络连接，离线环境无法使用"
-      ],
-      "usageMode": "oss",
-      "usage": [
-        "Step: 检查你的电脑环境\n小白提示：这个工具需要在本地运行，先确认你的电脑满足基本条件。\nTip:\n需要安装对应的运行环境（详见仓库 README）。\nCheck:\n打开终端输入 `code_env_default`，看到版本号说明环境 OK。",
-        "Step: 把代码下载到本地\n在桌面或你喜欢的文件夹里打开终端，复制下面的命令执行：\nCode:\ngit clone https://github.com/msitarzewski/agency-agents.git\ncd agency-agents\nTip:\n第一次用 git 的同学：如果提示找不到 git，先去 https://git-scm.com 下载安装。",
-        "Step: 安装依赖\n项目需要一些额外的“积木”才能跑起来。\nCode:\ncode_deps_default\nTip:\n如果命令报错，多半是网络问题。Python 用户可尝试 \"pip install -r requirements.txt -i https://pypi.tuna.tsinghua.edu.cn/simple\"。",
-        "Step: 填入必要的 API Key / 账号配置\n很多 AI 工具需要连接大模型，请按仓库 README 找到配置项并填入。\nCode:\n# 示例：把下面的 xxx 换成你的真实 Key\nexport OPENAI_API_KEY=\"sk-xxx\"\nTip:\n不要把 Key 截图发到公开群。建议先申请一个免费/低价 Key（如 GLM-4、DeepSeek）练手。",
-        "Step: 启动并运行你的第一个任务\n执行项目给出的示例命令，观察终端输出。\nCode:\ncode_run_default\nCheck:\n如果看到程序正常打印结果（没有红色 Error 字样），说明你已经跑通了。",
-        "Step: 遇到困难看这里\n第一次本地部署失败很正常，常见问题：\n1. 依赖版本不对 → 用仓库推荐的 Python/Node 版本；\n2. Key 没生效 → 检查环境变量是否设置成功；\n3. 网络连不上模型 API → 换国内镜像或换模型商。\nTip:\n本页下方「相关教程」里有更多具体示例，也可点击「访问官网」查看官方文档。"
-      ],
-<<<<<<< HEAD
-      "img": "/icons/github.com.webp",
-      "alt": "Agency Agents - 浏览器自动化"
-=======
-      "longtail": [
-        "代理智能体框架 (Agency Agents) 批量处理怎么弄",
-        "代理智能体框架 (Agency Agents) 中文乱码解决",
-        "代理智能体框架 (Agency Agents) 免费版限制有哪些",
-        "代理智能体框架 (Agency Agents) 替代工具推荐",
-        "代理智能体框架 (Agency Agents) 新手上手要多久",
-        "代理智能体框架 (Agency Agents) Mac 上能用吗",
-        "代理智能体框架 (Agency Agents) 导出格式不支持怎么办",
-        "代理智能体框架 (Agency Agents) 和同类工具怎么选",
-        "代理智能体框架 (Agency Agents) 团队协作怎么用",
-        "代理智能体框架 (Agency Agents) 大型企业适用吗"
-      ],
-      "keywords": "代理智能体框架 (Agency Agents) 批量处理怎么弄,代理智能体框架 (Agency Agents) 中文乱码解决,代理智能体框架 (Agency Agents) 免费版限制有哪些"
->>>>>>> origin/temp-crawl
+      "affCommission": 0
     },
     {
-      "name": "浏览器自动化 (Loopx)",
-      "url": "https://github.com/huangruiteng/loopx",
-      "desc": "Loopx，一款便于浏览器操作自动化的软件，既可在浏览器端运行，也可在本地安装，特别适合那些追求高效操作的用户群体。",
+      "name": "prettier/prettier",
+      "url": "https://github.com/prettier/prettier",
+      "desc": "Code formatter",
       "tags": [
-        "浏览器自动化"
+        "code formatting"
       ],
       "category": "浏览器自动化",
-      "updated": "2026-08-14",
+      "updated": "2026-12-09",
       "aff": "",
       "affNetwork": "",
-      "affCommission": 0,
-      "originName": "Loopx",
-      "slug": "loopx",
-      "meta": {
-        "openSource": true,
-        "pricing": "free",
-        "platforms": [
-          "本地部署",
-          "Web 云端"
-        ],
-        "license": "开源协议（详见仓库 LICENSE）",
-        "updated": null
-      },
-      "pros": [
-        "开源免费，代码透明可审计，可自托管保障数据可控",
-        "支持本地 / Docker 部署，数据隐私更有保障",
-        "提供免费版本，个人与小规模使用零成本"
-      ],
-      "cons": [
-        "需要一定技术基础完成部署与运行环境配置",
-        "依赖网络连接，离线环境无法使用"
-      ],
-      "usageMode": "oss",
-      "usage": [
-        "Step: 检查你的电脑环境\n小白提示：这个工具需要在本地运行，先确认你的电脑满足基本条件。\nTip:\n需要安装对应的运行环境（详见仓库 README）。\nCheck:\n打开终端输入 `code_env_default`，看到版本号说明环境 OK。",
-        "Step: 把代码下载到本地\n在桌面或你喜欢的文件夹里打开终端，复制下面的命令执行：\nCode:\ngit clone https://github.com/huangruiteng/loopx.git\ncd loopx\nTip:\n第一次用 git 的同学：如果提示找不到 git，先去 https://git-scm.com 下载安装。",
-        "Step: 安装依赖\n项目需要一些额外的“积木”才能跑起来。\nCode:\ncode_deps_default\nTip:\n如果命令报错，多半是网络问题。Python 用户可尝试 \"pip install -r requirements.txt -i https://pypi.tuna.tsinghua.edu.cn/simple\"。",
-        "Step: 填入必要的 API Key / 账号配置\n很多 AI 工具需要连接大模型，请按仓库 README 找到配置项并填入。\nCode:\n# 示例：把下面的 xxx 换成你的真实 Key\nexport OPENAI_API_KEY=\"sk-xxx\"\nTip:\n不要把 Key 截图发到公开群。建议先申请一个免费/低价 Key（如 GLM-4、DeepSeek）练手。",
-        "Step: 启动并运行你的第一个任务\n执行项目给出的示例命令，观察终端输出。\nCode:\ncode_run_default\nCheck:\n如果看到程序正常打印结果（没有红色 Error 字样），说明你已经跑通了。",
-        "Step: 遇到困难看这里\n第一次本地部署失败很正常，常见问题：\n1. 依赖版本不对 → 用仓库推荐的 Python/Node 版本；\n2. Key 没生效 → 检查环境变量是否设置成功；\n3. 网络连不上模型 API → 换国内镜像或换模型商。\nTip:\n本页下方「相关教程」里有更多具体示例，也可点击「访问官网」查看官方文档。"
-      ],
-<<<<<<< HEAD
-      "img": "/icons/github.com.webp",
-      "alt": "Loopx - 浏览器自动化"
-=======
-      "longtail": [
-        "浏览器自动化 (Loopx) 批量处理怎么弄",
-        "浏览器自动化 (Loopx) 中文乱码解决",
-        "浏览器自动化 (Loopx) 免费版限制有哪些",
-        "浏览器自动化 (Loopx) 替代工具推荐",
-        "浏览器自动化 (Loopx) 新手上手要多久",
-        "浏览器自动化 (Loopx) Mac 上能用吗",
-        "浏览器自动化 (Loopx) 导出格式不支持怎么办",
-        "浏览器自动化 (Loopx) 和同类工具怎么选",
-        "浏览器自动化 (Loopx) 团队协作怎么用",
-        "浏览器自动化 (Loopx) 大型企业适用吗"
-      ],
-      "keywords": "浏览器自动化 (Loopx) 批量处理怎么弄,浏览器自动化 (Loopx) 中文乱码解决,浏览器自动化 (Loopx) 免费版限制有哪些"
->>>>>>> origin/temp-crawl
+      "affCommission": 0
     },
     {
-      "name": "技能学习转换器 (Book To Skill)",
-      "url": "https://github.com/virgiliojr94/book-to-skill",
-      "desc": "browseragent.72tool.com的Book To Skill功能，便于用户在浏览器或本地轻松实现自动化操作，特别适合寻求高效学习的用户群体使用。",
+      "name": "fluxcd/flux2",
+      "url": "https://github.com/fluxcd/flux2",
+      "desc": "Continuous delivery solution for Kubernetes",
       "tags": [
-        "浏览器自动化"
+        "Kubernetes",
+        "continuous delivery"
       ],
       "category": "浏览器自动化",
-      "updated": "2026-08-14",
+      "updated": "2026-12-09",
       "aff": "",
       "affNetwork": "",
-      "affCommission": 0,
-      "originName": "Book To Skill",
-      "slug": "book-to-skill",
-      "meta": {
-        "openSource": true,
-        "pricing": "free",
-        "platforms": [
-          "本地部署",
-          "Web 云端"
-        ],
-        "license": "开源协议（详见仓库 LICENSE）",
-        "updated": null
-      },
-      "pros": [
-        "开源免费，代码透明可审计，可自托管保障数据可控",
-        "支持本地 / Docker 部署，数据隐私更有保障",
-        "提供免费版本，个人与小规模使用零成本"
-      ],
-      "cons": [
-        "需要一定技术基础完成部署与运行环境配置",
-        "依赖网络连接，离线环境无法使用"
-      ],
-      "usageMode": "oss",
-      "usage": [
-        "Step: 检查你的电脑环境\n小白提示：这个工具需要在本地运行，先确认你的电脑满足基本条件。\nTip:\n需要安装对应的运行环境（详见仓库 README）。\nCheck:\n打开终端输入 `code_env_default`，看到版本号说明环境 OK。",
-        "Step: 把代码下载到本地\n在桌面或你喜欢的文件夹里打开终端，复制下面的命令执行：\nCode:\ngit clone https://github.com/virgiliojr94/book-to-skill.git\ncd book-to-skill\nTip:\n第一次用 git 的同学：如果提示找不到 git，先去 https://git-scm.com 下载安装。",
-        "Step: 安装依赖\n项目需要一些额外的“积木”才能跑起来。\nCode:\ncode_deps_default\nTip:\n如果命令报错，多半是网络问题。Python 用户可尝试 \"pip install -r requirements.txt -i https://pypi.tuna.tsinghua.edu.cn/simple\"。",
-        "Step: 填入必要的 API Key / 账号配置\n很多 AI 工具需要连接大模型，请按仓库 README 找到配置项并填入。\nCode:\n# 示例：把下面的 xxx 换成你的真实 Key\nexport OPENAI_API_KEY=\"sk-xxx\"\nTip:\n不要把 Key 截图发到公开群。建议先申请一个免费/低价 Key（如 GLM-4、DeepSeek）练手。",
-        "Step: 启动并运行你的第一个任务\n执行项目给出的示例命令，观察终端输出。\nCode:\ncode_run_default\nCheck:\n如果看到程序正常打印结果（没有红色 Error 字样），说明你已经跑通了。",
-        "Step: 遇到困难看这里\n第一次本地部署失败很正常，常见问题：\n1. 依赖版本不对 → 用仓库推荐的 Python/Node 版本；\n2. Key 没生效 → 检查环境变量是否设置成功；\n3. 网络连不上模型 API → 换国内镜像或换模型商。\nTip:\n本页下方「相关教程」里有更多具体示例，也可点击「访问官网」查看官方文档。"
-      ],
-<<<<<<< HEAD
-      "img": "/icons/github.com.webp",
-      "alt": "Book To Skill - 浏览器自动化"
-=======
-      "longtail": [
-        "技能学习转换器 (Book To Skill) 批量处理怎么弄",
-        "技能学习转换器 (Book To Skill) 中文乱码解决",
-        "技能学习转换器 (Book To Skill) 免费版限制有哪些",
-        "技能学习转换器 (Book To Skill) 替代工具推荐",
-        "技能学习转换器 (Book To Skill) 新手上手要多久",
-        "技能学习转换器 (Book To Skill) Mac 上能用吗",
-        "技能学习转换器 (Book To Skill) 导出格式不支持怎么办",
-        "技能学习转换器 (Book To Skill) 和同类工具怎么选",
-        "技能学习转换器 (Book To Skill) 团队协作怎么用",
-        "技能学习转换器 (Book To Skill) 大型企业适用吗"
-      ],
-      "keywords": "技能学习转换器 (Book To Skill) 批量处理怎么弄,技能学习转换器 (Book To Skill) 中文乱码解决,技能学习转换器 (Book To Skill) 免费版限制有哪些"
->>>>>>> origin/temp-crawl
+      "affCommission": 0
     },
     {
-      "name": "Obsidian 技能插件 (Obsidian Skills)",
-      "url": "https://github.com/kepano/obsidian-skills",
-      "desc": "Obsidian Skills：一款便捷的浏览器自动化解决方案，便于用户直接在浏览器或本地环境快速部署使用。特别适合追求操作效率的用户。",
+      "name": "rohitg00/ai-engineering-from-scratch",
+      "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
+      "desc": "Learn AI Engineering",
       "tags": [
-        "浏览器自动化"
+        "AI Engineering",
+        "learning"
       ],
       "category": "浏览器自动化",
-      "updated": "2026-08-14",
+      "updated": "2026-12-09",
       "aff": "",
       "affNetwork": "",
-      "affCommission": 0,
-      "originName": "Obsidian Skills",
-      "slug": "obsidian-skills",
-      "meta": {
-        "openSource": true,
-        "pricing": "free",
-        "platforms": [
-          "本地部署",
-          "Web 云端"
-        ],
-        "license": "开源协议（详见仓库 LICENSE）",
-        "updated": null
-      },
-      "pros": [
-        "开源免费，代码透明可审计，可自托管保障数据可控",
-        "支持本地 / Docker 部署，数据隐私更有保障",
-        "提供免费版本，个人与小规模使用零成本"
-      ],
-      "cons": [
-        "需要一定技术基础完成部署与运行环境配置",
-        "依赖网络连接，离线环境无法使用"
-      ],
-      "usageMode": "oss",
-      "usage": [
-        "Step: 检查你的电脑环境\n小白提示：这个工具需要在本地运行，先确认你的电脑满足基本条件。\nTip:\n需要安装对应的运行环境（详见仓库 README）。\nCheck:\n打开终端输入 `code_env_default`，看到版本号说明环境 OK。",
-        "Step: 把代码下载到本地\n在桌面或你喜欢的文件夹里打开终端，复制下面的命令执行：\nCode:\ngit clone https://github.com/kepano/obsidian-skills.git\ncd obsidian-skills\nTip:\n第一次用 git 的同学：如果提示找不到 git，先去 https://git-scm.com 下载安装。",
-        "Step: 安装依赖\n项目需要一些额外的“积木”才能跑起来。\nCode:\ncode_deps_default\nTip:\n如果命令报错，多半是网络问题。Python 用户可尝试 \"pip install -r requirements.txt -i https://pypi.tuna.tsinghua.edu.cn/simple\"。",
-        "Step: 填入必要的 API Key / 账号配置\n很多 AI 工具需要连接大模型，请按仓库 README 找到配置项并填入。\nCode:\n# 示例：把下面的 xxx 换成你的真实 Key\nexport OPENAI_API_KEY=\"sk-xxx\"\nTip:\n不要把 Key 截图发到公开群。建议先申请一个免费/低价 Key（如 GLM-4、DeepSeek）练手。",
-        "Step: 启动并运行你的第一个任务\n执行项目给出的示例命令，观察终端输出。\nCode:\ncode_run_default\nCheck:\n如果看到程序正常打印结果（没有红色 Error 字样），说明你已经跑通了。",
-        "Step: 遇到困难看这里\n第一次本地部署失败很正常，常见问题：\n1. 依赖版本不对 → 用仓库推荐的 Python/Node 版本；\n2. Key 没生效 → 检查环境变量是否设置成功；\n3. 网络连不上模型 API → 换国内镜像或换模型商。\nTip:\n本页下方「相关教程」里有更多具体示例，也可点击「访问官网」查看官方文档。"
-      ],
-<<<<<<< HEAD
-      "img": "/icons/github.com.webp",
-      "alt": "Obsidian Skills - 浏览器自动化"
-=======
-      "longtail": [
-        "Obsidian 技能插件 (Obsidian Skills) 批量处理怎么弄",
-        "Obsidian 技能插件 (Obsidian Skills) 中文乱码解决",
-        "Obsidian 技能插件 (Obsidian Skills) 免费版限制有哪些",
-        "Obsidian 技能插件 (Obsidian Skills) 替代工具推荐",
-        "Obsidian 技能插件 (Obsidian Skills) 新手上手要多久",
-        "Obsidian 技能插件 (Obsidian Skills) Mac 上能用吗",
-        "Obsidian 技能插件 (Obsidian Skills) 导出格式不支持怎么办",
-        "Obsidian 技能插件 (Obsidian Skills) 和同类工具怎么选",
-        "Obsidian 技能插件 (Obsidian Skills) 团队协作怎么用",
-        "Obsidian 技能插件 (Obsidian Skills) 大型企业适用吗"
-      ],
-      "keywords": "Obsidian 技能插件 (Obsidian Skills) 批量处理怎么弄,Obsidian 技能插件 (Obsidian Skills) 中文乱码解决,Obsidian 技能插件 (Obsidian Skills) 免费版限制有哪些"
->>>>>>> origin/temp-crawl
-    },
-    {
-      "name": "代码图谱 RAG (Code Graph Rag)",
-      "url": "https://github.com/vitali87/code-graph-rag",
-      "desc": "Code Graph Rag，这款浏览器自动化神器，既可在浏览器中应用，亦可在本地操作，特别适合寻求快速掌握技能的用户群体。",
-      "tags": [
-        "浏览器自动化"
-      ],
-      "category": "浏览器自动化",
-      "updated": "2026-08-14",
-      "aff": "",
-      "affNetwork": "",
-      "affCommission": 0,
-      "originName": "Code Graph Rag",
-      "slug": "code-graph-rag",
-      "meta": {
-        "openSource": true,
-        "pricing": "free",
-        "platforms": [
-          "本地部署",
-          "Web 云端"
-        ],
-        "license": "开源协议（详见仓库 LICENSE）",
-        "updated": null
-      },
-      "pros": [
-        "开源免费，代码透明可审计，可自托管保障数据可控",
-        "支持本地 / Docker 部署，数据隐私更有保障",
-        "提供免费版本，个人与小规模使用零成本"
-      ],
-      "cons": [
-        "需要一定技术基础完成部署与运行环境配置",
-        "依赖网络连接，离线环境无法使用"
-      ],
-      "usageMode": "oss",
-      "usage": [
-        "Step: 检查你的电脑环境\n小白提示：这个工具需要在本地运行，先确认你的电脑满足基本条件。\nTip:\n需要安装对应的运行环境（详见仓库 README）。\nCheck:\n打开终端输入 `code_env_default`，看到版本号说明环境 OK。",
-        "Step: 把代码下载到本地\n在桌面或你喜欢的文件夹里打开终端，复制下面的命令执行：\nCode:\ngit clone https://github.com/vitali87/code-graph-rag.git\ncd code-graph-rag\nTip:\n第一次用 git 的同学：如果提示找不到 git，先去 https://git-scm.com 下载安装。",
-        "Step: 安装依赖\n项目需要一些额外的“积木”才能跑起来。\nCode:\ncode_deps_default\nTip:\n如果命令报错，多半是网络问题。Python 用户可尝试 \"pip install -r requirements.txt -i https://pypi.tuna.tsinghua.edu.cn/simple\"。",
-        "Step: 填入必要的 API Key / 账号配置\n很多 AI 工具需要连接大模型，请按仓库 README 找到配置项并填入。\nCode:\n# 示例：把下面的 xxx 换成你的真实 Key\nexport OPENAI_API_KEY=\"sk-xxx\"\nTip:\n不要把 Key 截图发到公开群。建议先申请一个免费/低价 Key（如 GLM-4、DeepSeek）练手。",
-        "Step: 启动并运行你的第一个任务\n执行项目给出的示例命令，观察终端输出。\nCode:\ncode_run_default\nCheck:\n如果看到程序正常打印结果（没有红色 Error 字样），说明你已经跑通了。",
-        "Step: 遇到困难看这里\n第一次本地部署失败很正常，常见问题：\n1. 依赖版本不对 → 用仓库推荐的 Python/Node 版本；\n2. Key 没生效 → 检查环境变量是否设置成功；\n3. 网络连不上模型 API → 换国内镜像或换模型商。\nTip:\n本页下方「相关教程」里有更多具体示例，也可点击「访问官网」查看官方文档。"
-      ],
-<<<<<<< HEAD
-      "img": "/icons/github.com.webp",
-      "alt": "Code Graph Rag - 浏览器自动化"
-=======
-      "longtail": [
-        "代码图谱 RAG (Code Graph Rag) 批量处理怎么弄",
-        "代码图谱 RAG (Code Graph Rag) 中文乱码解决",
-        "代码图谱 RAG (Code Graph Rag) 免费版限制有哪些",
-        "代码图谱 RAG (Code Graph Rag) 替代工具推荐",
-        "代码图谱 RAG (Code Graph Rag) 新手上手要多久",
-        "代码图谱 RAG (Code Graph Rag) Mac 上能用吗",
-        "代码图谱 RAG (Code Graph Rag) 导出格式不支持怎么办",
-        "代码图谱 RAG (Code Graph Rag) 和同类工具怎么选",
-        "代码图谱 RAG (Code Graph Rag) 团队协作怎么用",
-        "代码图谱 RAG (Code Graph Rag) 大型企业适用吗"
-      ],
-      "keywords": "代码图谱 RAG (Code Graph Rag) 批量处理怎么弄,代码图谱 RAG (Code Graph Rag) 中文乱码解决,代码图谱 RAG (Code Graph Rag) 免费版限制有哪些"
->>>>>>> origin/temp-crawl
-    },
-    {
-      "name": "mattpocock/skills",
-      "url": "https://github.com/mattpocock/skills",
-      "desc": "Skills for Real Engineers. Straight from my .agents director",
-      "tags": [],
-      "category": "浏览器自动化",
-      "updated": "2026-12-05",
-      "aff": "",
-      "affNetwork": "",
-      "affCommission": 0,
-<<<<<<< HEAD
-      "img": "/icons/github.com.webp",
-      "alt": "mattpocock/skills - 浏览器自动化"
-=======
-      "longtail": [
-        "mattpocock/skills 批量处理怎么弄",
-        "mattpocock/skills 中文乱码解决",
-        "mattpocock/skills 免费版限制有哪些",
-        "mattpocock/skills 替代工具推荐",
-        "mattpocock/skills 新手上手要多久",
-        "mattpocock/skills Mac 上能用吗",
-        "mattpocock/skills 导出格式不支持怎么办",
-        "mattpocock/skills 和同类工具怎么选",
-        "mattpocock/skills 团队协作怎么用",
-        "mattpocock/skills 大型企业适用吗"
-      ],
-      "keywords": "mattpocock/skills 批量处理怎么弄,mattpocock/skills 中文乱码解决,mattpocock/skills 免费版限制有哪些"
->>>>>>> origin/temp-crawl
-    },
-    {
-      "name": "Infisical/infisical",
-      "url": "https://github.com/Infisical/infisical",
-      "desc": "Infisical is the open-source platform for securing secrets, ",
-      "tags": [],
-      "category": "浏览器自动化",
-      "updated": "2026-12-05",
-      "aff": "",
-      "affNetwork": "",
-      "affCommission": 0,
-<<<<<<< HEAD
-      "img": "/icons/github.com.webp",
-      "alt": "Infisical/infisical - 浏览器自动化"
-=======
-      "longtail": [
-        "Infisical/infisical 批量处理怎么弄",
-        "Infisical/infisical 中文乱码解决",
-        "Infisical/infisical 免费版限制有哪些",
-        "Infisical/infisical 替代工具推荐",
-        "Infisical/infisical 新手上手要多久",
-        "Infisical/infisical Mac 上能用吗",
-        "Infisical/infisical 导出格式不支持怎么办",
-        "Infisical/infisical 和同类工具怎么选",
-        "Infisical/infisical 团队协作怎么用",
-        "Infisical/infisical 大型企业适用吗"
-      ],
-      "keywords": "Infisical/infisical 批量处理怎么弄,Infisical/infisical 中文乱码解决,Infisical/infisical 免费版限制有哪些"
->>>>>>> origin/temp-crawl
-    },
-    {
-      "name": "elementalsouls/Claude-BugHunter",
-      "url": "https://github.com/elementalsouls/Claude-BugHunter",
-      "desc": "A Claude Code skill bundle for bug hunting and external red-",
-      "tags": [],
-      "category": "浏览器自动化",
-      "updated": "2026-12-05",
-      "aff": "",
-      "affNetwork": "",
-      "affCommission": 0,
-<<<<<<< HEAD
-      "img": "/icons/github.com.webp",
-      "alt": "elementalsouls/Claude-BugHunter - 浏览器自动化"
-=======
-      "longtail": [
-        "elementalsouls/Claude-BugHunter 批量处理怎么弄",
-        "elementalsouls/Claude-BugHunter 中文乱码解决",
-        "elementalsouls/Claude-BugHunter 免费版限制有哪些",
-        "elementalsouls/Claude-BugHunter 替代工具推荐",
-        "elementalsouls/Claude-BugHunter 新手上手要多久",
-        "elementalsouls/Claude-BugHunter Mac 上能用吗",
-        "elementalsouls/Claude-BugHunter 导出格式不支持怎么办",
-        "elementalsouls/Claude-BugHunter 和同类工具怎么选",
-        "elementalsouls/Claude-BugHunter 团队协作怎么用",
-        "elementalsouls/Claude-BugHunter 大型企业适用吗"
-      ],
-      "keywords": "elementalsouls/Claude-BugHunter 批量处理怎么弄,elementalsouls/Claude-BugHunter 中文乱码解决,elementalsouls/Claude-BugHunter 免费版限制有哪些"
->>>>>>> origin/temp-crawl
-    },
-    {
-      "name": "toeverything/AFFiNE",
-      "url": "https://github.com/toeverything/AFFiNE",
-      "desc": "There can be more than Notion and Miro. AFFiNE(pronounced [ə",
-      "tags": [],
-      "category": "浏览器自动化",
-      "updated": "2026-12-05",
-      "aff": "",
-      "affNetwork": "",
-      "affCommission": 0,
-<<<<<<< HEAD
-      "img": "/icons/github.com.webp",
-      "alt": "toeverything/AFFiNE - 浏览器自动化"
-=======
-      "longtail": [
-        "toeverything/AFFiNE 批量处理怎么弄",
-        "toeverything/AFFiNE 中文乱码解决",
-        "toeverything/AFFiNE 免费版限制有哪些",
-        "toeverything/AFFiNE 替代工具推荐",
-        "toeverything/AFFiNE 新手上手要多久",
-        "toeverything/AFFiNE Mac 上能用吗",
-        "toeverything/AFFiNE 导出格式不支持怎么办",
-        "toeverything/AFFiNE 和同类工具怎么选",
-        "toeverything/AFFiNE 团队协作怎么用",
-        "toeverything/AFFiNE 大型企业适用吗"
-      ],
-      "keywords": "toeverything/AFFiNE 批量处理怎么弄,toeverything/AFFiNE 中文乱码解决,toeverything/AFFiNE 免费版限制有哪些"
-    },
-    {
-      "name": "bitcoin/bitcoin",
-      "url": "https://github.com/bitcoin/bitcoin",
-      "desc": "Skills for Real Engineers",
-      "tags": [
-        "skills",
-        "realengineers"
-      ],
-      "category": "浏览器自动化",
-      "updated": "2026-12-05",
-      "aff": "",
-      "affNetwork": "",
-      "affCommission": 0,
-      "longtail": [
-        "bitcoin/bitcoin 批量处理怎么弄",
-        "bitcoin/bitcoin 中文乱码解决",
-        "bitcoin/bitcoin 免费版限制有哪些",
-        "bitcoin/bitcoin 替代工具推荐",
-        "bitcoin/bitcoin 新手上手要多久",
-        "bitcoin/bitcoin Mac 上能用吗",
-        "bitcoin/bitcoin 导出格式不支持怎么办",
-        "bitcoin/bitcoin 和同类工具怎么选",
-        "bitcoin/bitcoin 团队协作怎么用",
-        "bitcoin/bitcoin 大型企业适用吗"
-      ],
-      "keywords": "bitcoin/bitcoin 批量处理怎么弄,bitcoin/bitcoin 中文乱码解决,bitcoin/bitcoin 免费版限制有哪些"
+      "affCommission": 0
     },
     {
       "name": "thesysdev/openui",
       "url": "https://github.com/thesysdev/openui",
       "desc": "Open Standard for Generative UI",
       "tags": [
-        "openui",
-        "generativeui"
+        "UI",
+        "generative"
       ],
       "category": "浏览器自动化",
-      "updated": "2026-12-05",
+      "updated": "2026-12-09",
       "aff": "",
       "affNetwork": "",
-      "affCommission": 0,
-      "longtail": [
-        "thesysdev/openui 批量处理怎么弄",
-        "thesysdev/openui 中文乱码解决",
-        "thesysdev/openui 免费版限制有哪些",
-        "thesysdev/openui 替代工具推荐",
-        "thesysdev/openui 新手上手要多久",
-        "thesysdev/openui Mac 上能用吗",
-        "thesysdev/openui 导出格式不支持怎么办",
-        "thesysdev/openui 和同类工具怎么选",
-        "thesysdev/openui 团队协作怎么用",
-        "thesysdev/openui 大型企业适用吗"
+      "affCommission": 0
+    },
+    {
+      "name": "elastic/elasticsearch",
+      "url": "https://github.com/elastic/elasticsearch",
+      "desc": "Distributed, RESTful Search Engine",
+      "tags": [
+        "search engine",
+        "Elasticsearch"
       ],
-      "keywords": "thesysdev/openui 批量处理怎么弄,thesysdev/openui 中文乱码解决,thesysdev/openui 免费版限制有哪些"
+      "category": "浏览器自动化",
+      "updated": "2026-12-09",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0
+    },
+    {
+      "name": "nodejs/node",
+      "url": "https://github.com/nodejs/node",
+      "desc": "JavaScript runtime",
+      "tags": [
+        "JavaScript",
+        "runtime"
+      ],
+      "category": "浏览器自动化",
+      "updated": "2026-12-09",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0
+    },
+    {
+      "name": "rancher/rancher",
+      "url": "https://github.com/rancher/rancher",
+      "desc": "Container management platform",
+      "tags": [
+        "container",
+        "management"
+      ],
+      "category": "浏览器自动化",
+      "updated": "2026-12-09",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0
+    },
+    {
+      "name": "goharbor/harbor",
+      "url": "https://github.com/goharbor/harbor",
+      "desc": "Open-source container registry",
+      "tags": [
+        "container registry",
+        "Harbor"
+      ],
+      "category": "浏览器自动化",
+      "updated": "2026-12-09",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0
+    },
+    {
+      "name": "zeux/meshoptimizer",
+      "url": "https://github.com/zeux/meshoptimizer",
+      "desc": "Mesh optimization library",
+      "tags": [
+        "mesh optimization",
+        "library"
+      ],
+      "category": "浏览器自动化",
+      "updated": "2026-12-09",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0
+    },
+    {
+      "name": "jesdga95/basalt",
+      "url": "https://github.com/jesdga95/basalt",
+      "desc": "Local inference engine for NVIDIA Blackwell",
+      "tags": [
+        "inference engine",
+        "NVIDIA"
+      ],
+      "category": "浏览器自动化",
+      "updated": "2026-12-09",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0
+    },
+    {
+      "name": "prometheus/prometheus",
+      "url": "https://github.com/prometheus/prometheus",
+      "desc": "Monitoring system and time series database",
+      "tags": [
+        "monitoring",
+        "time series"
+      ],
+      "category": "浏览器自动化",
+      "updated": "2026-12-09",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0
+    },
+    {
+      "name": "grafana/loki",
+      "url": "https://github.com/grafana/loki",
+      "desc": "Log monitoring system",
+      "tags": [
+        "log monitoring",
+        "Loki"
+      ],
+      "category": "浏览器自动化",
+      "updated": "2026-12-09",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0
+    },
+    {
+      "name": "jackwener/OpenCLI",
+      "url": "https://github.com/jackwener/OpenCLI",
+      "desc": "CLI for AI agents",
+      "tags": [
+        "CLI",
+        "AI agents"
+      ],
+      "category": "浏览器自动化",
+      "updated": "2026-12-09",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0
     },
     {
       "name": "andrewyng/openworker",
       "url": "https://github.com/andrewyng/openworker",
-      "desc": "Open-source platform for securing secrets（andrewyng/openworker）",
+      "desc": "Open-source platform for securing secrets",
       "tags": [
-        "infisical",
-        "security"
+        "security",
+        "secrets"
       ],
       "category": "浏览器自动化",
-      "updated": "2026-12-05",
+      "updated": "2026-12-09",
       "aff": "",
       "affNetwork": "",
-      "affCommission": 0,
-      "longtail": [
-        "andrewyng/openworker 批量处理怎么弄",
-        "andrewyng/openworker 中文乱码解决",
-        "andrewyng/openworker 免费版限制有哪些",
-        "andrewyng/openworker 替代工具推荐",
-        "andrewyng/openworker 新手上手要多久",
-        "andrewyng/openworker Mac 上能用吗",
-        "andrewyng/openworker 导出格式不支持怎么办",
-        "andrewyng/openworker 和同类工具怎么选",
-        "andrewyng/openworker 团队协作怎么用",
-        "andrewyng/openworker 大型企业适用吗"
-      ],
-      "keywords": "andrewyng/openworker 批量处理怎么弄,andrewyng/openworker 中文乱码解决,andrewyng/openworker 免费版限制有哪些"
-    },
-    {
-      "name": "Universidade-Livre/ciencia-da-computacao",
-      "url": "https://github.com/Universidade-Livre/ciencia-da-computacao",
-      "desc": "Cursor plugin specification",
-      "tags": [
-        "cursor",
-        "plugins"
-      ],
-      "category": "浏览器自动化",
-      "updated": "2026-12-05",
-      "aff": "",
-      "affNetwork": "",
-      "affCommission": 0,
-      "longtail": [
-        "Universidade-Livre/ciencia-da-computacao 批量处理怎么弄",
-        "Universidade-Livre/ciencia-da-computacao 中文乱码解决",
-        "Universidade-Livre/ciencia-da-computacao 免费版限制有哪些",
-        "Universidade-Livre/ciencia-da-computacao 替代工具推荐",
-        "Universidade-Livre/ciencia-da-computacao 新手上手要多久",
-        "Universidade-Livre/ciencia-da-computacao Mac 上能用吗",
-        "Universidade-Livre/ciencia-da-computacao 导出格式不支持怎么办",
-        "Universidade-Livre/ciencia-da-computacao 和同类工具怎么选",
-        "Universidade-Livre/ciencia-da-computacao 团队协作怎么用",
-        "Universidade-Livre/ciencia-da-computacao 大型企业适用吗"
-      ],
-      "keywords": "Universidade-Livre/ciencia-da-computacao 批量处理怎么弄,Universidade-Livre/ciencia-da-computacao 中文乱码解决,Universidade-Livre/ciencia-da-computacao 免费版限制有哪些"
-    },
-    {
-      "name": "ravindu644/Droidspaces-OSS",
-      "url": "https://github.com/ravindu644/Droidspaces-OSS",
-      "desc": "Chrome DevTools for coding agents",
-      "tags": [
-        "ChromeDevTools",
-        "codingagents"
-      ],
-      "category": "浏览器自动化",
-      "updated": "2026-12-05",
-      "aff": "",
-      "affNetwork": "",
-      "affCommission": 0,
-      "longtail": [
-        "ravindu644/Droidspaces-OSS 批量处理怎么弄",
-        "ravindu644/Droidspaces-OSS 中文乱码解决",
-        "ravindu644/Droidspaces-OSS 免费版限制有哪些",
-        "ravindu644/Droidspaces-OSS 替代工具推荐",
-        "ravindu644/Droidspaces-OSS 新手上手要多久",
-        "ravindu644/Droidspaces-OSS Mac 上能用吗",
-        "ravindu644/Droidspaces-OSS 导出格式不支持怎么办",
-        "ravindu644/Droidspaces-OSS 和同类工具怎么选",
-        "ravindu644/Droidspaces-OSS 团队协作怎么用",
-        "ravindu644/Droidspaces-OSS 大型企业适用吗"
-      ],
-      "keywords": "ravindu644/Droidspaces-OSS 批量处理怎么弄,ravindu644/Droidspaces-OSS 中文乱码解决,ravindu644/Droidspaces-OSS 免费版限制有哪些"
-    },
-    {
-      "name": "cursor/plugins",
-      "url": "https://github.com/cursor/plugins",
-      "desc": "Training-free language model modification",
-      "tags": [
-        "heretic",
-        "language建模"
-      ],
-      "category": "浏览器自动化",
-      "updated": "2026-12-05",
-      "aff": "",
-      "affNetwork": "",
-      "affCommission": 0,
-      "longtail": [
-        "cursor/plugins 批量处理怎么弄",
-        "cursor/plugins 中文乱码解决",
-        "cursor/plugins 免费版限制有哪些",
-        "cursor/plugins 替代工具推荐",
-        "cursor/plugins 新手上手要多久",
-        "cursor/plugins Mac 上能用吗",
-        "cursor/plugins 导出格式不支持怎么办",
-        "cursor/plugins 和同类工具怎么选",
-        "cursor/plugins 团队协作怎么用",
-        "cursor/plugins 大型企业适用吗"
-      ],
-      "keywords": "cursor/plugins 批量处理怎么弄,cursor/plugins 中文乱码解决,cursor/plugins 免费版限制有哪些"
-    },
-    {
-      "name": "ChromeDevTools/chrome-devtools-mcp",
-      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
-      "desc": "Collection of DESIGN.md files analysis",
-      "tags": [
-        "voltagent",
-        "design"
-      ],
-      "category": "浏览器自动化",
-      "updated": "2026-12-05",
-      "aff": "",
-      "affNetwork": "",
-      "affCommission": 0,
-      "longtail": [
-        "ChromeDevTools/chrome-devtools-mcp 批量处理怎么弄",
-        "ChromeDevTools/chrome-devtools-mcp 中文乱码解决",
-        "ChromeDevTools/chrome-devtools-mcp 免费版限制有哪些",
-        "ChromeDevTools/chrome-devtools-mcp 替代工具推荐",
-        "ChromeDevTools/chrome-devtools-mcp 新手上手要多久",
-        "ChromeDevTools/chrome-devtools-mcp Mac 上能用吗",
-        "ChromeDevTools/chrome-devtools-mcp 导出格式不支持怎么办",
-        "ChromeDevTools/chrome-devtools-mcp 和同类工具怎么选",
-        "ChromeDevTools/chrome-devtools-mcp 团队协作怎么用",
-        "ChromeDevTools/chrome-devtools-mcp 大型企业适用吗"
-      ],
-      "keywords": "ChromeDevTools/chrome-devtools-mcp 批量处理怎么弄,ChromeDevTools/chrome-devtools-mcp 中文乱码解决,ChromeDevTools/chrome-devtools-mcp 免费版限制有哪些"
-    },
-    {
-      "name": "TauricResearch/TradingAgents",
-      "url": "https://github.com/TauricResearch/TradingAgents",
-      "desc": "Editorial diagram design",
-      "tags": [
-        "cathrynlavery",
-        "diagram设计"
-      ],
-      "category": "浏览器自动化",
-      "updated": "2026-12-05",
-      "aff": "",
-      "affNetwork": "",
-      "affCommission": 0,
-      "longtail": [
-        "TauricResearch/TradingAgents 批量处理怎么弄",
-        "TauricResearch/TradingAgents 中文乱码解决",
-        "TauricResearch/TradingAgents 免费版限制有哪些",
-        "TauricResearch/TradingAgents 替代工具推荐",
-        "TauricResearch/TradingAgents 新手上手要多久",
-        "TauricResearch/TradingAgents Mac 上能用吗",
-        "TauricResearch/TradingAgents 导出格式不支持怎么办",
-        "TauricResearch/TradingAgents 和同类工具怎么选",
-        "TauricResearch/TradingAgents 团队协作怎么用",
-        "TauricResearch/TradingAgents 大型企业适用吗"
-      ],
-      "keywords": "TauricResearch/TradingAgents 批量处理怎么弄,TauricResearch/TradingAgents 中文乱码解决,TauricResearch/TradingAgents 免费版限制有哪些"
-    },
-    {
-      "name": "anthropics/formal-math",
-      "url": "https://github.com/anthropics/formal-math",
-      "desc": "Making ALL Software Agent-Native",
-      "tags": [
-        "CLI-Anything",
-        "software"
-      ],
-      "category": "浏览器自动化",
-      "updated": "2026-12-05",
-      "aff": "",
-      "affNetwork": "",
-      "affCommission": 0,
-      "longtail": [
-        "anthropics/formal-math 批量处理怎么弄",
-        "anthropics/formal-math 中文乱码解决",
-        "anthropics/formal-math 免费版限制有哪些",
-        "anthropics/formal-math 替代工具推荐",
-        "anthropics/formal-math 新手上手要多久",
-        "anthropics/formal-math Mac 上能用吗",
-        "anthropics/formal-math 导出格式不支持怎么办",
-        "anthropics/formal-math 和同类工具怎么选",
-        "anthropics/formal-math 团队协作怎么用",
-        "anthropics/formal-math 大型企业适用吗"
-      ],
-      "keywords": "anthropics/formal-math 批量处理怎么弄,anthropics/formal-math 中文乱码解决,anthropics/formal-math 免费版限制有哪些"
-    },
-    {
-      "name": "p-e-w/heretic",
-      "url": "https://github.com/p-e-w/heretic",
-      "desc": "Agentic skills framework",
-      "tags": [
-        "obra",
-        "skills"
-      ],
-      "category": "浏览器自动化",
-      "updated": "2026-12-05",
-      "aff": "",
-      "affNetwork": "",
-      "affCommission": 0,
-      "longtail": [
-        "p-e-w/heretic 批量处理怎么弄",
-        "p-e-w/heretic 中文乱码解决",
-        "p-e-w/heretic 免费版限制有哪些",
-        "p-e-w/heretic 替代工具推荐",
-        "p-e-w/heretic 新手上手要多久",
-        "p-e-w/heretic Mac 上能用吗",
-        "p-e-w/heretic 导出格式不支持怎么办",
-        "p-e-w/heretic 和同类工具怎么选",
-        "p-e-w/heretic 团队协作怎么用",
-        "p-e-w/heretic 大型企业适用吗"
-      ],
-      "keywords": "p-e-w/heretic 批量处理怎么弄,p-e-w/heretic 中文乱码解决,p-e-w/heretic 免费版限制有哪些"
+      "affCommission": 0
     },
     {
       "name": "VoltAgent/awesome-design-md",
       "url": "https://github.com/VoltAgent/awesome-design-md",
-      "desc": "Library of Agent Skills",
+      "desc": "Collection of DESIGN.md files",
       "tags": [
-        "google-labs-code",
-        "skills"
+        "DESIGN.md",
+        "collection"
       ],
       "category": "浏览器自动化",
-      "updated": "2026-12-05",
+      "updated": "2026-12-09",
       "aff": "",
       "affNetwork": "",
-      "affCommission": 0,
-      "longtail": [
-        "VoltAgent/awesome-design-md 批量处理怎么弄",
-        "VoltAgent/awesome-design-md 中文乱码解决",
-        "VoltAgent/awesome-design-md 免费版限制有哪些",
-        "VoltAgent/awesome-design-md 替代工具推荐",
-        "VoltAgent/awesome-design-md 新手上手要多久",
-        "VoltAgent/awesome-design-md Mac 上能用吗",
-        "VoltAgent/awesome-design-md 导出格式不支持怎么办",
-        "VoltAgent/awesome-design-md 和同类工具怎么选",
-        "VoltAgent/awesome-design-md 团队协作怎么用",
-        "VoltAgent/awesome-design-md 大型企业适用吗"
+      "affCommission": 0
+    },
+    {
+      "name": "anthropics/formal-math",
+      "url": "https://github.com/anthropics/formal-math",
+      "desc": "Training-free language model modification",
+      "tags": [
+        "language model",
+        "modification"
       ],
-      "keywords": "VoltAgent/awesome-design-md 批量处理怎么弄,VoltAgent/awesome-design-md 中文乱码解决,VoltAgent/awesome-design-md 免费版限制有哪些"
+      "category": "浏览器自动化",
+      "updated": "2026-12-09",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0
+    },
+    {
+      "name": "p-e-w/heretic",
+      "url": "https://github.com/p-e-w/heretic",
+      "desc": "Run a fleet of bots",
+      "tags": [
+        "bots",
+        "fleet"
+      ],
+      "category": "浏览器自动化",
+      "updated": "2026-12-09",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0
+    },
+    {
+      "name": "stablyai/orca",
+      "url": "https://github.com/stablyai/orca",
+      "desc": "Bitcoin Core integration",
+      "tags": [
+        "Bitcoin",
+        "Core"
+      ],
+      "category": "浏览器自动化",
+      "updated": "2026-12-09",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0
+    },
+    {
+      "name": "bitcoin/bitcoin",
+      "url": "https://github.com/bitcoin/bitcoin",
+      "desc": "Cross-platform remote desktop software",
+      "tags": [
+        "remote desktop",
+        "cross-platform"
+      ],
+      "category": "浏览器自动化",
+      "updated": "2026-12-09",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0
+    },
+    {
+      "name": "kunkundi/crossdesk",
+      "url": "https://github.com/kunkundi/crossdesk",
+      "desc": "Cursor plugin specification",
+      "tags": [
+        "Cursor",
+        "plugins"
+      ],
+      "category": "浏览器自动化",
+      "updated": "2026-12-09",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0
+    },
+    {
+      "name": "cursor/plugins",
+      "url": "https://github.com/cursor/plugins",
+      "desc": "Editorial diagram design",
+      "tags": [
+        "diagram design",
+        "editorial"
+      ],
+      "category": "浏览器自动化",
+      "updated": "2026-12-09",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0
     },
     {
       "name": "cathrynlavery/diagram-design",
       "url": "https://github.com/cathrynlavery/diagram-design",
-      "desc": "Run a fleet of bots",
+      "desc": "Open-source platform for securing secrets（cathrynlavery/diagram-design）",
       "tags": [
-        "stablyai",
-        "orca"
+        "security",
+        "secrets"
       ],
       "category": "浏览器自动化",
-      "updated": "2026-12-05",
+      "updated": "2026-12-09",
       "aff": "",
       "affNetwork": "",
-      "affCommission": 0,
-      "longtail": [
-        "cathrynlavery/diagram-design 批量处理怎么弄",
-        "cathrynlavery/diagram-design 中文乱码解决",
-        "cathrynlavery/diagram-design 免费版限制有哪些",
-        "cathrynlavery/diagram-design 替代工具推荐",
-        "cathrynlavery/diagram-design 新手上手要多久",
-        "cathrynlavery/diagram-design Mac 上能用吗",
-        "cathrynlavery/diagram-design 导出格式不支持怎么办",
-        "cathrynlavery/diagram-design 和同类工具怎么选",
-        "cathrynlavery/diagram-design 团队协作怎么用",
-        "cathrynlavery/diagram-design 大型企业适用吗"
-      ],
-      "keywords": "cathrynlavery/diagram-design 批量处理怎么弄,cathrynlavery/diagram-design 中文乱码解决,cathrynlavery/diagram-design 免费版限制有哪些"
-    },
-    {
-      "name": "HKUDS/CLI-Anything",
-      "url": "https://github.com/HKUDS/CLI-Anything",
-      "desc": "Next-gen knowledge base",
-      "tags": [
-        "toeverything",
-        "AFFiNE"
-      ],
-      "category": "浏览器自动化",
-      "updated": "2026-12-05",
-      "aff": "",
-      "affNetwork": "",
-      "affCommission": 0,
-      "longtail": [
-        "HKUDS/CLI-Anything 批量处理怎么弄",
-        "HKUDS/CLI-Anything 中文乱码解决",
-        "HKUDS/CLI-Anything 免费版限制有哪些",
-        "HKUDS/CLI-Anything 替代工具推荐",
-        "HKUDS/CLI-Anything 新手上手要多久",
-        "HKUDS/CLI-Anything Mac 上能用吗",
-        "HKUDS/CLI-Anything 导出格式不支持怎么办",
-        "HKUDS/CLI-Anything 和同类工具怎么选",
-        "HKUDS/CLI-Anything 团队协作怎么用",
-        "HKUDS/CLI-Anything 大型企业适用吗"
-      ],
-      "keywords": "HKUDS/CLI-Anything 批量处理怎么弄,HKUDS/CLI-Anything 中文乱码解决,HKUDS/CLI-Anything 免费版限制有哪些"
-    },
-    {
-      "name": "obra/superpowers",
-      "url": "https://github.com/obra/superpowers",
-      "desc": "Multiplayer agent harness for teams",
-      "tags": [
-        "yc-software",
-        "qm"
-      ],
-      "category": "浏览器自动化",
-      "updated": "2026-12-05",
-      "aff": "",
-      "affNetwork": "",
-      "affCommission": 0,
-      "longtail": [
-        "obra/superpowers 批量处理怎么弄",
-        "obra/superpowers 中文乱码解决",
-        "obra/superpowers 免费版限制有哪些",
-        "obra/superpowers 替代工具推荐",
-        "obra/superpowers 新手上手要多久",
-        "obra/superpowers Mac 上能用吗",
-        "obra/superpowers 导出格式不支持怎么办",
-        "obra/superpowers 和同类工具怎么选",
-        "obra/superpowers 团队协作怎么用",
-        "obra/superpowers 大型企业适用吗"
-      ],
-      "keywords": "obra/superpowers 批量处理怎么弄,obra/superpowers 中文乱码解决,obra/superpowers 免费版限制有哪些"
->>>>>>> origin/temp-crawl
+      "affCommission": 0
     }
   ]
 }
