@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-16",
   "tools": [
     {
       "name": "Infisical/infisical",
@@ -19,6 +19,19 @@
         "Infisical 与 Git 工作流结合的最佳实践"
       ],
       "keywords": "Infisical 复制粘贴时出现乱码怎么办,Infisical 在团队协作中如何避免冲突,开源平台 Infisical 代码同步出错处理"
+    },
+    {
+      "name": "mksglu/context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "desc": "精选 mksglu/context-mode：Free, local plugin that keeps tool o，",
+      "tags": [
+        "txtclean"
+      ],
+      "category": "文本清洗",
+      "updated": "2026-12-16",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0
     }
   ]
 }

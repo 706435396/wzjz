@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-16",
   "articles": [
     {
       "slug": "magnitude",
@@ -104,6 +104,17 @@
         "unslothai/unsloth 支持的源代码格式",
         "unslothai/unsloth 支持的文件格式在特定场景下的使用"
       ]
+    },
+    {
+      "slug": "unsloth",
+      "title": "unsloth",
+      "summary": "Local UI to run and train LLMs and diffusion models fast. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "body": "<p>Local UI to run and train LLMs and diffusion models fast. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.</p>",
+      "tags": [],
+      "category": "本地显卡",
+      "keywords": "",
+      "relatedTools": [],
+      "updated": "2026-12-16"
     }
   ]
 }

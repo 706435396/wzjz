@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-16",
   "tools": [
     {
       "name": "ChromeDevTools/chrome-devtools-mcp",
@@ -701,6 +701,244 @@
         "cathrynlavery/diagram-design 大型企业适用吗"
       ],
       "keywords": "cathrynlavery/diagram-design 批量处理怎么弄,cathrynlavery/diagram-design 中文乱码解决,cathrynlavery/diagram-design 免费版限制有哪些"
+    },
+    {
+      "name": "heygen-com/hyperframes",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "desc": "开源AI视频编辑器，支持使用Claude Code等工具编辑视频。",
+      "tags": [
+        "AI视频编辑",
+        "开源"
+      ],
+      "category": "浏览器自动化",
+      "updated": "2026-12-16",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0
+    },
+    {
+      "name": "NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "desc": "与用户共同成长的智能代理。",
+      "tags": [
+        "智能代理",
+        "开源"
+      ],
+      "category": "浏览器自动化",
+      "updated": "2026-12-16",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0
+    },
+    {
+      "name": "horizon-rust/horizon",
+      "url": "https://github.com/horizon-rust/horizon",
+      "desc": "使用Rust重写的Minecraft版本。",
+      "tags": [
+        "Minecraft",
+        "Rust"
+      ],
+      "category": "浏览器自动化",
+      "updated": "2026-12-16",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0
+    },
+    {
+      "name": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "desc": "智能技能框架和软件开发方法。",
+      "tags": [
+        "技能框架",
+        "软件开发"
+      ],
+      "category": "浏览器自动化",
+      "updated": "2026-12-16",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0
+    },
+    {
+      "name": "shiyu-coder/Kronos",
+      "url": "https://github.com/shiyu-coder/Kronos",
+      "desc": "金融市场的语言基础模型。",
+      "tags": [
+        "金融市场",
+        "基础模型"
+      ],
+      "category": "浏览器自动化",
+      "updated": "2026-12-16",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0
+    },
+    {
+      "name": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "desc": "为真实工程师设计的技能。",
+      "tags": [
+        "工程师技能",
+        "开源"
+      ],
+      "category": "浏览器自动化",
+      "updated": "2026-12-16",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0
+    },
+    {
+      "name": "danieldaeschle/rusty-teams",
+      "url": "https://github.com/danieldaeschle/rusty-teams",
+      "desc": "快速、本地的Microsoft Teams聊天客户端。",
+      "tags": [
+        "Microsoft Teams",
+        "聊天客户端"
+      ],
+      "category": "浏览器自动化",
+      "updated": "2026-12-16",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0
+    },
+    {
+      "name": "openai/plugins",
+      "url": "https://github.com/openai/plugins",
+      "desc": "OpenAI插件。",
+      "tags": [
+        "OpenAI",
+        "插件"
+      ],
+      "category": "浏览器自动化",
+      "updated": "2026-12-16",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0
+    },
+    {
+      "name": "langbot-app/LangBot",
+      "url": "https://github.com/langbot-app/LangBot",
+      "desc": "AI代理在聊天中工作的工具。",
+      "tags": [
+        "AI代理",
+        "聊天工具"
+      ],
+      "category": "浏览器自动化",
+      "updated": "2026-12-16",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0
+    },
+    {
+      "name": "koala73/worldmonitor",
+      "url": "https://github.com/koala73/worldmonitor",
+      "desc": "开源的实时全球情报仪表板。",
+      "tags": [
+        "全球情报",
+        "开源"
+      ],
+      "category": "浏览器自动化",
+      "updated": "2026-12-16",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0
+    },
+    {
+      "name": "PurpleDoubleD/locally-uncensored",
+      "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+      "desc": "桌面AI工作室，包括聊天、图像和视频生成以及编码代理。",
+      "tags": [
+        "AI工作室",
+        "桌面应用"
+      ],
+      "category": "浏览器自动化",
+      "updated": "2026-12-16",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0
+    },
+    {
+      "name": "hindsightai/hindsight",
+      "url": "https://github.com/hindsightai/hindsight",
+      "desc": "智能代理记忆学习工具。",
+      "tags": [
+        "智能代理",
+        "记忆学习"
+      ],
+      "category": "浏览器自动化",
+      "updated": "2026-12-16",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0
+    },
+    {
+      "name": "forcedotcom/sf-skills",
+      "url": "https://github.com/forcedotcom/sf-skills",
+      "desc": "Salesforce的智能代理技能集合。",
+      "tags": [
+        "Salesforce",
+        "智能代理"
+      ],
+      "category": "浏览器自动化",
+      "updated": "2026-12-16",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0
+    },
+    {
+      "name": "flectar/mail",
+      "url": "https://github.com/flectar/mail",
+      "desc": "快速启动的邮件客户端。",
+      "tags": [
+        "邮件客户端",
+        "性能"
+      ],
+      "category": "浏览器自动化",
+      "updated": "2026-12-16",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0
+    },
+    {
+      "name": "DietrichGebert/ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "desc": "使AI代理像最懒的开发者一样思考。",
+      "tags": [
+        "AI代理",
+        "代码"
+      ],
+      "category": "浏览器自动化",
+      "updated": "2026-12-16",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0
+    },
+    {
+      "name": "Niko1221/Strata",
+      "url": "https://github.com/Niko1221/Strata",
+      "desc": "在消费级硬件上运行大型AI模型。",
+      "tags": [
+        "AI模型",
+        "硬件"
+      ],
+      "category": "浏览器自动化",
+      "updated": "2026-12-16",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0
+    },
+    {
+      "name": "tt-a1i/archify",
+      "url": "https://github.com/tt-a1i/archify",
+      "desc": "将任何想法、计划或代码库转换为交互式图表。",
+      "tags": [
+        "图表工具",
+        "交互式"
+      ],
+      "category": "浏览器自动化",
+      "updated": "2026-12-16",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0
     }
   ]
 }

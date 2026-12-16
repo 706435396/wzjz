@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-16",
   "articles": [
     {
       "slug": "如何使用-infisical-infisical-进行批量处理",
@@ -24,6 +24,17 @@
         "Infisical 在大型团队中的性能优化策略",
         "Infisical 与其他版本控制工具的兼容性测试"
       ]
+    },
+    {
+      "slug": "context-mode",
+      "title": "context-mode",
+      "summary": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemin",
+      "body": "<p>Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemin</p>",
+      "tags": [],
+      "category": "文本清洗",
+      "keywords": "",
+      "relatedTools": [],
+      "updated": "2026-12-16"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-16",
   "articles": [
     {
       "slug": "如何使用-chromedevtools-chrome-devtools-mcp-进行批量处理",
@@ -356,6 +356,176 @@
       "longtail": [
         "Grafana/Loki 导出数据到MySQL数据库的教程"
       ]
+    },
+    {
+      "slug": "如何使用-jackwener-opencli-进行批量处理",
+      "title": "如何使用 jackwener/OpenCLI 进行批量处理？",
+      "summary": "用 jackwener/OpenCLI 做批量处理时，先把任务清单整理成结构化文件（CSV/JSON），通过其批量导入或",
+      "body": "<p>用 jackwener/OpenCLI 做批量处理时，先把任务清单整理成结构化文件（CSV/JSON），通过其批量导入或队列功能一次性提交。处理前用 2–3 条样本验证输出格式与速度，确认无误再扩展到全量，避免大批量出错后难以回滚；若支持并发，可逐步上调并发数观察稳定性。</p><p>相关工具：<a href=\"https://github.com/jackwener/OpenCLI\">jackwener/OpenCLI</a></p>",
+      "tags": [
+        "jackwener/OpenCLI",
+        "教程",
+        "问答"
+      ],
+      "category": "浏览器自动化",
+      "keywords": "jackwener/OpenCLI,教程,问答",
+      "relatedTools": [
+        "jackwener/OpenCLI"
+      ],
+      "updated": "2026-12-16"
+    },
+    {
+      "slug": "andrewyng-openworker-支持哪些文件格式",
+      "title": "andrewyng/openworker 支持哪些文件格式？",
+      "summary": "andrewyng/openworker 具体支持的格式以官网文档为准，常见在线工具通常兼容 TXT、CSV、JSON、",
+      "body": "<p>andrewyng/openworker 具体支持的格式以官网文档为准，常见在线工具通常兼容 TXT、CSV、JSON、Markdown 及主流图片/表格格式。上传前请确认编码为 UTF-8、单文件不超过站点限制，避免解析失败；批量场景建议统一格式后再一次性导入。</p><p>相关工具：<a href=\"https://github.com/andrewyng/openworker\">andrewyng/openworker</a></p>",
+      "tags": [
+        "andrewyng/openworker",
+        "教程",
+        "问答"
+      ],
+      "category": "浏览器自动化",
+      "keywords": "andrewyng/openworker,教程,问答",
+      "relatedTools": [
+        "andrewyng/openworker"
+      ],
+      "updated": "2026-12-16"
+    },
+    {
+      "slug": "voltagent-awesome-design-md-免费版有哪些限制",
+      "title": "VoltAgent/awesome-design-md 免费版有哪些限制？",
+      "summary": "VoltAgent/awesome-design-md 通常提供免费额度或试用次数，超出后需订阅付费版；免费版可能限制单",
+      "body": "<p>VoltAgent/awesome-design-md 通常提供免费额度或试用次数，超出后需订阅付费版；免费版可能限制单次处理数量、文件大小、并发数或导出格式。使用前在官网「定价」页核对当前套餐明细，按实际体量选择，避免生产环境触达上限中断。</p><p>相关工具：<a href=\"https://github.com/VoltAgent/awesome-design-md\">VoltAgent/awesome-design-md</a></p>",
+      "tags": [
+        "VoltAgent/awesome-design-md",
+        "教程",
+        "问答"
+      ],
+      "category": "浏览器自动化",
+      "keywords": "VoltAgent/awesome-design-md,教程,问答",
+      "relatedTools": [
+        "VoltAgent/awesome-design-md"
+      ],
+      "updated": "2026-12-16"
+    },
+    {
+      "slug": "如何在-anthropics-formal-math-中导出结果",
+      "title": "如何在 anthropics/formal-math 中导出结果？",
+      "summary": "处理完成后，anthropics/formal-math 一般在结果区右上角提供「导出 / 下载」按钮，可保存为 CSV",
+      "body": "<p>处理完成后，anthropics/formal-math 一般在结果区右上角提供「导出 / 下载」按钮，可保存为 CSV、JSON 或常见文档格式。若页面无明显入口，可在顶部工具栏或每条结果的操作菜单中查找；长期留存建议导出后本地备份，并留意是否含敏感字段。</p><p>相关工具：<a href=\"https://github.com/anthropics/formal-math\">anthropics/formal-math</a></p>",
+      "tags": [
+        "anthropics/formal-math",
+        "教程",
+        "问答"
+      ],
+      "category": "浏览器自动化",
+      "keywords": "anthropics/formal-math,教程,问答",
+      "relatedTools": [
+        "anthropics/formal-math"
+      ],
+      "updated": "2026-12-16"
+    },
+    {
+      "slug": "如何使用-p-e-w-heretic-进行批量处理",
+      "title": "如何使用 p-e-w/heretic 进行批量处理？",
+      "summary": "用 p-e-w/heretic 做批量处理时，先把任务清单整理成结构化文件（CSV/JSON），通过其批量导入或队列功能",
+      "body": "<p>用 p-e-w/heretic 做批量处理时，先把任务清单整理成结构化文件（CSV/JSON），通过其批量导入或队列功能一次性提交。处理前用 2–3 条样本验证输出格式与速度，确认无误再扩展到全量，避免大批量出错后难以回滚；若支持并发，可逐步上调并发数观察稳定性。</p><p>相关工具：<a href=\"https://github.com/p-e-w/heretic\">p-e-w/heretic</a></p>",
+      "tags": [
+        "p-e-w/heretic",
+        "教程",
+        "问答"
+      ],
+      "category": "浏览器自动化",
+      "keywords": "p-e-w/heretic,教程,问答",
+      "relatedTools": [
+        "p-e-w/heretic"
+      ],
+      "updated": "2026-12-16"
+    },
+    {
+      "slug": "stablyai-orca-支持哪些文件格式",
+      "title": "stablyai/orca 支持哪些文件格式？",
+      "summary": "stablyai/orca 具体支持的格式以官网文档为准，常见在线工具通常兼容 TXT、CSV、JSON、Markdow",
+      "body": "<p>stablyai/orca 具体支持的格式以官网文档为准，常见在线工具通常兼容 TXT、CSV、JSON、Markdown 及主流图片/表格格式。上传前请确认编码为 UTF-8、单文件不超过站点限制，避免解析失败；批量场景建议统一格式后再一次性导入。</p><p>相关工具：<a href=\"https://github.com/stablyai/orca\">stablyai/orca</a></p>",
+      "tags": [
+        "stablyai/orca",
+        "教程",
+        "问答"
+      ],
+      "category": "浏览器自动化",
+      "keywords": "stablyai/orca,教程,问答",
+      "relatedTools": [
+        "stablyai/orca"
+      ],
+      "updated": "2026-12-16"
+    },
+    {
+      "slug": "bitcoin-bitcoin-免费版有哪些限制",
+      "title": "bitcoin/bitcoin 免费版有哪些限制？",
+      "summary": "bitcoin/bitcoin 通常提供免费额度或试用次数，超出后需订阅付费版；免费版可能限制单次处理数量、文件大小、并",
+      "body": "<p>bitcoin/bitcoin 通常提供免费额度或试用次数，超出后需订阅付费版；免费版可能限制单次处理数量、文件大小、并发数或导出格式。使用前在官网「定价」页核对当前套餐明细，按实际体量选择，避免生产环境触达上限中断。</p><p>相关工具：<a href=\"https://github.com/bitcoin/bitcoin\">bitcoin/bitcoin</a></p>",
+      "tags": [
+        "bitcoin/bitcoin",
+        "教程",
+        "问答"
+      ],
+      "category": "浏览器自动化",
+      "keywords": "bitcoin/bitcoin,教程,问答",
+      "relatedTools": [
+        "bitcoin/bitcoin"
+      ],
+      "updated": "2026-12-16"
+    },
+    {
+      "slug": "如何在-kunkundi-crossdesk-中导出结果",
+      "title": "如何在 kunkundi/crossdesk 中导出结果？",
+      "summary": "处理完成后，kunkundi/crossdesk 一般在结果区右上角提供「导出 / 下载」按钮，可保存为 CSV、JSO",
+      "body": "<p>处理完成后，kunkundi/crossdesk 一般在结果区右上角提供「导出 / 下载」按钮，可保存为 CSV、JSON 或常见文档格式。若页面无明显入口，可在顶部工具栏或每条结果的操作菜单中查找；长期留存建议导出后本地备份，并留意是否含敏感字段。</p><p>相关工具：<a href=\"https://github.com/kunkundi/crossdesk\">kunkundi/crossdesk</a></p>",
+      "tags": [
+        "kunkundi/crossdesk",
+        "教程",
+        "问答"
+      ],
+      "category": "浏览器自动化",
+      "keywords": "kunkundi/crossdesk,教程,问答",
+      "relatedTools": [
+        "kunkundi/crossdesk"
+      ],
+      "updated": "2026-12-16"
+    },
+    {
+      "slug": "如何使用-cursor-plugins-进行批量处理",
+      "title": "如何使用 cursor/plugins 进行批量处理？",
+      "summary": "用 cursor/plugins 做批量处理时，先把任务清单整理成结构化文件（CSV/JSON），通过其批量导入或队列功",
+      "body": "<p>用 cursor/plugins 做批量处理时，先把任务清单整理成结构化文件（CSV/JSON），通过其批量导入或队列功能一次性提交。处理前用 2–3 条样本验证输出格式与速度，确认无误再扩展到全量，避免大批量出错后难以回滚；若支持并发，可逐步上调并发数观察稳定性。</p><p>相关工具：<a href=\"https://github.com/cursor/plugins\">cursor/plugins</a></p>",
+      "tags": [
+        "cursor/plugins",
+        "教程",
+        "问答"
+      ],
+      "category": "浏览器自动化",
+      "keywords": "cursor/plugins,教程,问答",
+      "relatedTools": [
+        "cursor/plugins"
+      ],
+      "updated": "2026-12-16"
+    },
+    {
+      "slug": "cathrynlavery-diagram-design-支持哪些文件格式",
+      "title": "cathrynlavery/diagram-design 支持哪些文件格式？",
+      "summary": "cathrynlavery/diagram-design 具体支持的格式以官网文档为准，常见在线工具通常兼容 TXT、C",
+      "body": "<p>cathrynlavery/diagram-design 具体支持的格式以官网文档为准，常见在线工具通常兼容 TXT、CSV、JSON、Markdown 及主流图片/表格格式。上传前请确认编码为 UTF-8、单文件不超过站点限制，避免解析失败；批量场景建议统一格式后再一次性导入。</p><p>相关工具：<a href=\"https://github.com/cathrynlavery/diagram-design\">cathrynlavery/diagram-design</a></p>",
+      "tags": [
+        "cathrynlavery/diagram-design",
+        "教程",
+        "问答"
+      ],
+      "category": "浏览器自动化",
+      "keywords": "cathrynlavery/diagram-design,教程,问答",
+      "relatedTools": [
+        "cathrynlavery/diagram-design"
+      ],
+      "updated": "2026-12-16"
     }
   ]
 }
