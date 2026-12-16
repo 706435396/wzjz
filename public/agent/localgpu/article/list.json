@@ -112,9 +112,21 @@
       "body": "<p>Local UI to run and train LLMs and diffusion models fast. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.</p>",
       "tags": [],
       "category": "本地显卡",
-      "keywords": "",
+      "keywords": "unsloth 在本地运行 LLM 模型遇到卡顿怎么办,如何使用 unsloth 进行 LLM 模型训练教程,unsloth 支持哪些类型的 LLM 模型",
       "relatedTools": [],
-      "updated": "2026-12-16"
+      "updated": "2026-12-16",
+      "longtail": [
+        "unsloth 在本地运行 LLM 模型遇到卡顿怎么办",
+        "如何使用 unsloth 进行 LLM 模型训练教程",
+        "unsloth 支持哪些类型的 LLM 模型",
+        "unsloth 与其他本地 LLM 工具对比分析",
+        "unsloth 适合哪些规模的 LLM 模型训练",
+        "unsloth 的免费版功能限制有哪些",
+        "unsloth 在不同操作系统上的兼容性如何",
+        "unsloth 学习曲线平缓吗，适合新手吗",
+        "unsloth 在文本生成领域的应用案例",
+        "unsloth 在企业级应用中的优势"
+      ]
     }
   ]
 }
