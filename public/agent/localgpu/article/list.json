@@ -135,9 +135,16 @@
       "body": "<p>现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.</p>",
       "tags": [],
       "category": "本地显卡",
-      "keywords": "",
+      "keywords": "Argus任务管理器如何设置快捷任务栏,现代任务管理器界面自定义教程,任务管理器多任务处理技巧",
       "relatedTools": [],
-      "updated": "2026-12-22"
+      "updated": "2026-12-22",
+      "longtail": [
+        "Argus任务管理器如何设置快捷任务栏",
+        "现代任务管理器界面自定义教程",
+        "任务管理器多任务处理技巧",
+        "现代任务管理器资源监控功能使用",
+        "任务管理器与其他系统工具对比"
+      ]
     },
     {
       "slug": "anarlog",
@@ -146,9 +153,16 @@
       "body": "<p>Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola.</p>",
       "tags": [],
       "category": "本地显卡",
-      "keywords": "",
+      "keywords": "anarlog笔记免费版功能限制说明,免费AI笔记软件使用限制分析,anarlog免费版与付费版功能对比",
       "relatedTools": [],
-      "updated": "2026-12-22"
+      "updated": "2026-12-22",
+      "longtail": [
+        "anarlog笔记免费版功能限制说明",
+        "免费AI笔记软件使用限制分析",
+        "anarlog免费版与付费版功能对比",
+        "免费AI笔记软件备份策略",
+        "anarlog免费版升级付费版教程"
+      ]
     },
     {
       "slug": "jundot-omlx-免费版有哪些限制",
@@ -161,11 +175,18 @@
         "问答"
       ],
       "category": "本地显卡",
-      "keywords": "jundot/omlx,教程,问答",
+      "keywords": "jundot/omlx,教程,问答,NVIDIA/garak 导出结果到Excel方法,garak结果导出格式转换教程,garak结果导出失败原因排查",
       "relatedTools": [
         "jundot/omlx"
       ],
-      "updated": "2026-12-22"
+      "updated": "2026-12-22",
+      "longtail": [
+        "NVIDIA/garak 导出结果到Excel方法",
+        "garak结果导出格式转换教程",
+        "garak结果导出失败原因排查",
+        "garak结果导出至数据库操作指南",
+        "garak结果导出至Word文档技巧"
+      ]
     },
     {
       "slug": "如何在-nvidia-garak-中导出结果",
@@ -178,16 +199,23 @@
         "问答"
       ],
       "category": "本地显卡",
-      "keywords": "NVIDIA/garak,教程,问答",
+      "keywords": "NVIDIA/garak,教程,问答,alibaba/open-code-review 批量代码审查操作步骤,批量代码审查工具推荐使用,如何使用代码审查工具进行批量处理",
       "relatedTools": [
         "NVIDIA/garak"
       ],
-      "updated": "2026-12-22"
+      "updated": "2026-12-22",
+      "longtail": [
+        "alibaba/open-code-review 批量代码审查操作步骤",
+        "批量代码审查工具推荐使用",
+        "如何使用代码审查工具进行批量处理",
+        "批量代码审查效率提升技巧",
+        "批量代码审查结果分析"
+      ]
     },
     {
       "slug": "如何使用-alibaba-open-code-review-进行批量处理",
       "title": "如何使用 alibaba/open-code-review 进行批量处理？",
-      "summary": "用 alibaba/open-code-review 做批量处理时，先把任务清单整理成结构化文件（CSV/JSON），通",
+      "summary": "处理大量代码审查任务时，首先将任务列表转化为CSV或JSON格式的结构化文件。借助alibaba/open-code-review的批量导入或队列功能，可高效一",
       "body": "<p>用 alibaba/open-code-review 做批量处理时，先把任务清单整理成结构化文件（CSV/JSON），通过其批量导入或队列功能一次性提交。处理前用 2–3 条样本验证输出格式与速度，确认无误再扩展到全量，避免大批量出错后难以回滚；若支持并发，可逐步上调并发数观察稳定性。</p><p>相关工具：<a href=\"https://github.com/alibaba/open-code-review\">alibaba/open-code-review</a></p>",
       "tags": [
         "alibaba/open-code-review",
@@ -195,11 +223,18 @@
         "问答"
       ],
       "category": "本地显卡",
-      "keywords": "alibaba/open-code-review,教程,问答",
+      "keywords": "alibaba/open-code-review,教程,问答,NVIDIA/garak 在数据分析中的应用场景,garak工具在科研领域的使用案例,garak工具在工业界的应用案例",
       "relatedTools": [
         "alibaba/open-code-review"
       ],
-      "updated": "2026-12-22"
+      "updated": "2026-12-22",
+      "longtail": [
+        "NVIDIA/garak 在数据分析中的应用场景",
+        "garak工具在科研领域的使用案例",
+        "garak工具在工业界的应用案例",
+        "garak工具在金融领域的应用案例",
+        "garak工具在医疗领域的应用案例"
+      ]
     }
   ]
 }
