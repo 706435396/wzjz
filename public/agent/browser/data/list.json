@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-22",
   "tools": [
     {
       "name": "ChromeDevTools/chrome-devtools-mcp",
@@ -1160,6 +1160,258 @@
         "tt-a1i/archify 大型企业适用吗"
       ],
       "keywords": "tt-a1i/archify 批量处理怎么弄,tt-a1i/archify 中文乱码解决,tt-a1i/archify 免费版限制有哪些"
+    },
+    {
+      "name": "NVIDIA/NOCA",
+      "url": "https://github.com/NVIDIA/NOCA",
+      "desc": "用于桌面、浏览器和终端工作流程的计算机使用代理和CLI工具。",
+      "tags": [
+        "NVIDIA",
+        "Open Computer Agent"
+      ],
+      "category": "浏览器自动化",
+      "updated": "2026-12-22",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0
+    },
+    {
+      "name": "google/GNM",
+      "url": "https://github.com/google/GNM",
+      "desc": "参数化人类模型和感知堆栈的开源生态系统，以GNM头部开始。",
+      "tags": [
+        "Google",
+        "Human Models"
+      ],
+      "category": "浏览器自动化",
+      "updated": "2026-12-22",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0
+    },
+    {
+      "name": "deepseek-ai/3FS",
+      "url": "https://github.com/deepseek-ai/3FS",
+      "desc": "高性能分布式文件系统，旨在解决AI训练和推理工作负载的挑战。",
+      "tags": [
+        "Deepseek-AI",
+        "Distributed File System"
+      ],
+      "category": "浏览器自动化",
+      "updated": "2026-12-22",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0
+    },
+    {
+      "name": "kalil0321/reverse-api-engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "desc": "将任何网站逆向工程为类型化API客户端。与Claude Code, Codex, Cursor和OpenCode兼容。",
+      "tags": [
+        "kalil0321",
+        "Reverse API Engineer"
+      ],
+      "category": "浏览器自动化",
+      "updated": "2026-12-22",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0
+    },
+    {
+      "name": "google/skills",
+      "url": "https://github.com/google/skills",
+      "desc": "为Google产品和技术提供代理技能。",
+      "tags": [
+        "Google",
+        "Agent Skills"
+      ],
+      "category": "浏览器自动化",
+      "updated": "2026-12-22",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0
+    },
+    {
+      "name": "HKUDS/Vibe-Trading",
+      "url": "https://github.com/HKUDS/Vibe-Trading",
+      "desc": "个人交易代理，提供交易智能。",
+      "tags": [
+        "HKUDS",
+        "Vibe-Trading"
+      ],
+      "category": "浏览器自动化",
+      "updated": "2026-12-22",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0
+    },
+    {
+      "name": "google-research/harness2",
+      "url": "https://github.com/google-research/harness2",
+      "desc": "为Google Research的harness2项目。",
+      "tags": [
+        "Google Research",
+        "harness2"
+      ],
+      "category": "浏览器自动化",
+      "updated": "2026-12-22",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0
+    },
+    {
+      "name": "MengTo/Skills",
+      "url": "https://github.com/MengTo/Skills",
+      "desc": "为设计师和构建者提供代理技能，使用Codex, Claude, Cursor和其他AI编码代理。",
+      "tags": [
+        "MengTo",
+        "Skills"
+      ],
+      "category": "浏览器自动化",
+      "updated": "2026-12-22",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0
+    },
+    {
+      "name": "1jehuang/jcode",
+      "url": "https://github.com/1jehuang/jcode",
+      "desc": "用Rust编写的性能编码代理，用于重多代理的开发工作流程。",
+      "tags": [
+        "1jehuang",
+        "jcode"
+      ],
+      "category": "浏览器自动化",
+      "updated": "2026-12-22",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0
+    },
+    {
+      "name": "twbs/bootstrap",
+      "url": "https://github.com/twbs/bootstrap",
+      "desc": "最受欢迎的HTML、CSS和JavaScript框架，用于开发响应式、移动优先的Web项目。",
+      "tags": [
+        "twbs",
+        "Bootstrap"
+      ],
+      "category": "浏览器自动化",
+      "updated": "2026-12-22",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0
+    },
+    {
+      "name": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "desc": "提供跨多个平台的UI/UX设计智能的AI技能。",
+      "tags": [
+        "nextlevelbuilder",
+        "UI/UX Pro Max Skill"
+      ],
+      "category": "浏览器自动化",
+      "updated": "2026-12-22",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0
+    },
+    {
+      "name": "Jakubantalik/transitions.dev",
+      "url": "https://github.com/Jakubantalik/transitions.dev",
+      "desc": "UI运动代理，包含43+精心制作的过渡，适合您的流程的技能。",
+      "tags": [
+        "Jakubantalik",
+        "Transitions"
+      ],
+      "category": "浏览器自动化",
+      "updated": "2026-12-22",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0
+    },
+    {
+      "name": "vitejs/vite",
+      "url": "https://github.com/vitejs/vite",
+      "desc": "下一代前端工具。它很快！",
+      "tags": [
+        "vitejs",
+        "Vite"
+      ],
+      "category": "浏览器自动化",
+      "updated": "2026-12-22",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0
+    },
+    {
+      "name": "Leonxlnx/cinetic",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "desc": "由代码驱动的电影和动态设计，由您的编码代理指导。",
+      "tags": [
+        "Leonxlnx",
+        "Cinetic"
+      ],
+      "category": "浏览器自动化",
+      "updated": "2026-12-22",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0
+    },
+    {
+      "name": "shanraisshan/claude-code-best-practice",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "desc": "从vibe编码到代理工程 - 练习使Claude完美。",
+      "tags": [
+        "shanraisshan",
+        "Claude Code Best Practice"
+      ],
+      "category": "浏览器自动化",
+      "updated": "2026-12-22",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0
+    },
+    {
+      "name": "google-gemini/gemini-skills",
+      "url": "https://github.com/google-gemini/gemini-skills",
+      "desc": "为Gemini API、SDK和模型/代理交互提供技能。",
+      "tags": [
+        "google-gemini",
+        "Gemini Skills"
+      ],
+      "category": "浏览器自动化",
+      "updated": "2026-12-22",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0
+    },
+    {
+      "name": "commaai/openpilot",
+      "url": "https://github.com/commaai/openpilot",
+      "desc": "openpilot是一个机器人操作系统。目前，它升级了300多款支持的汽车的驾驶辅助系统。",
+      "tags": [
+        "commaai",
+        "Openpilot"
+      ],
+      "category": "浏览器自动化",
+      "updated": "2026-12-22",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0
+    },
+    {
+      "name": "0x4m4/hexstrike-ai",
+      "url": "https://github.com/0x4m4/hexstrike-ai",
+      "desc": "HexStrike AI MCP代理是一个高级MCP服务器，允许AI代理（Claude、GPT、Copilot等）自主运行150多个。",
+      "tags": [
+        "0x4m4",
+        "HexStrike AI"
+      ],
+      "category": "浏览器自动化",
+      "updated": "2026-12-22",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-22",
   "tools": [
     {
       "name": "magnitudedev/magnitude",
@@ -78,6 +78,71 @@
         "omlx 在金融风控领域的应用"
       ],
       "keywords": "jundot/omlx 在线推理服务部署,LLM 推理服务器 omlx 性能对比,omlx 与其他推理服务器的兼容性"
+    },
+    {
+      "name": "NVIDIA/garak",
+      "url": "https://github.com/NVIDIA/garak",
+      "desc": "精选 NVIDIA/garak：the LLM vulnerability scanner，适用于本地显卡场景，开箱即用",
+      "tags": [
+        "localgpu"
+      ],
+      "category": "本地显卡",
+      "updated": "2026-12-22",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0
+    },
+    {
+      "name": "alibaba/open-code-review",
+      "url": "https://github.com/alibaba/open-code-review",
+      "desc": "精选 alibaba/open-code-review：Secure, fast, efficient, battle-",
+      "tags": [
+        "localgpu"
+      ],
+      "category": "本地显卡",
+      "updated": "2026-12-22",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0
+    },
+    {
+      "name": "fastrepl/anarlog",
+      "url": "https://github.com/fastrepl/anarlog",
+      "desc": "精选 fastrepl/anarlog：Open-source, local-first AI notepad ，适用于",
+      "tags": [
+        "localgpu"
+      ],
+      "category": "本地显卡",
+      "updated": "2026-12-22",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0
+    },
+    {
+      "name": "earendil-works/pi",
+      "url": "https://github.com/earendil-works/pi",
+      "desc": "精选 earendil-works/pi：AI agent toolkit: unified LLM API, a，适用",
+      "tags": [
+        "localgpu"
+      ],
+      "category": "本地显卡",
+      "updated": "2026-12-22",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0
+    },
+    {
+      "name": "Ray-lea/Argus",
+      "url": "https://github.com/Ray-lea/Argus",
+      "desc": "精选 Ray-lea/Argus：现代 Windows 任务管理器 · A modern task man，适用于本地显",
+      "tags": [
+        "localgpu"
+      ],
+      "category": "本地显卡",
+      "updated": "2026-12-22",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0
     }
   ]
 }
