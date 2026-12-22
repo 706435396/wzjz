@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-16",
   "tools": [
     {
       "name": "ChromeDevTools/chrome-devtools-mcp",
@@ -678,7 +678,7 @@
     {
       "name": "cathrynlavery/diagram-design",
       "url": "https://github.com/cathrynlavery/diagram-design",
-      "desc": "Open-source platform for securing secrets（cathrynlavery/diagram-design）",
+      "desc": "开源秘密保护平台（cathrynlavery/图形设计工具）",
       "tags": [
         "security",
         "secrets"
@@ -701,6 +701,465 @@
         "cathrynlavery/diagram-design 大型企业适用吗"
       ],
       "keywords": "cathrynlavery/diagram-design 批量处理怎么弄,cathrynlavery/diagram-design 中文乱码解决,cathrynlavery/diagram-design 免费版限制有哪些"
+    },
+    {
+      "name": "heygen-com/hyperframes",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "desc": "开源AI视频编辑器，支持使用Claude Code等工具编辑视频。",
+      "tags": [
+        "AI视频编辑",
+        "开源"
+      ],
+      "category": "浏览器自动化",
+      "updated": "2026-12-16",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0,
+      "longtail": [
+        "heygen-com/hyperframes 批量处理怎么弄",
+        "heygen-com/hyperframes 中文乱码解决",
+        "heygen-com/hyperframes 免费版限制有哪些",
+        "heygen-com/hyperframes 替代工具推荐",
+        "heygen-com/hyperframes 新手上手要多久",
+        "heygen-com/hyperframes Mac 上能用吗",
+        "heygen-com/hyperframes 导出格式不支持怎么办",
+        "heygen-com/hyperframes 和同类工具怎么选",
+        "heygen-com/hyperframes 团队协作怎么用",
+        "heygen-com/hyperframes 大型企业适用吗"
+      ],
+      "keywords": "heygen-com/hyperframes 批量处理怎么弄,heygen-com/hyperframes 中文乱码解决,heygen-com/hyperframes 免费版限制有哪些"
+    },
+    {
+      "name": "NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "desc": "与用户共同成长的智能代理。",
+      "tags": [
+        "智能代理",
+        "开源"
+      ],
+      "category": "浏览器自动化",
+      "updated": "2026-12-16",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0,
+      "longtail": [
+        "NousResearch/hermes-agent 批量处理怎么弄",
+        "NousResearch/hermes-agent 中文乱码解决",
+        "NousResearch/hermes-agent 免费版限制有哪些",
+        "NousResearch/hermes-agent 替代工具推荐",
+        "NousResearch/hermes-agent 新手上手要多久",
+        "NousResearch/hermes-agent Mac 上能用吗",
+        "NousResearch/hermes-agent 导出格式不支持怎么办",
+        "NousResearch/hermes-agent 和同类工具怎么选",
+        "NousResearch/hermes-agent 团队协作怎么用",
+        "NousResearch/hermes-agent 大型企业适用吗"
+      ],
+      "keywords": "NousResearch/hermes-agent 批量处理怎么弄,NousResearch/hermes-agent 中文乱码解决,NousResearch/hermes-agent 免费版限制有哪些"
+    },
+    {
+      "name": "horizon-rust/horizon",
+      "url": "https://github.com/horizon-rust/horizon",
+      "desc": "使用Rust重写的Minecraft版本。",
+      "tags": [
+        "Minecraft",
+        "Rust"
+      ],
+      "category": "浏览器自动化",
+      "updated": "2026-12-16",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0,
+      "longtail": [
+        "horizon-rust/horizon 批量处理怎么弄",
+        "horizon-rust/horizon 中文乱码解决",
+        "horizon-rust/horizon 免费版限制有哪些",
+        "horizon-rust/horizon 替代工具推荐",
+        "horizon-rust/horizon 新手上手要多久",
+        "horizon-rust/horizon Mac 上能用吗",
+        "horizon-rust/horizon 导出格式不支持怎么办",
+        "horizon-rust/horizon 和同类工具怎么选",
+        "horizon-rust/horizon 团队协作怎么用",
+        "horizon-rust/horizon 大型企业适用吗"
+      ],
+      "keywords": "horizon-rust/horizon 批量处理怎么弄,horizon-rust/horizon 中文乱码解决,horizon-rust/horizon 免费版限制有哪些"
+    },
+    {
+      "name": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "desc": "智能技能框架和软件开发方法。",
+      "tags": [
+        "技能框架",
+        "软件开发"
+      ],
+      "category": "浏览器自动化",
+      "updated": "2026-12-16",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0,
+      "longtail": [
+        "obra/superpowers 批量处理怎么弄",
+        "obra/superpowers 中文乱码解决",
+        "obra/superpowers 免费版限制有哪些",
+        "obra/superpowers 替代工具推荐",
+        "obra/superpowers 新手上手要多久",
+        "obra/superpowers Mac 上能用吗",
+        "obra/superpowers 导出格式不支持怎么办",
+        "obra/superpowers 和同类工具怎么选",
+        "obra/superpowers 团队协作怎么用",
+        "obra/superpowers 大型企业适用吗"
+      ],
+      "keywords": "obra/superpowers 批量处理怎么弄,obra/superpowers 中文乱码解决,obra/superpowers 免费版限制有哪些"
+    },
+    {
+      "name": "shiyu-coder/Kronos",
+      "url": "https://github.com/shiyu-coder/Kronos",
+      "desc": "金融市场的语言基础模型。",
+      "tags": [
+        "金融市场",
+        "基础模型"
+      ],
+      "category": "浏览器自动化",
+      "updated": "2026-12-16",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0,
+      "longtail": [
+        "shiyu-coder/Kronos 批量处理怎么弄",
+        "shiyu-coder/Kronos 中文乱码解决",
+        "shiyu-coder/Kronos 免费版限制有哪些",
+        "shiyu-coder/Kronos 替代工具推荐",
+        "shiyu-coder/Kronos 新手上手要多久",
+        "shiyu-coder/Kronos Mac 上能用吗",
+        "shiyu-coder/Kronos 导出格式不支持怎么办",
+        "shiyu-coder/Kronos 和同类工具怎么选",
+        "shiyu-coder/Kronos 团队协作怎么用",
+        "shiyu-coder/Kronos 大型企业适用吗"
+      ],
+      "keywords": "shiyu-coder/Kronos 批量处理怎么弄,shiyu-coder/Kronos 中文乱码解决,shiyu-coder/Kronos 免费版限制有哪些"
+    },
+    {
+      "name": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "desc": "为真实工程师设计的技能。",
+      "tags": [
+        "工程师技能",
+        "开源"
+      ],
+      "category": "浏览器自动化",
+      "updated": "2026-12-16",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0,
+      "longtail": [
+        "mattpocock/skills 批量处理怎么弄",
+        "mattpocock/skills 中文乱码解决",
+        "mattpocock/skills 免费版限制有哪些",
+        "mattpocock/skills 替代工具推荐",
+        "mattpocock/skills 新手上手要多久",
+        "mattpocock/skills Mac 上能用吗",
+        "mattpocock/skills 导出格式不支持怎么办",
+        "mattpocock/skills 和同类工具怎么选",
+        "mattpocock/skills 团队协作怎么用",
+        "mattpocock/skills 大型企业适用吗"
+      ],
+      "keywords": "mattpocock/skills 批量处理怎么弄,mattpocock/skills 中文乱码解决,mattpocock/skills 免费版限制有哪些"
+    },
+    {
+      "name": "danieldaeschle/rusty-teams",
+      "url": "https://github.com/danieldaeschle/rusty-teams",
+      "desc": "快速、本地的Microsoft Teams聊天客户端。",
+      "tags": [
+        "Microsoft Teams",
+        "聊天客户端"
+      ],
+      "category": "浏览器自动化",
+      "updated": "2026-12-16",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0,
+      "longtail": [
+        "danieldaeschle/rusty-teams 批量处理怎么弄",
+        "danieldaeschle/rusty-teams 中文乱码解决",
+        "danieldaeschle/rusty-teams 免费版限制有哪些",
+        "danieldaeschle/rusty-teams 替代工具推荐",
+        "danieldaeschle/rusty-teams 新手上手要多久",
+        "danieldaeschle/rusty-teams Mac 上能用吗",
+        "danieldaeschle/rusty-teams 导出格式不支持怎么办",
+        "danieldaeschle/rusty-teams 和同类工具怎么选",
+        "danieldaeschle/rusty-teams 团队协作怎么用",
+        "danieldaeschle/rusty-teams 大型企业适用吗"
+      ],
+      "keywords": "danieldaeschle/rusty-teams 批量处理怎么弄,danieldaeschle/rusty-teams 中文乱码解决,danieldaeschle/rusty-teams 免费版限制有哪些"
+    },
+    {
+      "name": "openai/plugins",
+      "url": "https://github.com/openai/plugins",
+      "desc": "OpenAI插件。",
+      "tags": [
+        "OpenAI",
+        "插件"
+      ],
+      "category": "浏览器自动化",
+      "updated": "2026-12-16",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0,
+      "longtail": [
+        "openai/plugins 批量处理怎么弄",
+        "openai/plugins 中文乱码解决",
+        "openai/plugins 免费版限制有哪些",
+        "openai/plugins 替代工具推荐",
+        "openai/plugins 新手上手要多久",
+        "openai/plugins Mac 上能用吗",
+        "openai/plugins 导出格式不支持怎么办",
+        "openai/plugins 和同类工具怎么选",
+        "openai/plugins 团队协作怎么用",
+        "openai/plugins 大型企业适用吗"
+      ],
+      "keywords": "openai/plugins 批量处理怎么弄,openai/plugins 中文乱码解决,openai/plugins 免费版限制有哪些"
+    },
+    {
+      "name": "langbot-app/LangBot",
+      "url": "https://github.com/langbot-app/LangBot",
+      "desc": "AI代理在聊天中工作的工具。",
+      "tags": [
+        "AI代理",
+        "聊天工具"
+      ],
+      "category": "浏览器自动化",
+      "updated": "2026-12-16",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0,
+      "longtail": [
+        "langbot-app/LangBot 批量处理怎么弄",
+        "langbot-app/LangBot 中文乱码解决",
+        "langbot-app/LangBot 免费版限制有哪些",
+        "langbot-app/LangBot 替代工具推荐",
+        "langbot-app/LangBot 新手上手要多久",
+        "langbot-app/LangBot Mac 上能用吗",
+        "langbot-app/LangBot 导出格式不支持怎么办",
+        "langbot-app/LangBot 和同类工具怎么选",
+        "langbot-app/LangBot 团队协作怎么用",
+        "langbot-app/LangBot 大型企业适用吗"
+      ],
+      "keywords": "langbot-app/LangBot 批量处理怎么弄,langbot-app/LangBot 中文乱码解决,langbot-app/LangBot 免费版限制有哪些"
+    },
+    {
+      "name": "koala73/worldmonitor",
+      "url": "https://github.com/koala73/worldmonitor",
+      "desc": "开源的实时全球情报仪表板。",
+      "tags": [
+        "全球情报",
+        "开源"
+      ],
+      "category": "浏览器自动化",
+      "updated": "2026-12-16",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0,
+      "longtail": [
+        "koala73/worldmonitor 批量处理怎么弄",
+        "koala73/worldmonitor 中文乱码解决",
+        "koala73/worldmonitor 免费版限制有哪些",
+        "koala73/worldmonitor 替代工具推荐",
+        "koala73/worldmonitor 新手上手要多久",
+        "koala73/worldmonitor Mac 上能用吗",
+        "koala73/worldmonitor 导出格式不支持怎么办",
+        "koala73/worldmonitor 和同类工具怎么选",
+        "koala73/worldmonitor 团队协作怎么用",
+        "koala73/worldmonitor 大型企业适用吗"
+      ],
+      "keywords": "koala73/worldmonitor 批量处理怎么弄,koala73/worldmonitor 中文乱码解决,koala73/worldmonitor 免费版限制有哪些"
+    },
+    {
+      "name": "PurpleDoubleD/locally-uncensored",
+      "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+      "desc": "桌面AI工作室，包括聊天、图像和视频生成以及编码代理。",
+      "tags": [
+        "AI工作室",
+        "桌面应用"
+      ],
+      "category": "浏览器自动化",
+      "updated": "2026-12-16",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0,
+      "longtail": [
+        "PurpleDoubleD/locally-uncensored 批量处理怎么弄",
+        "PurpleDoubleD/locally-uncensored 中文乱码解决",
+        "PurpleDoubleD/locally-uncensored 免费版限制有哪些",
+        "PurpleDoubleD/locally-uncensored 替代工具推荐",
+        "PurpleDoubleD/locally-uncensored 新手上手要多久",
+        "PurpleDoubleD/locally-uncensored Mac 上能用吗",
+        "PurpleDoubleD/locally-uncensored 导出格式不支持怎么办",
+        "PurpleDoubleD/locally-uncensored 和同类工具怎么选",
+        "PurpleDoubleD/locally-uncensored 团队协作怎么用",
+        "PurpleDoubleD/locally-uncensored 大型企业适用吗"
+      ],
+      "keywords": "PurpleDoubleD/locally-uncensored 批量处理怎么弄,PurpleDoubleD/locally-uncensored 中文乱码解决,PurpleDoubleD/locally-uncensored 免费版限制有哪些"
+    },
+    {
+      "name": "hindsightai/hindsight",
+      "url": "https://github.com/hindsightai/hindsight",
+      "desc": "智能代理记忆学习工具。",
+      "tags": [
+        "智能代理",
+        "记忆学习"
+      ],
+      "category": "浏览器自动化",
+      "updated": "2026-12-16",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0,
+      "longtail": [
+        "hindsightai/hindsight 批量处理怎么弄",
+        "hindsightai/hindsight 中文乱码解决",
+        "hindsightai/hindsight 免费版限制有哪些",
+        "hindsightai/hindsight 替代工具推荐",
+        "hindsightai/hindsight 新手上手要多久",
+        "hindsightai/hindsight Mac 上能用吗",
+        "hindsightai/hindsight 导出格式不支持怎么办",
+        "hindsightai/hindsight 和同类工具怎么选",
+        "hindsightai/hindsight 团队协作怎么用",
+        "hindsightai/hindsight 大型企业适用吗"
+      ],
+      "keywords": "hindsightai/hindsight 批量处理怎么弄,hindsightai/hindsight 中文乱码解决,hindsightai/hindsight 免费版限制有哪些"
+    },
+    {
+      "name": "forcedotcom/sf-skills",
+      "url": "https://github.com/forcedotcom/sf-skills",
+      "desc": "Salesforce的智能代理技能集合。",
+      "tags": [
+        "Salesforce",
+        "智能代理"
+      ],
+      "category": "浏览器自动化",
+      "updated": "2026-12-16",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0,
+      "longtail": [
+        "forcedotcom/sf-skills 批量处理怎么弄",
+        "forcedotcom/sf-skills 中文乱码解决",
+        "forcedotcom/sf-skills 免费版限制有哪些",
+        "forcedotcom/sf-skills 替代工具推荐",
+        "forcedotcom/sf-skills 新手上手要多久",
+        "forcedotcom/sf-skills Mac 上能用吗",
+        "forcedotcom/sf-skills 导出格式不支持怎么办",
+        "forcedotcom/sf-skills 和同类工具怎么选",
+        "forcedotcom/sf-skills 团队协作怎么用",
+        "forcedotcom/sf-skills 大型企业适用吗"
+      ],
+      "keywords": "forcedotcom/sf-skills 批量处理怎么弄,forcedotcom/sf-skills 中文乱码解决,forcedotcom/sf-skills 免费版限制有哪些"
+    },
+    {
+      "name": "flectar/mail",
+      "url": "https://github.com/flectar/mail",
+      "desc": "快速启动的邮件客户端。",
+      "tags": [
+        "邮件客户端",
+        "性能"
+      ],
+      "category": "浏览器自动化",
+      "updated": "2026-12-16",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0,
+      "longtail": [
+        "flectar/mail 批量处理怎么弄",
+        "flectar/mail 中文乱码解决",
+        "flectar/mail 免费版限制有哪些",
+        "flectar/mail 替代工具推荐",
+        "flectar/mail 新手上手要多久",
+        "flectar/mail Mac 上能用吗",
+        "flectar/mail 导出格式不支持怎么办",
+        "flectar/mail 和同类工具怎么选",
+        "flectar/mail 团队协作怎么用",
+        "flectar/mail 大型企业适用吗"
+      ],
+      "keywords": "flectar/mail 批量处理怎么弄,flectar/mail 中文乱码解决,flectar/mail 免费版限制有哪些"
+    },
+    {
+      "name": "DietrichGebert/ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "desc": "使AI代理像最懒的开发者一样思考。",
+      "tags": [
+        "AI代理",
+        "代码"
+      ],
+      "category": "浏览器自动化",
+      "updated": "2026-12-16",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0,
+      "longtail": [
+        "DietrichGebert/ponytail 批量处理怎么弄",
+        "DietrichGebert/ponytail 中文乱码解决",
+        "DietrichGebert/ponytail 免费版限制有哪些",
+        "DietrichGebert/ponytail 替代工具推荐",
+        "DietrichGebert/ponytail 新手上手要多久",
+        "DietrichGebert/ponytail Mac 上能用吗",
+        "DietrichGebert/ponytail 导出格式不支持怎么办",
+        "DietrichGebert/ponytail 和同类工具怎么选",
+        "DietrichGebert/ponytail 团队协作怎么用",
+        "DietrichGebert/ponytail 大型企业适用吗"
+      ],
+      "keywords": "DietrichGebert/ponytail 批量处理怎么弄,DietrichGebert/ponytail 中文乱码解决,DietrichGebert/ponytail 免费版限制有哪些"
+    },
+    {
+      "name": "Niko1221/Strata",
+      "url": "https://github.com/Niko1221/Strata",
+      "desc": "在消费级硬件上运行大型AI模型。",
+      "tags": [
+        "AI模型",
+        "硬件"
+      ],
+      "category": "浏览器自动化",
+      "updated": "2026-12-16",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0,
+      "longtail": [
+        "Niko1221/Strata 批量处理怎么弄",
+        "Niko1221/Strata 中文乱码解决",
+        "Niko1221/Strata 免费版限制有哪些",
+        "Niko1221/Strata 替代工具推荐",
+        "Niko1221/Strata 新手上手要多久",
+        "Niko1221/Strata Mac 上能用吗",
+        "Niko1221/Strata 导出格式不支持怎么办",
+        "Niko1221/Strata 和同类工具怎么选",
+        "Niko1221/Strata 团队协作怎么用",
+        "Niko1221/Strata 大型企业适用吗"
+      ],
+      "keywords": "Niko1221/Strata 批量处理怎么弄,Niko1221/Strata 中文乱码解决,Niko1221/Strata 免费版限制有哪些"
+    },
+    {
+      "name": "tt-a1i/archify",
+      "url": "https://github.com/tt-a1i/archify",
+      "desc": "将任何想法、计划或代码库转换为交互式图表。",
+      "tags": [
+        "图表工具",
+        "交互式"
+      ],
+      "category": "浏览器自动化",
+      "updated": "2026-12-16",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0,
+      "longtail": [
+        "tt-a1i/archify 批量处理怎么弄",
+        "tt-a1i/archify 中文乱码解决",
+        "tt-a1i/archify 免费版限制有哪些",
+        "tt-a1i/archify 替代工具推荐",
+        "tt-a1i/archify 新手上手要多久",
+        "tt-a1i/archify Mac 上能用吗",
+        "tt-a1i/archify 导出格式不支持怎么办",
+        "tt-a1i/archify 和同类工具怎么选",
+        "tt-a1i/archify 团队协作怎么用",
+        "tt-a1i/archify 大型企业适用吗"
+      ],
+      "keywords": "tt-a1i/archify 批量处理怎么弄,tt-a1i/archify 中文乱码解决,tt-a1i/archify 免费版限制有哪些"
     },
     {
       "name": "mvanhorn/last30days-skill",
@@ -836,6 +1295,32 @@
         "Infisical 与 Git 工作流结合的最佳实践"
       ],
       "keywords": "Infisical 复制粘贴时出现乱码怎么办,Infisical 在团队协作中如何避免冲突,开源平台 Infisical 代码同步出错处理"
+    },
+    {
+      "name": "mksglu/context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "desc": "精选 mksglu/context-mode：Free, local plugin that keeps tool o，",
+      "tags": [
+        "txtclean"
+      ],
+      "category": "文本清洗",
+      "updated": "2026-12-16",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0,
+      "longtail": [
+        "mksglu/context-mode 在 WordPress 中如何自定义样式",
+        "本地插件 context-mode 兼容哪些 CMS 系统",
+        "如何使用 mksglu/context-mode 实现多语言内容管理",
+        "context-mode 插件免费版功能限制分析",
+        "mksglu/context-mode 与其他主题样式插件对比",
+        "context-mode 插件在本地服务器部署教程",
+        "mksglu/context-mode 如何实现页面元素位置调整",
+        "context-mode 插件如何与自定义主题整合",
+        "使用 mksglu/context-mode 进行页面布局优化技巧",
+        "context-mode 免费插件适用哪些网站类型"
+      ],
+      "keywords": "mksglu/context-mode 在 WordPress 中如何自定义样式,本地插件 context-mode 兼容哪些 CMS 系统,如何使用 mksglu/context-mode 实现多语言内容管理"
     }
   ]
 }

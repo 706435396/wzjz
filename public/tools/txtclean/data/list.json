@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-16",
   "tools": [
     {
       "name": "Infisical/infisical",
@@ -19,6 +19,32 @@
         "Infisical 与 Git 工作流结合的最佳实践"
       ],
       "keywords": "Infisical 复制粘贴时出现乱码怎么办,Infisical 在团队协作中如何避免冲突,开源平台 Infisical 代码同步出错处理"
+    },
+    {
+      "name": "mksglu/context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "desc": "精选 mksglu/context-mode：Free, local plugin that keeps tool o，",
+      "tags": [
+        "txtclean"
+      ],
+      "category": "文本清洗",
+      "updated": "2026-12-16",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0,
+      "longtail": [
+        "mksglu/context-mode 在 WordPress 中如何自定义样式",
+        "本地插件 context-mode 兼容哪些 CMS 系统",
+        "如何使用 mksglu/context-mode 实现多语言内容管理",
+        "context-mode 插件免费版功能限制分析",
+        "mksglu/context-mode 与其他主题样式插件对比",
+        "context-mode 插件在本地服务器部署教程",
+        "mksglu/context-mode 如何实现页面元素位置调整",
+        "context-mode 插件如何与自定义主题整合",
+        "使用 mksglu/context-mode 进行页面布局优化技巧",
+        "context-mode 免费插件适用哪些网站类型"
+      ],
+      "keywords": "mksglu/context-mode 在 WordPress 中如何自定义样式,本地插件 context-mode 兼容哪些 CMS 系统,如何使用 mksglu/context-mode 实现多语言内容管理"
     }
   ]
 }
