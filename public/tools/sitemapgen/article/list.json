@@ -12,11 +12,23 @@
         "问答"
       ],
       "category": "SEO工具",
-      "keywords": "anthropics/sandbox-runtime,教程,问答",
+      "keywords": "anthropics/sandbox-runtime,教程,问答,没有信用卡能用 sandbox-runtime 吗,sandbox-runtime 和其他批量处理工具对比哪个更稳定,sandbox-runtime 在 Windows 上的适用边界是什么",
       "relatedTools": [
         "anthropics/sandbox-runtime"
       ],
-      "updated": "2026-12-29"
+      "updated": "2026-12-29",
+      "longtail": [
+        "没有信用卡能用 sandbox-runtime 吗",
+        "sandbox-runtime 和其他批量处理工具对比哪个更稳定",
+        "sandbox-runtime 在 Windows 上的适用边界是什么",
+        "sandbox-runtime 的免费版能处理多少数据量",
+        "sandbox-runtime 在不同操作系统平台上的兼容性如何",
+        "sandbox-runtime 上手难度如何，适合初学者吗",
+        "sandbox-runtime 高级用法：如何编写自定义脚本",
+        "在哪些行业场景中可以使用 sandbox-runtime 进行批量处理",
+        "sandbox-runtime 的进阶使用技巧：批量任务调度",
+        "sandbox-runtime 如何处理跨平台文件批量转换"
+      ]
     }
   ]
 }

@@ -10,7 +10,11 @@
       "updated": "2026-12-29",
       "aff": "",
       "affNetwork": "",
-      "affCommission": 0
+      "affCommission": 0,
+      "longtail": [
+        "如何用 google/or-tools 解析线性规划问题"
+      ],
+      "keywords": "如何用 google/or-tools 解析线性规划问题"
     }
   ]
 }

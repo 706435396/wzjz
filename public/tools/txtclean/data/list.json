@@ -57,7 +57,20 @@
       "updated": "2026-12-29",
       "aff": "",
       "affNetwork": "",
-      "affCommission": 0
+      "affCommission": 0,
+      "longtail": [
+        "infiniflow/ragflow 适用于哪些内容创作场景",
+        "RAGFlow 在新闻摘要制作中如何使用",
+        "如何利用 infiniflow/ragflow 进行多语言翻译",
+        "infiniflow/ragflow 与其他 NLP 工具在效率上的对比",
+        "RAGFlow 在教育领域的应用案例",
+        "infiniflow/ragflow 在处理长文本时的优势",
+        "RAGFlow 如何优化问答系统性能",
+        "infiniflow/ragflow 在数据分析中的应用示例",
+        "RAGFlow 的个性化定制方法",
+        "如何将 RAGFlow 集成到现有工作流程中"
+      ],
+      "keywords": "infiniflow/ragflow 适用于哪些内容创作场景,RAGFlow 在新闻摘要制作中如何使用,如何利用 infiniflow/ragflow 进行多语言翻译"
     }
   ]
 }

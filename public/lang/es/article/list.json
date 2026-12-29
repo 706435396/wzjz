@@ -12,11 +12,14 @@
         "问答"
       ],
       "category": "Utilidades",
-      "keywords": "google/or-tools,教程,问答",
+      "keywords": "google/or-tools,教程,问答,google/or-tools 在物流调度中的应用案例",
       "relatedTools": [
         "google/or-tools"
       ],
-      "updated": "2026-12-29"
+      "updated": "2026-12-29",
+      "longtail": [
+        "google/or-tools 在物流调度中的应用案例"
+      ]
     }
   ]
 }

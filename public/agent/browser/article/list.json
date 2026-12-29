@@ -120,7 +120,7 @@
     {
       "slug": "如何使用-prettier-prettier-进行批量处理",
       "title": "如何使用 prettier/prettier 进行批量处理？",
-      "summary": "批量处理prettier，先建立CSV或JSON格式的任务表。利用工具的批量导入或队列功能，统一处理所有任务。在全面执行前，检查2至3个样本来确认格式和速度。在",
+      "summary": "批量处理Prettier任务，首先创建CSV或JSON格式的任务清单。通过工具的批量导入或队列机制，集中处理所有任务。在全面执行前，选取2至3个样本检查格式和速",
       "body": "<p>用 prettier/prettier 做批量处理时，先把任务清单整理成结构化文件（CSV/JSON），通过其批量导入或队列功能一次性提交。处理前用 2–3 条样本验证输出格式与速度，确认无误再扩展到全量，避免大批量出错后难以回滚；若支持并发，可逐步上调并发数观察稳定性。</p><p>相关工具：<a href=\"https://github.com/prettier/prettier\">prettier/prettier</a></p>",
       "tags": [
         "prettier/prettier",
@@ -140,7 +140,7 @@
     {
       "slug": "fluxcd-flux2-支持哪些文件格式",
       "title": "fluxcd/flux2 支持哪些文件格式？",
-      "summary": "官网详细列出了fluxcd/flux2支持的文件格式，涵盖TXT、CSV、JSON、Markdown等，以及流行的图片和表格格式。操作时，务必参照官网文档确认支",
+      "summary": "官网明确标注了fluxcd/flux2支持的多种文件类型，包括TXT、CSV、JSON、Markdown等文本格式，以及广泛使用的图片和表格格式。使用时，请以官",
       "body": "<p>fluxcd/flux2 具体支持的格式以官网文档为准，常见在线工具通常兼容 TXT、CSV、JSON、Markdown 及主流图片/表格格式。上传前请确认编码为 UTF-8、单文件不超过站点限制，避免解析失败；批量场景建议统一格式后再一次性导入。</p><p>相关工具：<a href=\"https://github.com/fluxcd/flux2\">fluxcd/flux2</a></p>",
       "tags": [
         "fluxcd/flux2",
@@ -160,7 +160,7 @@
     {
       "slug": "rohitg00-ai-engineering-from-scratch-免费版有哪些限制",
       "title": "rohitg00/ai-engineering-from-scratch 免费版有哪些限制？",
-      "summary": "试用rohitg00/ai-engineering-from-scratch的免费版后，若追求更强大功能，可升级至专业版。免费版可能限制数据量、文件大小、并行处",
+      "summary": "体验rohitg00/ai-engineering-from-scratch的免费工具后，若需要更全面的功能，可升级至专业版。免费工具可能对数据量、文件尺寸和并",
       "body": "<p>rohitg00/ai-engineering-from-scratch 通常提供免费额度或试用次数，超出后需订阅付费版；免费版可能限制单次处理数量、文件大小、并发数或导出格式。使用前在官网「定价」页核对当前套餐明细，按实际体量选择，避免生产环境触达上限中断。</p><p>相关工具：<a href=\"https://github.com/rohitg00/ai-engineering-from-scratch\">rohitg00/ai-engineering-from-scratch</a></p>",
       "tags": [
         "rohitg00/ai-engineering-from-scratch",
@@ -180,7 +180,7 @@
     {
       "slug": "如何在-thesysdev-openui-中导出结果",
       "title": "如何在 thesysdev/openui 中导出结果？",
-      "summary": "操作完毕后，thesysdev/openui结果页面上方右侧常出现“导出/下载”按键，支持将数据以CSV或JSON格式保存。若未见到该键，可检查页面顶栏或每项结",
+      "summary": "完成操作后，在thesysdev/openui的输出页面右上，通常可见“导出/下载”按钮。此功能允许将数据保存为CSV或JSON格式。若按钮缺失，请检查页面顶部",
       "body": "<p>处理完成后，thesysdev/openui 一般在结果区右上角提供「导出 / 下载」按钮，可保存为 CSV、JSON 或常见文档格式。若页面无明显入口，可在顶部工具栏或每条结果的操作菜单中查找；长期留存建议导出后本地备份，并留意是否含敏感字段。</p><p>相关工具：<a href=\"https://github.com/thesysdev/openui\">thesysdev/openui</a></p>",
       "tags": [
         "thesysdev/openui",
@@ -200,7 +200,7 @@
     {
       "slug": "如何使用-elastic-elasticsearch-进行批量处理",
       "title": "如何使用 elastic/elasticsearch 进行批量处理？",
-      "summary": "处理Elasticsearch的大数据量，首先需将作业清单转换为CSV或JSON格式。利用Elasticsearch的批量导入或队列系统，对编排好的文件进行批量",
+      "summary": "面对Elasticsearch大数据量处理，第一步是将作业列表转为CSV或JSON。借助Elasticsearch的批量导入或队列机制，一次性上传结构化文件。在",
       "body": "<p>用 elastic/elasticsearch 做批量处理时，先把任务清单整理成结构化文件（CSV/JSON），通过其批量导入或队列功能一次性提交。处理前用 2–3 条样本验证输出格式与速度，确认无误再扩展到全量，避免大批量出错后难以回滚；若支持并发，可逐步上调并发数观察稳定性。</p><p>相关工具：<a href=\"https://github.com/elastic/elasticsearch\">elastic/elasticsearch</a></p>",
       "tags": [
         "elastic/elasticsearch",
@@ -220,7 +220,7 @@
     {
       "slug": "nodejs-node-支持哪些文件格式",
       "title": "nodejs/node 支持哪些文件格式？",
-      "summary": "验证nodejs/node支持的文件格式，参考官方说明。多数工具支持TXT、CSV、JSON、Markdown以及常见图像和表格格式。务必使用UTF-8编码，确",
+      "summary": "检查nodejs/node支持的文件类型，请查阅官方资料。多数软件兼容TXT、CSV、JSON、Markdown格式，以及普遍的图像和表格文件。确保文件以UTF",
       "body": "<p>nodejs/node 具体支持的格式以官网文档为准，常见在线工具通常兼容 TXT、CSV、JSON、Markdown 及主流图片/表格格式。上传前请确认编码为 UTF-8、单文件不超过站点限制，避免解析失败；批量场景建议统一格式后再一次性导入。</p><p>相关工具：<a href=\"https://github.com/nodejs/node\">nodejs/node</a></p>",
       "tags": [
         "nodejs/node",
@@ -240,7 +240,7 @@
     {
       "slug": "rancher-rancher-免费版有哪些限制",
       "title": "rancher/rancher 免费版有哪些限制？",
-      "summary": "Rancher平台在免费服务或试用结束后，用户需升级至付费版本。免费服务对数据量、文件大小、并发操作和导出格式设有限制。使用前，请在官网「定价」页面确认套餐详情",
+      "summary": "Rancher免费版在试用期过后，用户必须升级到付费版本。免费版对数据处理的数据量、文件尺寸、操作并发性和导出格式都有明确的限制。在开始使用前，务必访问官方网站",
       "body": "<p>rancher/rancher 通常提供免费额度或试用次数，超出后需订阅付费版；免费版可能限制单次处理数量、文件大小、并发数或导出格式。使用前在官网「定价」页核对当前套餐明细，按实际体量选择，避免生产环境触达上限中断。</p><p>相关工具：<a href=\"https://github.com/rancher/rancher\">rancher/rancher</a></p>",
       "tags": [
         "rancher/rancher",
@@ -260,7 +260,7 @@
     {
       "slug": "如何在-goharbor-harbor-中导出结果",
       "title": "如何在 goharbor/harbor 中导出结果？",
-      "summary": "完成操作后，检查 goharbor/harbor 网页右上角，应有“导出/下载”按钮。点击此按钮，数据可保存为 CSV、JSON 等格式。若未找到，请查看结果区",
+      "summary": "完成操作后，查看网页右上角，确认“导出/下载”按钮是否存在。点击该按钮，数据可导出为CSV、JSON等格式。若按钮不可见，请检查结果区域。goharbor/ha",
       "body": "<p>处理完成后，goharbor/harbor 一般在结果区右上角提供「导出 / 下载」按钮，可保存为 CSV、JSON 或常见文档格式。若页面无明显入口，可在顶部工具栏或每条结果的操作菜单中查找；长期留存建议导出后本地备份，并留意是否含敏感字段。</p><p>相关工具：<a href=\"https://github.com/goharbor/harbor\">goharbor/harbor</a></p>",
       "tags": [
         "goharbor/harbor",
@@ -280,7 +280,7 @@
     {
       "slug": "如何使用-zeux-meshoptimizer-进行批量处理",
       "title": "如何使用 zeux/meshoptimizer 进行批量处理？",
-      "summary": "处理大量zeux/meshoptimizer任务时，先确保任务列表以CSV或JSON格式存储。利用工具的批量导入或队列功能，集中上传任务。在全面处理前，先选取2",
+      "summary": "在执行大量zeux/meshoptimizer作业时，首要条件是确保任务清单以CSV或JSON格式保存。通过工具的批量导入或队列功能，可以高效上传所有任务。在全",
       "body": "<p>用 zeux/meshoptimizer 做批量处理时，先把任务清单整理成结构化文件（CSV/JSON），通过其批量导入或队列功能一次性提交。处理前用 2–3 条样本验证输出格式与速度，确认无误再扩展到全量，避免大批量出错后难以回滚；若支持并发，可逐步上调并发数观察稳定性。</p><p>相关工具：<a href=\"https://github.com/zeux/meshoptimizer\">zeux/meshoptimizer</a></p>",
       "tags": [
         "zeux/meshoptimizer",
@@ -340,7 +340,7 @@
     {
       "slug": "如何在-grafana-loki-中导出结果",
       "title": "如何在 grafana/loki 中导出结果？",
-      "summary": "操作完毕后，位于 grafana/loki 输出界面的右上角，通常会出现一个“导出/下载”图标。点击该图标，数据将自动保存为 CSV、JSON 或其他流行格式。",
+      "summary": "完成操作后，在 grafana/loki 的输出区域右上角，你会看到一个“导出/下载”按钮。点击它，数据便会自动保存在 CSV、JSON 或其他常用格式中。一旦",
       "body": "<p>处理完成后，grafana/loki 一般在结果区右上角提供「导出 / 下载」按钮，可保存为 CSV、JSON 或常见文档格式。若页面无明显入口，可在顶部工具栏或每条结果的操作菜单中查找；长期留存建议导出后本地备份，并留意是否含敏感字段。</p><p>相关工具：<a href=\"https://github.com/grafana/loki\">grafana/loki</a></p>",
       "tags": [
         "grafana/loki",
@@ -360,7 +360,7 @@
     {
       "slug": "如何使用-jackwener-opencli-进行批量处理",
       "title": "如何使用 jackwener/OpenCLI 进行批量处理？",
-      "summary": "执行jackwener/OpenCLI的批量操作，先将任务清单存为CSV或JSON文件。之后，使用工具的批量导入或队列功能一次性上传。在全面处理前，用少量样本检",
+      "summary": "使用jackwener/OpenCLI进行批量任务时，首先将任务列表保存为CSV或JSON格式。接着，通过工具的批量导入或队列功能批量上传。在全面执行前，挑选2",
       "body": "<p>用 jackwener/OpenCLI 做批量处理时，先把任务清单整理成结构化文件（CSV/JSON），通过其批量导入或队列功能一次性提交。处理前用 2–3 条样本验证输出格式与速度，确认无误再扩展到全量，避免大批量出错后难以回滚；若支持并发，可逐步上调并发数观察稳定性。</p><p>相关工具：<a href=\"https://github.com/jackwener/OpenCLI\">jackwener/OpenCLI</a></p>",
       "tags": [
         "jackwener/OpenCLI",
@@ -389,7 +389,7 @@
     {
       "slug": "andrewyng-openworker-支持哪些文件格式",
       "title": "andrewyng/openworker 支持哪些文件格式？",
-      "summary": "官网详细说明了 andrewyng/openworker 的文件格式兼容性，普遍支持 TXT、CSV、JSON、Markdown 以及主流的图片和表格格式。在使",
+      "summary": "官网对 andrewyng/openworker 的文件格式支持做了详细阐述，涵盖TXT、CSV、JSON、Markdown等常见格式，以及主流图片和表格文件。",
       "body": "<p>andrewyng/openworker 具体支持的格式以官网文档为准，常见在线工具通常兼容 TXT、CSV、JSON、Markdown 及主流图片/表格格式。上传前请确认编码为 UTF-8、单文件不超过站点限制，避免解析失败；批量场景建议统一格式后再一次性导入。</p><p>相关工具：<a href=\"https://github.com/andrewyng/openworker\">andrewyng/openworker</a></p>",
       "tags": [
         "andrewyng/openworker",
@@ -418,7 +418,7 @@
     {
       "slug": "voltagent-awesome-design-md-免费版有哪些限制",
       "title": "VoltAgent/awesome-design-md 免费版有哪些限制？",
-      "summary": "VoltAgent/awesome-design-md官网提供试用服务，用完免费额度后需购买完整版；免费版可能对处理数量、文件大小等有限制。请访问官网「套餐」页",
+      "summary": "VoltAgent/awesome-design-md官网提供试用机会，试用完毕后若需继续使用，需购买完整版。免费版可能存在处理数量、文件大小等方面的限制。访问",
       "body": "<p>VoltAgent/awesome-design-md 通常提供免费额度或试用次数，超出后需订阅付费版；免费版可能限制单次处理数量、文件大小、并发数或导出格式。使用前在官网「定价」页核对当前套餐明细，按实际体量选择，避免生产环境触达上限中断。</p><p>相关工具：<a href=\"https://github.com/VoltAgent/awesome-design-md\">VoltAgent/awesome-design-md</a></p>",
       "tags": [
         "VoltAgent/awesome-design-md",
@@ -447,7 +447,7 @@
     {
       "slug": "如何在-anthropics-formal-math-中导出结果",
       "title": "如何在 anthropics/formal-math 中导出结果？",
-      "summary": "操作成功后，anthropics/formal-math在结果页面的右上角通常会出现“导出/下载”选项，支持将数据保存为CSV格式。若未看到此按钮，请查看顶部工",
+      "summary": "使用browseragent.72tool.com后，成功操作将在结果页面的右上角显现“导出/下载”按钮，便于您将数据存为CSV文件。若未找到此按钮，请检查顶部",
       "body": "<p>处理完成后，anthropics/formal-math 一般在结果区右上角提供「导出 / 下载」按钮，可保存为 CSV、JSON 或常见文档格式。若页面无明显入口，可在顶部工具栏或每条结果的操作菜单中查找；长期留存建议导出后本地备份，并留意是否含敏感字段。</p><p>相关工具：<a href=\"https://github.com/anthropics/formal-math\">anthropics/formal-math</a></p>",
       "tags": [
         "anthropics/formal-math",
@@ -476,7 +476,7 @@
     {
       "slug": "如何使用-p-e-w-heretic-进行批量处理",
       "title": "如何使用 p-e-w/heretic 进行批量处理？",
-      "summary": "针对p-e-w/heretic的批量任务，先制作CSV或JSON格式任务列表，使用工具的批量导入或队列功能快速上传。在全面操作之前，选取2至3个样本来测试输出格",
+      "summary": "处理p-e-w/heretic工具的批量任务，首先将任务列表整理为CSV或JSON格式，并利用工具的批量导入或队列功能高效上传。在执行全面操作前，选取2至3个样",
       "body": "<p>用 p-e-w/heretic 做批量处理时，先把任务清单整理成结构化文件（CSV/JSON），通过其批量导入或队列功能一次性提交。处理前用 2–3 条样本验证输出格式与速度，确认无误再扩展到全量，避免大批量出错后难以回滚；若支持并发，可逐步上调并发数观察稳定性。</p><p>相关工具：<a href=\"https://github.com/p-e-w/heretic\">p-e-w/heretic</a></p>",
       "tags": [
         "p-e-w/heretic",
@@ -505,7 +505,7 @@
     {
       "slug": "stablyai-orca-支持哪些文件格式",
       "title": "stablyai/orca 支持哪些文件格式？",
-      "summary": "官网详细列出了stablyai/orca支持的各种文件类型，包括TXT、CSV、JSON、Markdown等文本格式以及常见图片和表格格式。在使用前，请查阅官网",
+      "summary": "官网详列了stablyai/orca可处理的文件类型，涵盖TXT、CSV、JSON、Markdown等文本格式，以及多种图像和表格格式。使用前，请参考官网文档确",
       "body": "<p>stablyai/orca 具体支持的格式以官网文档为准，常见在线工具通常兼容 TXT、CSV、JSON、Markdown 及主流图片/表格格式。上传前请确认编码为 UTF-8、单文件不超过站点限制，避免解析失败；批量场景建议统一格式后再一次性导入。</p><p>相关工具：<a href=\"https://github.com/stablyai/orca\">stablyai/orca</a></p>",
       "tags": [
         "stablyai/orca",
@@ -563,7 +563,7 @@
     {
       "slug": "如何在-kunkundi-crossdesk-中导出结果",
       "title": "如何在 kunkundi/crossdesk 中导出结果？",
-      "summary": "完成步骤后，在kunkundi/crossdesk的结果页面右上，一般能看到“导出/下载”按钮，允许你把数据保存为CSV或JSON格式。若此按钮不易见，可在顶部",
+      "summary": "操作完毕，前往kunkundi/crossdesk的页面，结果页面右上方通常会出现“导出/下载”图标，可用来将数据存为CSV或JSON格式。若未发现该按钮，可检",
       "body": "<p>处理完成后，kunkundi/crossdesk 一般在结果区右上角提供「导出 / 下载」按钮，可保存为 CSV、JSON 或常见文档格式。若页面无明显入口，可在顶部工具栏或每条结果的操作菜单中查找；长期留存建议导出后本地备份，并留意是否含敏感字段。</p><p>相关工具：<a href=\"https://github.com/kunkundi/crossdesk\">kunkundi/crossdesk</a></p>",
       "tags": [
         "kunkundi/crossdesk",
@@ -592,7 +592,7 @@
     {
       "slug": "如何使用-cursor-plugins-进行批量处理",
       "title": "如何使用 cursor/plugins 进行批量处理？",
-      "summary": "在cursor/plugins模块执行批量任务时，先要将任务列表转化为CSV或JSON格式。运用工具的批量导入或队列功能，可一次性提交文档。在cursor/pl",
+      "summary": "在cursor/plugins模块进行大量操作前，需先将任务列表整理成CSV或JSON格式。借助工具的批量导入或队列功能，可高效完成文档的提交。实施批量处理时，",
       "body": "<p>用 cursor/plugins 做批量处理时，先把任务清单整理成结构化文件（CSV/JSON），通过其批量导入或队列功能一次性提交。处理前用 2–3 条样本验证输出格式与速度，确认无误再扩展到全量，避免大批量出错后难以回滚；若支持并发，可逐步上调并发数观察稳定性。</p><p>相关工具：<a href=\"https://github.com/cursor/plugins\">cursor/plugins</a></p>",
       "tags": [
         "cursor/plugins",
@@ -621,7 +621,7 @@
     {
       "slug": "cathrynlavery-diagram-design-支持哪些文件格式",
       "title": "cathrynlavery/diagram-design 支持哪些文件格式？",
-      "summary": "在cathrynlavery/diagram-design的使用中，请注意该工具支持多种数据格式。通常，它兼容TXT、CSV、JSON、Markdown以及广泛",
+      "summary": "在使用cathrynlavery/diagram-design时，需留意其支持多种数据格式，包括TXT、CSV、JSON、Markdown等。具体支持格式请参考",
       "body": "<p>cathrynlavery/diagram-design 具体支持的格式以官网文档为准，常见在线工具通常兼容 TXT、CSV、JSON、Markdown 及主流图片/表格格式。上传前请确认编码为 UTF-8、单文件不超过站点限制，避免解析失败；批量场景建议统一格式后再一次性导入。</p><p>相关工具：<a href=\"https://github.com/cathrynlavery/diagram-design\">cathrynlavery/diagram-design</a></p>",
       "tags": [
         "cathrynlavery/diagram-design",
@@ -650,7 +650,7 @@
     {
       "slug": "heygen-com-hyperframes-免费版有哪些限制",
       "title": "heygen-com/hyperframes 免费版有哪些限制？",
-      "summary": "heygen-com/hyperframes 免费版包含一定使用量，用完后需升级至付费版；免费版可能限制处理数量、文件大小等。请访问官网「定价」页面确认具体套餐",
+      "summary": "免费版 heygen-com/hyperframes 提供有限使用量，用尽后需升级至付费版。注意，免费版可能对处理数量、文件大小等设限。访问官网「定价」页面查看",
       "body": "<p>heygen-com/hyperframes 通常提供免费额度或试用次数，超出后需订阅付费版；免费版可能限制单次处理数量、文件大小、并发数或导出格式。使用前在官网「定价」页核对当前套餐明细，按实际体量选择，避免生产环境触达上限中断。</p><p>相关工具：<a href=\"https://github.com/heygen-com/hyperframes\">heygen-com/hyperframes</a></p>",
       "tags": [
         "heygen-com/hyperframes",
@@ -679,7 +679,7 @@
     {
       "slug": "如何在-nousresearch-hermes-agent-中导出结果",
       "title": "如何在 NousResearch/hermes-agent 中导出结果？",
-      "summary": "完成操作后，在 NousResearch/hermes-agent 的结果区域右上角，通常会出现“导出/下载”按钮。使用此按钮，您可以将数据保存为 CSV、JS",
+      "summary": "操作完毕后，在 NousResearch/hermes-agent 的输出界面右上侧，一般会看到一个“导出/下载”的图标。点击这个图标，您可以将数据保存为 CS",
       "body": "<p>处理完成后，NousResearch/hermes-agent 一般在结果区右上角提供「导出 / 下载」按钮，可保存为 CSV、JSON 或常见文档格式。若页面无明显入口，可在顶部工具栏或每条结果的操作菜单中查找；长期留存建议导出后本地备份，并留意是否含敏感字段。</p><p>相关工具：<a href=\"https://github.com/NousResearch/hermes-agent\">NousResearch/hermes-agent</a></p>",
       "tags": [
         "NousResearch/hermes-agent",
@@ -708,7 +708,7 @@
     {
       "slug": "如何使用-horizon-rust-horizon-进行批量处理",
       "title": "如何使用 horizon-rust/horizon 进行批量处理？",
-      "summary": "执行horizon-rust/horizon的批量操作时，首先需将任务列表转化为CSV或JSON格式的结构化文档。利用工具的批量导入或队列功能，可以一次性提交所",
+      "summary": "在批量操作 horizon-rust/horizon 时，需先将任务列表导出为CSV或JSON格式。借助工具的批量导入或队列特性，可集中上传所有任务。为确保格式",
       "body": "<p>用 horizon-rust/horizon 做批量处理时，先把任务清单整理成结构化文件（CSV/JSON），通过其批量导入或队列功能一次性提交。处理前用 2–3 条样本验证输出格式与速度，确认无误再扩展到全量，避免大批量出错后难以回滚；若支持并发，可逐步上调并发数观察稳定性。</p><p>相关工具：<a href=\"https://github.com/horizon-rust/horizon\">horizon-rust/horizon</a></p>",
       "tags": [
         "horizon-rust/horizon",
@@ -737,7 +737,7 @@
     {
       "slug": "obra-superpowers-支持哪些文件格式",
       "title": "obra/superpowers 支持哪些文件格式？",
-      "summary": "browseragent.72tool.com支持多种格式，详情请查阅官网文档。大多数在线工具能与TXT、CSV、JSON、Markdown格式兼容，并接纳主流",
+      "summary": "browseragent.72tool.com提供多格式支持，包括TXT、CSV、JSON、Markdown等，更多详情访问官方文档。多数在线工具也支持这些格式",
       "body": "<p>obra/superpowers 具体支持的格式以官网文档为准，常见在线工具通常兼容 TXT、CSV、JSON、Markdown 及主流图片/表格格式。上传前请确认编码为 UTF-8、单文件不超过站点限制，避免解析失败；批量场景建议统一格式后再一次性导入。</p><p>相关工具：<a href=\"https://github.com/obra/superpowers\">obra/superpowers</a></p>",
       "tags": [
         "obra/superpowers",
@@ -766,7 +766,7 @@
     {
       "slug": "shiyu-coder-kronos-免费版有哪些限制",
       "title": "shiyu-coder/Kronos 免费版有哪些限制？",
-      "summary": "Kronos由shiyu-coder提供，初期用户可享受免费额度或试用机会，但超过这些限制后，用户需购买付费服务。免费版可能对每次处理的数据量、文件尺寸、并发操",
+      "summary": "Kronos由shiyu-coder开发，新用户可免费试用或获得一定额度。一旦额度用完，用户需购买服务。免费版可能限制数据量、文件大小、并发操作或导出格式。在官",
       "body": "<p>shiyu-coder/Kronos 通常提供免费额度或试用次数，超出后需订阅付费版；免费版可能限制单次处理数量、文件大小、并发数或导出格式。使用前在官网「定价」页核对当前套餐明细，按实际体量选择，避免生产环境触达上限中断。</p><p>相关工具：<a href=\"https://github.com/shiyu-coder/Kronos\">shiyu-coder/Kronos</a></p>",
       "tags": [
         "shiyu-coder/Kronos",
@@ -795,7 +795,7 @@
     {
       "slug": "如何在-mattpocock-skills-中导出结果",
       "title": "如何在 mattpocock/skills 中导出结果？",
-      "summary": "完成操作后，mattpocock/skills 通常在结果界面的右上角展示「导出/下载」键，支持保存为 CSV 或 JSON 格式。若未找到该按钮，可在页眉工具",
+      "summary": "操作完毕后，查看结果页面右上角，mattpocock/skills 会显示「导出/下载」选项，支持保存为 CSV 或 JSON 格式。若未见到此按钮，请检查页眉",
       "body": "<p>处理完成后，mattpocock/skills 一般在结果区右上角提供「导出 / 下载」按钮，可保存为 CSV、JSON 或常见文档格式。若页面无明显入口，可在顶部工具栏或每条结果的操作菜单中查找；长期留存建议导出后本地备份，并留意是否含敏感字段。</p><p>相关工具：<a href=\"https://github.com/mattpocock/skills\">mattpocock/skills</a></p>",
       "tags": [
         "mattpocock/skills",
@@ -824,7 +824,7 @@
     {
       "slug": "如何使用-danieldaeschle-rusty-teams-进行批量处理",
       "title": "如何使用 danieldaeschle/rusty-teams 进行批量处理？",
-      "summary": "在执行danieldaeschle/rusty-teams的批量操作时，首先需将任务列表转换为CSV或JSON格式的文件。接着，利用工具的批量导入或队列功能，一",
+      "summary": "进行danieldaeschle/rusty-teams的批量作业，第一步是确保任务清单已转换为CSV或JSON文件。随后，通过工具的批量导入或队列选项，批量提",
       "body": "<p>用 danieldaeschle/rusty-teams 做批量处理时，先把任务清单整理成结构化文件（CSV/JSON），通过其批量导入或队列功能一次性提交。处理前用 2–3 条样本验证输出格式与速度，确认无误再扩展到全量，避免大批量出错后难以回滚；若支持并发，可逐步上调并发数观察稳定性。</p><p>相关工具：<a href=\"https://github.com/danieldaeschle/rusty-teams\">danieldaeschle/rusty-teams</a></p>",
       "tags": [
         "danieldaeschle/rusty-teams",
@@ -853,7 +853,7 @@
     {
       "slug": "openai-plugins-支持哪些文件格式",
       "title": "openai/plugins 支持哪些文件格式？",
-      "summary": "官网文档列出了openai/plugins插件支持的格式，常规在线工具一般支持TXT、CSV、JSON、Markdown格式以及主流的图片和表格格式。上传文件前",
+      "summary": "browseragent.72tool.com 支持多种文件格式，包括TXT、CSV、JSON、Markdown等文本格式，以及常见的图片和表格类型。在使用前，",
       "body": "<p>openai/plugins 具体支持的格式以官网文档为准，常见在线工具通常兼容 TXT、CSV、JSON、Markdown 及主流图片/表格格式。上传前请确认编码为 UTF-8、单文件不超过站点限制，避免解析失败；批量场景建议统一格式后再一次性导入。</p><p>相关工具：<a href=\"https://github.com/openai/plugins\">openai/plugins</a></p>",
       "tags": [
         "openai/plugins",
@@ -911,7 +911,7 @@
     {
       "slug": "如何在-koala73-worldmonitor-中导出结果",
       "title": "如何在 koala73/worldmonitor 中导出结果？",
-      "summary": "操作完毕后，koala73/worldmonitor通常在结果页面右上方展示“导出/下载”选项，支持将数据保存为CSV、JSON等格式。若未找到相应按钮，可检查",
+      "summary": "完成操作后，在koala73/worldmonitor的结果页面的右上角，一般会有“导出/下载”按钮，允许将数据存为CSV、JSON等格式。若未看到此按钮，请检",
       "body": "<p>处理完成后，koala73/worldmonitor 一般在结果区右上角提供「导出 / 下载」按钮，可保存为 CSV、JSON 或常见文档格式。若页面无明显入口，可在顶部工具栏或每条结果的操作菜单中查找；长期留存建议导出后本地备份，并留意是否含敏感字段。</p><p>相关工具：<a href=\"https://github.com/koala73/worldmonitor\">koala73/worldmonitor</a></p>",
       "tags": [
         "koala73/worldmonitor",
@@ -940,7 +940,7 @@
     {
       "slug": "如何使用-purpledoubled-locally-uncensored-进行批量处理",
       "title": "如何使用 PurpleDoubleD/locally-uncensored 进行批量处理？",
-      "summary": "批量操作PurpleDoubleD/locally-uncensored时，先将任务列表转化为CSV或JSON格式的文件。利用其批量导入或队列功能，可以一键提交",
+      "summary": "处理PurpleDoubleD/locally-uncensored的批量任务时，先将任务列表导出为CSV或JSON文件。通过工具的批量导入或队列功能，可一键启",
       "body": "<p>用 PurpleDoubleD/locally-uncensored 做批量处理时，先把任务清单整理成结构化文件（CSV/JSON），通过其批量导入或队列功能一次性提交。处理前用 2–3 条样本验证输出格式与速度，确认无误再扩展到全量，避免大批量出错后难以回滚；若支持并发，可逐步上调并发数观察稳定性。</p><p>相关工具：<a href=\"https://github.com/PurpleDoubleD/locally-uncensored\">PurpleDoubleD/locally-uncensored</a></p>",
       "tags": [
         "PurpleDoubleD/locally-uncensored",
@@ -969,7 +969,7 @@
     {
       "slug": "hindsightai-hindsight-支持哪些文件格式",
       "title": "hindsightai/hindsight 支持哪些文件格式？",
-      "summary": "hindsightai/hindsight 具体支持的格式以官网文档为准，常见在线工具通常兼容 TXT、CSV、JSON",
+      "summary": "hindsightai/hindsight 支持的文件格式请参考官方文档，常见格式如 TXT、CSV、JSON 等，以及 Markdown 和常见图片/表格格式",
       "body": "<p>hindsightai/hindsight 具体支持的格式以官网文档为准，常见在线工具通常兼容 TXT、CSV、JSON、Markdown 及主流图片/表格格式。上传前请确认编码为 UTF-8、单文件不超过站点限制，避免解析失败；批量场景建议统一格式后再一次性导入。</p><p>相关工具：<a href=\"https://github.com/hindsightai/hindsight\">hindsightai/hindsight</a></p>",
       "tags": [
         "hindsightai/hindsight",
@@ -977,16 +977,28 @@
         "问答"
       ],
       "category": "浏览器自动化",
-      "keywords": "hindsightai/hindsight,教程,问答",
+      "keywords": "hindsightai/hindsight,教程,问答,hindsightai/hindsight 支持哪些文件格式？ 批量处理怎么弄,hindsightai/hindsight 支持哪些文件格式？ 中文乱码解决,hindsightai/hindsight 支持哪些文件格式？ 免费版限制有哪些",
       "relatedTools": [
         "hindsightai/hindsight"
       ],
-      "updated": "2026-12-29"
+      "updated": "2026-12-29",
+      "longtail": [
+        "hindsightai/hindsight 支持哪些文件格式？ 批量处理怎么弄",
+        "hindsightai/hindsight 支持哪些文件格式？ 中文乱码解决",
+        "hindsightai/hindsight 支持哪些文件格式？ 免费版限制有哪些",
+        "hindsightai/hindsight 支持哪些文件格式？ 替代工具推荐",
+        "hindsightai/hindsight 支持哪些文件格式？ 新手上手要多久",
+        "hindsightai/hindsight 支持哪些文件格式？ Mac 上能用吗",
+        "hindsightai/hindsight 支持哪些文件格式？ 导出格式不支持怎么办",
+        "hindsightai/hindsight 支持哪些文件格式？ 和同类工具怎么选",
+        "hindsightai/hindsight 支持哪些文件格式？ 团队协作怎么用",
+        "hindsightai/hindsight 支持哪些文件格式？ 大型企业适用吗"
+      ]
     },
     {
       "slug": "forcedotcom-sf-skills-免费版有哪些限制",
       "title": "forcedotcom/sf-skills 免费版有哪些限制？",
-      "summary": "forcedotcom/sf-skills 通常提供免费额度或试用次数，超出后需订阅付费版；免费版可能限制单次处理数量、",
+      "summary": "访问 forcedotcom/sf-skills 可享免费额度或试用，用尽后须升级至付费套餐；免费版或有限制，如处理量、文件尺寸、并行任务数或导出格式。请访问官",
       "body": "<p>forcedotcom/sf-skills 通常提供免费额度或试用次数，超出后需订阅付费版；免费版可能限制单次处理数量、文件大小、并发数或导出格式。使用前在官网「定价」页核对当前套餐明细，按实际体量选择，避免生产环境触达上限中断。</p><p>相关工具：<a href=\"https://github.com/forcedotcom/sf-skills\">forcedotcom/sf-skills</a></p>",
       "tags": [
         "forcedotcom/sf-skills",
@@ -994,16 +1006,28 @@
         "问答"
       ],
       "category": "浏览器自动化",
-      "keywords": "forcedotcom/sf-skills,教程,问答",
+      "keywords": "forcedotcom/sf-skills,教程,问答,forcedotcom/sf-skills 免费版有哪些限制？ 批量处理怎么弄,forcedotcom/sf-skills 免费版有哪些限制？ 中文乱码解决,forcedotcom/sf-skills 免费版有哪些限制？ 免费版限制有哪些",
       "relatedTools": [
         "forcedotcom/sf-skills"
       ],
-      "updated": "2026-12-29"
+      "updated": "2026-12-29",
+      "longtail": [
+        "forcedotcom/sf-skills 免费版有哪些限制？ 批量处理怎么弄",
+        "forcedotcom/sf-skills 免费版有哪些限制？ 中文乱码解决",
+        "forcedotcom/sf-skills 免费版有哪些限制？ 免费版限制有哪些",
+        "forcedotcom/sf-skills 免费版有哪些限制？ 替代工具推荐",
+        "forcedotcom/sf-skills 免费版有哪些限制？ 新手上手要多久",
+        "forcedotcom/sf-skills 免费版有哪些限制？ Mac 上能用吗",
+        "forcedotcom/sf-skills 免费版有哪些限制？ 导出格式不支持怎么办",
+        "forcedotcom/sf-skills 免费版有哪些限制？ 和同类工具怎么选",
+        "forcedotcom/sf-skills 免费版有哪些限制？ 团队协作怎么用",
+        "forcedotcom/sf-skills 免费版有哪些限制？ 大型企业适用吗"
+      ]
     },
     {
       "slug": "如何在-flectar-mail-中导出结果",
       "title": "如何在 flectar/mail 中导出结果？",
-      "summary": "处理完成后，flectar/mail 一般在结果区右上角提供「导出 / 下载」按钮，可保存为 CSV、JSON 或常见文",
+      "summary": "完成操作后，flectar/mail 通常在结果界面的右上方展示“导出/下载”按键，支持保存为CSV、JSON等格式。如未找到此按钮，可检查顶部工具栏或每条结果",
       "body": "<p>处理完成后，flectar/mail 一般在结果区右上角提供「导出 / 下载」按钮，可保存为 CSV、JSON 或常见文档格式。若页面无明显入口，可在顶部工具栏或每条结果的操作菜单中查找；长期留存建议导出后本地备份，并留意是否含敏感字段。</p><p>相关工具：<a href=\"https://github.com/flectar/mail\">flectar/mail</a></p>",
       "tags": [
         "flectar/mail",
@@ -1011,16 +1035,28 @@
         "问答"
       ],
       "category": "浏览器自动化",
-      "keywords": "flectar/mail,教程,问答",
+      "keywords": "flectar/mail,教程,问答,如何在 flectar/mail 中导出结果？ 批量处理怎么弄,如何在 flectar/mail 中导出结果？ 中文乱码解决,如何在 flectar/mail 中导出结果？ 免费版限制有哪些",
       "relatedTools": [
         "flectar/mail"
       ],
-      "updated": "2026-12-29"
+      "updated": "2026-12-29",
+      "longtail": [
+        "如何在 flectar/mail 中导出结果？ 批量处理怎么弄",
+        "如何在 flectar/mail 中导出结果？ 中文乱码解决",
+        "如何在 flectar/mail 中导出结果？ 免费版限制有哪些",
+        "如何在 flectar/mail 中导出结果？ 替代工具推荐",
+        "如何在 flectar/mail 中导出结果？ 新手上手要多久",
+        "如何在 flectar/mail 中导出结果？ Mac 上能用吗",
+        "如何在 flectar/mail 中导出结果？ 导出格式不支持怎么办",
+        "如何在 flectar/mail 中导出结果？ 和同类工具怎么选",
+        "如何在 flectar/mail 中导出结果？ 团队协作怎么用",
+        "如何在 flectar/mail 中导出结果？ 大型企业适用吗"
+      ]
     },
     {
       "slug": "如何使用-dietrichgebert-ponytail-进行批量处理",
       "title": "如何使用 DietrichGebert/ponytail 进行批量处理？",
-      "summary": "用 DietrichGebert/ponytail 做批量处理时，先把任务清单整理成结构化文件（CSV/JSON），通过",
+      "summary": "处理大量任务时，采用 DietrichGebert/ponytail 工具，首先需将任务列表整理为 CSV 或 JSON 格式的文件。利用工具的批量导入或队列特",
       "body": "<p>用 DietrichGebert/ponytail 做批量处理时，先把任务清单整理成结构化文件（CSV/JSON），通过其批量导入或队列功能一次性提交。处理前用 2–3 条样本验证输出格式与速度，确认无误再扩展到全量，避免大批量出错后难以回滚；若支持并发，可逐步上调并发数观察稳定性。</p><p>相关工具：<a href=\"https://github.com/DietrichGebert/ponytail\">DietrichGebert/ponytail</a></p>",
       "tags": [
         "DietrichGebert/ponytail",
@@ -1028,16 +1064,28 @@
         "问答"
       ],
       "category": "浏览器自动化",
-      "keywords": "DietrichGebert/ponytail,教程,问答",
+      "keywords": "DietrichGebert/ponytail,教程,问答,如何使用 DietrichGebert/ponytail 进行批量处理？ 批量处理怎么弄,如何使用 DietrichGebert/ponytail 进行批量处理？ 中文乱码解决,如何使用 DietrichGebert/ponytail 进行批量处理？ 免费版限制有哪些",
       "relatedTools": [
         "DietrichGebert/ponytail"
       ],
-      "updated": "2026-12-29"
+      "updated": "2026-12-29",
+      "longtail": [
+        "如何使用 DietrichGebert/ponytail 进行批量处理？ 批量处理怎么弄",
+        "如何使用 DietrichGebert/ponytail 进行批量处理？ 中文乱码解决",
+        "如何使用 DietrichGebert/ponytail 进行批量处理？ 免费版限制有哪些",
+        "如何使用 DietrichGebert/ponytail 进行批量处理？ 替代工具推荐",
+        "如何使用 DietrichGebert/ponytail 进行批量处理？ 新手上手要多久",
+        "如何使用 DietrichGebert/ponytail 进行批量处理？ Mac 上能用吗",
+        "如何使用 DietrichGebert/ponytail 进行批量处理？ 导出格式不支持怎么办",
+        "如何使用 DietrichGebert/ponytail 进行批量处理？ 和同类工具怎么选",
+        "如何使用 DietrichGebert/ponytail 进行批量处理？ 团队协作怎么用",
+        "如何使用 DietrichGebert/ponytail 进行批量处理？ 大型企业适用吗"
+      ]
     },
     {
       "slug": "niko1221-strata-支持哪些文件格式",
       "title": "Niko1221/Strata 支持哪些文件格式？",
-      "summary": "Niko1221/Strata 具体支持的格式以官网文档为准，常见在线工具通常兼容 TXT、CSV、JSON、Markd",
+      "summary": "Niko1221/Strata支持多种文件格式，官方文档列出了详细信息。大多数在线工具都能处理TXT、CSV、JSON、Markdown格式。在使用时，注意文件",
       "body": "<p>Niko1221/Strata 具体支持的格式以官网文档为准，常见在线工具通常兼容 TXT、CSV、JSON、Markdown 及主流图片/表格格式。上传前请确认编码为 UTF-8、单文件不超过站点限制，避免解析失败；批量场景建议统一格式后再一次性导入。</p><p>相关工具：<a href=\"https://github.com/Niko1221/Strata\">Niko1221/Strata</a></p>",
       "tags": [
         "Niko1221/Strata",
@@ -1045,11 +1093,23 @@
         "问答"
       ],
       "category": "浏览器自动化",
-      "keywords": "Niko1221/Strata,教程,问答",
+      "keywords": "Niko1221/Strata,教程,问答,Niko1221/Strata 支持哪些文件格式？ 批量处理怎么弄,Niko1221/Strata 支持哪些文件格式？ 中文乱码解决,Niko1221/Strata 支持哪些文件格式？ 免费版限制有哪些",
       "relatedTools": [
         "Niko1221/Strata"
       ],
-      "updated": "2026-12-29"
+      "updated": "2026-12-29",
+      "longtail": [
+        "Niko1221/Strata 支持哪些文件格式？ 批量处理怎么弄",
+        "Niko1221/Strata 支持哪些文件格式？ 中文乱码解决",
+        "Niko1221/Strata 支持哪些文件格式？ 免费版限制有哪些",
+        "Niko1221/Strata 支持哪些文件格式？ 替代工具推荐",
+        "Niko1221/Strata 支持哪些文件格式？ 新手上手要多久",
+        "Niko1221/Strata 支持哪些文件格式？ Mac 上能用吗",
+        "Niko1221/Strata 支持哪些文件格式？ 导出格式不支持怎么办",
+        "Niko1221/Strata 支持哪些文件格式？ 和同类工具怎么选",
+        "Niko1221/Strata 支持哪些文件格式？ 团队协作怎么用",
+        "Niko1221/Strata 支持哪些文件格式？ 大型企业适用吗"
+      ]
     }
   ]
 }

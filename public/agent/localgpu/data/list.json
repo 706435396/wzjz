@@ -195,7 +195,20 @@
       "updated": "2026-12-29",
       "aff": "",
       "affNetwork": "",
-      "affCommission": 0
+      "affCommission": 0,
+      "longtail": [
+        "ShinyObjectz Raea 处理 3D 模型教程",
+        "Raea 渲染引擎在游戏开发中的应用",
+        "ShinyObjectz Raea 跨平台渲染技巧",
+        "Raea 引擎如何实现复杂场景渲染",
+        "Raea 与其他渲染软件对比分析",
+        "ShinyObjectz Raea 学习资源推荐",
+        "Raea 引擎操作界面优化建议",
+        "Raea 渲染效果提升技巧",
+        "ShinyObjectz Raea 在影视制作中的应用案例",
+        "Raea 引擎在虚拟现实领域的应用前景"
+      ],
+      "keywords": "ShinyObjectz Raea 处理 3D 模型教程,Raea 渲染引擎在游戏开发中的应用,ShinyObjectz Raea 跨平台渲染技巧"
     },
     {
       "name": "opendatalab/MinerU",
@@ -208,7 +221,20 @@
       "updated": "2026-12-29",
       "aff": "",
       "affNetwork": "",
-      "affCommission": 0
+      "affCommission": 0,
+      "longtail": [
+        "OpenDataLab MinerU 数据清洗教程",
+        "MinerU 处理复杂数据集方法",
+        "MinerU 与其他数据转换工具对比",
+        "MinerU 在大数据分析中的应用场景",
+        "MinerU 数据可视化功能介绍",
+        "MinerU 如何处理不规则数据格式",
+        "MinerU 与 Excel 在数据处理上的差异",
+        "MinerU 数据挖掘入门教程",
+        "MinerU 在金融行业的数据处理案例",
+        "MinerU 免费版功能限制分析"
+      ],
+      "keywords": "OpenDataLab MinerU 数据清洗教程,MinerU 处理复杂数据集方法,MinerU 与其他数据转换工具对比"
     }
   ]
 }

@@ -59,11 +59,23 @@
         "问答"
       ],
       "category": "文本清洗",
-      "keywords": "mksglu/context-mode,教程,问答",
+      "keywords": "mksglu/context-mode,教程,问答,mksglu/context-mode 支持的图片格式有哪些,mksglu/context-mode 在视频编辑中的应用效果,mksglu/context-mode 与其他视频处理工具的兼容性对比",
       "relatedTools": [
         "mksglu/context-mode"
       ],
-      "updated": "2026-12-29"
+      "updated": "2026-12-29",
+      "longtail": [
+        "mksglu/context-mode 支持的图片格式有哪些",
+        "mksglu/context-mode 在视频编辑中的应用效果",
+        "mksglu/context-mode 与其他视频处理工具的兼容性对比",
+        "如何使用 mksglu/context-mode 进行音频剪辑",
+        "mksglu/context-mode 在网页设计中的使用技巧",
+        "mksglu/context-mode 对不同文件格式的处理速度比较",
+        "mksglu/context-mode 是否支持批量处理文件",
+        "mksglu/context-mode 的免费版本功能限制",
+        "mksglu/context-mode 在移动设备上的使用体验",
+        "mksglu/context-mode 在游戏开发中的应用案例"
+      ]
     }
   ]
 }

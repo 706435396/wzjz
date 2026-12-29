@@ -215,7 +215,7 @@
     {
       "slug": "如何使用-alibaba-open-code-review-进行批量处理",
       "title": "如何使用 alibaba/open-code-review 进行批量处理？",
-      "summary": "处理大量代码审查任务时，首先将任务列表转化为CSV或JSON格式的结构化文件。借助alibaba/open-code-review的批量导入或队列功能，可高效一",
+      "summary": "执行大规模代码审查任务，需先将任务列表转换为CSV或JSON格式的文件。利用alibaba/open-code-review的批量导入或队列特性，可快速完成处理",
       "body": "<p>用 alibaba/open-code-review 做批量处理时，先把任务清单整理成结构化文件（CSV/JSON），通过其批量导入或队列功能一次性提交。处理前用 2–3 条样本验证输出格式与速度，确认无误再扩展到全量，避免大批量出错后难以回滚；若支持并发，可逐步上调并发数观察稳定性。</p><p>相关工具：<a href=\"https://github.com/alibaba/open-code-review\">alibaba/open-code-review</a></p>",
       "tags": [
         "alibaba/open-code-review",
@@ -243,14 +243,26 @@
       "body": "<p>Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.</p>",
       "tags": [],
       "category": "本地显卡",
-      "keywords": "",
+      "keywords": "MinerU 转换 PDF 文档常见问题解决,MinerU 处理 PDF 文档效率提升技巧,MinerU 转换 PDF 时格式丢失处理方法",
       "relatedTools": [],
-      "updated": "2026-12-29"
+      "updated": "2026-12-29",
+      "longtail": [
+        "MinerU 转换 PDF 文档常见问题解决",
+        "MinerU 处理 PDF 文档效率提升技巧",
+        "MinerU 转换 PDF 时格式丢失处理方法",
+        "MinerU 与 Adobe Acrobat 在 PDF 处理上的差异",
+        "MinerU 处理大型 PDF 文件技巧",
+        "MinerU 转换 PDF 为其他格式教程",
+        "MinerU 在文档管理中的应用案例",
+        "MinerU 处理 PDF 文档安全性分析",
+        "MinerU 转换 PDF 文档进阶用法",
+        "MinerU 在企业文档处理中的应用"
+      ]
     },
     {
       "slug": "fastrepl-anarlog-支持哪些文件格式",
       "title": "fastrepl/anarlog 支持哪些文件格式？",
-      "summary": "fastrepl/anarlog 具体支持的格式以官网文档为准，常见在线工具通常兼容 TXT、CSV、JSON、Mark",
+      "summary": "官网文档详述fastrepl/anarlog支持的文件格式，常规工具多支持TXT、CSV、JSON、Markdown等，以及多种图片和表格格式。上传前，务必检查",
       "body": "<p>fastrepl/anarlog 具体支持的格式以官网文档为准，常见在线工具通常兼容 TXT、CSV、JSON、Markdown 及主流图片/表格格式。上传前请确认编码为 UTF-8、单文件不超过站点限制，避免解析失败；批量场景建议统一格式后再一次性导入。</p><p>相关工具：<a href=\"https://github.com/fastrepl/anarlog\">fastrepl/anarlog</a></p>",
       "tags": [
         "fastrepl/anarlog",
@@ -258,11 +270,23 @@
         "问答"
       ],
       "category": "本地显卡",
-      "keywords": "fastrepl/anarlog,教程,问答",
+      "keywords": "fastrepl/anarlog,教程,问答,Anarlog 支持的常见文件格式列表,Anarlog 在日志分析中的使用场景,Anarlog 与其他日志管理工具对比",
       "relatedTools": [
         "fastrepl/anarlog"
       ],
-      "updated": "2026-12-29"
+      "updated": "2026-12-29",
+      "longtail": [
+        "Anarlog 支持的常见文件格式列表",
+        "Anarlog 在日志分析中的使用场景",
+        "Anarlog 与其他日志管理工具对比",
+        "Anarlog 在数据监控中的应用案例",
+        "Anarlog 支持的文件格式兼容性分析",
+        "Anarlog 在系统故障排查中的应用",
+        "Anarlog 如何处理大量日志文件",
+        "Anarlog 在网络日志分析中的优势",
+        "Anarlog 日志分析进阶技巧",
+        "Anarlog 在IT运维中的应用场景"
+      ]
     }
   ]
 }

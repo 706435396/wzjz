@@ -10,7 +10,20 @@
       "updated": "2026-12-29",
       "aff": "",
       "affNetwork": "",
-      "affCommission": 0
+      "affCommission": 0,
+      "longtail": [
+        "如何使用 sandbox-runtime 处理图片批量上传问题",
+        "sandbox-runtime 批量处理视频文件格式转换技巧",
+        "批量处理文档时 sandbox-runtime 遇到权限问题怎么办",
+        "sandbox-runtime 批量处理数据时遇到崩溃如何恢复",
+        "使用 sandbox-runtime 进行网站批量测试的步骤",
+        "sandbox-runtime 批量处理文件时如何优化性能",
+        "批量处理文件时 sandbox-runtime 出现内存溢出解决方法",
+        "如何利用 sandbox-runtime 批量处理特定格式的文件",
+        "sandbox-runtime 批量处理不同平台文件兼容性问题",
+        "sandbox-runtime 批量处理文件时如何进行错误监控"
+      ],
+      "keywords": "如何使用 sandbox-runtime 处理图片批量上传问题,sandbox-runtime 批量处理视频文件格式转换技巧,批量处理文档时 sandbox-runtime 遇到权限问题怎么办"
     }
   ]
 }
