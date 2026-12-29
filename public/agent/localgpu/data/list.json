@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-22",
   "tools": [
     {
       "name": "magnitudedev/magnitude",
@@ -78,6 +78,111 @@
         "omlx 在金融风控领域的应用"
       ],
       "keywords": "jundot/omlx 在线推理服务部署,LLM 推理服务器 omlx 性能对比,omlx 与其他推理服务器的兼容性"
+    },
+    {
+      "name": "NVIDIA/garak",
+      "url": "https://github.com/NVIDIA/garak",
+      "desc": "精选 NVIDIA/garak：the LLM vulnerability scanner，适用于本地显卡场景，开箱即用",
+      "tags": [
+        "localgpu"
+      ],
+      "category": "本地显卡",
+      "updated": "2026-12-22",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0,
+      "longtail": [
+        "NVIDIA/garak 漏洞检测 效率如何",
+        "garak LLM 漏洞扫描结果分析",
+        "garak 漏洞扫描结果导出格式",
+        "garak 漏洞扫描结果可视化工具",
+        "garak 漏洞扫描结果邮件通知设置"
+      ],
+      "keywords": "NVIDIA/garak 漏洞检测 效率如何,garak LLM 漏洞扫描结果分析,garak 漏洞扫描结果导出格式"
+    },
+    {
+      "name": "alibaba/open-code-review",
+      "url": "https://github.com/alibaba/open-code-review",
+      "desc": "精选 alibaba/open-code-review：Secure, fast, efficient, battle-",
+      "tags": [
+        "localgpu"
+      ],
+      "category": "本地显卡",
+      "updated": "2026-12-22",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0,
+      "longtail": [
+        "alibaba/open-code-review 安全性分析步骤",
+        "代码审查工具快速上手指南",
+        "开源代码安全审查流程",
+        "快速代码审查工具推荐",
+        "代码审查工具在团队协作中的应用"
+      ],
+      "keywords": "alibaba/open-code-review 安全性分析步骤,代码审查工具快速上手指南,开源代码安全审查流程"
+    },
+    {
+      "name": "fastrepl/anarlog",
+      "url": "https://github.com/fastrepl/anarlog",
+      "desc": "精选 fastrepl/anarlog：Open-source, local-first AI notepad ，适用于",
+      "tags": [
+        "localgpu"
+      ],
+      "category": "本地显卡",
+      "updated": "2026-12-22",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0,
+      "longtail": [
+        "fastrepl/anarlog 本地化笔记同步方案",
+        "开源AI笔记软件备份方法",
+        "anarlog笔记迁移到其他平台教程",
+        "anarlog笔记备份恢复操作指南",
+        "anarlog笔记同步失败排查"
+      ],
+      "keywords": "fastrepl/anarlog 本地化笔记同步方案,开源AI笔记软件备份方法,anarlog笔记迁移到其他平台教程"
+    },
+    {
+      "name": "earendil-works/pi",
+      "url": "https://github.com/earendil-works/pi",
+      "desc": "精选 earendil-works/pi：AI agent toolkit: unified LLM API, a，适用",
+      "tags": [
+        "localgpu"
+      ],
+      "category": "本地显卡",
+      "updated": "2026-12-22",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0,
+      "longtail": [
+        "earendil-works/pi 工具包在自然语言处理中的应用",
+        "AI代理工具包入门教程",
+        "earendil-works/pi 工具包与其他AI工具对比",
+        "earendil-works/pi 工具包进阶使用技巧",
+        "earendil-works/pi 工具包在数据分析中的应用"
+      ],
+      "keywords": "earendil-works/pi 工具包在自然语言处理中的应用,AI代理工具包入门教程,earendil-works/pi 工具包与其他AI工具对比"
+    },
+    {
+      "name": "Ray-lea/Argus",
+      "url": "https://github.com/Ray-lea/Argus",
+      "desc": "精选 Ray-lea/Argus：现代 Windows 任务管理器 · A modern task man，适用于本地显",
+      "tags": [
+        "localgpu"
+      ],
+      "category": "本地显卡",
+      "updated": "2026-12-22",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0,
+      "longtail": [
+        "Ray-lea/Argus 任务管理器多窗口切换技巧",
+        "Windows任务管理器快捷键使用指南",
+        "Argus任务管理器界面布局优化",
+        "现代任务管理器资源占用分析",
+        "Argus任务管理器与其他任务管理器对比"
+      ],
+      "keywords": "Ray-lea/Argus 任务管理器多窗口切换技巧,Windows任务管理器快捷键使用指南,Argus任务管理器界面布局优化"
     }
   ]
 }
