@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-29",
   "tools": [
     {
       "name": "ChromeDevTools/chrome-devtools-mcp",
@@ -1648,6 +1648,132 @@
       "keywords": "0x4m4/hexstrike-ai 批量处理怎么弄,0x4m4/hexstrike-ai 中文乱码解决,0x4m4/hexstrike-ai 免费版限制有哪些"
     },
     {
+      "name": "0x0funky/agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "desc": "浏览器自动化工具，将请求转换为2D游戏艺术。",
+      "tags": [
+        "游戏化",
+        "自动化"
+      ],
+      "category": "浏览器自动化",
+      "updated": "2026-12-29",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0
+    },
+    {
+      "name": "Thysrael/Horizon",
+      "url": "https://github.com/Thysrael/Horizon",
+      "desc": "AI新闻雷达，减少噪音，增加信号。",
+      "tags": [
+        "AI新闻",
+        "自动化"
+      ],
+      "category": "浏览器自动化",
+      "updated": "2026-12-29",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0
+    },
+    {
+      "name": "thisnick/agent-wechat",
+      "url": "https://github.com/thisnick/agent-wechat",
+      "desc": "开源微信客户端，支持桌面、命令行、API和AI代理。",
+      "tags": [
+        "微信客户端",
+        "开源"
+      ],
+      "category": "浏览器自动化",
+      "updated": "2026-12-29",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0
+    },
+    {
+      "name": "Panniantong/Agent-Reach",
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "desc": "AI代理，让AI拥有互联网视野，阅读和搜索多个平台。",
+      "tags": [
+        "AI代理",
+        "互联网"
+      ],
+      "category": "浏览器自动化",
+      "updated": "2026-12-29",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0
+    },
+    {
+      "name": "pbakaus/impeccable",
+      "url": "https://github.com/pbakaus/impeccable",
+      "desc": "为编码代理提供设计词汇，提高编码质量。",
+      "tags": [
+        "编码工具",
+        "自动化"
+      ],
+      "category": "浏览器自动化",
+      "updated": "2026-12-29",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0
+    },
+    {
+      "name": "HeyPuter/everything",
+      "url": "https://github.com/HeyPuter/everything",
+      "desc": "从头开始重建和开源世界软件。",
+      "tags": [
+        "开源软件",
+        "自动化"
+      ],
+      "category": "浏览器自动化",
+      "updated": "2026-12-29",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0
+    },
+    {
+      "name": "mlflow/mlflow",
+      "url": "https://github.com/mlflow/mlflow",
+      "desc": "Claude技能，用于LinkedIn，撰写人类声音的LinkedIn帖子。",
+      "tags": [
+        "LinkedIn技能",
+        "自动化"
+      ],
+      "category": "浏览器自动化",
+      "updated": "2026-12-29",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0
+    },
+    {
+      "name": "Gamer92000/echo-dot-assist",
+      "url": "https://github.com/Gamer92000/echo-dot-assist",
+      "desc": "个人交易代理，提供个性化的交易体验。",
+      "tags": [
+        "交易代理",
+        "自动化"
+      ],
+      "category": "浏览器自动化",
+      "updated": "2026-12-29",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0
+    },
+    {
+      "name": "sergebulaev/linkedin-skills",
+      "url": "https://github.com/sergebulaev/linkedin-skills",
+      "desc": "轻量级沙箱工具，在操作系统级别强制执行文件系统和网络限制。",
+      "tags": [
+        "沙箱工具",
+        "自动化"
+      ],
+      "category": "浏览器自动化",
+      "updated": "2026-12-29",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0
+    },
+    {
       "name": "mvanhorn/last30days-skill",
       "url": "https://github.com/mvanhorn/last30days-skill",
       "desc": "精选 mvanhorn/last30days-skill：The #1 agentic social search en",
@@ -1869,6 +1995,32 @@
       "keywords": "Ray-lea/Argus 任务管理器多窗口切换技巧,Windows任务管理器快捷键使用指南,Argus任务管理器界面布局优化"
     },
     {
+      "name": "shinyobjectz/raea",
+      "url": "https://github.com/shinyobjectz/raea",
+      "desc": "精选 shinyobjectz/raea：Render Anything Engine: tell your AI，适用",
+      "tags": [
+        "localgpu"
+      ],
+      "category": "本地显卡",
+      "updated": "2026-12-29",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0
+    },
+    {
+      "name": "opendatalab/MinerU",
+      "url": "https://github.com/opendatalab/MinerU",
+      "desc": "精选 opendatalab/MinerU：Transforms complex documents like PD，适",
+      "tags": [
+        "localgpu"
+      ],
+      "category": "本地显卡",
+      "updated": "2026-12-29",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0
+    },
+    {
       "name": "Infisical/infisical",
       "url": "https://github.com/Infisical/infisical",
       "desc": "Infisical is the open-source platform for securing secrets, ",
@@ -1912,6 +2064,30 @@
         "context-mode 免费插件适用哪些网站类型"
       ],
       "keywords": "mksglu/context-mode 在 WordPress 中如何自定义样式,本地插件 context-mode 兼容哪些 CMS 系统,如何使用 mksglu/context-mode 实现多语言内容管理"
+    },
+    {
+      "name": "infiniflow/ragflow",
+      "url": "https://github.com/infiniflow/ragflow",
+      "desc": "精选 infiniflow/ragflow：RAGFlow is an agent-native database:，适",
+      "tags": [
+        "txtclean"
+      ],
+      "category": "文本清洗",
+      "updated": "2026-12-29",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0
+    },
+    {
+      "name": "anthropics/sandbox-runtime",
+      "url": "https://github.com/anthropics/sandbox-runtime",
+      "desc": "A lightweight sandboxing tool for enforcing filesystem and n",
+      "tags": [],
+      "category": "SEO工具",
+      "updated": "2026-12-29",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-29",
   "articles": [
     {
       "slug": "如何使用-chromedevtools-chrome-devtools-mcp-进行批量处理",
@@ -965,6 +965,91 @@
         "如何使用 PurpleDoubleD/locally-uncensored 进行批量处理？ 团队协作怎么用",
         "如何使用 PurpleDoubleD/locally-uncensored 进行批量处理？ 大型企业适用吗"
       ]
+    },
+    {
+      "slug": "hindsightai-hindsight-支持哪些文件格式",
+      "title": "hindsightai/hindsight 支持哪些文件格式？",
+      "summary": "hindsightai/hindsight 具体支持的格式以官网文档为准，常见在线工具通常兼容 TXT、CSV、JSON",
+      "body": "<p>hindsightai/hindsight 具体支持的格式以官网文档为准，常见在线工具通常兼容 TXT、CSV、JSON、Markdown 及主流图片/表格格式。上传前请确认编码为 UTF-8、单文件不超过站点限制，避免解析失败；批量场景建议统一格式后再一次性导入。</p><p>相关工具：<a href=\"https://github.com/hindsightai/hindsight\">hindsightai/hindsight</a></p>",
+      "tags": [
+        "hindsightai/hindsight",
+        "教程",
+        "问答"
+      ],
+      "category": "浏览器自动化",
+      "keywords": "hindsightai/hindsight,教程,问答",
+      "relatedTools": [
+        "hindsightai/hindsight"
+      ],
+      "updated": "2026-12-29"
+    },
+    {
+      "slug": "forcedotcom-sf-skills-免费版有哪些限制",
+      "title": "forcedotcom/sf-skills 免费版有哪些限制？",
+      "summary": "forcedotcom/sf-skills 通常提供免费额度或试用次数，超出后需订阅付费版；免费版可能限制单次处理数量、",
+      "body": "<p>forcedotcom/sf-skills 通常提供免费额度或试用次数，超出后需订阅付费版；免费版可能限制单次处理数量、文件大小、并发数或导出格式。使用前在官网「定价」页核对当前套餐明细，按实际体量选择，避免生产环境触达上限中断。</p><p>相关工具：<a href=\"https://github.com/forcedotcom/sf-skills\">forcedotcom/sf-skills</a></p>",
+      "tags": [
+        "forcedotcom/sf-skills",
+        "教程",
+        "问答"
+      ],
+      "category": "浏览器自动化",
+      "keywords": "forcedotcom/sf-skills,教程,问答",
+      "relatedTools": [
+        "forcedotcom/sf-skills"
+      ],
+      "updated": "2026-12-29"
+    },
+    {
+      "slug": "如何在-flectar-mail-中导出结果",
+      "title": "如何在 flectar/mail 中导出结果？",
+      "summary": "处理完成后，flectar/mail 一般在结果区右上角提供「导出 / 下载」按钮，可保存为 CSV、JSON 或常见文",
+      "body": "<p>处理完成后，flectar/mail 一般在结果区右上角提供「导出 / 下载」按钮，可保存为 CSV、JSON 或常见文档格式。若页面无明显入口，可在顶部工具栏或每条结果的操作菜单中查找；长期留存建议导出后本地备份，并留意是否含敏感字段。</p><p>相关工具：<a href=\"https://github.com/flectar/mail\">flectar/mail</a></p>",
+      "tags": [
+        "flectar/mail",
+        "教程",
+        "问答"
+      ],
+      "category": "浏览器自动化",
+      "keywords": "flectar/mail,教程,问答",
+      "relatedTools": [
+        "flectar/mail"
+      ],
+      "updated": "2026-12-29"
+    },
+    {
+      "slug": "如何使用-dietrichgebert-ponytail-进行批量处理",
+      "title": "如何使用 DietrichGebert/ponytail 进行批量处理？",
+      "summary": "用 DietrichGebert/ponytail 做批量处理时，先把任务清单整理成结构化文件（CSV/JSON），通过",
+      "body": "<p>用 DietrichGebert/ponytail 做批量处理时，先把任务清单整理成结构化文件（CSV/JSON），通过其批量导入或队列功能一次性提交。处理前用 2–3 条样本验证输出格式与速度，确认无误再扩展到全量，避免大批量出错后难以回滚；若支持并发，可逐步上调并发数观察稳定性。</p><p>相关工具：<a href=\"https://github.com/DietrichGebert/ponytail\">DietrichGebert/ponytail</a></p>",
+      "tags": [
+        "DietrichGebert/ponytail",
+        "教程",
+        "问答"
+      ],
+      "category": "浏览器自动化",
+      "keywords": "DietrichGebert/ponytail,教程,问答",
+      "relatedTools": [
+        "DietrichGebert/ponytail"
+      ],
+      "updated": "2026-12-29"
+    },
+    {
+      "slug": "niko1221-strata-支持哪些文件格式",
+      "title": "Niko1221/Strata 支持哪些文件格式？",
+      "summary": "Niko1221/Strata 具体支持的格式以官网文档为准，常见在线工具通常兼容 TXT、CSV、JSON、Markd",
+      "body": "<p>Niko1221/Strata 具体支持的格式以官网文档为准，常见在线工具通常兼容 TXT、CSV、JSON、Markdown 及主流图片/表格格式。上传前请确认编码为 UTF-8、单文件不超过站点限制，避免解析失败；批量场景建议统一格式后再一次性导入。</p><p>相关工具：<a href=\"https://github.com/Niko1221/Strata\">Niko1221/Strata</a></p>",
+      "tags": [
+        "Niko1221/Strata",
+        "教程",
+        "问答"
+      ],
+      "category": "浏览器自动化",
+      "keywords": "Niko1221/Strata,教程,问答",
+      "relatedTools": [
+        "Niko1221/Strata"
+      ],
+      "updated": "2026-12-29"
     }
   ]
 }

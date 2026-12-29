@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-29",
   "articles": [
     {
       "slug": "如何使用-infisical-infisical-进行批量处理",
@@ -47,6 +47,23 @@
         "context-mode 团队协作怎么用",
         "context-mode 大型企业适用吗"
       ]
+    },
+    {
+      "slug": "mksglu-context-mode-支持哪些文件格式",
+      "title": "mksglu/context-mode 支持哪些文件格式？",
+      "summary": "mksglu/context-mode 具体支持的格式以官网文档为准，常见在线工具通常兼容 TXT、CSV、JSON、M",
+      "body": "<p>mksglu/context-mode 具体支持的格式以官网文档为准，常见在线工具通常兼容 TXT、CSV、JSON、Markdown 及主流图片/表格格式。上传前请确认编码为 UTF-8、单文件不超过站点限制，避免解析失败；批量场景建议统一格式后再一次性导入。</p><p>相关工具：<a href=\"https://github.com/mksglu/context-mode\">mksglu/context-mode</a></p>",
+      "tags": [
+        "mksglu/context-mode",
+        "教程",
+        "问答"
+      ],
+      "category": "文本清洗",
+      "keywords": "mksglu/context-mode,教程,问答",
+      "relatedTools": [
+        "mksglu/context-mode"
+      ],
+      "updated": "2026-12-29"
     }
   ]
 }

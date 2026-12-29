@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-29",
   "tools": [
     {
       "name": "magnitudedev/magnitude",
@@ -183,6 +183,32 @@
         "Argus任务管理器与其他任务管理器对比"
       ],
       "keywords": "Ray-lea/Argus 任务管理器多窗口切换技巧,Windows任务管理器快捷键使用指南,Argus任务管理器界面布局优化"
+    },
+    {
+      "name": "shinyobjectz/raea",
+      "url": "https://github.com/shinyobjectz/raea",
+      "desc": "精选 shinyobjectz/raea：Render Anything Engine: tell your AI，适用",
+      "tags": [
+        "localgpu"
+      ],
+      "category": "本地显卡",
+      "updated": "2026-12-29",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0
+    },
+    {
+      "name": "opendatalab/MinerU",
+      "url": "https://github.com/opendatalab/MinerU",
+      "desc": "精选 opendatalab/MinerU：Transforms complex documents like PD，适",
+      "tags": [
+        "localgpu"
+      ],
+      "category": "本地显卡",
+      "updated": "2026-12-29",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0
     }
   ]
 }

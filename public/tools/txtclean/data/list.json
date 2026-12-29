@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-29",
   "tools": [
     {
       "name": "Infisical/infisical",
@@ -45,6 +45,19 @@
         "context-mode 免费插件适用哪些网站类型"
       ],
       "keywords": "mksglu/context-mode 在 WordPress 中如何自定义样式,本地插件 context-mode 兼容哪些 CMS 系统,如何使用 mksglu/context-mode 实现多语言内容管理"
+    },
+    {
+      "name": "infiniflow/ragflow",
+      "url": "https://github.com/infiniflow/ragflow",
+      "desc": "精选 infiniflow/ragflow：RAGFlow is an agent-native database:，适",
+      "tags": [
+        "txtclean"
+      ],
+      "category": "文本清洗",
+      "updated": "2026-12-29",
+      "aff": "",
+      "affNetwork": "",
+      "affCommission": 0
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-29",
   "articles": [
     {
       "slug": "magnitude",
@@ -235,6 +235,34 @@
         "garak工具在金融领域的应用案例",
         "garak工具在医疗领域的应用案例"
       ]
+    },
+    {
+      "slug": "mineru",
+      "title": "MinerU",
+      "summary": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "body": "<p>Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.</p>",
+      "tags": [],
+      "category": "本地显卡",
+      "keywords": "",
+      "relatedTools": [],
+      "updated": "2026-12-29"
+    },
+    {
+      "slug": "fastrepl-anarlog-支持哪些文件格式",
+      "title": "fastrepl/anarlog 支持哪些文件格式？",
+      "summary": "fastrepl/anarlog 具体支持的格式以官网文档为准，常见在线工具通常兼容 TXT、CSV、JSON、Mark",
+      "body": "<p>fastrepl/anarlog 具体支持的格式以官网文档为准，常见在线工具通常兼容 TXT、CSV、JSON、Markdown 及主流图片/表格格式。上传前请确认编码为 UTF-8、单文件不超过站点限制，避免解析失败；批量场景建议统一格式后再一次性导入。</p><p>相关工具：<a href=\"https://github.com/fastrepl/anarlog\">fastrepl/anarlog</a></p>",
+      "tags": [
+        "fastrepl/anarlog",
+        "教程",
+        "问答"
+      ],
+      "category": "本地显卡",
+      "keywords": "fastrepl/anarlog,教程,问答",
+      "relatedTools": [
+        "fastrepl/anarlog"
+      ],
+      "updated": "2026-12-29"
     }
   ]
 }
